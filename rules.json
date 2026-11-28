@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-11-29T00:30",
+ "version": "2026-11-29T01:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1076,16 +1076,6 @@
   {
    "d": "2026-11-24",
    "c": "de",
-   "t": "Rhein-Kreis Neuss police (Kaarst): callers posing as bank staff claim your computer has a virus, have you install remote-access software, then debit money from your account"
-  },
-  {
-   "d": "2026-11-24",
-   "c": "de",
-   "t": "Füssen police: paper letter posing as your own bank asks you to scan a QR code to 'update the banking app', leading to a phishing site that steals banking logins"
-  },
-  {
-   "d": "2026-11-24",
-   "c": "de",
    "t": "Rheinpfalz police (Ludwigshafen): Facebook job ads promise earnings from AI-made content, then ask for transfers to 'test your solvency' plus ID copies, later used to take loans in your name"
   },
   {
@@ -1822,6 +1812,16 @@
    "d": "2026-11-28",
    "c": "us",
    "t": "City of San Diego (holiday warning): texts and calls posing as the city ask residents for payment or credit card/banking details; the city never requests payment by unsolicited text or calls for card or bank information"
+  },
+  {
+   "d": "2026-11-28",
+   "c": "de",
+   "t": "Montabaur police (Diez): shock calls from fake police officers claim homes nearby were burgled and urge you to hand over money or valuables for 'safekeeping'; real police never ask for money or valuables by phone"
+  },
+  {
+   "d": "2026-11-28",
+   "c": "us",
+   "t": "Better Business Bureau (Cyber Monday): fake social media ads with huge deals send shoppers to fraudulent shopping websites that take their money or personal and card details"
   }
  ],
  "safePhrases": [
