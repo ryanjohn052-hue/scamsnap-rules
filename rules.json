@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-11-28T22:01",
+ "version": "2026-11-28T23:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1075,11 +1075,6 @@
  "recent": [
   {
    "d": "2026-11-24",
-   "c": "hk",
-   "t": "Hong Kong police case: email posing as an airline partner says its receiving bank account details changed and requests advance payment for business expenses to new accounts (business email compromise)"
-  },
-  {
-   "d": "2026-11-24",
    "c": "ua",
    "t": "Ukraine Patrol Police: fake Telegram accounts copying the official 'Traffic Fines' bot send drivers fine notices with real-looking amounts, a 'discount' or a deadline and press them to pay through the bot's link"
   },
@@ -1822,6 +1817,11 @@
    "d": "2026-11-28",
    "c": "gb",
    "t": "Royal Mail (Christmas warning): fake texts and emails say your item was returned to a local or handling facility, is at a warehouse, needs customs duty, or ask you to confirm your full address for re-delivery, linking to a non-Royal Mail site for payment and personal details"
+  },
+  {
+   "d": "2026-11-28",
+   "c": "il",
+   "t": "Israel Police (renewed warning): fake email/SMS posing as the Lahav 433 cyber unit claims you were seen viewing sexual material involving minors and demands you reply to an attached email address; it is phishing, do not reply, click or download"
   }
  ],
  "safePhrases": [
