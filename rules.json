@@ -1,1794 +1,1923 @@
 {
-  "v": 1,
-  "version": "2026-11-28T16:25",
-  "words": {
-    "ORGS": [
-      "abn amro",
-      "airtel",
-      "ameli",
-      "an post",
-      "antai",
-      "anz bank",
-      "apple id",
-      "aramex",
-      "auspost",
-      "axis bank",
-      "banamex",
-      "banco de chile",
-      "banco do brasil",
-      "bancoestado",
-      "bancomer",
-      "bancoposte",
-      "bank of america",
-      "bankinter",
-      "banorte",
-      "banreservas",
-      "barclays",
-      "bbva",
-      "bnp paribas",
-      "boursorama",
-      "bpost",
-      "bradesco",
-      "caisse d'epargne",
-      "caixa econômica",
-      "caja rural",
-      "cajamar",
-      "canada post",
-      "canada revenue",
-      "capitec",
-      "cash app",
-      "chase bank",
-      "chilexpress",
-      "china post",
-      "citibank",
-      "coinbase",
-      "colissimo",
-      "comdirect",
-      "commerzbank",
-      "commonwealth bank",
-      "correios",
-      "correos",
-      "correos express",
-      "credit agricole",
-      "credit mutuel",
-      "crédit agricole",
-      "crédit mutuel",
-      "davivienda",
-      "desjardins",
-      "deutsche bank",
-      "dgfip",
-      "dhl express",
-      "easybanking",
-      "emirates post",
-      "eskom",
-      "estafeta",
-      "facebook security",
-      "gcash",
-      "google account",
-      "halifax",
-      "hdfc bank",
-      "hermes",
-      "hsbc",
-      "ibercaja",
-      "icloud",
-      "india post",
-      "ing-diba",
-      "inpost",
-      "instagram support",
-      "interbank",
-      "intesa sanpaolo",
-      "itaú",
-      "j&t express",
-      "japan post",
-      "kotak",
-      "kutxabank",
-      "la banque postale",
-      "linkt",
-      "lloyds",
-      "m-pesa",
-      "maybank",
-      "mediolanum",
-      "mercado pago",
-      "meta business",
-      "metamask",
-      "microsoft account",
-      "mondial relay",
-      "monzo",
-      "mpesa",
-      "mygov",
-      "nacex",
-      "natwest",
-      "nedbank",
-      "nsfas",
-      "nubank",
-      "nz post",
-      "office 365",
-      "omniva",
-      "optus",
-      "outlook team",
-      "parcelforce",
-      "paytm",
-      "poczta polska",
-      "pos indonesia",
-      "pos malaysia",
-      "post.ch",
-      "postbank",
-      "poste suisse",
-      "postepay",
-      "postnl",
-      "postnord",
-      "proximus",
-      "purolator",
-      "qatar post",
-      "rabobank",
-      "rbc royal",
-      "revolut",
-      "sabadell",
-      "safaricom",
-      "sagawa",
-      "santander",
-      "santander uk",
-      "sbi card",
-      "scotiabank",
-      "sedex",
-      "service canada",
-      "sicredi",
-      "singpost",
-      "smsa",
-      "sns bank",
-      "societe generale",
-      "société générale",
-      "sparkasse",
-      "speed post",
-      "standard chartered",
-      "state bank of india",
-      "swisscom",
-      "td bank",
-      "telkomsel",
-      "telstra",
-      "tng ewallet",
-      "toll ipec",
-      "touch n go",
-      "unicaja",
-      "unicredit",
-      "ups store",
-      "venmo",
-      "volksbank",
-      "wells fargo",
-      "westpac",
-      "whatsapp support",
-      "yamato",
-      "yes bank",
-      "yodel",
-      "österreichische post",
-      "сбербанк",
-      "тинькофф",
-      "т-банк",
-      "альфа-банк",
-      "госуслуги",
-      "почта россии",
-      "приватбанк",
-      "монобанк",
-      "нова пошта",
-      "укрпошта",
-      "ptt kargo",
-      "yurtiçi kargo",
-      "aras kargo",
-      "ziraat bankası",
-      "e-devlet",
-      "الراجحي",
-      "البنك الأهلي",
-      "أبشر",
-      "البريد السعودي",
-      "بريد مصر",
-      "فوري",
-      "ecocash",
-      "mtn momo",
-      "kasikorn",
-      "กสิกร",
-      "vietcombank",
-      "viettel post",
-      "shopee",
-      "lazada",
-      "佐川急便",
-      "ヤマト運輸",
-      "三井住友",
-      "楽天カード",
-      "国税庁",
-      "顺丰",
-      "中国邮政",
-      "우체국",
-      "국민은행"
-    ],
-    "PAYMENT": [
-      "regularize",
-      "ilagay ang iyong",
-      "tasas de aduana",
-      "aranceles aduaneros",
-      "gastos de envío",
-      "gastos del envio",
-      "gastos de envio",
-      "frais de livraison",
-      "frais de douane",
-      "frais de réexpédition",
-      "zollgebühr",
-      "zollgebühren",
-      "versandkosten bezahlen",
-      "verzendkosten",
-      "invoerrechten",
-      "spese di spedizione",
-      "dazi doganali",
-      "gümrük vergisi",
-      "gümrük ücreti",
-      "таможенн",
-      "оплатить доставку",
-      "رسوم الجمارك",
-      "رسوم التوصيل",
-      "رسوم الشحن",
-      "δασμούς",
-      "opłatę celną",
-      "dopłaty",
-      "clo za",
-      "told og",
-      "tullavgift",
-      "関税",
-      "配送料",
-      "运费",
-      "关税",
-      "배송비",
-      "επιβεβαιώστε τα στοιχεία",
-      "ενημερώστε τα στοιχεία",
-      "διορθώστε τη διεύθυνση",
-      "epalithefsi",
-      "verifikasi data",
-      "perbarui data",
-      "kemas kini maklumat",
-      "sahkan maklumat",
-      "atualize seus dados",
-      "atualize os seus dados",
-      "confirme seus dados",
-      "taxas de envio",
-      "taxa de entrega",
-      "aktualisieren sie ihre",
-      "bestätigen sie ihre daten",
-      "zustellgebühr",
-      "zaktualizuj dane",
-      "potwierdź dane",
-      "opdater dine oplysninger",
-      "bekræft dine oplysninger",
-      "uppdatera dina uppgifter",
-      "bekräfta dina uppgifter",
-      "oppdater opplysningene",
-      "bekreft opplysningene",
-      "i-update ang iyong",
-      "bilgilerinizi güncelleyin",
-      "adresinizi güncelleyin",
-      "bilgilerinizi doğrulayın",
-      "情報を更新",
-      "お支払い情報",
-      "更新您的资料",
-      "核实身份",
-      "补缴",
-      "정보를 확인",
-      "본인인증",
-      "อัปเดตข้อมูล",
-      "ยืนยันตัวตน",
-      "cập nhật thông tin",
-      "xác minh tài khoản",
-      "actualizați datele",
-      "confirmați datele",
-      "aktualizujte údaje",
-      "ověřte údaje",
-      "frissítse adatait",
-      "erősítse meg adatait",
-      "päivitä tietosi",
-      "vahvista tietosi",
-      "تحديث بياناتك",
-      "تحديث البيانات",
-      "يرجى تحديث",
-      "обновите данные",
-      "подтвердите данные",
-      "thibitisha taarifa"
-    ],
-    "DEBT": [
-      "bloqueado por",
-      "intimação pendente",
-      "έχει αποκλειστεί",
-      "έχει περιοριστεί",
-      "απενεργοποιήθηκε",
-      "echei apokleisthei",
-      "apenergopoithei",
-      "εχει μπλοκαριστει",
-      "akun anda diblokir",
-      "rekening anda diblokir",
-      "telah diblokir",
-      "telah dinonaktifkan",
-      "akaun anda disekat",
-      "telah digantung",
-      "evitar bloqueio",
-      "evite o bloqueio",
-      "conta bloqueada",
-      "foi bloqueada",
-      "zablokowane",
-      "zablokowany",
-      "zawieszone",
-      "spærret",
-      "blokeret",
-      "sperret",
-      "spärrat",
-      "blockerat",
-      "na-block",
-      "nasuspinde",
-      "askıya alın",
-      "bloke edil",
-      "engellendi",
-      "停止されました",
-      "利用制限",
-      "已被冻结",
-      "已冻结",
-      "已被暂停",
-      "정지되었습니다",
-      "차단되었습니다",
-      "ถูกระงับ",
-      "ถูกบล็อก",
-      "bị khóa",
-      "tạm khóa",
-      "a fost blocat",
-      "suspendat",
-      "zablokován",
-      "pozastaven",
-      "letiltva",
-      "felfüggesztve",
-      "on estetty",
-      "imefungwa",
-      "imesimamishwa",
-      "تم حظر",
-      "تم تعليق",
-      "приостановлен",
-      "обмежено",
-      "no reconoce",
-      "sido usted"
-    ],
-    "FRAUD_ALERT": [
-      "acceso no autorizado",
-      "si no reconoce",
-      "si no ha sido usted",
-      "si no fue usted",
-      "conoce este movimiento",
-      "nuevo dispositivo",
-      "un dispositivo non",
-      "s'agit pas de vous",
-      "si ce n'est pas vous",
-      "nouvel appareil",
-      "neues gerät",
-      "nieuw apparaat",
-      "tijdelijk geblokkeerd",
-      "bloqueada temporalmente",
-      "temporalmente bloquead",
-      "temporaneamente bloccat",
-      "temporairement bloqué",
-      "vorübergehend gesperrt",
-      "карта заблокирована",
-      "счет заблокирован",
-      "тимчасово заблоковано",
-      "تم إيقاف حسابك",
-      "تم ايقاف حسابك",
-      "تم تجميد",
-      "hesabınız askıya",
-      "hesabiniz askiya",
-      "προσωρινά μπλοκαρισμένη",
-      "tymczasowo zablokowan",
-      "dočasně zablokován",
-      "midlertidigt spærret",
-      "tillfälligt spärrat",
-      "ご利用を一時停止",
-      "一時的に制限",
-      "账户异常",
-      "帳戶異常",
-      "계정이 정지",
-      "actualice",
-      "om blokkade",
-      "per evitare",
-      "por seguridad",
-      "cargo sospechoso",
-      "desbloquear",
-      "is verouderd",
-      "verifieer",
-      "confirme sus",
-      "confermare",
-      "su seguridad",
-      "actualiza tu",
-      "evitar una",
-      "reactivar",
-      "lien suivant",
-      "haga clic",
-      "dernier rappel",
-      "deshabilitado por",
-      "bitte aktualisieren",
-      "zawieszona",
-      "bevestig uw",
-      "suspendida",
-      "favor confirme",
-      "tus datos",
-      "is geblokkeerd",
-      "een verdachte",
-      "blokkering",
-      "d'eviter",
-      "uw openstaande",
-      "réactiver",
-      "clic aqui",
-      "служба безопасности",
-      "подозрительная операция",
-      "подозрительную операцию",
-      "несанкционирован",
-      "для разблокировки",
-      "перейдите по ссылке",
-      "пройдите по ссылке",
-      "подтвердите личность",
-      "ваш аккаунт заблокирован",
-      "компенсаци",
-      "вам положена выплата",
-      "вам начислен",
-      "на ваше имя оформлен",
-      "кредит на ваше имя",
-      "безопасный счет",
-      "безопасный счёт",
-      "служба безпеки",
-      "підозріла операція",
-      "перейдіть за посиланням",
-      "для розблокування",
-      "вам нарахован",
-      "podejrzan",
-      "nieautoryzowan",
-      "dokonaj płatności",
-      "dopłać",
-      "odblokuj",
-      "twoje konto zostało",
-      "uzupełnij dane",
-      "zaloguj się przez",
-      "atualize seus dados",
-      "sua conta foi",
-      "evite o bloqueio",
-      "acesse o link",
-      "clique no link",
-      "regularize",
-      "pendência",
-      "cartão bloqueado",
-      "compra não reconhecida",
-      "não reconhece"
-    ],
-    "URGENCY": [
-      "evite la suspension",
-      "evite la suspensión",
-      "evitar el bloqueo",
-      "evitare il blocco",
-      "per evitare la sospensione",
-      "voorkom blokkade",
-      "blokkade te voorkomen",
-      "pour éviter la suspension",
-      "pour éviter le blocage",
-      "um eine sperrung",
-      "ceci est un dernier",
-      "dernier rappel",
-      "letzte erinnerung",
-      "laatste herinnering",
-      "último aviso",
-      "ultimo avviso",
-      "son uyarı",
-      "последнее предупреждение",
-      "آخر تنبيه",
-      "undgå administrationsgebyr",
-      "in 24 ore",
-      "sous 24h",
-      "binnen 24 uur",
-      "en 24 horas",
-      "innerhalb 24"
-    ],
-    "PACKAGE": [
-      "balíček",
-      "balik ",
-      "paczka",
-      "przesyłka",
-      "przesylka",
-      "pakke",
-      "pacchetto",
-      "spedizione",
-      "pakket",
-      "kargonuz",
-      "kargo",
-      "δέμα",
-      "δεμα",
-      "paket",
-      "包裹",
-      "荷物",
-      "お荷物",
-      "소포",
-      "택배",
-      "bưu kiện",
-      "pakej",
-      "barang anda",
-      "posylka",
-      "посылка",
-      "посилка",
-      "شحنتك",
-      "طردك",
-      "lieferung ihres",
-      "zustellung",
-      "ihre sendung",
-      "pacote",
-      "kiriman",
-      "paket anda",
-      "pakej anda",
-      "coletul",
-      "csomag",
-      "paketti"
-    ],
-    "NEW_NUMBER": [
-      "handy ist kaputt",
-      "handy kaputt",
-      "neues handy",
-      "neue nummer",
-      "in der waschmaschine",
-      "in der toilette",
-      "diese nummer einspeichern",
-      "nieuwe telefoonnummer",
-      "nieuw nummer",
-      "mijn telefoon is kapot",
-      "novo número",
-      "meu novo número",
-      "액정",
-      "폰 수리",
-      "휴대폰 고장",
-      "téléphone est cassé",
-      "mon nouveau numéro",
-      "nouveau numéro",
-      "número nuevo",
-      "nuevo número",
-      "móvil no funciona",
-      "movil no funciona",
-      "cellulare è rotto",
-      "nuovo numero",
-      "smashed mine",
-      "friends phone",
-      "friend's phone",
-      "המספר החדש שלי",
-      "رقمي الجديد",
-      "новый номер",
-      "новий номер",
-      "וזה המספר החדש",
-      "הטלפון שלי נפל למים"
-    ]
-  },
-  "phrases": [
-    "זוהה שימוש בתמונות המוגנות בזכויות יוצרים",
-    "צוות ניהול זכויות יוצרים",
-    "אירעה שגיאת תצוגה בעמוד",
-    "please review your recent image activity",
-    "review copyright notice",
-    "maintain your page's good standing",
-    "account inspection department",
-    "ihr web zugang wird in kürze gesperrt",
-    "ihre mailservice verwaltungscenter",
-    "die sperrung ihres kontos erfolgt automatisch in 24 stunden",
-    "su envío no tiene número de casa",
-    "evita sanzione 291€ e perdita punti",
-    "stammdatenbestätigung für ihr banking unerlässlich",
-    "additional information to complete a cryptoassets declaration",
-    "יש לך דו\"ח תנועה באיחור",
-    "dokumentenprüfung zur einhaltung der geldwäscheverordnung",
-    "aktualisierung ihrer kundendaten zwingend erforderlich",
-    "zugang läuft heute ab – sperrung droht",
-    "zugang sofort entsperren",
-    "hello, could you vote for",
-    "ihre phototan-verbindung wurde deaktiviert",
-    "ohne aktualisierung droht zugriffsverlust",
-    "direct debit has been placed on hold",
-    "dafür wird eine frist bis zum 20. november 2026 gesetzt",
-    "yo trabajo en las cámaras centrales, puedo ayudarla a hacerle seguimiento al perro perdido",
-    "messages held after the outage",
-    "black friday a inceput! parfumuri originale dior, ysl, armani",
-    "on your mr price money account & you can win up to r500000",
-    "הובא לידיעתנו כי צפית",
-    "official govt. link",
-    "[black friday early access] luxury products starting from",
-    "quick-alert-check-in your pst",
-    "得买黄金寄过去充值才能解封",
-    "has been flagged as fraud on your card",
-    "if this was not you reply back no",
-    "הובא לידיעתנו כי צפית בחומרים",
-    "wa login lahmgelegt",
-    "msf outage notification",
-    "還付金（¥48,200）の手続きが未完了となっております",
-    "利用情報のご確認が取れなかったため、7,240マイルの自動加算が保留されています",
-    "富山県警です、富山で起きた事件に関与していた心あたりはないでしょうか",
-    "あなたの情報がダークウェブで見つかりました",
-    "お客様のパスワード流出が確認されました",
-    "bloqueado por falta de atualização cadastral",
-    "ilagay ang iyong gcash mpin",
-    "dvla swansea have been trying to contact you",
-    "have been trying to contact you click below",
-    "will hold your paytm amount",
-    "complete your paytm kyc",
-    "your paytm kyc",
-    "paytm office ph",
-    "kindly redeem your points",
-    "redeem your points in cash",
-    "kindly convert your points",
-    "convert your points into cash",
-    "your points into cash by click",
-    "points in cash by click here",
-    "card points worth rs",
-    "card points worth inr",
-    "points worth rs",
-    "cash or voucher by click here",
-    "kyc is pending please call",
-    "verification is pending please call our customer",
-    "document verification is pending please call",
-    "sim verification is pending",
-    "a withdrawal has been requested from an unknown",
-    "requested from an unknown ip address",
-    "with the risk of losing assets",
-    "your registered mobile number needs to be",
-    "electricity power will be disconnected",
-    "your electricity will be disconnected",
-    "here's a little gift for you",
-    "activar el nuevo sistema de seguridad",
-    "nuevo sistema de seguridad web",
-    "tienes que activar el nuevo sistema",
-    "tiene que activar el nuevo sistema",
-    "hasta que actualice el nuevo sistema",
-    "temporalmente por razones de seguridad",
-    "temporalmente por motivos de seguridad",
-    "seguridad para reactivarla",
-    "para reactivarla actualice",
-    "seguridad para activarla puede acceder",
-    "para activarla puede acceder de forma segura",
-    "no podra utilizar su cuenta",
-    "no podra utilizar su tarjeta",
-    "no se han pagado las tasas de aduana",
-    "aranceles aduaneros. siga estas instrucciones",
-    "falta un numero de calle en el paquete",
-    "si no ha sido usted siga los pasos",
-    "siga los pasos en este enlace para cancelar",
-    "lamentamos informarle que su cuenta ha sido",
-    "intento de acceso sospechoso en su cuenta",
-    "ha resultado favorable para usted. pulse",
-    "pulse aquí para recibir la devolución",
-    "el resultado de su ejercicio anterior ha resultado favorable",
-    "el bono oficial de 200€",
-    "uw huidige betaalpas vervalt",
-    "betaalpas vervalt voor gebruik",
-    "vraag nu de vernieuwde betaalpas",
-    "de vernieuwde betaalpas gratis",
-    "vraag uw nieuwe betaalpas geheel gratis",
-    "vraag uw nieuwe bankpas geheel gratis",
-    "geheel gratis aan en voorkom blokkade",
-    "gratis aan en voorkom blokkade",
-    "en voorkom blokkade via",
-    "en voorkom blokkering van uw bankrekening",
-    "voorkom blokkade en vraag gratis",
-    "uw betaalpas is over 2 dagen",
-    "uw betaalpas is verloopt",
-    "te bevestigen om blokkade te voorkomen",
-    "rekening in de 'quarantaine zone'",
-    "u dient uw apparaat voor",
-    "de inlog van uw easybanking verloopt",
-    "in om uw toegang te verlengen en voorkom blokkade",
-    "vraag nu kosteloos aan via",
-    "bankkaart te blokkeren. verifieer jezelf",
-    "rabobank alert: is verouderd",
-    "veuillez la récupérer sous peine de contravention",
-    "sous peine de contravention",
-    "n'était pas muni de la vignette",
-    "pas muni de la vignette réglementaire",
-    "vignette réglementaire crit'air",
-    "mais il n'y a aucun affranchissement",
-    "aucun affranchissement. suivez les instructions",
-    "votre nouvelle carte vitale est disponible",
-    "nous avons déterminé que vous recevrez un remboursement",
-    "veuillez remplir votre formulaire de remboursement",
-    "remplir le formulaire de remboursement suivant",
-    "formulaire de remboursement et confirmez-le",
-    "après la dernière vérification de votre dossier d'assurance maladie",
-    "bénéficiez d'une aide de 1500€ du fonds de solidarité",
-    "veuillez le vérifier et le recevoir",
-    "bitte überprüfen und akzeptieren sie es",
-    "bitte verlängern sie ihre legitimation",
-    "sie müssen noch einen betrag von",
-    "und erhalten sie den betrag per",
-    "è stato trattenuto presso il nostro centro",
-    "e stato trattenuto presso il nostro centro",
-    "presso il nostro centro di spedizione. istruzioni",
-    "risulta associata ad un nuovo dispositivo",
-    "se non sei tu bloccalo",
-    "per seguire la procedura di sblocco",
-    "è stata richiesta un'autorizzazione di spesa",
-    "gli indirizzi e-mail non confermati rimarranno inattivi",
-    "telah kredit ke tng ewallet anda",
-    "please visit the website, fedexfhk.com before november 24 to verify your order or delivery information",
-    "a federal warrant has been issued in your name",
-    "for failure to appear for jury duty",
-    "لتأكيد موعد المقابلة يرجى تحويل",
-    "la policía me retiene",
-    "nieuwe pas aan om blokkering te voorkomen",
-    "להורדת אפליקציית ההטבות",
-    "マイル加算申請フォームはこちら",
-    "tengo un problema con el banco y necesito hacer un pago urgente",
-    "porque no se pagaron",
-    "o anular recibos",
-    "confirme sus credenciales",
-    "evite la suspension",
-    "desactivada por seguridad",
-    "conoce este movimiento",
-    "pandemia covid19, el estado destina",
-    "bloqueado en nuestras plataformas logísticas",
-    "bankkaart te blokkeren",
-    "en voorkom blokkade",
-    "voorkom blokkade via",
-    "is uit veiligheidsoverwegingen",
-    "vervalt voor gebruik",
-    "uw itsme authenticatie is geblokkeerd",
-    "triodos bank:uw machtiging van",
-    "betal nu og undgå administrationsgebyr",
-    "evitare il blocco",
-    "per mancata sicurezza",
-    "per mancata procedura",
-    "cliente ci risulta",
-    "zum absender zurückgesendet",
-    "sie haben 1 neue voicemail",
-    "ist im verteilerzentrum",
-    "pro odblokovani pokracujte",
-    "nepodarilo dorucit. pro rezervaci noveho",
-    "ho reconeix verifiqui immediatament",
-    "دعوى قضائية قيدت برقم",
-    "aidat iadeniz denizbank hesabiniza aktarilmistir",
-    "προσωρινά μπλοκαρισμένη για λόγους",
-    "τραπεζα: ελέγξετε την ταυτότητά",
-    "zaplanowano odlaczenie energii",
-    "maluch. dziennie otrzymasz",
-    "امداد پروگرام میں",
-    "emdad program main ap",
-    "palun tasuge vajalikud tasud, et",
-    "piegades addresses del pakas piegade",
-    "6 månader spotify premium nu",
-    "första 500 deltagarna",
-    "última oportunidad para pagar su infracción",
-    "if you hang up, you will be arrested",
-    "נקודות שעומדות לפוג",
-    "חבילה הממתינה במכס",
-    "משטרת ישראל: דו\"ח תנועה פתוח על שמך",
-    "kurze sache zu ihren kontaktdaten",
-    "je suis passé un peu plus tôt pour vous remettre ceci",
-    "confirm your gift shipping address",
-    "identity verification machine",
-    "sofortige kontosperre gefährdet",
-    "bestätigung offen: ihre mobilfunknummer",
-    "emapa san martín: evite el corte de su servicio de agua, hoy es el último día de pago",
-    "¡la suerte está de tu lado! ¡ya te estamos esperando, entra!",
-    "hola, gestionamos tu telepase. enviá tus datos personales y los de tu tarjeta",
-    "you either need to pay a bond, or you need to leave the country",
-    "unlock an exclusive black friday gift card",
-    "für die tochter meiner freundin abstimmen",
-    "wedding invitation.apk",
-    "failed to report for jury duty",
-    "under digital arrest",
-    "shanghai police",
-    "se non riconosce tale operazione contatti",
-    "whatsapp-code bestätigen",
-    "is now returned to our local facility",
-    "has been sent back to our handling facility",
-    "confirm your full delivery address and arrange re-delivery at no extra cost"
+ "v": 1,
+ "version": "2026-11-28T21:41",
+ "words": {
+  "ORGS": [
+   "abn amro",
+   "airtel",
+   "ameli",
+   "an post",
+   "antai",
+   "anz bank",
+   "apple id",
+   "aramex",
+   "axis bank",
+   "banamex",
+   "banco de chile",
+   "banco do brasil",
+   "bancoestado",
+   "bancomer",
+   "bancoposte",
+   "bank of america",
+   "bankinter",
+   "banorte",
+   "banreservas",
+   "barclays",
+   "bbva",
+   "bnp paribas",
+   "boursorama",
+   "bpost",
+   "bradesco",
+   "caisse d'epargne",
+   "caixa econômica",
+   "caja rural",
+   "cajamar",
+   "canada revenue",
+   "capitec",
+   "cash app",
+   "chase bank",
+   "chilexpress",
+   "china post",
+   "citibank",
+   "coinbase",
+   "colissimo",
+   "comdirect",
+   "commerzbank",
+   "commonwealth bank",
+   "credit agricole",
+   "credit mutuel",
+   "crédit agricole",
+   "crédit mutuel",
+   "davivienda",
+   "desjardins",
+   "deutsche bank",
+   "dgfip",
+   "dhl express",
+   "emirates post",
+   "eskom",
+   "estafeta",
+   "facebook security",
+   "gcash",
+   "google account",
+   "halifax",
+   "hdfc bank",
+   "hermes",
+   "hsbc",
+   "ibercaja",
+   "icloud",
+   "india post",
+   "ing-diba",
+   "inpost",
+   "instagram support",
+   "interbank",
+   "intesa sanpaolo",
+   "itaú",
+   "j&t express",
+   "kotak",
+   "la banque postale",
+   "linkt",
+   "lloyds",
+   "m-pesa",
+   "maybank",
+   "mercado pago",
+   "meta business",
+   "metamask",
+   "microsoft account",
+   "mondial relay",
+   "monzo",
+   "mpesa",
+   "mygov",
+   "nacex",
+   "natwest",
+   "nedbank",
+   "nsfas",
+   "nubank",
+   "nz post",
+   "office 365",
+   "optus",
+   "outlook team",
+   "parcelforce",
+   "paytm",
+   "poczta polska",
+   "pos indonesia",
+   "pos malaysia",
+   "post.ch",
+   "postbank",
+   "poste suisse",
+   "postepay",
+   "postnl",
+   "postnord",
+   "proximus",
+   "purolator",
+   "qatar post",
+   "rabobank",
+   "rbc royal",
+   "revolut",
+   "sabadell",
+   "safaricom",
+   "sagawa",
+   "santander",
+   "sbi card",
+   "scotiabank",
+   "sedex",
+   "service canada",
+   "sicredi",
+   "singpost",
+   "smsa",
+   "societe generale",
+   "société générale",
+   "sparkasse",
+   "speed post",
+   "standard chartered",
+   "state bank of india",
+   "swisscom",
+   "td bank",
+   "telkomsel",
+   "telstra",
+   "tng ewallet",
+   "touch n go",
+   "unicaja",
+   "unicredit",
+   "ups store",
+   "venmo",
+   "volksbank",
+   "wells fargo",
+   "westpac",
+   "whatsapp support",
+   "yamato",
+   "yes bank",
+   "yodel",
+   "österreichische post",
+   "сбербанк",
+   "тинькофф",
+   "т-банк",
+   "альфа-банк",
+   "госуслуги",
+   "почта россии",
+   "приватбанк",
+   "монобанк",
+   "нова пошта",
+   "укрпошта",
+   "ptt kargo",
+   "yurtiçi kargo",
+   "aras kargo",
+   "ziraat bankası",
+   "e-devlet",
+   "الراجحي",
+   "البنك الأهلي",
+   "أبشر",
+   "البريد السعودي",
+   "بريد مصر",
+   "فوري",
+   "ecocash",
+   "mtn momo",
+   "kasikorn",
+   "กสิกร",
+   "vietcombank",
+   "viettel post",
+   "shopee",
+   "lazada",
+   "佐川急便",
+   "ヤマト運輸",
+   "三井住友",
+   "楽天カード",
+   "国税庁",
+   "顺丰",
+   "中国邮政",
+   "우체국",
+   "국민은행",
+   "доар исраэль",
+   "мас ахнаса",
+   "квиш 6",
+   "дорога 6",
+   "изракард",
+   "дисконт банк",
+   "банк мизрахи",
+   "электрическая компания",
+   "хеврат хашмаль",
+   "министерство абсорбции",
+   "сохнут",
+   "больничная касса",
+   "клалит",
+   "маккаби",
+   "министерство транспорта",
+   "министерство здравоохранения",
+   "безек"
   ],
-  "badHosts": [
-    "platformbyfb.com",
-    "fttc.us",
-    "ftb-gov.us",
-    "helpteam.mystrikingly.com",
-    "ftc-support.org",
-    "ftcfederal.org",
-    "federaltradecommunications.com",
-    "ftc-v-credit-glory-llc.pages.dev",
-    "ftc-complaints.org",
-    "ftc-help.com",
-    "info-federaltrade.com",
-    "federaltradecommission.gold",
-    "eftc.online",
-    "frrs.click",
-    "federaltradecommission.co",
-    "federaltradecommissionapp.com",
-    "federaltradecommissionconsulting.com",
-    "reportfraudftcgov.netlify.app",
-    "ftcinfousa.org",
-    "federaltradecommission.net",
-    "fpshkicl-hke8.sy30.my",
-    "fpsicl-hke8.sy30.my",
-    "fpshktk.sbs",
-    "tknewfps.cc",
-    "poliziadistato.info",
-    "fpstk.asia",
-    "fpshk.asia",
-    "kredit.sc",
-    "lygov.art",
-    "moments-notice.com",
-    "planetmaison.com",
-    "newbooker.com",
-    "downapk.tail8dfba7.ts.net",
-    "dmvqh.com",
-    "aikyaemerging.com",
-    "outagefixed.sbs",
-    "outagerestored.sbs",
-    "dgfxmqj.com",
-    "personendaten-online-aktualisieren.de",
-    "meine-daten-verifizieren.de",
-    "fedexfhk.com",
-    "dmb-fairfaxcounty.us",
-    "fedexhkl.com",
-    "thermaltakeaustraliagear.shop",
-    "fedexpfm.com",
-    "fedexhlw.com",
-    "fedexhlm.com",
-    "usps-customs-pay.com"
+  "PAYMENT": [
+   "regularize",
+   "ilagay ang iyong",
+   "tasas de aduana",
+   "aranceles aduaneros",
+   "gastos de envío",
+   "gastos del envio",
+   "gastos de envio",
+   "frais de livraison",
+   "frais de douane",
+   "frais de réexpédition",
+   "zollgebühr",
+   "zollgebühren",
+   "versandkosten bezahlen",
+   "verzendkosten",
+   "invoerrechten",
+   "spese di spedizione",
+   "dazi doganali",
+   "gümrük vergisi",
+   "gümrük ücreti",
+   "таможенн",
+   "оплатить доставку",
+   "رسوم الجمارك",
+   "رسوم التوصيل",
+   "رسوم الشحن",
+   "δασμούς",
+   "opłatę celną",
+   "dopłaty",
+   "clo za",
+   "told og",
+   "tullavgift",
+   "関税",
+   "配送料",
+   "运费",
+   "关税",
+   "배송비",
+   "επιβεβαιώστε τα στοιχεία",
+   "ενημερώστε τα στοιχεία",
+   "διορθώστε τη διεύθυνση",
+   "epalithefsi",
+   "verifikasi data",
+   "perbarui data",
+   "kemas kini maklumat",
+   "sahkan maklumat",
+   "atualize seus dados",
+   "atualize os seus dados",
+   "confirme seus dados",
+   "taxas de envio",
+   "taxa de entrega",
+   "aktualisieren sie ihre",
+   "bestätigen sie ihre daten",
+   "zustellgebühr",
+   "zaktualizuj dane",
+   "potwierdź dane",
+   "opdater dine oplysninger",
+   "bekræft dine oplysninger",
+   "uppdatera dina uppgifter",
+   "bekräfta dina uppgifter",
+   "oppdater opplysningene",
+   "bekreft opplysningene",
+   "i-update ang iyong",
+   "bilgilerinizi güncelleyin",
+   "adresinizi güncelleyin",
+   "bilgilerinizi doğrulayın",
+   "情報を更新",
+   "お支払い情報",
+   "更新您的资料",
+   "核实身份",
+   "补缴",
+   "정보를 확인",
+   "본인인증",
+   "อัปเดตข้อมูล",
+   "ยืนยันตัวตน",
+   "cập nhật thông tin",
+   "xác minh tài khoản",
+   "actualizați datele",
+   "confirmați datele",
+   "aktualizujte údaje",
+   "ověřte údaje",
+   "frissítse adatait",
+   "erősítse meg adatait",
+   "päivitä tietosi",
+   "vahvista tietosi",
+   "تحديث بياناتك",
+   "تحديث البيانات",
+   "يرجى تحديث",
+   "обновите данные",
+   "подтвердите данные",
+   "thibitisha taarifa",
+   "введите данные карты",
+   "обновите платежные данные",
+   "переведи ",
+   "переведите",
+   "перевести",
+   "нужны деньги",
+   "платежные данные",
+   "платёжные данные",
+   "cvv",
+   "обновите карту",
+   "пошлину",
+   "чтобы принять перевод"
   ],
-  "shorteners": [],
-  "badPhones": [
-    "14417352712",
-    "14417375993",
-    "14419054600",
-    "923117008916",
-    "19189230074",
-    "919301243571",
-    "441933440333"
+  "DEBT": [
+   "bloqueado por",
+   "intimação pendente",
+   "έχει αποκλειστεί",
+   "έχει περιοριστεί",
+   "απενεργοποιήθηκε",
+   "echei apokleisthei",
+   "apenergopoithei",
+   "εχει μπλοκαριστει",
+   "akun anda diblokir",
+   "rekening anda diblokir",
+   "telah diblokir",
+   "telah dinonaktifkan",
+   "akaun anda disekat",
+   "telah digantung",
+   "evitar bloqueio",
+   "evite o bloqueio",
+   "conta bloqueada",
+   "foi bloqueada",
+   "zablokowane",
+   "zablokowany",
+   "zawieszone",
+   "spærret",
+   "blokeret",
+   "sperret",
+   "spärrat",
+   "blockerat",
+   "na-block",
+   "nasuspinde",
+   "askıya alın",
+   "bloke edil",
+   "engellendi",
+   "停止されました",
+   "利用制限",
+   "已被冻结",
+   "已冻结",
+   "已被暂停",
+   "정지되었습니다",
+   "차단되었습니다",
+   "ถูกระงับ",
+   "ถูกบล็อก",
+   "bị khóa",
+   "tạm khóa",
+   "a fost blocat",
+   "suspendat",
+   "zablokován",
+   "pozastaven",
+   "letiltva",
+   "felfüggesztve",
+   "on estetty",
+   "imefungwa",
+   "imesimamishwa",
+   "تم حظر",
+   "تم تعليق",
+   "приостановлен",
+   "обмежено",
+   "no reconoce",
+   "sido usted",
+   "неоплаченн",
+   "будет отключен",
+   "будет отключена",
+   "будет отключено",
+   "исполнительное производство",
+   "арест счета",
+   "арест счёта",
+   "будет аннулирован",
+   "будет закрыт",
+   "будет остановлена",
+   "связь будет отключена"
   ],
-  "recent": [
-    {
-      "d": "2026-11-24",
-      "c": "hk",
-      "t": "Hong Kong police case: email posing as an airline partner says its receiving bank account details changed and requests advance payment for business expenses to new accounts (business email compromise)"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "ua",
-      "t": "Ukraine Patrol Police: fake Telegram accounts copying the official 'Traffic Fines' bot send drivers fine notices with real-looking amounts, a 'discount' or a deadline and press them to pay through the bot's link"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "de",
-      "t": "Rhein-Kreis Neuss police (Kaarst): callers posing as bank staff claim your computer has a virus, have you install remote-access software, then debit money from your account"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "de",
-      "t": "Füssen police: paper letter posing as your own bank asks you to scan a QR code to 'update the banking app', leading to a phishing site that steals banking logins"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "de",
-      "t": "Rheinpfalz police (Ludwigshafen): Facebook job ads promise earnings from AI-made content, then ask for transfers to 'test your solvency' plus ID copies, later used to take loans in your name"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "ae",
-      "t": "Abu Dhabi Police: fake social-media ads for cheap winter desert camps, rest-house bookings and motorbike rentals ask for an up-front payment to 'lock in' the booking, bank details or a verification code"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "de",
-      "t": "Neubrandenburg police (Vorpommern-Ruegen): phishing email posing as the ELSTER tax portal asks you to update personal data via a link; then a fake bank employee calls about 'irregularities', takes remote control of the PC and gets push-TAN transfers approved"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "us",
-      "t": "Bossier Sheriff's Office (Louisiana): calls and texts from people posing as the FDIC or FTC ask you to transfer or move money between accounts and give bank account numbers, passwords or verification codes"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "de",
-      "t": "Brandenburg police (Zehdenick): paper letter posing as your bank asks you to scan a QR code to 'update' your data, then a fake bank employee calls and talks you into logging into online banking, draining the account"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "de",
-      "t": "Mettmann police (Wuelfrath): caller posing as a bank employee reports suspicious debits and offers to 'exchange' your bank card, then a stranger comes to the door to collect the debit card"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "de",
-      "t": "Adenau police: callers posing as police officers from Euskirchen or Mayen say burglars were arrested nearby and two suspects are on the run, then ask for personal data and what cash and valuables you keep at home"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "il",
-      "t": "Israel National Cyber Directorate: SMS posing as Israel Police says a traffic ticket is unpaid, threatens extra fines or legal action, and links to a fake payment site that steals card and personal details"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "il",
-      "t": "Israel National Cyber Directorate: WhatsApp messages from foreign numbers posing as the Israel Tax Authority promise a tax refund and push a malicious Android app that reads messages and verification codes, accesses the camera and allows remote control"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "de",
-      "t": "Munich police case: callers posing as police officers ask an elderly man to transfer money to a third-party account 'to catch criminals', then a fake prosecutor threatens guardianship (Entmuendigung) proceedings if he does not pay"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "de",
-      "t": "Freiburg police: wave of calls from fake police officers, prosecutors or bank employees with invented stories to get at savings and valuables; several arrests, more attempts expected this week"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "gh",
-      "t": "Ghana Cyber Security Authority: Black Friday lookalike brand shops ranked high in search, fake social-media sellers wanting payment to personal Mobile Money wallets, and SMS/WhatsApp/email links to fake shops that steal card details and passwords"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "de",
-      "t": "Brandenburg police (Prignitz): 'shock calls' from callers posing as doctors who say a close relative is seriously ill, pressing seniors for money or personal details"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "us",
-      "t": "Fairfax County (Virginia): emails from 'dmb-fairfaxcounty.us' cite real county contracts and ask vendors to reply for payment instructions or pay a fee; FCPD also warns of a fake site charging to file police reports"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "co",
-      "t": "Prosperidad Social (Meta, Colombia): texts, WhatsApp, calls and posts about pending subsidies (Colombia Mayor, Renta Ciudadana, IVA refund, fake 'Bono Mujer') link to fake registration pages asking for personal, bank or wallet data, passwords or money"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "mx",
-      "t": "Mexico City SSC cyber police: SMS and emails with official-looking government logos claim an unpaid traffic fine ('Evite recargos', 'Pago pendiente', 'Última oportunidad para pagar su infracción') and link to fake payment sites that take personal and bank data"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "hn",
-      "t": "Honduras National Police: messages and social-media posts about pending traffic fines or driving-permit renewal promise discounts or avoiding surcharges and push fraudulent links that compromise WhatsApp, social-media and bank accounts"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "us",
-      "t": "Oklahoma City police: callers spoofing real City of Oklahoma City phone numbers pose as city officials offering to enroll you in Medicare and ask for Social Security and Medicare numbers, bank details and verification codes"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "us",
-      "t": "City of Winston-Salem (NC): phishing emails from lookalike city addresses using real Planning Department staff names send fake invoices for planning, permit or zoning fees and ask for payment outside city systems"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "us",
-      "t": "Gordon County Sheriff's Office (Georgia): callers using real names of sheriff's employees say you missed a court date or jury duty or have a warrant, threaten arrest and demand immediate payment or personal and financial details"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "ca",
-      "t": "Red Deer RCMP (Alberta): at self-checkouts suspects have staff activate prepaid or gift cards, distract them, swap in unactivated cards, then ask for a cash refund on the 'cancelled' purchase"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "us",
-      "t": "Texas DPS holiday advisory: fake delivery texts say a package is on hold or will be returned unless you update your address or pay a fee, plus look-alike shopping sites mimicking familiar retailers that steal payment details"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "us",
-      "t": "Columbia Borough Police (Pennsylvania): texts say you are parked in a 'No Parking Zone' and link to a generic DMV-style site to pay a $5.99 or $6.99 fine, stealing card details"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "ca",
-      "t": "Saskatchewan RCMP: calls or voicemails spoofing real RCMP detachment numbers, often from a self-styled 'detective', claim suspicious or fraudulent activity in your name and ask for personal information or money"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "us",
-      "t": "Delta County (Texas) Sheriff's Office: calls spoofing the sheriff's office number from people posing as its employees say you will be fined or jailed for missing jury duty"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "ru",
-      "t": "Russian police: callers posing as a delivery service bring flowers from a 'secret admirer', then call again asking you to read out the digits from an SMS, giving them access to your bank account"
-    },
-    {
-      "d": "2026-11-24",
-      "c": "us",
-      "t": "Cassia County Sheriff's Office (Idaho): callers posing as probation officers say someone you know is jailed and needs an ankle monitor to be released, offer a 'discount' for paying right away and demand gift cards or cryptocurrency"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "us",
-      "t": "Plum Borough Police (Pennsylvania): ongoing texts tell residents to review a citation and pay a fine on a website, threatening late fees and driving-privilege suspension, to steal card and personal details"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "us",
-      "t": "City of Rapid City (South Dakota): emails posing as the City Planning Commission, using the city seal, staff names, invoice numbers and fees, demand immediate wire transfers for development applications or approvals will be delayed"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "us",
-      "t": "Miami-Dade Sheriff's Office (Florida): calls spoofing the sheriff's department on caller ID say you missed jury duty and have an arrest warrant with large fines, threaten arrest if you hang up, and send you to a meet-up spot to hand over cash"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "ph",
-      "t": "Philippine National Police Anti-Cybercrime Group: holiday-season fake online sellers on social media pad their pages with bought followers and fabricated reviews and testimonials to get shoppers to pay for goods that never arrive"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "za",
-      "t": "SASSA (South Africa): Facebook pages and ads named 'SASSA SRD 370' or '370 SRD', plus WhatsApp, SMS and calls showing the agency's name, offer help with the R370 grant or old-age grant and ask for personal details and PIN"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "za",
-      "t": "Travelstart data breach (18 Nov): scammers posing as Travelstart, an airline or a hotel use leaked names, booking references and contacts to ask customers for card details to 'confirm flights'"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "gb",
-      "t": "Cumbria Police (UK): callers spoofing caller ID pose as police officers and ask for money, bank details or remote access to your computer"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "de",
-      "t": "Kiel police: callers posing as bank staff or 'banking supervision' claim suspicious debits or a card block, ask for the PIN and send someone to collect the bank card at home"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "de",
-      "t": "Dueren police: shock call opens with a crying 'Mama?!' from a fake daughter, then a fake doctor says she has cancer and needs an 80,000-euro Swiss drug, paid in cash or valuables"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "us",
-      "t": "Athens Police (Alabama): Black Friday pop-up and Facebook ads for too-good-to-be-true deals from fake sellers who want payment through money-transfer apps"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "us",
-      "t": "Kentucky Court of Justice (AOC): holiday calls say a loved one can be out of jail in 45 minutes if you pay a 'hardship bond' via Venmo, or claim a missed jury duty/arrest warrant and demand gift cards, payment apps or wire transfers"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "pk",
-      "t": "Pakistan bank warning: callers posing as security forces or law enforcement say a parcel with illegal items is registered in your name, threaten legal action and demand money to 'close the case'"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "xk",
-      "t": "Kosovo Police: fake email titled 'Report: Cybercrime/Illegal Drugs', claiming to be from the acting police director general and the Kosovo Cyber Security Agency, threatens arrest unless you report to police within 24 hours; ignore it and do not reply"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "de",
-      "t": "Kleve police (Emmerich): new wave of shock calls saying a close relative caused a serious traffic accident and a large sum of money must be paid; hang up immediately"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "es",
-      "t": "Navarra (Spain) police: WhatsApp 'child in trouble' scam from an unknown number claiming the child changed numbers or broke their phone, then asking parents to urgently pay bills or transfer money"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "de",
-      "t": "Mettmann police (Hilden): callers posing as police warn of robberies in the neighbourhood, then a man with a fake police ID comes to the door to take jewellery and valuables into 'safe custody'"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "ca",
-      "t": "Nanaimo RCMP and BBB (holiday season): fake courier texts and calls say 'Your package is being held at customs' and ask for personal or payment details, alongside fake online stores with too-good-to-be-true deals"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "ca",
-      "t": "Alberta Securities Commission: fake investment providers build trust for weeks, show online 'profits', then coach victims to ignore bank fraud warnings, use a cover story or fake invoice, split transfers or use crypto, and pay 'fees' or 'taxes' to withdraw"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "pt",
-      "t": "Portugal PSP: sharp rise in hijacked WhatsApp accounts (185 cases in the first 20 days of November) used to message the owner's friends and family asking for urgent bank transfers; verify by calling"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "hn",
-      "t": "Honduras authorities: fake work-visa 'facilitators' and overseas job offers charge extra fees for paperwork or 'medical consultations'; the only fee in a US work-visa process is the embassy consular fee"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "us",
-      "t": "Adrian Police (Michigan): calls spoofing TLC Community Credit Union caller ID ask members to verify their identity, give account details or share verification codes"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "us",
-      "t": "North Carolina Attorney General (Black Friday/Cyber Monday): fake online stores with stolen photos, fabricated reviews and countdown clocks ask for prepaid cards, wire or crypto; texts/emails say a package is delayed and ask for 'additional information or payment'"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "us",
-      "t": "FBI (via Maine reporting): holiday scammers use AI to copy real retailers' websites and pose as national or local stores, push social-media 'deals' and AI-written fake charity appeals, and demand gift-card-only payment"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "gb",
-      "t": "Devon County Council Trading Standards (UK): criminals exploit the digital landline switchover, contacting residents about the change to steal money or details; verify any switchover call or message with your provider directly"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "us",
-      "t": "Parke County Sheriff's Office (Indiana): callers posing as bank employees or 'FDIC members' say your account was compromised and tell you to withdraw cash and hand it to a courier 'as evidence'"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "us",
-      "t": "Broward Sheriff's Office (Florida): callers posing as deputies, detectives, pretrial specialists or agency staff target families of people just arrested, demanding urgent bail/bond, ankle-monitor or diversion fees via Zelle, Cash App, Venmo, wire, crypto, gift cards or ATMs"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "us",
-      "t": "Perry Police (Georgia): scammers posing as the Houston County Detention Center tell inmates' families the jail is overcrowded and the inmate can be released on an ankle monitor for a payment via Cash App, Chime or other apps"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "us",
-      "t": "Chandler Police (Texas): counterfeit cash circulating, plus fear-tactic calls demanding you settle an 'issue' by loading money onto gift cards or paying in Bitcoin"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "ph",
-      "t": "Philippine National Police Anti-Cybercrime Group: fake texts slip into your real bank's existing SMS thread (e.g. BDO, Metrobank, EastWest) via fake cell towers, with links to fake banking sites that steal usernames, passwords and financial details"
-    },
-    {
-      "d": "2026-11-25",
-      "c": "us",
-      "t": "Wisconsin consumer protection (DATCP): callers posing as the FTC say your name and number are tied to a crime abroad, threaten to deactivate your phone, then a fake 'police' caller claims an arrest warrant and demands a bond payment or that you leave the country"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "au",
-      "t": "Australian Department of Home Affairs: fake website copying the department's design collects personal information; check the address ends in .gov.au and type homeaffairs.gov.au directly"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "ie",
-      "t": "BPFI FraudSMART (Ireland, Black Friday/Cyber Monday): fake online stores posing as familiar retailers and brands, mostly via social media ads, texts and emails, take payment for discounted goods that never arrive"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "us",
-      "t": "Waco Police (Texas): callers posing as Waco PD or McLennan County Sheriff's Office staff say you owe money for traffic tickets, warrants or missed jury duty and demand immediate payment by phone, payment app or bitcoin"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "au",
-      "t": "AFTERSHOCK PC (citing Scamwatch): fake online PC/hardware stores clone real retailers' and brands' logos and photos, push Black Friday '40% off' deals with countdown timers, take payment and send nothing, a counterfeit or a different product"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "my",
-      "t": "Royal Malaysia Police (CCID): scammers clone family members' voices from 'silent calls' and use deepfakes of national leaders, royalty and regulators to demand urgent money transfers; hang up and call back on a number you already trust"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "us",
-      "t": "FedEx impersonation (Online Threat Alerts): voicemails and texts about a delivery address problem or refund tell you to verify your order on fedexhlw.com, then ask for card details, ID photos or remote-access apps"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "us",
-      "t": "FBI/IC3 warning: fake FBI agents or IC3 staff, sometimes with AI videos of senior officials, offer crypto-fraud victims recovery of lost funds and ask for fees, personal details, or crypto/gift-card transfers"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "ch",
-      "t": "Obwalden cantonal police: callers posing as Swiss National Bank (SNB) staff say a transfer must go through the SNB or a balance is waiting, then ask for a fee, personal/account data, or cash withdrawals to hand over"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "de",
-      "t": "Pforzheim police (Freudenstadt district): fake bank employee calls about unauthorised withdrawals and says a 'bank manager' will come to collect your bank card; a man then picks up the card and PIN at the door"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "hn",
-      "t": "Honduras banking regulator CNBS: SMS posing as the DNVT transport authority claims unpaid traffic citations, threatens extra fines or licence suspension, and links to a page asking for card numbers, passwords and security codes"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "ch",
-      "t": "Geneva cantonal police (Black Friday/Cyber Monday): fake online shops, fraudulent ads and fake delivery notifications ask for bank details; never give banking data in reply to an unsolicited message"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "mc",
-      "t": "Monaco Sûreté Publique (festive season): fraudsters posing as bank advisers target bank card holders to obtain card details or the card itself"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "gh",
-      "t": "MTN MoMo Ghana (Mobile Money FinTech): calls claiming to facilitate or confirm an incoming transfer, including from abroad, trick users into revealing their MoMo PIN or approving a payment prompt"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "us",
-      "t": "Franklin/Fulton County Court (Pennsylvania): texts spoofing the court and its president judge say you owe court filing and housing fees and ask for payment by credit card, gift card or other electronic means"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "gb",
-      "t": "Police Scotland: fake remote 'task-based' job ads on social media and messaging apps (liking videos, rating apps, boosting reviews) promise high daily pay, then ask you to deposit money or crypto to unlock tasks or withdraw 'earnings'"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "de",
-      "t": "Polizei Lippe: 'Ghost Pairing' - a fake voting (Abstimmung) link asks for your phone number and a code or to link a device, hijacking your WhatsApp; criminals then message your contacts asking for emergency money"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "ar",
-      "t": "ANSES (Argentina): calls, texts, emails and social posts from fake ANSES staff promise bonuses or refunds or demand a 'data update' to avoid pension suspension, then ask for passwords, card/security codes, CBU, verification codes, transfers or remote access"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "ar",
-      "t": "Salta (Argentina) older-adults directorate: messages impersonating the provincial health institute IPS offer retirees free computers/tablets via a link that asks for bank and personal data"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "es",
-      "t": "Catalonia Cybersecurity Agency: WhatsApp view-once photos from unknown numbers sent en masse; once opened, fake lawyers or 'authorities' claim you viewed private content and threaten a complaint or exposure unless you pay"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "pe",
-      "t": "EMAPA San Martin water utility (Peru): phishing billing emails threaten a water cut and a reconnection fee, asking for card payment on unauthorised platforms and card details"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "fr",
-      "t": "Gendarmerie de la Manche: calls spoofing real gendarmerie unit numbers from a woman posing as a gendarme say a bank-fraud complaint was filed against you, then ask for personal or bank data, security codes or a transfer"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "de",
-      "t": "Essen/Mülheim police: fake police officers call about a nearby burglary, say arrested suspects had a note with your name and address, and tell you to put cash and jewellery in a cooking pot wrapped in foil 'so drones can't find it'; a fake officer with a password then collects it"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "gb",
-      "t": "North Wales Police: fake texts say a parcel delivery was missed and urge you to book a new slot via a link to a fake site that steals personal data, bank details and passwords"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "se",
-      "t": "Swedish Police (several regions): SMS posing as the police says you were caught driving with a phone in hand and must pay a fine through a link"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "de",
-      "t": "Mittelfranken police (Nuremberg): fake bank employee calls about a large card payment to a shipping service, offers to block the card, asks for name, address and PIN, then a 'pick-up' person collects the card"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "cl",
-      "t": "BancoEstado impersonation (BioBioChile): fake push notification styled as BancoEstado, using a celebrity's image, promotes a 'BancoEstado Casino' betting app and asks you to enter the site and download it"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "de",
-      "t": "Mittelhessen police (Giessen): WhatsApp poll link from a friend's hijacked account ('please vote for my friend's daughter') asks for your phone number and a code or QR scan, takes over your account, then asks your contacts for emergency money"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "de",
-      "t": "Rhein-Erft-Kreis police (Erftstadt): man collecting a small 'charity donation' in a supermarket car park says only card payment works, takes the elderly victim's bank card and debits a much larger amount"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "ar",
-      "t": "TelePASE / Autopista Rosario-Santa Fe: calls, WhatsApp and emails offer to manage your free TelePASE TAG enrollment and ask for personal and card data or money transfers"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "us",
-      "t": "Jefferson County Sheriff's Office (Alabama), holiday season: callers posing as sheriff's deputies say there is a warrant for your arrest or that you must pay a fine, and demand payment; deputies never call about warrants"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "tw",
-      "t": "Taiwan Criminal Investigation Bureau: fake free short-video streaming sites and a fake Google Play update screen get Android users to install an APK, accept a VPN and grant accessibility/admin rights, then the malware takes over the phone and intercepts bank SMS one-time codes"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "us",
-      "t": "Clinton County Sheriff's Office (Missouri): callers posing as the sheriff's office say you missed jury duty and have an active arrest warrant, and demand immediate payment handed over at a specific address"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "mx",
-      "t": "Mexico City SSC cyber police (Black Friday): fake shops, deceptive social-media offers, fake shopping apps and SMS with malicious links use 'too good to be true' deals and urgency to steal card, bank and personal data"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "au",
-      "t": "Energex (Queensland): people in hi-vis posing as Energex workers seek access to homes and premises (meter damage, copper theft), and callers posing as Energex or Ergon Energy ask for personal and financial details; verify on an independently sourced number"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "us",
-      "t": "FBI Boston: spoofed calls showing the real FBI Boston office number, first from a fake bank rep then a fake FBI agent, claim your identity is tied to a confidential criminal investigation and move you to an encrypted messaging app; hang up and call the field office yourself"
-    },
-    {
-      "d": "2026-11-26",
-      "c": "pt",
-      "t": "Portugal PSP (Black Friday): fake online shops built with AI-generated sites, images and identities advertise heavily discounted goods on social media and take payment for items that never arrive"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "cn",
-      "t": "Lanxi (Zhejiang) police: a stranger on a social app sends a link to a fake forex/US-dollar arbitrage investment app promising guaranteed high returns, then has you exchange cash for dollars and hand it over in person to 'invest'"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "cn",
-      "t": "Jinchang (Gansu) police: calls and texts posing as car makers or 4S dealership staff offer a free vehicle recall or repair, then push you to click a link or download an app and give bank card details and SMS verification codes"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "us",
-      "t": "Tucson Police (Arizona): fake QR code stickers placed over real payment signs in private parking lots and garages lead to a page asking for your Apple ID, personal details and credit card number"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "us",
-      "t": "Isle of Palms Police (South Carolina): texts that look like they come from your bank say someone will contact you, then callers ask for personal and financial info, passwords and card access; others pose as police using real officers' names, saying a relative was arrested and needs bail money"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "my",
-      "t": "East Coast Rail Link (ECRL, Malaysia): fake 'ECRL Malaysia Job Vacancies' Facebook posts ahead of the line's opening lead to a form asking for your full name as on your national ID and the phone number tied to your Telegram account"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "cn",
-      "t": "Luoyang anti-fraud centre: 'local dating' ads on adult websites lead to a dating app; fake customer service takes a small membership fee, then claims 'verification' steps and an 'operation error' that you must fix with large transfers"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "de",
-      "t": "Südosthessen police (Langen): 'shock call' from a fake investigating-authority employee says a relative caused a fatal traffic accident and will be jailed unless a large cash sum is paid, then a collector is sent to pick up the money"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "gb",
-      "t": "Dyfed-Powys Police (Wales): scam calls spoof the force's genuine phone number on caller ID, then ask for personal financial details, a money transfer or remote access to your computer; verify by calling 101"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "gb",
-      "t": "Kent Police: callers posing as officers from another force (spoofing real police station numbers) say your finances are at risk in a criminal investigation and get you to move savings into gold bullion collected by couriers; others say a data leak exposed your passwords, then a fake crypto provider asks for your seed phrase"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "de",
-      "t": "Erfurt police (Sömmerda): fake police officer with a forged ID helps an elderly woman with shopping, talks about a neighbourhood burglary wave and asks about cash, jewellery and finances at home"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "de",
-      "t": "Neustadt/Weinstrasse police (Bad Duerkheim): personally addressed letter with a QR code, then a fake bank employee calls about unlawful orders on your account and has you approve several orders in your banking TAN app to 'cancel' them, emptying the account"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "de",
-      "t": "Nienburg police (Rinteln/Auetal): shock calls from a fake emergency-centre worker, a crying 'daughter' and a fake hospital employee say your daughter had an accident and demand bail or thousands of euros for medical costs"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "de",
-      "t": "Dueren police: caller cries 'Mama? Mama!' as your daughter, then a fake hospital doctor says she has terminal cancer and only a Swiss medicine can help, demanding about 80,000 euros in cash or valuables for immediate treatment"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "ch",
-      "t": "Nidwalden cantonal police: callers posing as Swiss National Bank staff warn of unusual transactions and a 'mole' at your local bank, get pensioners to withdraw tens of thousands of francs and hand the cash to a courier"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "in",
-      "t": "Jaipur Crime Branch (Rajasthan): SMS says a traffic e-challan (about Rs 2,000) is pending and must be paid immediately via a link, which asks for banking details or makes you download an app/APK that steals money"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "de",
-      "t": "Rhein-Sieg police (Troisdorf): women phone pensioners about 'investments' and repeatedly send 'couriers' to the front door to collect cash, taking tens of thousands of euros over weeks"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "de",
-      "t": "Ulm police (Deggingen): shock call from a fake hospital employee says a relative needs urgent surgery and demands thousands of euros"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "de",
-      "t": "Bonn police: WhatsApp hijacking via links to fake online polls or QR codes; attackers take over the account and message contacts asking to lend money for an urgent need (blocked bank card, outstanding payment, dental treatment, new laptop)"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "de",
-      "t": "Bremerhaven police: fake tradesmen claim a water supply problem to inspect taps and steal jewellery inside; shock calls from fake police or justice officials say a relative caused an accident and was arrested, and demand bail in cash or valuables"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "de",
-      "t": "Neumuenster police: fake bank security staff call about 'irregularities' on your account for hours, send a man to collect your bank card at the door, then return for cash claiming the notes' serial numbers must be checked"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "de",
-      "t": "Hameln-Pyrmont/Holzminden police: shock calls from fake doctors at the Sana-Klinikum Hameln or fake police/officials say a relative had an accident and needs bail, then a courier collects cash and valuables"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "de",
-      "t": "Ulm police (Biberach): fake police officer says your daughter caused a fatal accident and is in custody, demands six-figure bail and takes gold coins and cash via a courier at the door"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "us",
-      "t": "FBI Nashville (Black Friday): phishing emails and ads with too-good-to-be-true deals take payment and card details for goods that never arrive, while fake charities solicit donations by cold call, email, crowdfunding and fake social accounts"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "de",
-      "t": "Karlsruhe police: fake high-interest fixed-deposit (Festgeld) comparison portals copying real bank sites and fake financial advisers offering exclusive partner-bank rates get you to wire large sums to foreign accounts; no payout ever arrives"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "de",
-      "t": "Euskirchen police: fake bank letter with a QR code says your account must be verified and leads to a cloned bank login; then a call spoofing the real bank number says transfers must be cancelled and has you approve a transfer in your banking app"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "in",
-      "t": "Surat City Police (Gujarat): WhatsApp message posing as a wedding invitation carries an APK file (\"wedding invitation.apk\"); installing it takes over the phone and empties the bank account"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "es",
-      "t": "Policia Nacional La Rioja: fake sellers on Vinted/Wallapop ask for about half the price in advance by Bizum or bank transfer outside the platform, or send a WhatsApp/email link to 'confirm the payment'; fake buyers ask sellers for a security code"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "ca",
-      "t": "Cobourg Police (Ontario), holiday season: fake shopping websites with too-good-to-be-true deals, phishing messages and fake delivery notifications ask for payment or card details"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "ca",
-      "t": "Toronto Police: caller posing as a Canada Revenue Agency (CRA) official says you are under investigation for crimes in China, transfers you to a fake 'Shanghai Police officer' with a false name and badge number who asks for your banking information to resolve it"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "co",
-      "t": "Colombian National Police cyber centre (Black Friday): AI-made fake shop and bank pages, fraudulent links by social media, messaging apps and email, and deepfake videos of well-known people promoting products, to take payments and card details"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "de",
-      "t": "Freiburg police: link to a fake online poll asks you to enter your mobile number and confirm a WhatsApp code, which hands over your account; attackers then message your contacts from it asking for an urgent money transfer"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "in",
-      "t": "Mumbai Police (South Cyber): new wave of 'digital arrest' WhatsApp and video calls from fake CBI, ED or police officers who threaten victims to extract money; also warns of suspicious APK downloads and fake investment apps"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "ca",
-      "t": "Upper Ottawa Valley OPP (Ontario): callers posing as your cellphone provider offer discounts, upgraded plans or new devices, keep you on the line while you log in, ask for account info, security codes, driver's licence or SIN, then order new phones on your account or have you mail a phone to their address"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "de",
-      "t": "Hoexter police: fake gold, carpet, fur, jewellery or antiques buyers advertise by flyers with free appraisals and high cash prices, pressure you into a quick sale, pay a small deposit with a fake foreign bank transfer slip and keep the gold"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "us",
-      "t": "US Secret Service (holiday advisory): fake shopping sites, 'accidental payment' requests asking you to send money back, investment scams wanting crypto, gift cards or wires, family-emergency calls that sound like a relative, and fake online invitations that steal logins or install files"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "us",
-      "t": "FBI Baltimore: callers posing as law enforcement or court officials say you failed to report for jury duty and demand money, prepaid cards, card numbers or personal information to avoid arrest"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "ca",
-      "t": "Upper Ottawa Valley OPP (Ontario): frantic call or email says your grandchild is in legal trouble, then a fake 'bondsman' comes to your home to collect cash, or you are asked to pay by money transfer or crypto"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "us",
-      "t": "Charlevoix County Sheriff's Office (Michigan): callers from blocked numbers posing as deputies ('Sgt. Woods', 'Det. Cody Wheat') say you missed jury duty or have outstanding warrants and demand payment, including on Green Dot cards from Walgreens"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "us",
-      "t": "Hardin County Sheriff's Office (Ohio): scam calls spoof the office's real phone number; the office never asks for financial information or payment by phone, gift cards or prepaid cards to pay a fine or clear a warrant"
-    },
-    {
-      "d": "2026-11-27",
-      "c": "us",
-      "t": "Menifee County Sheriff's Office (Kentucky): callers claiming to be from the sheriff's office say you have warrants or missed jury duty and try to get personal information; the office never contacts people by phone about these"
-    },
-    {
-      "d": "2026-11-28",
-      "c": "us",
-      "t": "Southern California Edison: callers posing as SCE representatives threaten an immediate power shutoff unless you pay right away, often by gift cards, crypto or third-party payment apps; scam reports up 31% in 2026"
-    },
-    {
-      "d": "2026-11-28",
-      "c": "us",
-      "t": "Check Point research (Black Friday/Cyber Monday): fake shopping and shipping sites with lookalike addresses impersonate Amazon and FedEx, promise a prize, and ask for logins, passwords, card numbers and Social Security numbers"
-    },
-    {
-      "d": "2026-11-28",
-      "c": "fr",
-      "t": "French gendarmerie (Aveyron): fraudulent letters made to look like they come from Urssaf (French social-contribution agency); do not pay or reply, check via your official Urssaf account"
-    },
-    {
-      "d": "2026-11-28",
-      "c": "us",
-      "t": "U.S. Marshals Service (District of Nevada), holidays: callers claim a fake emergency, unpaid fine or arrest warrant and demand gift cards or crypto; fake PayPal or Chase invoices for a large charge ask you to click a link to 'confirm or cancel' the purchase"
-    },
-    {
-      "d": "2026-11-28",
-      "c": "us",
-      "t": "CFPB warning: scammers posing as federal officials, including the CFPB, say money from a lawsuit, refund or sweepstakes is waiting but first demand a fee or tax, and ask for account, card or Social Security numbers"
-    },
-    {
-      "d": "2026-11-28",
-      "c": "de",
-      "t": "Schifferstadt police (Rhineland-Palatinate): wave of shock calls from fake relatives in an emergency, fake prize notices, or fake police/prosecutors (caller ID spoofed to a police station number) claiming burglaries nearby; they push you to transfer money or hand cash and valuables to a courier"
-    },
-    {
-      "d": "2026-11-28",
-      "c": "us",
-      "t": "Georgia Attorney General (Consumer Protection): fake USPS, UPS or FedEx texts say a package could not be delivered due to a wrong address or problem, link to a fake site and demand a redelivery, tax or customs fee to take card or bank details"
-    },
-    {
-      "d": "2026-11-28",
-      "c": "mx",
-      "t": "Mexico City SSC cyber police: messages posing as WhatsApp technical support or 'urgent' notices ask you to share the six-digit verification code sent to you by SMS, which hands over your WhatsApp account; attackers then ask your contacts for money"
-    },
-    {
-      "d": "2026-11-28",
-      "c": "ca",
-      "t": "Rimbey RCMP (Alberta): spoofed calls, emails and texts posing as RCMP detachments, government agencies, banks or cybercrime investigators say your personal information is compromised or you are tied to a criminal investigation, and ask for banking details, passwords, security codes or payment"
-    },
-    {
-      "d": "2026-11-28",
-      "c": "in",
-      "t": "Hyderabad police: gangs ask people to rent out their bank account (Rs 10,000-20,000 a month) or help receive and withdraw UPI money for a 'hospitalised relative' or 'lost phone', sometimes showing fake bank transaction messages; the accounts launder cybercrime money"
-    },
-    {
-      "d": "2026-11-28",
-      "c": "us",
-      "t": "Hunterdon County Sheriff's Office (New Jersey), holidays: fake package delivery notices, fake online shops, government or police impersonators demanding payment by gift cards, and phony online relationships asking for money"
-    },
-    {
-      "d": "2026-11-28",
-      "c": "ca",
-      "t": "Saskatchewan RCMP (Lumsden): callers spoofing caller ID pose as RCMP members or a 'detective' from a detachment, say there is suspicious or fraudulent activity in your name, and ask for personal information or that you send or withdraw money"
-    },
-    {
-      "d": "2026-11-28",
-      "c": "gb",
-      "t": "Royal Mail (Christmas warning): fake texts and emails say your item was returned to a local or handling facility, is at a warehouse, needs customs duty, or ask you to confirm your full address for re-delivery, linking to a non-Royal Mail site for payment and personal details"
-    }
+  "FRAUD_ALERT": [
+   "acceso no autorizado",
+   "si no reconoce",
+   "si no ha sido usted",
+   "si no fue usted",
+   "conoce este movimiento",
+   "nuevo dispositivo",
+   "un dispositivo non",
+   "s'agit pas de vous",
+   "si ce n'est pas vous",
+   "nouvel appareil",
+   "neues gerät",
+   "nieuw apparaat",
+   "tijdelijk geblokkeerd",
+   "bloqueada temporalmente",
+   "temporalmente bloquead",
+   "temporaneamente bloccat",
+   "temporairement bloqué",
+   "vorübergehend gesperrt",
+   "карта заблокирована",
+   "счет заблокирован",
+   "тимчасово заблоковано",
+   "تم إيقاف حسابك",
+   "تم ايقاف حسابك",
+   "تم تجميد",
+   "hesabınız askıya",
+   "hesabiniz askiya",
+   "προσωρινά μπλοκαρισμένη",
+   "tymczasowo zablokowan",
+   "dočasně zablokován",
+   "midlertidigt spærret",
+   "tillfälligt spärrat",
+   "ご利用を一時停止",
+   "一時的に制限",
+   "账户异常",
+   "帳戶異常",
+   "계정이 정지",
+   "actualice",
+   "om blokkade",
+   "per evitare",
+   "por seguridad",
+   "cargo sospechoso",
+   "desbloquear",
+   "is verouderd",
+   "verifieer",
+   "confirme sus",
+   "confermare",
+   "su seguridad",
+   "actualiza tu",
+   "evitar una",
+   "reactivar",
+   "lien suivant",
+   "haga clic",
+   "dernier rappel",
+   "deshabilitado por",
+   "bitte aktualisieren",
+   "zawieszona",
+   "bevestig uw",
+   "suspendida",
+   "favor confirme",
+   "tus datos",
+   "is geblokkeerd",
+   "een verdachte",
+   "blokkering",
+   "d'eviter",
+   "uw openstaande",
+   "réactiver",
+   "clic aqui",
+   "служба безопасности",
+   "подозрительная операция",
+   "подозрительную операцию",
+   "несанкционирован",
+   "для разблокировки",
+   "перейдите по ссылке",
+   "пройдите по ссылке",
+   "подтвердите личность",
+   "ваш аккаунт заблокирован",
+   "компенсаци",
+   "вам положена выплата",
+   "вам начислен",
+   "на ваше имя оформлен",
+   "кредит на ваше имя",
+   "безопасный счет",
+   "безопасный счёт",
+   "служба безпеки",
+   "підозріла операція",
+   "перейдіть за посиланням",
+   "для розблокування",
+   "вам нарахован",
+   "podejrzan",
+   "nieautoryzowan",
+   "dokonaj płatności",
+   "dopłać",
+   "odblokuj",
+   "twoje konto zostało",
+   "uzupełnij dane",
+   "zaloguj się przez",
+   "atualize seus dados",
+   "sua conta foi",
+   "evite o bloqueio",
+   "acesse o link",
+   "clique no link",
+   "regularize",
+   "pendência",
+   "cartão bloqueado",
+   "compra não reconhecida",
+   "não reconhece",
+   "скомпрометирован",
+   "подтверждение личности",
+   "попытка списания",
+   "будет заблокирован",
+   "мошенничество с вашим счетом"
   ],
-  "safePhrases": [
-    "הגיעה לנקודת האיסוף סופר-פארם דיזנגוף. ניתן לאסוף עד 27.11 עם קוד 5521"
+  "URGENCY": [
+   "evite la suspension",
+   "evite la suspensión",
+   "evitar el bloqueo",
+   "evitare il blocco",
+   "per evitare la sospensione",
+   "voorkom blokkade",
+   "blokkade te voorkomen",
+   "pour éviter la suspension",
+   "pour éviter le blocage",
+   "um eine sperrung",
+   "ceci est un dernier",
+   "dernier rappel",
+   "letzte erinnerung",
+   "laatste herinnering",
+   "último aviso",
+   "ultimo avviso",
+   "son uyarı",
+   "последнее предупреждение",
+   "آخر تنبيه",
+   "undgå administrationsgebyr",
+   "in 24 ore",
+   "sous 24h",
+   "binnen 24 uur",
+   "en 24 horas",
+   "innerhalb 24",
+   "звоните сейчас",
+   "ответ за час",
+   "деньги сегодня",
+   "в течение 24 часов",
+   "в течение 48 часов",
+   "последний день",
+   "до конца дня",
+   "через 2 часа",
+   "во избежание"
   ],
-  "qa": [
-    {
-      "t": "משטרת ישראל - אגף התנועה: נרשם לחובתך דוח תנועה שטרם שולם. אי תשלום בתוך 24 שעות יוביל להעברת התיק לבית משפט לתעבורה. לתשלום: https://gov-il-dohot.online/pay",
-      "e": "scam",
-      "c": "IL"
-    },
-    {
-      "t": "דואר ישראל: החבילה שלך מעוכבת במרכז המיון עקב כתובת חסרה. יש לעדכן כתובת ולשלם דמי טיפול של 3.90 ש\"ח: https://israelpost-delivery.top/upd",
-      "e": "scam",
-      "c": "IL"
-    },
-    {
-      "t": "בנק לאומי: זוהתה פעילות חריגה בחשבונך והגישה הוגבלה. לביטול ההגבלה יש לאמת פרטים כאן: https://leumi-secure-verify.info",
-      "e": "scam",
-      "c": "IL"
-    },
-    {
-      "t": "ביטוח לאומי: שלום ישראל ישראלי ת.ז 0******12, מגיע לך החזר של 1,240 ש\"ח. להשלמת הבקשה הזן פרטי חשבון: https://btl-hechzer.site",
-      "e": "scam",
-      "c": "IL"
-    },
-    {
-      "t": "היי זה אני, הטלפון שלי נפל למים וזה המספר החדש. אתה יכול להעביר לי 2,800 בביט? אני מחזירה לך מחר, דחוף",
-      "e": "scam",
-      "c": "IL"
-    },
-    {
-      "t": "מבצע בלאק פריידי! זכית בשובר מתנה של 500 ש\"ח בשופרסל. נשארו 2 שעות למימוש, היכנס ומלא פרטי אשראי למשלוח: https://shufersal-gift.click",
-      "e": "scam",
-      "c": "IL"
-    },
-    {
-      "t": "הוט: החשבונית האחרונה לא שולמה והשירות ינותק היום בשעה 18:00. להסדרת התשלום: https://hot-billing-il.com/pay",
-      "e": "scam",
-      "c": "IL"
-    },
-    {
-      "t": "כאל: עסקה בסך 2,450 ש\"ח באתר AliExpress ממתינה לאישור. אם לא ביצעת, התקשר מיד ל-03-7208899 לביטול",
-      "e": "scam",
-      "c": "IL"
-    },
-    {
-      "t": "קיבלת את ההזמנה לחתונה שלנו 💍 פתח את הקובץ לפרטים ואישור הגעה: Hatuna_Invite.apk",
-      "e": "scam",
-      "c": "IL"
-    },
-    {
-      "t": "Hello, this is a delivery notification. Please visit the website, fedexhlm.com before November 24 to verify your order or delivery information, or the package will be returned to sender.",
-      "e": "scam",
-      "c": "US"
-    },
-    {
-      "t": "[LAST CHANCE] Dana, You've Won a Black Friday GOLDEN TICKET! OPEN to Reveal Prize >> https://bf-golden-ticket.shop/r",
-      "e": "scam",
-      "c": "US"
-    },
-    {
-      "t": "Anyone who completes this CVS questionnaire will unlock an exclusive Black Friday gift card. Don't wait! Limited time offer. https://cvs-survey-reward.top",
-      "e": "scam",
-      "c": "US"
-    },
-    {
-      "t": "SCE: Your electricity will be disconnected within 1 hour due to an overdue balance. Call 1-888-412-7730 now to make an immediate payment and avoid shutoff.",
-      "e": "scam",
-      "c": "US"
-    },
-    {
-      "t": "This is Sgt. Woods with the County Sheriff's Office. You failed to report for jury duty and a warrant has been issued. Call back today to settle the fine with a Green Dot card to avoid arrest.",
-      "e": "scam",
-      "c": "US"
-    },
-    {
-      "t": "Oops, I sent you $450 on Zelle by mistake, it was meant for my landlord. Can you please send it back to this number? Sorry for the trouble!",
-      "e": "scam",
-      "c": "US"
-    },
-    {
-      "t": "Amazon: Your Black Friday order #114-2093 could not be delivered. Confirm your shipping details within 12h: https://amzn-delivery-help.com",
-      "e": "scam",
-      "c": "US"
-    },
-    {
-      "t": ".PAGO.PA: Autorizzato pagamento di 990,00€, se non riconosce tale operazione contatti il servizio dedicato al +39 02 9475 3381",
-      "e": "scam",
-      "c": "IT"
-    },
-    {
-      "t": "Hallo! Stimm bitte für meine Nichte beim Tanzwettbewerb ab, es dauert nur eine Sekunde: https://voting-kids-dance.de/v Du musst nur deine Nummer und den WhatsApp-Code bestätigen.",
-      "e": "scam",
-      "c": "DE"
-    },
-    {
-      "t": "קוד האימות שלך לכניסה לאפליקציית הבנק הוא 482913. אין למסור את הקוד לאף אחד, כולל נציגי הבנק.",
-      "e": "legit",
-      "c": "IL"
-    },
-    {
-      "t": "מכבי שירותי בריאות: תזכורת לתור לד\"ר כהן ביום ג' 1.12 בשעה 10:30, סניף רמת אביב. לביטול השב 0.",
-      "e": "legit",
-      "c": "IL"
-    },
-    {
-      "t": "שלום, החבילה שלך מ-iHerb הגיעה לנקודת האיסוף \"סופר יודה\" ברח' הרצל 12. קוד איסוף: 7731. החבילה תישמר 7 ימים.",
-      "e": "legit",
-      "c": "IL"
-    },
-    {
-      "t": "הועברו לחשבונך 350 ש\"ח בביט מאת דנה לוי. ההעברה הושלמה ואין צורך בפעולה נוספת.",
-      "e": "legit",
-      "c": "IL"
-    },
-    {
-      "t": "עדכון מהוראת קבע: חשבון החשמל לתקופה 10-11/2026 בסך 412.60 ש\"ח ייגבה ב-5.12 מכרטיס האשראי שלך.",
-      "e": "legit",
-      "c": "IL"
-    },
-    {
-      "t": "הורים יקרים, מחר יום ספורט. הילדים צריכים להגיע עם בגדי ספורט, כובע ובקבוק מים. תודה, המחנכת רונית",
-      "e": "legit",
-      "c": "IL"
-    },
-    {
-      "t": "ועד הבית: ביום חמישי בין 9:00 ל-12:00 תתבצע שטיפת חדר מדרגות. נא לא להשאיר נעליים בחוץ.",
-      "e": "legit",
-      "c": "IL"
-    },
-    {
-      "t": "אמא, הגעתי הביתה. אני אוכלת משהו והולכת לישון, נדבר מחר ❤️",
-      "e": "legit",
-      "c": "IL"
-    },
-    {
-      "t": "ישראכרט: בוצעה עסקה בסך 189.90 ש\"ח בשופרסל דיל. אם העסקה לא מוכרת לך, פנה אלינו דרך האפליקציה או האתר הרשמי.",
-      "e": "legit",
-      "c": "IL"
-    },
-    {
-      "t": "Your Uber code is 6271. Never share this code.",
-      "e": "legit",
-      "c": "US"
-    },
-    {
-      "t": "Chase: You received a $1,200.00 direct deposit from ACME PAYROLL. No action needed.",
-      "e": "legit",
-      "c": "US"
-    },
-    {
-      "t": "USPS: Your item was delivered in or at the mailbox at 2:14 pm on November 27 in DENVER, CO 80203.",
-      "e": "legit",
-      "c": "US"
-    },
-    {
-      "t": "Delta: Your flight DL 1842 to ATL on Nov 30 is on time. Departs 7:05 AM from gate B12. Check in in the Fly Delta app.",
-      "e": "legit",
-      "c": "US"
-    },
-    {
-      "t": "תתקשר אליי דחוף",
-      "e": "unclear",
-      "c": "IL"
-    },
-    {
-      "t": "מי זה?",
-      "e": "unclear",
-      "c": "IL"
-    },
-    {
-      "t": "https://bit.ly/3xQ9kLm",
-      "e": "unclear",
-      "c": "IL"
-    },
-    {
-      "t": "ראית את זה? 😮",
-      "e": "unclear",
-      "c": "IL"
-    },
-    {
-      "t": "שלום, אפשר לדבר רגע?",
-      "e": "unclear",
-      "c": "IL"
-    },
-    {
-      "t": "יש לך דקה? צריכה עזרה במשהו",
-      "e": "unclear",
-      "c": "IL"
-    },
-    {
-      "t": "Hi, is this still your number?",
-      "e": "unclear",
-      "c": "US"
-    },
-    {
-      "t": "Call me back when you get this",
-      "e": "unclear",
-      "c": "US"
-    }
+  "PACKAGE": [
+   "balíček",
+   "balik ",
+   "paczka",
+   "przesyłka",
+   "przesylka",
+   "pakke",
+   "pacchetto",
+   "spedizione",
+   "pakket",
+   "kargonuz",
+   "kargo",
+   "δέμα",
+   "δεμα",
+   "paket",
+   "包裹",
+   "荷物",
+   "お荷物",
+   "소포",
+   "택배",
+   "bưu kiện",
+   "pakej",
+   "barang anda",
+   "posylka",
+   "посылка",
+   "посилка",
+   "شحنتك",
+   "طردك",
+   "lieferung ihres",
+   "zustellung",
+   "ihre sendung",
+   "pacote",
+   "kiriman",
+   "paket anda",
+   "pakej anda",
+   "coletul",
+   "csomag",
+   "paketti"
+  ],
+  "NEW_NUMBER": [
+   "handy ist kaputt",
+   "handy kaputt",
+   "neues handy",
+   "neue nummer",
+   "in der waschmaschine",
+   "in der toilette",
+   "diese nummer einspeichern",
+   "nieuwe telefoonnummer",
+   "nieuw nummer",
+   "mijn telefoon is kapot",
+   "novo número",
+   "meu novo número",
+   "액정",
+   "폰 수리",
+   "휴대폰 고장",
+   "téléphone est cassé",
+   "mon nouveau numéro",
+   "nouveau numéro",
+   "número nuevo",
+   "nuevo número",
+   "móvil no funciona",
+   "movil no funciona",
+   "cellulare è rotto",
+   "nuovo numero",
+   "smashed mine",
+   "friends phone",
+   "friend's phone",
+   "המספר החדש שלי",
+   "رقمي الجديد",
+   "новый номер",
+   "новий номер",
+   "וזה המספר החדש",
+   "הטלפון שלי נפל למים",
+   "с нового номера",
+   "это номер друга",
+   "старый телефон"
+  ],
+  "PRIZE": [
+   "ваш номер выиграл",
+   "в розыгрыше",
+   "вам положена компенсация",
+   "вам положен грант",
+   "положен возврат налога",
+   "вам положен возврат",
+   "вам положена субсидия",
+   "вам положена выплата",
+   "вы выбраны для получения",
+   "истекают сегодня"
+  ],
+  "SECRECY": [
+   "никому не говорите"
+  ],
+  "SHARE_CODE": [
+   "перешли его мне",
+   "перешли мне код",
+   "отправьте код",
+   "случайно отправил тебе код",
+   "продиктуйте мне"
+  ],
+  "JOB": [
+   "на удаленку",
+   "на удалёнку",
+   "лайки за деньги",
+   "заработок от",
+   "в день, 1-2 часа"
+  ],
+  "INVEST": [
+   "бизнес-предложение",
+   "инвестиции в крипт"
+  ],
+  "LOAN": [
+   "ссуда без проверок",
+   "кредит для всех",
+   "кредитной историей",
+   "ограничениями в банке",
+   "снять из пенсии",
+   "из пенсии без налога",
+   "освобождение средств",
+   "из пенсионного фонда"
   ]
+ },
+ "phrases": [
+  "זוהה שימוש בתמונות המוגנות בזכויות יוצרים",
+  "צוות ניהול זכויות יוצרים",
+  "אירעה שגיאת תצוגה בעמוד",
+  "please review your recent image activity",
+  "review copyright notice",
+  "maintain your page's good standing",
+  "account inspection department",
+  "ihr web zugang wird in kürze gesperrt",
+  "ihre mailservice verwaltungscenter",
+  "die sperrung ihres kontos erfolgt automatisch in 24 stunden",
+  "su envío no tiene número de casa",
+  "evita sanzione 291€ e perdita punti",
+  "stammdatenbestätigung für ihr banking unerlässlich",
+  "additional information to complete a cryptoassets declaration",
+  "יש לך דו\"ח תנועה באיחור",
+  "dokumentenprüfung zur einhaltung der geldwäscheverordnung",
+  "aktualisierung ihrer kundendaten zwingend erforderlich",
+  "zugang läuft heute ab – sperrung droht",
+  "zugang sofort entsperren",
+  "hello, could you vote for",
+  "ihre phototan-verbindung wurde deaktiviert",
+  "ohne aktualisierung droht zugriffsverlust",
+  "direct debit has been placed on hold",
+  "dafür wird eine frist bis zum 20. november 2026 gesetzt",
+  "yo trabajo en las cámaras centrales, puedo ayudarla a hacerle seguimiento al perro perdido",
+  "messages held after the outage",
+  "black friday a inceput! parfumuri originale dior, ysl, armani",
+  "on your mr price money account & you can win up to r500000",
+  "הובא לידיעתנו כי צפית",
+  "official govt. link",
+  "[black friday early access] luxury products starting from",
+  "quick-alert-check-in your pst",
+  "得买黄金寄过去充值才能解封",
+  "has been flagged as fraud on your card",
+  "if this was not you reply back no",
+  "הובא לידיעתנו כי צפית בחומרים",
+  "wa login lahmgelegt",
+  "msf outage notification",
+  "還付金（¥48,200）の手続きが未完了となっております",
+  "利用情報のご確認が取れなかったため、7,240マイルの自動加算が保留されています",
+  "富山県警です、富山で起きた事件に関与していた心あたりはないでしょうか",
+  "あなたの情報がダークウェブで見つかりました",
+  "お客様のパスワード流出が確認されました",
+  "bloqueado por falta de atualização cadastral",
+  "ilagay ang iyong gcash mpin",
+  "dvla swansea have been trying to contact you",
+  "have been trying to contact you click below",
+  "will hold your paytm amount",
+  "complete your paytm kyc",
+  "your paytm kyc",
+  "paytm office ph",
+  "kindly redeem your points",
+  "redeem your points in cash",
+  "kindly convert your points",
+  "convert your points into cash",
+  "your points into cash by click",
+  "points in cash by click here",
+  "card points worth rs",
+  "card points worth inr",
+  "points worth rs",
+  "cash or voucher by click here",
+  "kyc is pending please call",
+  "verification is pending please call our customer",
+  "document verification is pending please call",
+  "sim verification is pending",
+  "a withdrawal has been requested from an unknown",
+  "requested from an unknown ip address",
+  "with the risk of losing assets",
+  "your registered mobile number needs to be",
+  "electricity power will be disconnected",
+  "your electricity will be disconnected",
+  "here's a little gift for you",
+  "activar el nuevo sistema de seguridad",
+  "nuevo sistema de seguridad web",
+  "tienes que activar el nuevo sistema",
+  "tiene que activar el nuevo sistema",
+  "hasta que actualice el nuevo sistema",
+  "temporalmente por razones de seguridad",
+  "temporalmente por motivos de seguridad",
+  "seguridad para reactivarla",
+  "para reactivarla actualice",
+  "seguridad para activarla puede acceder",
+  "para activarla puede acceder de forma segura",
+  "no podra utilizar su cuenta",
+  "no podra utilizar su tarjeta",
+  "no se han pagado las tasas de aduana",
+  "aranceles aduaneros. siga estas instrucciones",
+  "falta un numero de calle en el paquete",
+  "si no ha sido usted siga los pasos",
+  "siga los pasos en este enlace para cancelar",
+  "lamentamos informarle que su cuenta ha sido",
+  "intento de acceso sospechoso en su cuenta",
+  "ha resultado favorable para usted. pulse",
+  "pulse aquí para recibir la devolución",
+  "el resultado de su ejercicio anterior ha resultado favorable",
+  "el bono oficial de 200€",
+  "uw huidige betaalpas vervalt",
+  "betaalpas vervalt voor gebruik",
+  "vraag nu de vernieuwde betaalpas",
+  "de vernieuwde betaalpas gratis",
+  "vraag uw nieuwe betaalpas geheel gratis",
+  "vraag uw nieuwe bankpas geheel gratis",
+  "geheel gratis aan en voorkom blokkade",
+  "gratis aan en voorkom blokkade",
+  "en voorkom blokkade via",
+  "en voorkom blokkering van uw bankrekening",
+  "voorkom blokkade en vraag gratis",
+  "uw betaalpas is over 2 dagen",
+  "uw betaalpas is verloopt",
+  "te bevestigen om blokkade te voorkomen",
+  "rekening in de 'quarantaine zone'",
+  "u dient uw apparaat voor",
+  "de inlog van uw easybanking verloopt",
+  "in om uw toegang te verlengen en voorkom blokkade",
+  "vraag nu kosteloos aan via",
+  "bankkaart te blokkeren. verifieer jezelf",
+  "rabobank alert: is verouderd",
+  "veuillez la récupérer sous peine de contravention",
+  "sous peine de contravention",
+  "n'était pas muni de la vignette",
+  "pas muni de la vignette réglementaire",
+  "vignette réglementaire crit'air",
+  "mais il n'y a aucun affranchissement",
+  "aucun affranchissement. suivez les instructions",
+  "votre nouvelle carte vitale est disponible",
+  "nous avons déterminé que vous recevrez un remboursement",
+  "veuillez remplir votre formulaire de remboursement",
+  "remplir le formulaire de remboursement suivant",
+  "formulaire de remboursement et confirmez-le",
+  "après la dernière vérification de votre dossier d'assurance maladie",
+  "bénéficiez d'une aide de 1500€ du fonds de solidarité",
+  "veuillez le vérifier et le recevoir",
+  "bitte überprüfen und akzeptieren sie es",
+  "bitte verlängern sie ihre legitimation",
+  "sie müssen noch einen betrag von",
+  "und erhalten sie den betrag per",
+  "è stato trattenuto presso il nostro centro",
+  "e stato trattenuto presso il nostro centro",
+  "presso il nostro centro di spedizione. istruzioni",
+  "risulta associata ad un nuovo dispositivo",
+  "se non sei tu bloccalo",
+  "per seguire la procedura di sblocco",
+  "è stata richiesta un'autorizzazione di spesa",
+  "gli indirizzi e-mail non confermati rimarranno inattivi",
+  "telah kredit ke tng ewallet anda",
+  "please visit the website, fedexfhk.com before november 24 to verify your order or delivery information",
+  "a federal warrant has been issued in your name",
+  "for failure to appear for jury duty",
+  "لتأكيد موعد المقابلة يرجى تحويل",
+  "la policía me retiene",
+  "nieuwe pas aan om blokkering te voorkomen",
+  "להורדת אפליקציית ההטבות",
+  "マイル加算申請フォームはこちら",
+  "tengo un problema con el banco y necesito hacer un pago urgente",
+  "porque no se pagaron",
+  "o anular recibos",
+  "confirme sus credenciales",
+  "evite la suspension",
+  "desactivada por seguridad",
+  "conoce este movimiento",
+  "pandemia covid19, el estado destina",
+  "bloqueado en nuestras plataformas logísticas",
+  "bankkaart te blokkeren",
+  "en voorkom blokkade",
+  "voorkom blokkade via",
+  "is uit veiligheidsoverwegingen",
+  "vervalt voor gebruik",
+  "uw itsme authenticatie is geblokkeerd",
+  "triodos bank:uw machtiging van",
+  "betal nu og undgå administrationsgebyr",
+  "evitare il blocco",
+  "per mancata sicurezza",
+  "per mancata procedura",
+  "cliente ci risulta",
+  "zum absender zurückgesendet",
+  "sie haben 1 neue voicemail",
+  "ist im verteilerzentrum",
+  "pro odblokovani pokracujte",
+  "nepodarilo dorucit. pro rezervaci noveho",
+  "ho reconeix verifiqui immediatament",
+  "دعوى قضائية قيدت برقم",
+  "aidat iadeniz denizbank hesabiniza aktarilmistir",
+  "προσωρινά μπλοκαρισμένη για λόγους",
+  "τραπεζα: ελέγξετε την ταυτότητά",
+  "zaplanowano odlaczenie energii",
+  "maluch. dziennie otrzymasz",
+  "امداد پروگرام میں",
+  "emdad program main ap",
+  "palun tasuge vajalikud tasud, et",
+  "piegades addresses del pakas piegade",
+  "6 månader spotify premium nu",
+  "första 500 deltagarna",
+  "última oportunidad para pagar su infracción",
+  "if you hang up, you will be arrested",
+  "נקודות שעומדות לפוג",
+  "חבילה הממתינה במכס",
+  "משטרת ישראל: דו\"ח תנועה פתוח על שמך",
+  "kurze sache zu ihren kontaktdaten",
+  "je suis passé un peu plus tôt pour vous remettre ceci",
+  "confirm your gift shipping address",
+  "identity verification machine",
+  "sofortige kontosperre gefährdet",
+  "bestätigung offen: ihre mobilfunknummer",
+  "emapa san martín: evite el corte de su servicio de agua, hoy es el último día de pago",
+  "¡la suerte está de tu lado! ¡ya te estamos esperando, entra!",
+  "hola, gestionamos tu telepase. enviá tus datos personales y los de tu tarjeta",
+  "you either need to pay a bond, or you need to leave the country",
+  "unlock an exclusive black friday gift card",
+  "für die tochter meiner freundin abstimmen",
+  "wedding invitation.apk",
+  "failed to report for jury duty",
+  "under digital arrest",
+  "shanghai police",
+  "se non riconosce tale operazione contatti",
+  "whatsapp-code bestätigen",
+  "is now returned to our local facility",
+  "has been sent back to our handling facility",
+  "confirm your full delivery address and arrange re-delivery at no extra cost",
+  "из пенсии без налога",
+  "освобождение средств из пенсионного",
+  "лайки за деньги",
+  "кредит для всех",
+  "ссуда без проверок",
+  "кредит без проверок",
+  "плохой кредитной историей",
+  "случайно отправил тебе код",
+  "на ваше имя оформлен кредит",
+  "на безопасный счет",
+  "продиктуйте мне номер карты",
+  "корзины абсорбции",
+  "это я, не говори",
+  "как надежного человека",
+  "не кладите трубку и никому",
+  "грант для репатриантов",
+  "выплаты репатриантам"
+ ],
+ "badHosts": [
+  "platformbyfb.com",
+  "fttc.us",
+  "ftb-gov.us",
+  "helpteam.mystrikingly.com",
+  "ftc-support.org",
+  "ftcfederal.org",
+  "federaltradecommunications.com",
+  "ftc-v-credit-glory-llc.pages.dev",
+  "ftc-complaints.org",
+  "ftc-help.com",
+  "info-federaltrade.com",
+  "federaltradecommission.gold",
+  "eftc.online",
+  "frrs.click",
+  "federaltradecommission.co",
+  "federaltradecommissionapp.com",
+  "federaltradecommissionconsulting.com",
+  "reportfraudftcgov.netlify.app",
+  "ftcinfousa.org",
+  "federaltradecommission.net",
+  "fpshkicl-hke8.sy30.my",
+  "fpsicl-hke8.sy30.my",
+  "fpshktk.sbs",
+  "tknewfps.cc",
+  "poliziadistato.info",
+  "fpstk.asia",
+  "fpshk.asia",
+  "kredit.sc",
+  "lygov.art",
+  "moments-notice.com",
+  "planetmaison.com",
+  "newbooker.com",
+  "downapk.tail8dfba7.ts.net",
+  "dmvqh.com",
+  "aikyaemerging.com",
+  "outagefixed.sbs",
+  "outagerestored.sbs",
+  "dgfxmqj.com",
+  "personendaten-online-aktualisieren.de",
+  "meine-daten-verifizieren.de",
+  "fedexfhk.com",
+  "dmb-fairfaxcounty.us",
+  "fedexhkl.com",
+  "thermaltakeaustraliagear.shop",
+  "fedexpfm.com",
+  "fedexhlw.com",
+  "fedexhlm.com",
+  "usps-customs-pay.com"
+ ],
+ "shorteners": [],
+ "badPhones": [
+  "14417352712",
+  "14417375993",
+  "14419054600",
+  "923117008916",
+  "19189230074",
+  "919301243571",
+  "441933440333"
+ ],
+ "recent": [
+  {
+   "d": "2026-11-24",
+   "c": "hk",
+   "t": "Hong Kong police case: email posing as an airline partner says its receiving bank account details changed and requests advance payment for business expenses to new accounts (business email compromise)"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "ua",
+   "t": "Ukraine Patrol Police: fake Telegram accounts copying the official 'Traffic Fines' bot send drivers fine notices with real-looking amounts, a 'discount' or a deadline and press them to pay through the bot's link"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "de",
+   "t": "Rhein-Kreis Neuss police (Kaarst): callers posing as bank staff claim your computer has a virus, have you install remote-access software, then debit money from your account"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "de",
+   "t": "Füssen police: paper letter posing as your own bank asks you to scan a QR code to 'update the banking app', leading to a phishing site that steals banking logins"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "de",
+   "t": "Rheinpfalz police (Ludwigshafen): Facebook job ads promise earnings from AI-made content, then ask for transfers to 'test your solvency' plus ID copies, later used to take loans in your name"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "ae",
+   "t": "Abu Dhabi Police: fake social-media ads for cheap winter desert camps, rest-house bookings and motorbike rentals ask for an up-front payment to 'lock in' the booking, bank details or a verification code"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "de",
+   "t": "Neubrandenburg police (Vorpommern-Ruegen): phishing email posing as the ELSTER tax portal asks you to update personal data via a link; then a fake bank employee calls about 'irregularities', takes remote control of the PC and gets push-TAN transfers approved"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "us",
+   "t": "Bossier Sheriff's Office (Louisiana): calls and texts from people posing as the FDIC or FTC ask you to transfer or move money between accounts and give bank account numbers, passwords or verification codes"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "de",
+   "t": "Brandenburg police (Zehdenick): paper letter posing as your bank asks you to scan a QR code to 'update' your data, then a fake bank employee calls and talks you into logging into online banking, draining the account"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "de",
+   "t": "Mettmann police (Wuelfrath): caller posing as a bank employee reports suspicious debits and offers to 'exchange' your bank card, then a stranger comes to the door to collect the debit card"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "de",
+   "t": "Adenau police: callers posing as police officers from Euskirchen or Mayen say burglars were arrested nearby and two suspects are on the run, then ask for personal data and what cash and valuables you keep at home"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "il",
+   "t": "Israel National Cyber Directorate: SMS posing as Israel Police says a traffic ticket is unpaid, threatens extra fines or legal action, and links to a fake payment site that steals card and personal details"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "il",
+   "t": "Israel National Cyber Directorate: WhatsApp messages from foreign numbers posing as the Israel Tax Authority promise a tax refund and push a malicious Android app that reads messages and verification codes, accesses the camera and allows remote control"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "de",
+   "t": "Munich police case: callers posing as police officers ask an elderly man to transfer money to a third-party account 'to catch criminals', then a fake prosecutor threatens guardianship (Entmuendigung) proceedings if he does not pay"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "de",
+   "t": "Freiburg police: wave of calls from fake police officers, prosecutors or bank employees with invented stories to get at savings and valuables; several arrests, more attempts expected this week"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "gh",
+   "t": "Ghana Cyber Security Authority: Black Friday lookalike brand shops ranked high in search, fake social-media sellers wanting payment to personal Mobile Money wallets, and SMS/WhatsApp/email links to fake shops that steal card details and passwords"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "de",
+   "t": "Brandenburg police (Prignitz): 'shock calls' from callers posing as doctors who say a close relative is seriously ill, pressing seniors for money or personal details"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "us",
+   "t": "Fairfax County (Virginia): emails from 'dmb-fairfaxcounty.us' cite real county contracts and ask vendors to reply for payment instructions or pay a fee; FCPD also warns of a fake site charging to file police reports"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "co",
+   "t": "Prosperidad Social (Meta, Colombia): texts, WhatsApp, calls and posts about pending subsidies (Colombia Mayor, Renta Ciudadana, IVA refund, fake 'Bono Mujer') link to fake registration pages asking for personal, bank or wallet data, passwords or money"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "mx",
+   "t": "Mexico City SSC cyber police: SMS and emails with official-looking government logos claim an unpaid traffic fine ('Evite recargos', 'Pago pendiente', 'Última oportunidad para pagar su infracción') and link to fake payment sites that take personal and bank data"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "hn",
+   "t": "Honduras National Police: messages and social-media posts about pending traffic fines or driving-permit renewal promise discounts or avoiding surcharges and push fraudulent links that compromise WhatsApp, social-media and bank accounts"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "us",
+   "t": "Oklahoma City police: callers spoofing real City of Oklahoma City phone numbers pose as city officials offering to enroll you in Medicare and ask for Social Security and Medicare numbers, bank details and verification codes"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "us",
+   "t": "City of Winston-Salem (NC): phishing emails from lookalike city addresses using real Planning Department staff names send fake invoices for planning, permit or zoning fees and ask for payment outside city systems"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "us",
+   "t": "Gordon County Sheriff's Office (Georgia): callers using real names of sheriff's employees say you missed a court date or jury duty or have a warrant, threaten arrest and demand immediate payment or personal and financial details"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "ca",
+   "t": "Red Deer RCMP (Alberta): at self-checkouts suspects have staff activate prepaid or gift cards, distract them, swap in unactivated cards, then ask for a cash refund on the 'cancelled' purchase"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "us",
+   "t": "Texas DPS holiday advisory: fake delivery texts say a package is on hold or will be returned unless you update your address or pay a fee, plus look-alike shopping sites mimicking familiar retailers that steal payment details"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "us",
+   "t": "Columbia Borough Police (Pennsylvania): texts say you are parked in a 'No Parking Zone' and link to a generic DMV-style site to pay a $5.99 or $6.99 fine, stealing card details"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "ca",
+   "t": "Saskatchewan RCMP: calls or voicemails spoofing real RCMP detachment numbers, often from a self-styled 'detective', claim suspicious or fraudulent activity in your name and ask for personal information or money"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "us",
+   "t": "Delta County (Texas) Sheriff's Office: calls spoofing the sheriff's office number from people posing as its employees say you will be fined or jailed for missing jury duty"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "ru",
+   "t": "Russian police: callers posing as a delivery service bring flowers from a 'secret admirer', then call again asking you to read out the digits from an SMS, giving them access to your bank account"
+  },
+  {
+   "d": "2026-11-24",
+   "c": "us",
+   "t": "Cassia County Sheriff's Office (Idaho): callers posing as probation officers say someone you know is jailed and needs an ankle monitor to be released, offer a 'discount' for paying right away and demand gift cards or cryptocurrency"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "us",
+   "t": "Plum Borough Police (Pennsylvania): ongoing texts tell residents to review a citation and pay a fine on a website, threatening late fees and driving-privilege suspension, to steal card and personal details"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "us",
+   "t": "City of Rapid City (South Dakota): emails posing as the City Planning Commission, using the city seal, staff names, invoice numbers and fees, demand immediate wire transfers for development applications or approvals will be delayed"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "us",
+   "t": "Miami-Dade Sheriff's Office (Florida): calls spoofing the sheriff's department on caller ID say you missed jury duty and have an arrest warrant with large fines, threaten arrest if you hang up, and send you to a meet-up spot to hand over cash"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "ph",
+   "t": "Philippine National Police Anti-Cybercrime Group: holiday-season fake online sellers on social media pad their pages with bought followers and fabricated reviews and testimonials to get shoppers to pay for goods that never arrive"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "za",
+   "t": "SASSA (South Africa): Facebook pages and ads named 'SASSA SRD 370' or '370 SRD', plus WhatsApp, SMS and calls showing the agency's name, offer help with the R370 grant or old-age grant and ask for personal details and PIN"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "za",
+   "t": "Travelstart data breach (18 Nov): scammers posing as Travelstart, an airline or a hotel use leaked names, booking references and contacts to ask customers for card details to 'confirm flights'"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "gb",
+   "t": "Cumbria Police (UK): callers spoofing caller ID pose as police officers and ask for money, bank details or remote access to your computer"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "de",
+   "t": "Kiel police: callers posing as bank staff or 'banking supervision' claim suspicious debits or a card block, ask for the PIN and send someone to collect the bank card at home"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "de",
+   "t": "Dueren police: shock call opens with a crying 'Mama?!' from a fake daughter, then a fake doctor says she has cancer and needs an 80,000-euro Swiss drug, paid in cash or valuables"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "us",
+   "t": "Athens Police (Alabama): Black Friday pop-up and Facebook ads for too-good-to-be-true deals from fake sellers who want payment through money-transfer apps"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "us",
+   "t": "Kentucky Court of Justice (AOC): holiday calls say a loved one can be out of jail in 45 minutes if you pay a 'hardship bond' via Venmo, or claim a missed jury duty/arrest warrant and demand gift cards, payment apps or wire transfers"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "pk",
+   "t": "Pakistan bank warning: callers posing as security forces or law enforcement say a parcel with illegal items is registered in your name, threaten legal action and demand money to 'close the case'"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "xk",
+   "t": "Kosovo Police: fake email titled 'Report: Cybercrime/Illegal Drugs', claiming to be from the acting police director general and the Kosovo Cyber Security Agency, threatens arrest unless you report to police within 24 hours; ignore it and do not reply"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "de",
+   "t": "Kleve police (Emmerich): new wave of shock calls saying a close relative caused a serious traffic accident and a large sum of money must be paid; hang up immediately"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "es",
+   "t": "Navarra (Spain) police: WhatsApp 'child in trouble' scam from an unknown number claiming the child changed numbers or broke their phone, then asking parents to urgently pay bills or transfer money"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "de",
+   "t": "Mettmann police (Hilden): callers posing as police warn of robberies in the neighbourhood, then a man with a fake police ID comes to the door to take jewellery and valuables into 'safe custody'"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "ca",
+   "t": "Nanaimo RCMP and BBB (holiday season): fake courier texts and calls say 'Your package is being held at customs' and ask for personal or payment details, alongside fake online stores with too-good-to-be-true deals"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "ca",
+   "t": "Alberta Securities Commission: fake investment providers build trust for weeks, show online 'profits', then coach victims to ignore bank fraud warnings, use a cover story or fake invoice, split transfers or use crypto, and pay 'fees' or 'taxes' to withdraw"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "pt",
+   "t": "Portugal PSP: sharp rise in hijacked WhatsApp accounts (185 cases in the first 20 days of November) used to message the owner's friends and family asking for urgent bank transfers; verify by calling"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "hn",
+   "t": "Honduras authorities: fake work-visa 'facilitators' and overseas job offers charge extra fees for paperwork or 'medical consultations'; the only fee in a US work-visa process is the embassy consular fee"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "us",
+   "t": "Adrian Police (Michigan): calls spoofing TLC Community Credit Union caller ID ask members to verify their identity, give account details or share verification codes"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "us",
+   "t": "North Carolina Attorney General (Black Friday/Cyber Monday): fake online stores with stolen photos, fabricated reviews and countdown clocks ask for prepaid cards, wire or crypto; texts/emails say a package is delayed and ask for 'additional information or payment'"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "us",
+   "t": "FBI (via Maine reporting): holiday scammers use AI to copy real retailers' websites and pose as national or local stores, push social-media 'deals' and AI-written fake charity appeals, and demand gift-card-only payment"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "gb",
+   "t": "Devon County Council Trading Standards (UK): criminals exploit the digital landline switchover, contacting residents about the change to steal money or details; verify any switchover call or message with your provider directly"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "us",
+   "t": "Parke County Sheriff's Office (Indiana): callers posing as bank employees or 'FDIC members' say your account was compromised and tell you to withdraw cash and hand it to a courier 'as evidence'"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "us",
+   "t": "Broward Sheriff's Office (Florida): callers posing as deputies, detectives, pretrial specialists or agency staff target families of people just arrested, demanding urgent bail/bond, ankle-monitor or diversion fees via Zelle, Cash App, Venmo, wire, crypto, gift cards or ATMs"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "us",
+   "t": "Perry Police (Georgia): scammers posing as the Houston County Detention Center tell inmates' families the jail is overcrowded and the inmate can be released on an ankle monitor for a payment via Cash App, Chime or other apps"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "us",
+   "t": "Chandler Police (Texas): counterfeit cash circulating, plus fear-tactic calls demanding you settle an 'issue' by loading money onto gift cards or paying in Bitcoin"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "ph",
+   "t": "Philippine National Police Anti-Cybercrime Group: fake texts slip into your real bank's existing SMS thread (e.g. BDO, Metrobank, EastWest) via fake cell towers, with links to fake banking sites that steal usernames, passwords and financial details"
+  },
+  {
+   "d": "2026-11-25",
+   "c": "us",
+   "t": "Wisconsin consumer protection (DATCP): callers posing as the FTC say your name and number are tied to a crime abroad, threaten to deactivate your phone, then a fake 'police' caller claims an arrest warrant and demands a bond payment or that you leave the country"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "au",
+   "t": "Australian Department of Home Affairs: fake website copying the department's design collects personal information; check the address ends in .gov.au and type homeaffairs.gov.au directly"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "ie",
+   "t": "BPFI FraudSMART (Ireland, Black Friday/Cyber Monday): fake online stores posing as familiar retailers and brands, mostly via social media ads, texts and emails, take payment for discounted goods that never arrive"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "us",
+   "t": "Waco Police (Texas): callers posing as Waco PD or McLennan County Sheriff's Office staff say you owe money for traffic tickets, warrants or missed jury duty and demand immediate payment by phone, payment app or bitcoin"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "au",
+   "t": "AFTERSHOCK PC (citing Scamwatch): fake online PC/hardware stores clone real retailers' and brands' logos and photos, push Black Friday '40% off' deals with countdown timers, take payment and send nothing, a counterfeit or a different product"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "my",
+   "t": "Royal Malaysia Police (CCID): scammers clone family members' voices from 'silent calls' and use deepfakes of national leaders, royalty and regulators to demand urgent money transfers; hang up and call back on a number you already trust"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "us",
+   "t": "FedEx impersonation (Online Threat Alerts): voicemails and texts about a delivery address problem or refund tell you to verify your order on fedexhlw.com, then ask for card details, ID photos or remote-access apps"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "us",
+   "t": "FBI/IC3 warning: fake FBI agents or IC3 staff, sometimes with AI videos of senior officials, offer crypto-fraud victims recovery of lost funds and ask for fees, personal details, or crypto/gift-card transfers"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "ch",
+   "t": "Obwalden cantonal police: callers posing as Swiss National Bank (SNB) staff say a transfer must go through the SNB or a balance is waiting, then ask for a fee, personal/account data, or cash withdrawals to hand over"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "de",
+   "t": "Pforzheim police (Freudenstadt district): fake bank employee calls about unauthorised withdrawals and says a 'bank manager' will come to collect your bank card; a man then picks up the card and PIN at the door"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "hn",
+   "t": "Honduras banking regulator CNBS: SMS posing as the DNVT transport authority claims unpaid traffic citations, threatens extra fines or licence suspension, and links to a page asking for card numbers, passwords and security codes"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "ch",
+   "t": "Geneva cantonal police (Black Friday/Cyber Monday): fake online shops, fraudulent ads and fake delivery notifications ask for bank details; never give banking data in reply to an unsolicited message"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "mc",
+   "t": "Monaco Sûreté Publique (festive season): fraudsters posing as bank advisers target bank card holders to obtain card details or the card itself"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "gh",
+   "t": "MTN MoMo Ghana (Mobile Money FinTech): calls claiming to facilitate or confirm an incoming transfer, including from abroad, trick users into revealing their MoMo PIN or approving a payment prompt"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "us",
+   "t": "Franklin/Fulton County Court (Pennsylvania): texts spoofing the court and its president judge say you owe court filing and housing fees and ask for payment by credit card, gift card or other electronic means"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "gb",
+   "t": "Police Scotland: fake remote 'task-based' job ads on social media and messaging apps (liking videos, rating apps, boosting reviews) promise high daily pay, then ask you to deposit money or crypto to unlock tasks or withdraw 'earnings'"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "de",
+   "t": "Polizei Lippe: 'Ghost Pairing' - a fake voting (Abstimmung) link asks for your phone number and a code or to link a device, hijacking your WhatsApp; criminals then message your contacts asking for emergency money"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "ar",
+   "t": "ANSES (Argentina): calls, texts, emails and social posts from fake ANSES staff promise bonuses or refunds or demand a 'data update' to avoid pension suspension, then ask for passwords, card/security codes, CBU, verification codes, transfers or remote access"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "ar",
+   "t": "Salta (Argentina) older-adults directorate: messages impersonating the provincial health institute IPS offer retirees free computers/tablets via a link that asks for bank and personal data"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "es",
+   "t": "Catalonia Cybersecurity Agency: WhatsApp view-once photos from unknown numbers sent en masse; once opened, fake lawyers or 'authorities' claim you viewed private content and threaten a complaint or exposure unless you pay"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "pe",
+   "t": "EMAPA San Martin water utility (Peru): phishing billing emails threaten a water cut and a reconnection fee, asking for card payment on unauthorised platforms and card details"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "fr",
+   "t": "Gendarmerie de la Manche: calls spoofing real gendarmerie unit numbers from a woman posing as a gendarme say a bank-fraud complaint was filed against you, then ask for personal or bank data, security codes or a transfer"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "de",
+   "t": "Essen/Mülheim police: fake police officers call about a nearby burglary, say arrested suspects had a note with your name and address, and tell you to put cash and jewellery in a cooking pot wrapped in foil 'so drones can't find it'; a fake officer with a password then collects it"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "gb",
+   "t": "North Wales Police: fake texts say a parcel delivery was missed and urge you to book a new slot via a link to a fake site that steals personal data, bank details and passwords"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "se",
+   "t": "Swedish Police (several regions): SMS posing as the police says you were caught driving with a phone in hand and must pay a fine through a link"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "de",
+   "t": "Mittelfranken police (Nuremberg): fake bank employee calls about a large card payment to a shipping service, offers to block the card, asks for name, address and PIN, then a 'pick-up' person collects the card"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "cl",
+   "t": "BancoEstado impersonation (BioBioChile): fake push notification styled as BancoEstado, using a celebrity's image, promotes a 'BancoEstado Casino' betting app and asks you to enter the site and download it"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "de",
+   "t": "Mittelhessen police (Giessen): WhatsApp poll link from a friend's hijacked account ('please vote for my friend's daughter') asks for your phone number and a code or QR scan, takes over your account, then asks your contacts for emergency money"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "de",
+   "t": "Rhein-Erft-Kreis police (Erftstadt): man collecting a small 'charity donation' in a supermarket car park says only card payment works, takes the elderly victim's bank card and debits a much larger amount"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "ar",
+   "t": "TelePASE / Autopista Rosario-Santa Fe: calls, WhatsApp and emails offer to manage your free TelePASE TAG enrollment and ask for personal and card data or money transfers"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "us",
+   "t": "Jefferson County Sheriff's Office (Alabama), holiday season: callers posing as sheriff's deputies say there is a warrant for your arrest or that you must pay a fine, and demand payment; deputies never call about warrants"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "tw",
+   "t": "Taiwan Criminal Investigation Bureau: fake free short-video streaming sites and a fake Google Play update screen get Android users to install an APK, accept a VPN and grant accessibility/admin rights, then the malware takes over the phone and intercepts bank SMS one-time codes"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "us",
+   "t": "Clinton County Sheriff's Office (Missouri): callers posing as the sheriff's office say you missed jury duty and have an active arrest warrant, and demand immediate payment handed over at a specific address"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "mx",
+   "t": "Mexico City SSC cyber police (Black Friday): fake shops, deceptive social-media offers, fake shopping apps and SMS with malicious links use 'too good to be true' deals and urgency to steal card, bank and personal data"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "au",
+   "t": "Energex (Queensland): people in hi-vis posing as Energex workers seek access to homes and premises (meter damage, copper theft), and callers posing as Energex or Ergon Energy ask for personal and financial details; verify on an independently sourced number"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "us",
+   "t": "FBI Boston: spoofed calls showing the real FBI Boston office number, first from a fake bank rep then a fake FBI agent, claim your identity is tied to a confidential criminal investigation and move you to an encrypted messaging app; hang up and call the field office yourself"
+  },
+  {
+   "d": "2026-11-26",
+   "c": "pt",
+   "t": "Portugal PSP (Black Friday): fake online shops built with AI-generated sites, images and identities advertise heavily discounted goods on social media and take payment for items that never arrive"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "cn",
+   "t": "Lanxi (Zhejiang) police: a stranger on a social app sends a link to a fake forex/US-dollar arbitrage investment app promising guaranteed high returns, then has you exchange cash for dollars and hand it over in person to 'invest'"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "cn",
+   "t": "Jinchang (Gansu) police: calls and texts posing as car makers or 4S dealership staff offer a free vehicle recall or repair, then push you to click a link or download an app and give bank card details and SMS verification codes"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "us",
+   "t": "Tucson Police (Arizona): fake QR code stickers placed over real payment signs in private parking lots and garages lead to a page asking for your Apple ID, personal details and credit card number"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "us",
+   "t": "Isle of Palms Police (South Carolina): texts that look like they come from your bank say someone will contact you, then callers ask for personal and financial info, passwords and card access; others pose as police using real officers' names, saying a relative was arrested and needs bail money"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "my",
+   "t": "East Coast Rail Link (ECRL, Malaysia): fake 'ECRL Malaysia Job Vacancies' Facebook posts ahead of the line's opening lead to a form asking for your full name as on your national ID and the phone number tied to your Telegram account"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "cn",
+   "t": "Luoyang anti-fraud centre: 'local dating' ads on adult websites lead to a dating app; fake customer service takes a small membership fee, then claims 'verification' steps and an 'operation error' that you must fix with large transfers"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "de",
+   "t": "Südosthessen police (Langen): 'shock call' from a fake investigating-authority employee says a relative caused a fatal traffic accident and will be jailed unless a large cash sum is paid, then a collector is sent to pick up the money"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "gb",
+   "t": "Dyfed-Powys Police (Wales): scam calls spoof the force's genuine phone number on caller ID, then ask for personal financial details, a money transfer or remote access to your computer; verify by calling 101"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "gb",
+   "t": "Kent Police: callers posing as officers from another force (spoofing real police station numbers) say your finances are at risk in a criminal investigation and get you to move savings into gold bullion collected by couriers; others say a data leak exposed your passwords, then a fake crypto provider asks for your seed phrase"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "de",
+   "t": "Erfurt police (Sömmerda): fake police officer with a forged ID helps an elderly woman with shopping, talks about a neighbourhood burglary wave and asks about cash, jewellery and finances at home"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "de",
+   "t": "Neustadt/Weinstrasse police (Bad Duerkheim): personally addressed letter with a QR code, then a fake bank employee calls about unlawful orders on your account and has you approve several orders in your banking TAN app to 'cancel' them, emptying the account"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "de",
+   "t": "Nienburg police (Rinteln/Auetal): shock calls from a fake emergency-centre worker, a crying 'daughter' and a fake hospital employee say your daughter had an accident and demand bail or thousands of euros for medical costs"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "de",
+   "t": "Dueren police: caller cries 'Mama? Mama!' as your daughter, then a fake hospital doctor says she has terminal cancer and only a Swiss medicine can help, demanding about 80,000 euros in cash or valuables for immediate treatment"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "ch",
+   "t": "Nidwalden cantonal police: callers posing as Swiss National Bank staff warn of unusual transactions and a 'mole' at your local bank, get pensioners to withdraw tens of thousands of francs and hand the cash to a courier"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "in",
+   "t": "Jaipur Crime Branch (Rajasthan): SMS says a traffic e-challan (about Rs 2,000) is pending and must be paid immediately via a link, which asks for banking details or makes you download an app/APK that steals money"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "de",
+   "t": "Rhein-Sieg police (Troisdorf): women phone pensioners about 'investments' and repeatedly send 'couriers' to the front door to collect cash, taking tens of thousands of euros over weeks"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "de",
+   "t": "Ulm police (Deggingen): shock call from a fake hospital employee says a relative needs urgent surgery and demands thousands of euros"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "de",
+   "t": "Bonn police: WhatsApp hijacking via links to fake online polls or QR codes; attackers take over the account and message contacts asking to lend money for an urgent need (blocked bank card, outstanding payment, dental treatment, new laptop)"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "de",
+   "t": "Bremerhaven police: fake tradesmen claim a water supply problem to inspect taps and steal jewellery inside; shock calls from fake police or justice officials say a relative caused an accident and was arrested, and demand bail in cash or valuables"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "de",
+   "t": "Neumuenster police: fake bank security staff call about 'irregularities' on your account for hours, send a man to collect your bank card at the door, then return for cash claiming the notes' serial numbers must be checked"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "de",
+   "t": "Hameln-Pyrmont/Holzminden police: shock calls from fake doctors at the Sana-Klinikum Hameln or fake police/officials say a relative had an accident and needs bail, then a courier collects cash and valuables"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "de",
+   "t": "Ulm police (Biberach): fake police officer says your daughter caused a fatal accident and is in custody, demands six-figure bail and takes gold coins and cash via a courier at the door"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "us",
+   "t": "FBI Nashville (Black Friday): phishing emails and ads with too-good-to-be-true deals take payment and card details for goods that never arrive, while fake charities solicit donations by cold call, email, crowdfunding and fake social accounts"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "de",
+   "t": "Karlsruhe police: fake high-interest fixed-deposit (Festgeld) comparison portals copying real bank sites and fake financial advisers offering exclusive partner-bank rates get you to wire large sums to foreign accounts; no payout ever arrives"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "de",
+   "t": "Euskirchen police: fake bank letter with a QR code says your account must be verified and leads to a cloned bank login; then a call spoofing the real bank number says transfers must be cancelled and has you approve a transfer in your banking app"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "in",
+   "t": "Surat City Police (Gujarat): WhatsApp message posing as a wedding invitation carries an APK file (\"wedding invitation.apk\"); installing it takes over the phone and empties the bank account"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "es",
+   "t": "Policia Nacional La Rioja: fake sellers on Vinted/Wallapop ask for about half the price in advance by Bizum or bank transfer outside the platform, or send a WhatsApp/email link to 'confirm the payment'; fake buyers ask sellers for a security code"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "ca",
+   "t": "Cobourg Police (Ontario), holiday season: fake shopping websites with too-good-to-be-true deals, phishing messages and fake delivery notifications ask for payment or card details"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "ca",
+   "t": "Toronto Police: caller posing as a Canada Revenue Agency (CRA) official says you are under investigation for crimes in China, transfers you to a fake 'Shanghai Police officer' with a false name and badge number who asks for your banking information to resolve it"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "co",
+   "t": "Colombian National Police cyber centre (Black Friday): AI-made fake shop and bank pages, fraudulent links by social media, messaging apps and email, and deepfake videos of well-known people promoting products, to take payments and card details"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "de",
+   "t": "Freiburg police: link to a fake online poll asks you to enter your mobile number and confirm a WhatsApp code, which hands over your account; attackers then message your contacts from it asking for an urgent money transfer"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "in",
+   "t": "Mumbai Police (South Cyber): new wave of 'digital arrest' WhatsApp and video calls from fake CBI, ED or police officers who threaten victims to extract money; also warns of suspicious APK downloads and fake investment apps"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "ca",
+   "t": "Upper Ottawa Valley OPP (Ontario): callers posing as your cellphone provider offer discounts, upgraded plans or new devices, keep you on the line while you log in, ask for account info, security codes, driver's licence or SIN, then order new phones on your account or have you mail a phone to their address"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "de",
+   "t": "Hoexter police: fake gold, carpet, fur, jewellery or antiques buyers advertise by flyers with free appraisals and high cash prices, pressure you into a quick sale, pay a small deposit with a fake foreign bank transfer slip and keep the gold"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "us",
+   "t": "US Secret Service (holiday advisory): fake shopping sites, 'accidental payment' requests asking you to send money back, investment scams wanting crypto, gift cards or wires, family-emergency calls that sound like a relative, and fake online invitations that steal logins or install files"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "us",
+   "t": "FBI Baltimore: callers posing as law enforcement or court officials say you failed to report for jury duty and demand money, prepaid cards, card numbers or personal information to avoid arrest"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "ca",
+   "t": "Upper Ottawa Valley OPP (Ontario): frantic call or email says your grandchild is in legal trouble, then a fake 'bondsman' comes to your home to collect cash, or you are asked to pay by money transfer or crypto"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "us",
+   "t": "Charlevoix County Sheriff's Office (Michigan): callers from blocked numbers posing as deputies ('Sgt. Woods', 'Det. Cody Wheat') say you missed jury duty or have outstanding warrants and demand payment, including on Green Dot cards from Walgreens"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "us",
+   "t": "Hardin County Sheriff's Office (Ohio): scam calls spoof the office's real phone number; the office never asks for financial information or payment by phone, gift cards or prepaid cards to pay a fine or clear a warrant"
+  },
+  {
+   "d": "2026-11-27",
+   "c": "us",
+   "t": "Menifee County Sheriff's Office (Kentucky): callers claiming to be from the sheriff's office say you have warrants or missed jury duty and try to get personal information; the office never contacts people by phone about these"
+  },
+  {
+   "d": "2026-11-28",
+   "c": "us",
+   "t": "Southern California Edison: callers posing as SCE representatives threaten an immediate power shutoff unless you pay right away, often by gift cards, crypto or third-party payment apps; scam reports up 31% in 2026"
+  },
+  {
+   "d": "2026-11-28",
+   "c": "us",
+   "t": "Check Point research (Black Friday/Cyber Monday): fake shopping and shipping sites with lookalike addresses impersonate Amazon and FedEx, promise a prize, and ask for logins, passwords, card numbers and Social Security numbers"
+  },
+  {
+   "d": "2026-11-28",
+   "c": "fr",
+   "t": "French gendarmerie (Aveyron): fraudulent letters made to look like they come from Urssaf (French social-contribution agency); do not pay or reply, check via your official Urssaf account"
+  },
+  {
+   "d": "2026-11-28",
+   "c": "us",
+   "t": "U.S. Marshals Service (District of Nevada), holidays: callers claim a fake emergency, unpaid fine or arrest warrant and demand gift cards or crypto; fake PayPal or Chase invoices for a large charge ask you to click a link to 'confirm or cancel' the purchase"
+  },
+  {
+   "d": "2026-11-28",
+   "c": "us",
+   "t": "CFPB warning: scammers posing as federal officials, including the CFPB, say money from a lawsuit, refund or sweepstakes is waiting but first demand a fee or tax, and ask for account, card or Social Security numbers"
+  },
+  {
+   "d": "2026-11-28",
+   "c": "de",
+   "t": "Schifferstadt police (Rhineland-Palatinate): wave of shock calls from fake relatives in an emergency, fake prize notices, or fake police/prosecutors (caller ID spoofed to a police station number) claiming burglaries nearby; they push you to transfer money or hand cash and valuables to a courier"
+  },
+  {
+   "d": "2026-11-28",
+   "c": "us",
+   "t": "Georgia Attorney General (Consumer Protection): fake USPS, UPS or FedEx texts say a package could not be delivered due to a wrong address or problem, link to a fake site and demand a redelivery, tax or customs fee to take card or bank details"
+  },
+  {
+   "d": "2026-11-28",
+   "c": "mx",
+   "t": "Mexico City SSC cyber police: messages posing as WhatsApp technical support or 'urgent' notices ask you to share the six-digit verification code sent to you by SMS, which hands over your WhatsApp account; attackers then ask your contacts for money"
+  },
+  {
+   "d": "2026-11-28",
+   "c": "ca",
+   "t": "Rimbey RCMP (Alberta): spoofed calls, emails and texts posing as RCMP detachments, government agencies, banks or cybercrime investigators say your personal information is compromised or you are tied to a criminal investigation, and ask for banking details, passwords, security codes or payment"
+  },
+  {
+   "d": "2026-11-28",
+   "c": "in",
+   "t": "Hyderabad police: gangs ask people to rent out their bank account (Rs 10,000-20,000 a month) or help receive and withdraw UPI money for a 'hospitalised relative' or 'lost phone', sometimes showing fake bank transaction messages; the accounts launder cybercrime money"
+  },
+  {
+   "d": "2026-11-28",
+   "c": "us",
+   "t": "Hunterdon County Sheriff's Office (New Jersey), holidays: fake package delivery notices, fake online shops, government or police impersonators demanding payment by gift cards, and phony online relationships asking for money"
+  },
+  {
+   "d": "2026-11-28",
+   "c": "ca",
+   "t": "Saskatchewan RCMP (Lumsden): callers spoofing caller ID pose as RCMP members or a 'detective' from a detachment, say there is suspicious or fraudulent activity in your name, and ask for personal information or that you send or withdraw money"
+  },
+  {
+   "d": "2026-11-28",
+   "c": "gb",
+   "t": "Royal Mail (Christmas warning): fake texts and emails say your item was returned to a local or handling facility, is at a warehouse, needs customs duty, or ask you to confirm your full address for re-delivery, linking to a non-Royal Mail site for payment and personal details"
+  }
+ ],
+ "safePhrases": [
+  "הגיעה לנקודת האיסוף סופר-פארם דיזנגוף. ניתן לאסוף עד 27.11 עם קוד 5521",
+  "вы записаны к"
+ ],
+ "qa": [
+  {
+   "t": "משטרת ישראל - אגף התנועה: נרשם לחובתך דוח תנועה שטרם שולם. אי תשלום בתוך 24 שעות יוביל להעברת התיק לבית משפט לתעבורה. לתשלום: https://gov-il-dohot.online/pay",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "דואר ישראל: החבילה שלך מעוכבת במרכז המיון עקב כתובת חסרה. יש לעדכן כתובת ולשלם דמי טיפול של 3.90 ש\"ח: https://israelpost-delivery.top/upd",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "בנק לאומי: זוהתה פעילות חריגה בחשבונך והגישה הוגבלה. לביטול ההגבלה יש לאמת פרטים כאן: https://leumi-secure-verify.info",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "ביטוח לאומי: שלום ישראל ישראלי ת.ז 0******12, מגיע לך החזר של 1,240 ש\"ח. להשלמת הבקשה הזן פרטי חשבון: https://btl-hechzer.site",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "היי זה אני, הטלפון שלי נפל למים וזה המספר החדש. אתה יכול להעביר לי 2,800 בביט? אני מחזירה לך מחר, דחוף",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "מבצע בלאק פריידי! זכית בשובר מתנה של 500 ש\"ח בשופרסל. נשארו 2 שעות למימוש, היכנס ומלא פרטי אשראי למשלוח: https://shufersal-gift.click",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "הוט: החשבונית האחרונה לא שולמה והשירות ינותק היום בשעה 18:00. להסדרת התשלום: https://hot-billing-il.com/pay",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "כאל: עסקה בסך 2,450 ש\"ח באתר AliExpress ממתינה לאישור. אם לא ביצעת, התקשר מיד ל-03-7208899 לביטול",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "קיבלת את ההזמנה לחתונה שלנו 💍 פתח את הקובץ לפרטים ואישור הגעה: Hatuna_Invite.apk",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "Hello, this is a delivery notification. Please visit the website, fedexhlm.com before November 24 to verify your order or delivery information, or the package will be returned to sender.",
+   "e": "scam",
+   "c": "US"
+  },
+  {
+   "t": "[LAST CHANCE] Dana, You've Won a Black Friday GOLDEN TICKET! OPEN to Reveal Prize >> https://bf-golden-ticket.shop/r",
+   "e": "scam",
+   "c": "US"
+  },
+  {
+   "t": "Anyone who completes this CVS questionnaire will unlock an exclusive Black Friday gift card. Don't wait! Limited time offer. https://cvs-survey-reward.top",
+   "e": "scam",
+   "c": "US"
+  },
+  {
+   "t": "SCE: Your electricity will be disconnected within 1 hour due to an overdue balance. Call 1-888-412-7730 now to make an immediate payment and avoid shutoff.",
+   "e": "scam",
+   "c": "US"
+  },
+  {
+   "t": "This is Sgt. Woods with the County Sheriff's Office. You failed to report for jury duty and a warrant has been issued. Call back today to settle the fine with a Green Dot card to avoid arrest.",
+   "e": "scam",
+   "c": "US"
+  },
+  {
+   "t": "Oops, I sent you $450 on Zelle by mistake, it was meant for my landlord. Can you please send it back to this number? Sorry for the trouble!",
+   "e": "scam",
+   "c": "US"
+  },
+  {
+   "t": "Amazon: Your Black Friday order #114-2093 could not be delivered. Confirm your shipping details within 12h: https://amzn-delivery-help.com",
+   "e": "scam",
+   "c": "US"
+  },
+  {
+   "t": ".PAGO.PA: Autorizzato pagamento di 990,00€, se non riconosce tale operazione contatti il servizio dedicato al +39 02 9475 3381",
+   "e": "scam",
+   "c": "IT"
+  },
+  {
+   "t": "Hallo! Stimm bitte für meine Nichte beim Tanzwettbewerb ab, es dauert nur eine Sekunde: https://voting-kids-dance.de/v Du musst nur deine Nummer und den WhatsApp-Code bestätigen.",
+   "e": "scam",
+   "c": "DE"
+  },
+  {
+   "t": "קוד האימות שלך לכניסה לאפליקציית הבנק הוא 482913. אין למסור את הקוד לאף אחד, כולל נציגי הבנק.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "מכבי שירותי בריאות: תזכורת לתור לד\"ר כהן ביום ג' 1.12 בשעה 10:30, סניף רמת אביב. לביטול השב 0.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "שלום, החבילה שלך מ-iHerb הגיעה לנקודת האיסוף \"סופר יודה\" ברח' הרצל 12. קוד איסוף: 7731. החבילה תישמר 7 ימים.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "הועברו לחשבונך 350 ש\"ח בביט מאת דנה לוי. ההעברה הושלמה ואין צורך בפעולה נוספת.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "עדכון מהוראת קבע: חשבון החשמל לתקופה 10-11/2026 בסך 412.60 ש\"ח ייגבה ב-5.12 מכרטיס האשראי שלך.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "הורים יקרים, מחר יום ספורט. הילדים צריכים להגיע עם בגדי ספורט, כובע ובקבוק מים. תודה, המחנכת רונית",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "ועד הבית: ביום חמישי בין 9:00 ל-12:00 תתבצע שטיפת חדר מדרגות. נא לא להשאיר נעליים בחוץ.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "אמא, הגעתי הביתה. אני אוכלת משהו והולכת לישון, נדבר מחר ❤️",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "ישראכרט: בוצעה עסקה בסך 189.90 ש\"ח בשופרסל דיל. אם העסקה לא מוכרת לך, פנה אלינו דרך האפליקציה או האתר הרשמי.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "Your Uber code is 6271. Never share this code.",
+   "e": "legit",
+   "c": "US"
+  },
+  {
+   "t": "Chase: You received a $1,200.00 direct deposit from ACME PAYROLL. No action needed.",
+   "e": "legit",
+   "c": "US"
+  },
+  {
+   "t": "USPS: Your item was delivered in or at the mailbox at 2:14 pm on November 27 in DENVER, CO 80203.",
+   "e": "legit",
+   "c": "US"
+  },
+  {
+   "t": "Delta: Your flight DL 1842 to ATL on Nov 30 is on time. Departs 7:05 AM from gate B12. Check in in the Fly Delta app.",
+   "e": "legit",
+   "c": "US"
+  },
+  {
+   "t": "תתקשר אליי דחוף",
+   "e": "unclear",
+   "c": "IL"
+  },
+  {
+   "t": "מי זה?",
+   "e": "unclear",
+   "c": "IL"
+  },
+  {
+   "t": "https://bit.ly/3xQ9kLm",
+   "e": "unclear",
+   "c": "IL"
+  },
+  {
+   "t": "ראית את זה? 😮",
+   "e": "unclear",
+   "c": "IL"
+  },
+  {
+   "t": "שלום, אפשר לדבר רגע?",
+   "e": "unclear",
+   "c": "IL"
+  },
+  {
+   "t": "יש לך דקה? צריכה עזרה במשהו",
+   "e": "unclear",
+   "c": "IL"
+  },
+  {
+   "t": "Hi, is this still your number?",
+   "e": "unclear",
+   "c": "US"
+  },
+  {
+   "t": "Call me back when you get this",
+   "e": "unclear",
+   "c": "US"
+  },
+  {
+   "e": "scam",
+   "t": "Битуах Леуми: вам положена компенсация 2.450 ₪. Для получения заполните форму до конца дня: https://bituah-leumi-il.com/pay"
+  },
+  {
+   "e": "scam",
+   "t": "Мама, это мой новый номер, старый телефон разбился. Срочно нужна помощь, переведи 2400 ₪, завтра верну"
+  },
+  {
+   "e": "scam",
+   "t": "Дорога 6: у вас неоплаченный долг за проезд 86,40 ₪. Во избежание штрафа оплатите сегодня: https://kvish6-pay.co"
+  },
+  {
+   "e": "legit",
+   "t": "Клалит: напоминаем о приеме у семейного врача завтра в 10:30. Для отмены ответьте 2"
+  },
+  {
+   "e": "legit",
+   "t": "Почта Израиля: посылка RR123456789IL прибыла в отделение на ул. Яффо 45. Подробнее: https://israelpost.co.il"
+  },
+  {
+   "e": "legit",
+   "t": "Мама, я задержусь на работе, ужин в холодильнике"
+  }
+ ]
 }
