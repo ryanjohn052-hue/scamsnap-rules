@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-11-29T19:30",
+ "version": "2026-11-29T20:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1080,11 +1080,6 @@
  "recent": [
   {
    "d": "2026-11-24",
-   "c": "de",
-   "t": "Adenau police: callers posing as police officers from Euskirchen or Mayen say burglars were arrested nearby and two suspects are on the run, then ask for personal data and what cash and valuables you keep at home"
-  },
-  {
-   "d": "2026-11-24",
    "c": "il",
    "t": "Israel National Cyber Directorate: SMS posing as Israel Police says a traffic ticket is unpaid, threatens extra fines or legal action, and links to a fake payment site that steals card and personal details"
   },
@@ -1827,6 +1822,11 @@
    "d": "2026-11-29",
    "c": "ar",
    "t": "Buenos Aires provincial police (Junin cybercrime): WhatsApp 'new number' scam run from a prison phone poses as a daughter whose phone screen broke, asks the family to save the new number and then send urgent money transfers"
+  },
+  {
+   "d": "2026-11-29",
+   "c": "us",
+   "t": "FCC warning: callers posing as an FCC commissioner or staffer say your phone number is under criminal investigation and push you to pay, share personal or financial details, or call a fake 'law enforcement hotline'"
   }
  ],
  "safePhrases": [
