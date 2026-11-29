@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-11-29T01:30",
+ "version": "2026-11-29T04:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1075,11 +1075,6 @@
  "recent": [
   {
    "d": "2026-11-24",
-   "c": "de",
-   "t": "Rheinpfalz police (Ludwigshafen): Facebook job ads promise earnings from AI-made content, then ask for transfers to 'test your solvency' plus ID copies, later used to take loans in your name"
-  },
-  {
-   "d": "2026-11-24",
    "c": "ae",
    "t": "Abu Dhabi Police: fake social-media ads for cheap winter desert camps, rest-house bookings and motorbike rentals ask for an up-front payment to 'lock in' the booking, bank details or a verification code"
   },
@@ -1822,6 +1817,11 @@
    "d": "2026-11-28",
    "c": "us",
    "t": "Better Business Bureau (Cyber Monday): fake social media ads with huge deals send shoppers to fraudulent shopping websites that take their money or personal and card details"
+  },
+  {
+   "d": "2026-11-28",
+   "c": "us",
+   "t": "Yolo County Sheriff's Office (California): fake emails posing as Sheriff Tom Lopez or the office look like event invitations or carry large files, and push you to open attachments or click links; the sheriff never sends unsolicited emails asking you to open or download files"
   }
  ],
  "safePhrases": [
