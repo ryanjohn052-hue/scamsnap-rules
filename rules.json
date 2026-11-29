@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-11-29T17:30",
+ "version": "2026-11-29T18:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1079,11 +1079,6 @@
  "recent": [
   {
    "d": "2026-11-24",
-   "c": "us",
-   "t": "Bossier Sheriff's Office (Louisiana): calls and texts from people posing as the FDIC or FTC ask you to transfer or move money between accounts and give bank account numbers, passwords or verification codes"
-  },
-  {
-   "d": "2026-11-24",
    "c": "de",
    "t": "Brandenburg police (Zehdenick): paper letter posing as your bank asks you to scan a QR code to 'update' your data, then a fake bank employee calls and talks you into logging into online banking, draining the account"
   },
@@ -1826,6 +1821,11 @@
    "d": "2026-11-29",
    "c": "de",
    "t": "Saalekreis police (Braunsbedra): fake bank employee calls about transactions that 'need checking', then a fake police officer says your cash must be inspected and threatens a house search; a fake BKA officer collects the cash at night"
+  },
+  {
+   "d": "2026-11-29",
+   "c": "us",
+   "t": "Delta County Sheriff's Office (Texas): people going door to door unannounced offer solar products and ask to inspect your electric meter and electrical panel; do not share personal information, utility bills or payment details"
   }
  ],
  "safePhrases": [
