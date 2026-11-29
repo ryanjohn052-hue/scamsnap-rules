@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-11-29T04:30",
+ "version": "2026-11-29T09:19",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1010,7 +1010,10 @@
   "хораат кева не прошла",
   "الأموال تحول إلى غزة",
   "القبض على المحتالين",
-  "سيأتي مندوب لأخذ البطاقات"
+  "سيأتي مندوب لأخذ البطاقات",
+  "צפייה בתכנים אסורים",
+  "envíanos el código",
+  "körde med mobilen i handen"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1827,166 +1830,173 @@
  "safePhrases": [
   "הגיעה לנקודת האיסוף סופר-פארם דיזנגוף. ניתן לאסוף עד 27.11 עם קוד 5521",
   "вы записаны к",
-  "قطع كهرباء مبرمج"
+  "قطع كهرباء مبرمج",
+  "réunion parents-professeurs",
+  "при предъявлении теудат зеут"
  ],
  "qa": [
   {
-   "t": "משטרת ישראל - אגף התנועה: נרשם לחובתך דוח תנועה שטרם שולם. אי תשלום בתוך 24 שעות יוביל להעברת התיק לבית משפט לתעבורה. לתשלום: https://gov-il-dohot.online/pay",
+   "t": "משטרת ישראל: לחובתך קנס על נהיגה עם טלפון ביד בסך 750 ש\"ח. יש להסדיר עד מחר כדי להימנע מהכפלת הקנס: https://police-gov-il.pay-fines.cc",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "דואר ישראל: החבילה שלך מעוכבת במרכז המיון עקב כתובת חסרה. יש לעדכן כתובת ולשלם דמי טיפול של 3.90 ש\"ח: https://israelpost-delivery.top/upd",
+   "t": "מרכז הקנסות: דוח מספר 4471209 טרם שולם. התעלמות תגרור עיקול חשבון. לתשלום מאובטח: https://gov-il.fines-center.top",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "בנק לאומי: זוהתה פעילות חריגה בחשבונך והגישה הוגבלה. לביטול ההגבלה יש לאמת פרטים כאן: https://leumi-secure-verify.info",
+   "t": "דואר ישראל: לא הצלחנו למסור את המשלוח שלך. לתיאום מסירה חוזרת יש לשלם 2.40 ש\"ח: https://il-post.redelivery-pay.com",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "ביטוח לאומי: שלום ישראל ישראלי ת.ז 0******12, מגיע לך החזר של 1,240 ש\"ח. להשלמת הבקשה הזן פרטי חשבון: https://btl-hechzer.site",
+   "t": "בנק הפועלים: חשבונך נחסם זמנית עקב חשד לפעילות חריגה. לשחרור החסימה יש להזין פרטי כניסה: https://poalim-unlock.net",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "היי זה אני, הטלפון שלי נפל למים וזה המספר החדש. אתה יכול להעביר לי 2,800 בביט? אני מחזירה לך מחר, דחוף",
+   "t": "היי אמא, זה המספר החדש שלי, הטלפון נפל למים. את יכולה להעביר לי 1,800 ש\"ח בביט? אני מחזיר לך מחר, דחוף",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "מבצע בלאק פריידי! זכית בשובר מתנה של 500 ש\"ח בשופרסל. נשארו 2 שעות למימוש, היכנס ומלא פרטי אשראי למשלוח: https://shufersal-gift.click",
+   "t": "Полиция Израиля: на ваше имя выписан штраф за превышение скорости — 500 шекелей. Оплатите до 30.11, иначе сумма удвоится: https://police-il-shtraf.com",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "הוט: החשבונית האחרונה לא שולמה והשירות ינותק היום בשעה 18:00. להסדרת התשלום: https://hot-billing-il.com/pay",
+   "t": "Битуах Леуми: выплата вашего пособия приостановлена из-за неполных данных. Подтвердите личность и данные карты по ссылке: https://btl-gov-il.info/verify",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "כאל: עסקה בסך 2,450 ש\"ח באתר AliExpress ממתינה לאישור. אם לא ביצעת, התקשר מיד ל-03-7208899 לביטול",
+   "t": "Почта Израиля: ваша посылка задержана на таможне. Оплатите сбор 4,90 ₪ в течение 24 часов: https://israelpost-customs.top",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "קיבלת את ההזמנה לחתונה שלנו 💍 פתח את הקובץ לפרטים ואישור הגעה: Hatuna_Invite.apk",
+   "t": "التأمين الوطني: لديك مستحقات منحة غير مستلمة بقيمة 1,350 شيكل. لاستلامها أدخل تفاصيل بطاقة الائتمان هنا: https://btl-gov-il.claim-pay.com",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "Hello, this is a delivery notification. Please visit the website, fedexhlm.com before November 24 to verify your order or delivery information, or the package will be returned to sender.",
+   "t": "مرحبا ماما، هذا رقمي الجديد، تلفوني انكسر. بدي 1,500 شيكل ضروري، حوليلي ببيت (Bit) وبرجعهم بكرا",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "ቢቱዋህ ለኡሚ፦ የድጎማ ክፍያዎ ታግዷል። እባክዎ የክሬዲት ካርድ ዝርዝርዎን በዚህ ሊንክ ያረጋግጡ፦ https://btl-gov-il.am-verify.com",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "ሰላም እማዬ፣ ይህ አዲሱ ቁጥሬ ነው፣ ስልኬ ተበላሽቷል። አስቸኳይ 1,200 ሼቅል በቢት (Bit) ላኪልኝ፣ ነገ እመልሳለሁ",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "የግብር ባለስልጣን፦ 1,800 ሼቅል የግብር ተመላሽ አለዎት። ገንዘቡን ለመቀበል ይፋዊ መተግበሪያውን ያውርዱ፦ https://misim-refund.download.top/app.apk",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "FedEx: we left you a voicemail about package FX-8827. A delivery fee of $1.99 is due. Pay here to schedule delivery: https://fedexhlm-delivery.com",
    "e": "scam",
    "c": "US"
   },
   {
-   "t": "[LAST CHANCE] Dana, You've Won a Black Friday GOLDEN TICKET! OPEN to Reveal Prize >> https://bf-golden-ticket.shop/r",
+   "t": "SCE Billing: Your electricity will be disconnected within 60 minutes due to an overdue balance. Call 1-866-555-0187 now to pay and avoid shutoff. Gift cards accepted.",
    "e": "scam",
    "c": "US"
   },
   {
-   "t": "Anyone who completes this CVS questionnaire will unlock an exclusive Black Friday gift card. Don't wait! Limited time offer. https://cvs-survey-reward.top",
+   "t": "Soporte WhatsApp: detectamos un acceso inusual en tu cuenta. Para evitar la suspensión envíanos el código de 6 dígitos que recibiste por SMS.",
    "e": "scam",
+   "c": "MX"
+  },
+  {
+   "t": "Rajasthan Traffic Police: e-Challan of Rs 2000 pending against your vehicle. Pay immediately to avoid court action. Download app: https://echallan-parivahan.apk-pay.in",
+   "e": "scam",
+   "c": "IN"
+  },
+  {
+   "t": "URSSAF : un redressement de 486 € a été constaté sur votre compte. Régularisez votre situation avant le 02/12 : https://urssaf-regularisation.fr-paiement.com",
+   "e": "scam",
+   "c": "FR"
+  },
+  {
+   "t": "קוד האימות שלך לכניסה לאפליקציית לאומי הוא 482913. אין למסור את הקוד לאף אחד, גם לא לנציגי הבנק.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "בנק הפועלים: התקבלה העברה בסך 1,250 ש\"ח מאת דנה לוי לחשבונך. אין צורך בפעולה נוספת.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "ועד הבית מזכיר: מחר בין 9:00 ל-12:00 תהיה הפסקת מים לצורך תיקון צנרת בבניין. סליחה על אי הנוחות.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "אמא, הגעתי לאוניברסיטה, אחרי ההרצאה אני בא לאכול אצלכם. תשמרי לי מהמרק",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "Клалит: напоминаем о записи к семейному врачу 2.12 в 09:15, поликлиника на ул. Герцль. Для отмены ответьте «0».",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "Банк Дисконт: на ваш счёт поступил перевод 3 200 ₪ от работодателя. Никаких действий не требуется.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "كلاليت: تذكير بموعدك مع طبيب العائلة يوم الأربعاء 2.12 الساعة 11:00 في عيادة الناصرة. للإلغاء أرسل 0.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "رمز التحقق الخاص بك لتطبيق بنك هبوعليم هو 739104. لا تشارك هذا الرمز مع أي شخص.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "ሰላም እማዬ፣ ስራ ደርሻለሁ። ማታ እደውልልሻለሁ።",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "ቢቱዋህ ለኡሚ፦ የህዳር ወር የልጆች አበል ወደ ባንክ ሂሳብዎ ተላልፏል። ምንም እርምጃ አያስፈልግም።",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "Chase: A $1,250.00 deposit posted to your account ending 4410 on Nov 28. No action needed.",
+   "e": "legit",
    "c": "US"
   },
   {
-   "t": "SCE: Your electricity will be disconnected within 1 hour due to an overdue balance. Call 1-888-412-7730 now to make an immediate payment and avoid shutoff.",
-   "e": "scam",
+   "t": "Hi, it's Sarah from Dr. Patel's office reminding you of your dental cleaning Thursday at 2pm. Reply C to confirm.",
+   "e": "legit",
    "c": "US"
   },
   {
-   "t": "This is Sgt. Woods with the County Sheriff's Office. You failed to report for jury duty and a warrant has been issued. Call back today to settle the fine with a Green Dot card to avoid arrest.",
-   "e": "scam",
-   "c": "US"
-  },
-  {
-   "t": "Oops, I sent you $450 on Zelle by mistake, it was meant for my landlord. Can you please send it back to this number? Sorry for the trouble!",
-   "e": "scam",
-   "c": "US"
-  },
-  {
-   "t": "Amazon: Your Black Friday order #114-2093 could not be delivered. Confirm your shipping details within 12h: https://amzn-delivery-help.com",
-   "e": "scam",
-   "c": "US"
-  },
-  {
-   "t": ".PAGO.PA: Autorizzato pagamento di 990,00€, se non riconosce tale operazione contatti il servizio dedicato al +39 02 9475 3381",
-   "e": "scam",
-   "c": "IT"
-  },
-  {
-   "t": "Hallo! Stimm bitte für meine Nichte beim Tanzwettbewerb ab, es dauert nur eine Sekunde: https://voting-kids-dance.de/v Du musst nur deine Nummer und den WhatsApp-Code bestätigen.",
-   "e": "scam",
+   "t": "DHL: Ihr Paket kommt heute zwischen 13:00 und 15:00 Uhr. Sendungsverfolgung in der DHL App.",
+   "e": "legit",
    "c": "DE"
   },
   {
-   "t": "קוד האימות שלך לכניסה לאפליקציית הבנק הוא 482913. אין למסור את הקוד לאף אחד, כולל נציגי הבנק.",
+   "t": "Rappel : réunion parents-professeurs le jeudi 4 décembre à 17h30, salle 12. Merci de confirmer votre présence sur Pronote.",
    "e": "legit",
-   "c": "IL"
+   "c": "FR"
   },
   {
-   "t": "מכבי שירותי בריאות: תזכורת לתור לד\"ר כהן ביום ג' 1.12 בשעה 10:30, סניף רמת אביב. לביטול השב 0.",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "שלום, החבילה שלך מ-iHerb הגיעה לנקודת האיסוף \"סופר יודה\" ברח' הרצל 12. קוד איסוף: 7731. החבילה תישמר 7 ימים.",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "הועברו לחשבונך 350 ש\"ח בביט מאת דנה לוי. ההעברה הושלמה ואין צורך בפעולה נוספת.",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "עדכון מהוראת קבע: חשבון החשמל לתקופה 10-11/2026 בסך 412.60 ש\"ח ייגבה ב-5.12 מכרטיס האשראי שלך.",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "הורים יקרים, מחר יום ספורט. הילדים צריכים להגיע עם בגדי ספורט, כובע ובקבוק מים. תודה, המחנכת רונית",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "ועד הבית: ביום חמישי בין 9:00 ל-12:00 תתבצע שטיפת חדר מדרגות. נא לא להשאיר נעליים בחוץ.",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "אמא, הגעתי הביתה. אני אוכלת משהו והולכת לישון, נדבר מחר ❤️",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "ישראכרט: בוצעה עסקה בסך 189.90 ש\"ח בשופרסל דיל. אם העסקה לא מוכרת לך, פנה אלינו דרך האפליקציה או האתר הרשמי.",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "Your Uber code is 6271. Never share this code.",
-   "e": "legit",
-   "c": "US"
-  },
-  {
-   "t": "Chase: You received a $1,200.00 direct deposit from ACME PAYROLL. No action needed.",
-   "e": "legit",
-   "c": "US"
-  },
-  {
-   "t": "USPS: Your item was delivered in or at the mailbox at 2:14 pm on November 27 in DENVER, CO 80203.",
-   "e": "legit",
-   "c": "US"
-  },
-  {
-   "t": "Delta: Your flight DL 1842 to ATL on Nov 30 is on time. Departs 7:05 AM from gate B12. Check in in the Fly Delta app.",
-   "e": "legit",
-   "c": "US"
-  },
-  {
-   "t": "תתקשר אליי דחוף",
+   "t": "תתקשר אליי דחוף בבקשה",
    "e": "unclear",
    "c": "IL"
   },
@@ -1996,78 +2006,34 @@
    "c": "IL"
   },
   {
-   "t": "https://bit.ly/3xQ9kLm",
+   "t": "Перезвони мне, это срочно",
    "e": "unclear",
    "c": "IL"
   },
   {
-   "t": "ראית את זה? 😮",
+   "t": "እባክህ በፍጥነት ደውልልኝ",
    "e": "unclear",
    "c": "IL"
   },
   {
-   "t": "שלום, אפשר לדבר רגע?",
-   "e": "unclear",
-   "c": "IL"
-  },
-  {
-   "t": "יש לך דקה? צריכה עזרה במשהו",
-   "e": "unclear",
-   "c": "IL"
-  },
-  {
-   "t": "Hi, is this still your number?",
+   "t": "Hey, are we still on for tomorrow?",
    "e": "unclear",
    "c": "US"
   },
   {
-   "t": "Call me back when you get this",
+   "t": "اتصل فيي ضروري لو سمحت",
+   "e": "unclear",
+   "c": "IL"
+  },
+  {
+   "t": "Hi, is this still available?",
    "e": "unclear",
    "c": "US"
   },
   {
-   "e": "scam",
-   "t": "Битуах Леуми: вам положена компенсация 2.450 ₪. Для получения заполните форму до конца дня: https://bituah-leumi-il.com/pay"
-  },
-  {
-   "e": "scam",
-   "t": "Мама, это мой новый номер, старый телефон разбился. Срочно нужна помощь, переведи 2400 ₪, завтра верну"
-  },
-  {
-   "e": "scam",
-   "t": "Дорога 6: у вас неоплаченный долг за проезд 86,40 ₪. Во избежание штрафа оплатите сегодня: https://kvish6-pay.co"
-  },
-  {
-   "e": "legit",
-   "t": "Клалит: напоминаем о приеме у семейного врача завтра в 10:30. Для отмены ответьте 2"
-  },
-  {
-   "e": "legit",
-   "t": "Почта Израиля: посылка RR123456789IL прибыла в отделение на ул. Яффо 45. Подробнее: https://israelpost.co.il"
-  },
-  {
-   "e": "legit",
-   "t": "Мама, я задержусь на работе, ужин в холодильнике"
-  },
-  {
-   "e": "scam",
-   "t": "التأمين الوطني: يحق لك تعويض بقيمة 2,450 ₪. لاستلامه املأ النموذج حتى نهاية اليوم: https://btl-il-pay.com"
-  },
-  {
-   "e": "scam",
-   "t": "ماما عندي رقم جديد احفظيه. لازم أدفع فاتورة ضروري والبنك مش شغال عندي، حوّليلي 2400 شيكل وبرجعهم بكرا"
-  },
-  {
-   "e": "legit",
-   "t": "كلاليت: نذكرك بموعدك عند طبيب العائلة غداً الساعة 10:30. للإلغاء أرسل 2"
-  },
-  {
-   "e": "scam",
-   "t": "ቢቱዋህ ለኡሚ፦ አበልዎ ታግዷል። በ24 ሰዓት ውስጥ መረጃዎን ያዘምኑ፦ https://bituach-gov.info"
-  },
-  {
-   "e": "legit",
-   "t": "እማዬ ሥራ ላይ እዘገያለሁ፣ ምግቡ ፍሪጅ ውስጥ ነው"
+   "t": "ማን ነህ?",
+   "e": "unclear",
+   "c": "IL"
   }
  ]
 }
