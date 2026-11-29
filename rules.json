@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-11-29T15:30",
+ "version": "2026-11-29T17:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1821,6 +1821,11 @@
    "d": "2026-11-29",
    "c": "de",
    "t": "Verden/Osterholz police (Oyten): caller posing as a police officer persuaded an elderly woman to leave her cash box outside her front door, where an unknown collector picked it up; real police never ask you to hand over money or valuables"
+  },
+  {
+   "d": "2026-11-29",
+   "c": "de",
+   "t": "Saalekreis police (Braunsbedra): fake bank employee calls about transactions that 'need checking', then a fake police officer says your cash must be inspected and threatens a house search; a fake BKA officer collects the cash at night"
   }
  ],
  "safePhrases": [
