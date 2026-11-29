@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-11-29T09:19",
+ "version": "2026-11-29T10:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1013,7 +1013,8 @@
   "سيأتي مندوب لأخذ البطاقات",
   "צפייה בתכנים אסורים",
   "envíanos el código",
-  "körde med mobilen i handen"
+  "körde med mobilen i handen",
+  "posteinfo: segnalazione relativa a un movimento"
  ],
  "badHosts": [
   "platformbyfb.com",
