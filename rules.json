@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-11-29T10:31",
+ "version": "2026-11-29T15:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1079,16 +1079,6 @@
  "recent": [
   {
    "d": "2026-11-24",
-   "c": "ae",
-   "t": "Abu Dhabi Police: fake social-media ads for cheap winter desert camps, rest-house bookings and motorbike rentals ask for an up-front payment to 'lock in' the booking, bank details or a verification code"
-  },
-  {
-   "d": "2026-11-24",
-   "c": "de",
-   "t": "Neubrandenburg police (Vorpommern-Ruegen): phishing email posing as the ELSTER tax portal asks you to update personal data via a link; then a fake bank employee calls about 'irregularities', takes remote control of the PC and gets push-TAN transfers approved"
-  },
-  {
-   "d": "2026-11-24",
    "c": "us",
    "t": "Bossier Sheriff's Office (Louisiana): calls and texts from people posing as the FDIC or FTC ask you to transfer or move money between accounts and give bank account numbers, passwords or verification codes"
   },
@@ -1826,6 +1816,11 @@
    "d": "2026-11-28",
    "c": "us",
    "t": "Yolo County Sheriff's Office (California): fake emails posing as Sheriff Tom Lopez or the office look like event invitations or carry large files, and push you to open attachments or click links; the sheriff never sends unsolicited emails asking you to open or download files"
+  },
+  {
+   "d": "2026-11-29",
+   "c": "de",
+   "t": "Verden/Osterholz police (Oyten): caller posing as a police officer persuaded an elderly woman to leave her cash box outside her front door, where an unknown collector picked it up; real police never ask you to hand over money or valuables"
   }
  ],
  "safePhrases": [
