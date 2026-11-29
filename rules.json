@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-11-29T18:35",
+ "version": "2026-11-29T19:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1014,7 +1014,8 @@
   "צפייה בתכנים אסורים",
   "envíanos el código",
   "körde med mobilen i handen",
-  "posteinfo: segnalazione relativa a un movimento"
+  "posteinfo: segnalazione relativa a un movimento",
+  "al otro se me rompió la pantalla y no puedo utilizarlo"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1077,16 +1078,6 @@
   "441933440333"
  ],
  "recent": [
-  {
-   "d": "2026-11-24",
-   "c": "de",
-   "t": "Brandenburg police (Zehdenick): paper letter posing as your bank asks you to scan a QR code to 'update' your data, then a fake bank employee calls and talks you into logging into online banking, draining the account"
-  },
-  {
-   "d": "2026-11-24",
-   "c": "de",
-   "t": "Mettmann police (Wuelfrath): caller posing as a bank employee reports suspicious debits and offers to 'exchange' your bank card, then a stranger comes to the door to collect the debit card"
-  },
   {
    "d": "2026-11-24",
    "c": "de",
@@ -1826,6 +1817,16 @@
    "d": "2026-11-29",
    "c": "us",
    "t": "Delta County Sheriff's Office (Texas): people going door to door unannounced offer solar products and ask to inspect your electric meter and electrical panel; do not share personal information, utility bills or payment details"
+  },
+  {
+   "d": "2026-11-29",
+   "c": "us",
+   "t": "Harrison County Sheriff (Mississippi), holidays: callers spoofing jail or sheriff's office numbers and using real employee names say you missed jury duty and will be arrested unless you pay a fine; fake utility callers say an unpaid bill means your water will be cut off unless you pay by phone"
+  },
+  {
+   "d": "2026-11-29",
+   "c": "ar",
+   "t": "Buenos Aires provincial police (Junin cybercrime): WhatsApp 'new number' scam run from a prison phone poses as a daughter whose phone screen broke, asks the family to save the new number and then send urgent money transfers"
   }
  ],
  "safePhrases": [
