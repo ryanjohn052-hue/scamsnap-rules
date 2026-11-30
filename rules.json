@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-11-30T23:35",
+ "version": "2026-12-01T00:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1087,11 +1087,6 @@
  "recent": [
   {
    "d": "2026-11-25",
-   "c": "de",
-   "t": "Dueren police: shock call opens with a crying 'Mama?!' from a fake daughter, then a fake doctor says she has cancer and needs an 80,000-euro Swiss drug, paid in cash or valuables"
-  },
-  {
-   "d": "2026-11-25",
    "c": "us",
    "t": "Athens Police (Alabama): Black Friday pop-up and Facebook ads for too-good-to-be-true deals from fake sellers who want payment through money-transfer apps"
   },
@@ -1834,6 +1829,11 @@
    "d": "2026-11-30",
    "c": "us",
    "t": "Nevada State Contractors Board: fake emails posing as the board say licensees owe money and face legal consequences, demand immediate payment (sometimes in Bitcoin/crypto) and carry attachments that may contain malware"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "us",
+   "t": "Centre County Sheriff's Office (Pennsylvania): callers posing as officers give a name and badge number, say you missed federal jury duty and threaten arrest unless you pay a fine, e.g. $1,500 by debit card at a kiosk; the office never demands payment by phone"
   }
  ],
  "safePhrases": [
