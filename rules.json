@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-11-30T11:35",
+ "version": "2026-11-30T12:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1085,11 +1085,6 @@
  "recent": [
   {
    "d": "2026-11-24",
-   "c": "de",
-   "t": "Brandenburg police (Prignitz): 'shock calls' from callers posing as doctors who say a close relative is seriously ill, pressing seniors for money or personal details"
-  },
-  {
-   "d": "2026-11-24",
    "c": "us",
    "t": "Fairfax County (Virginia): emails from 'dmb-fairfaxcounty.us' cite real county contracts and ask vendors to reply for payment instructions or pay a fee; FCPD also warns of a fake site charging to file police reports"
   },
@@ -1832,6 +1827,11 @@
    "d": "2026-11-30",
    "c": "ph",
    "t": "Philippine National Police (Christmas warning): fake online sellers, bogus booking pages, fraudulent ads on familiar platforms and deceptive messages offer limited-time holiday deals to get payments, passwords, one-time PINs or account details"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "jp",
+   "t": "Tokyo police (Ginza fake cell tower case): a fake mobile base station pushed phishing texts with links to hundreds of nearby phones, including Chinese tourists; do not open links in unexpected texts even if they appear in a trusted sender's thread"
   }
  ],
  "safePhrases": [
