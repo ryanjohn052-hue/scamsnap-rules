@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-11-30T15:28",
+ "version": "2026-11-30T16:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1085,21 +1085,6 @@
  "recent": [
   {
    "d": "2026-11-24",
-   "c": "hn",
-   "t": "Honduras National Police: messages and social-media posts about pending traffic fines or driving-permit renewal promise discounts or avoiding surcharges and push fraudulent links that compromise WhatsApp, social-media and bank accounts"
-  },
-  {
-   "d": "2026-11-24",
-   "c": "us",
-   "t": "Oklahoma City police: callers spoofing real City of Oklahoma City phone numbers pose as city officials offering to enroll you in Medicare and ask for Social Security and Medicare numbers, bank details and verification codes"
-  },
-  {
-   "d": "2026-11-24",
-   "c": "us",
-   "t": "City of Winston-Salem (NC): phishing emails from lookalike city addresses using real Planning Department staff names send fake invoices for planning, permit or zoning fees and ask for payment outside city systems"
-  },
-  {
-   "d": "2026-11-24",
    "c": "us",
    "t": "Gordon County Sheriff's Office (Georgia): callers using real names of sheriff's employees say you missed a court date or jury duty or have a warrant, threaten arrest and demand immediate payment or personal and financial details"
   },
@@ -1832,6 +1817,21 @@
    "d": "2026-11-30",
    "c": "gb",
    "t": "Scottish Mortgage Investment Trust: fake RNS-style announcements and a fake Official Receiver notice claim compulsory liquidation and a portfolio sale to 'Prudence Consolidated Holdings'; shareholders told to take no action and ignore them"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "de",
+   "t": "Pforzheim police (Horb): SMS posing as American Express, appearing in the real Amex message thread, reports a five-figure card payment; the number in the SMS reaches a fake employee who has you make online-banking transfers to 'reverse' it"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "de",
+   "t": "Viersen and Rheinisch-Bergischer Kreis police: door-to-door fake charity collectors (e.g. for disabled children, sometimes posing as deaf/blind) refuse cash, show 5-10 euros on a mobile card reader, have you tap again and debit a four-figure sum"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "us",
+   "t": "Red River Parish Sheriff's Office (Louisiana): texts and voicemails posing as the Office of Motor Vehicles claim an unpaid traffic citation, threaten extra fees or suspended driving privileges and push payment and personal details on a fake website"
   }
  ],
  "safePhrases": [
