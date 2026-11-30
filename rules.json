@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-11-30T18:26",
+ "version": "2026-11-30T20:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1086,11 +1086,6 @@
  "recent": [
   {
    "d": "2026-11-24",
-   "c": "ca",
-   "t": "Saskatchewan RCMP: calls or voicemails spoofing real RCMP detachment numbers, often from a self-styled 'detective', claim suspicious or fraudulent activity in your name and ask for personal information or money"
-  },
-  {
-   "d": "2026-11-24",
    "c": "us",
    "t": "Delta County (Texas) Sheriff's Office: calls spoofing the sheriff's office number from people posing as its employees say you will be fined or jailed for missing jury duty"
   },
@@ -1833,6 +1828,11 @@
    "d": "2026-11-30",
    "c": "gb",
    "t": "Ofcom (Christmas warning): festive scam texts, including fake Christmas party messages and messages from 'relatives' whose phone broke asking for money; do not reply or pay, verify by calling the person on a known number"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "de",
+   "t": "Rheinpfalz police (Bad Duerkheim, 'quishing'): a letter seemingly from your bank, or a Vinted purchase, carries a QR code that opens a pre-filled contact form; a fake bank employee then calls and has you authorise online-banking transfers, losses up to 100,000 euros"
   }
  ],
  "safePhrases": [
