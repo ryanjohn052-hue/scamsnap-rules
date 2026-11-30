@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-11-30T09:18",
+ "version": "2026-11-30T10:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1085,16 +1085,6 @@
  "recent": [
   {
    "d": "2026-11-24",
-   "c": "de",
-   "t": "Munich police case: callers posing as police officers ask an elderly man to transfer money to a third-party account 'to catch criminals', then a fake prosecutor threatens guardianship (Entmuendigung) proceedings if he does not pay"
-  },
-  {
-   "d": "2026-11-24",
-   "c": "de",
-   "t": "Freiburg police: wave of calls from fake police officers, prosecutors or bank employees with invented stories to get at savings and valuables; several arrests, more attempts expected this week"
-  },
-  {
-   "d": "2026-11-24",
    "c": "gh",
    "t": "Ghana Cyber Security Authority: Black Friday lookalike brand shops ranked high in search, fake social-media sellers wanting payment to personal Mobile Money wallets, and SMS/WhatsApp/email links to fake shops that steal card details and passwords"
   },
@@ -1832,6 +1822,16 @@
    "d": "2026-11-30",
    "c": "us",
    "t": "T-Mobile impersonation (warned by Effingham Shipping, Illinois): iPhones you never ordered are delivered to your home, then a caller posing as T-Mobile tells you to ship them back with a prepaid label to a private address; you end up billed thousands"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "pl",
+   "t": "Polish police (Kamienna Gora/Boleslawiec): messenger texts from a fake child say 'Mom, this is my new number' after losing a phone, ask to keep it secret and pay bills by bank transfer, or for card details and online-banking access"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "in",
+   "t": "Himachal Pradesh Police: fraudsters target online gamers riding the GTA VI craze with fake in-game rewards, bonuses and wallet balances, pushing links, fraudulent apps, 'investments' and requests for OTPs, passwords and bank details"
   }
  ],
  "safePhrases": [
