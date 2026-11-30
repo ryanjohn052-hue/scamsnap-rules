@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-11-30T20:30",
+ "version": "2026-11-30T21:28",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1085,21 +1085,6 @@
  ],
  "recent": [
   {
-   "d": "2026-11-24",
-   "c": "us",
-   "t": "Delta County (Texas) Sheriff's Office: calls spoofing the sheriff's office number from people posing as its employees say you will be fined or jailed for missing jury duty"
-  },
-  {
-   "d": "2026-11-24",
-   "c": "ru",
-   "t": "Russian police: callers posing as a delivery service bring flowers from a 'secret admirer', then call again asking you to read out the digits from an SMS, giving them access to your bank account"
-  },
-  {
-   "d": "2026-11-24",
-   "c": "us",
-   "t": "Cassia County Sheriff's Office (Idaho): callers posing as probation officers say someone you know is jailed and needs an ankle monitor to be released, offer a 'discount' for paying right away and demand gift cards or cryptocurrency"
-  },
-  {
    "d": "2026-11-25",
    "c": "us",
    "t": "Plum Borough Police (Pennsylvania): ongoing texts tell residents to review a citation and pay a fine on a website, threatening late fees and driving-privilege suspension, to steal card and personal details"
@@ -1833,6 +1818,21 @@
    "d": "2026-11-30",
    "c": "de",
    "t": "Rheinpfalz police (Bad Duerkheim, 'quishing'): a letter seemingly from your bank, or a Vinted purchase, carries a QR code that opens a pre-filled contact form; a fake bank employee then calls and has you authorise online-banking transfers, losses up to 100,000 euros"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "ca",
+   "t": "OPP West Region (Chatham, Ontario): calls spoofing the real OPP non-emergency number, caller also claims to be RCMP, say you are tied to a cryptocurrency scam and pressure you for passwords, account info, one-time codes or crypto details"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "ca",
+   "t": "Lennox and Addington OPP (Ontario): callers posing as the Canada Revenue Agency, then 'Chinese police', investigators and court officials (some on video in police-like uniforms) say your identity was used for money laundering; they demand ID and bank details, signed fake court papers and a large 'bail' payment, and tell you to keep it secret"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "de",
+   "t": "Wittlich police (Mosel region): more shock calls from fake police officers saying a close relative caused an accident; they demand cash or valuables as 'bail' or settlement, handed over at the door"
   }
  ],
  "safePhrases": [
