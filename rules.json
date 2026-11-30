@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-11-30T17:28",
+ "version": "2026-11-30T18:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1086,16 +1086,6 @@
  "recent": [
   {
    "d": "2026-11-24",
-   "c": "us",
-   "t": "Texas DPS holiday advisory: fake delivery texts say a package is on hold or will be returned unless you update your address or pay a fee, plus look-alike shopping sites mimicking familiar retailers that steal payment details"
-  },
-  {
-   "d": "2026-11-24",
-   "c": "us",
-   "t": "Columbia Borough Police (Pennsylvania): texts say you are parked in a 'No Parking Zone' and link to a generic DMV-style site to pay a $5.99 or $6.99 fine, stealing card details"
-  },
-  {
-   "d": "2026-11-24",
    "c": "ca",
    "t": "Saskatchewan RCMP: calls or voicemails spoofing real RCMP detachment numbers, often from a self-styled 'detective', claim suspicious or fraudulent activity in your name and ask for personal information or money"
   },
@@ -1833,6 +1823,16 @@
    "d": "2026-11-30",
    "c": "ky",
    "t": "Royal Cayman Islands Police: fake TikTok account posing as a vehicle sales and Caribbean shipping business ('Smith Auto Sales') moves buyers to WhatsApp with a seller and takes payment for cars that never arrive"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "de",
+   "t": "Wiesbaden police (Biebrich): shock call says your son caused a traffic accident and is in custody, demands tens of thousands of euros 'bail' and sends a courier to collect cash and jewellery at the door; police never demand bail by phone"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "gb",
+   "t": "Ofcom (Christmas warning): festive scam texts, including fake Christmas party messages and messages from 'relatives' whose phone broke asking for money; do not reply or pay, verify by calling the person on a known number"
   }
  ],
  "safePhrases": [
