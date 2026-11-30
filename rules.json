@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-11-30T12:35",
+ "version": "2026-11-30T14:28",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1085,11 +1085,6 @@
  "recent": [
   {
    "d": "2026-11-24",
-   "c": "us",
-   "t": "Fairfax County (Virginia): emails from 'dmb-fairfaxcounty.us' cite real county contracts and ask vendors to reply for payment instructions or pay a fee; FCPD also warns of a fake site charging to file police reports"
-  },
-  {
-   "d": "2026-11-24",
    "c": "co",
    "t": "Prosperidad Social (Meta, Colombia): texts, WhatsApp, calls and posts about pending subsidies (Colombia Mayor, Renta Ciudadana, IVA refund, fake 'Bono Mujer') link to fake registration pages asking for personal, bank or wallet data, passwords or money"
   },
@@ -1832,6 +1827,11 @@
    "d": "2026-11-30",
    "c": "jp",
    "t": "Tokyo police (Ginza fake cell tower case): a fake mobile base station pushed phishing texts with links to hundreds of nearby phones, including Chinese tourists; do not open links in unexpected texts even if they appear in a trusted sender's thread"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "bd",
+   "t": "BGD e-GOV CIRT (Bangladesh): texts claim errors in your passport application and link to fake passport-office or government sites that ask you to pay to correct the information"
   }
  ],
  "safePhrases": [
