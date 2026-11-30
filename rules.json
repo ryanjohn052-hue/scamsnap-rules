@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-11-30T22:30",
+ "version": "2026-11-30T23:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1087,21 +1087,6 @@
  "recent": [
   {
    "d": "2026-11-25",
-   "c": "za",
-   "t": "Travelstart data breach (18 Nov): scammers posing as Travelstart, an airline or a hotel use leaked names, booking references and contacts to ask customers for card details to 'confirm flights'"
-  },
-  {
-   "d": "2026-11-25",
-   "c": "gb",
-   "t": "Cumbria Police (UK): callers spoofing caller ID pose as police officers and ask for money, bank details or remote access to your computer"
-  },
-  {
-   "d": "2026-11-25",
-   "c": "de",
-   "t": "Kiel police: callers posing as bank staff or 'banking supervision' claim suspicious debits or a card block, ask for the PIN and send someone to collect the bank card at home"
-  },
-  {
-   "d": "2026-11-25",
    "c": "de",
    "t": "Dueren police: shock call opens with a crying 'Mama?!' from a fake daughter, then a fake doctor says she has cancer and needs an 80,000-euro Swiss drug, paid in cash or valuables"
   },
@@ -1711,6 +1696,11 @@
    "t": "FCC warning: callers posing as an FCC commissioner or staffer say your phone number is under criminal investigation and push you to pay, share personal or financial details, or call a fake 'law enforcement hotline'"
   },
   {
+   "d": "2026-11-29",
+   "c": "il",
+   "t": "Israel National Cyber Directorate: WhatsApp message from a friend's hijacked account asks you to vote for 'Maya', a friend's daughter, for a study-funding prize; the lookalike voting site asks for personal details, phone number and WhatsApp code to take over your account"
+  },
+  {
    "d": "2026-11-30",
    "c": "au",
    "t": "ABC/ACCC Scamwatch: fake Facebook community-noticeboard posts in towns across Australia (e.g. Broome) claim a father's autistic son was robbed and attacked, give bank details for donations, then message donors asking for more money; WA Police say no such attack was reported"
@@ -1834,6 +1824,16 @@
    "d": "2026-11-30",
    "c": "us",
    "t": "Ward County Sheriff's Office (Texas): callers claiming to be with the sheriff's office demand money from residents; the office never calls to request or demand money"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "us",
+   "t": "Better Business Bureau: surge in unsolicited calls, texts and voicemails offering 'preapproved loans' or guaranteed approval that demand upfront fees or sensitive personal information"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "us",
+   "t": "Nevada State Contractors Board: fake emails posing as the board say licensees owe money and face legal consequences, demand immediate payment (sometimes in Bitcoin/crypto) and carry attachments that may contain malware"
   }
  ],
  "safePhrases": [
