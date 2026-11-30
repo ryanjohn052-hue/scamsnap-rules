@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-11-29T20:30",
+ "version": "2026-11-30T05:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1081,11 +1081,6 @@
   {
    "d": "2026-11-24",
    "c": "il",
-   "t": "Israel National Cyber Directorate: SMS posing as Israel Police says a traffic ticket is unpaid, threatens extra fines or legal action, and links to a fake payment site that steals card and personal details"
-  },
-  {
-   "d": "2026-11-24",
-   "c": "il",
    "t": "Israel National Cyber Directorate: WhatsApp messages from foreign numbers posing as the Israel Tax Authority promise a tax refund and push a malicious Android app that reads messages and verification codes, accesses the camera and allows remote control"
   },
   {
@@ -1827,6 +1822,11 @@
    "d": "2026-11-29",
    "c": "us",
    "t": "FCC warning: callers posing as an FCC commissioner or staffer say your phone number is under criminal investigation and push you to pay, share personal or financial details, or call a fake 'law enforcement hotline'"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "au",
+   "t": "ABC/ACCC Scamwatch: fake Facebook community-noticeboard posts in towns across Australia (e.g. Broome) claim a father's autistic son was robbed and attacked, give bank details for donations, then message donors asking for more money; WA Police say no such attack was reported"
   }
  ],
  "safePhrases": [
