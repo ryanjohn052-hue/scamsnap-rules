@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-11-30T14:28",
+ "version": "2026-11-30T15:28",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1085,16 +1085,6 @@
  "recent": [
   {
    "d": "2026-11-24",
-   "c": "co",
-   "t": "Prosperidad Social (Meta, Colombia): texts, WhatsApp, calls and posts about pending subsidies (Colombia Mayor, Renta Ciudadana, IVA refund, fake 'Bono Mujer') link to fake registration pages asking for personal, bank or wallet data, passwords or money"
-  },
-  {
-   "d": "2026-11-24",
-   "c": "mx",
-   "t": "Mexico City SSC cyber police: SMS and emails with official-looking government logos claim an unpaid traffic fine ('Evite recargos', 'Pago pendiente', 'Última oportunidad para pagar su infracción') and link to fake payment sites that take personal and bank data"
-  },
-  {
-   "d": "2026-11-24",
    "c": "hn",
    "t": "Honduras National Police: messages and social-media posts about pending traffic fines or driving-permit renewal promise discounts or avoiding surcharges and push fraudulent links that compromise WhatsApp, social-media and bank accounts"
   },
@@ -1832,6 +1822,16 @@
    "d": "2026-11-30",
    "c": "bd",
    "t": "BGD e-GOV CIRT (Bangladesh): texts claim errors in your passport application and link to fake passport-office or government sites that ask you to pay to correct the information"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "lb",
+   "t": "Lebanon ISF: SMS posing as Lebanon Post / traffic authorities with a fake speeding-fine report (amount, report number) says the fine doubles and goes to a judge unless paid by 30 Nov, linking to a site that steals bank card details and OTP codes"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "gb",
+   "t": "Scottish Mortgage Investment Trust: fake RNS-style announcements and a fake Official Receiver notice claim compulsory liquidation and a portfolio sale to 'Prudence Consolidated Holdings'; shareholders told to take no action and ignore them"
   }
  ],
  "safePhrases": [
