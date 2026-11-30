@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-11-30T21:28",
+ "version": "2026-11-30T22:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1020,7 +1020,8 @@
   "law enforcement hotline",
   "were shipped to you in error",
   "ihr bargeld und ihren schmuck",
-  "wertsachen zur verwahrung"
+  "wertsachen zur verwahrung",
+  "your traffic citation requires prompt attention"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1084,31 +1085,6 @@
   "441933440333"
  ],
  "recent": [
-  {
-   "d": "2026-11-25",
-   "c": "us",
-   "t": "Plum Borough Police (Pennsylvania): ongoing texts tell residents to review a citation and pay a fine on a website, threatening late fees and driving-privilege suspension, to steal card and personal details"
-  },
-  {
-   "d": "2026-11-25",
-   "c": "us",
-   "t": "City of Rapid City (South Dakota): emails posing as the City Planning Commission, using the city seal, staff names, invoice numbers and fees, demand immediate wire transfers for development applications or approvals will be delayed"
-  },
-  {
-   "d": "2026-11-25",
-   "c": "us",
-   "t": "Miami-Dade Sheriff's Office (Florida): calls spoofing the sheriff's department on caller ID say you missed jury duty and have an arrest warrant with large fines, threaten arrest if you hang up, and send you to a meet-up spot to hand over cash"
-  },
-  {
-   "d": "2026-11-25",
-   "c": "ph",
-   "t": "Philippine National Police Anti-Cybercrime Group: holiday-season fake online sellers on social media pad their pages with bought followers and fabricated reviews and testimonials to get shoppers to pay for goods that never arrive"
-  },
-  {
-   "d": "2026-11-25",
-   "c": "za",
-   "t": "SASSA (South Africa): Facebook pages and ads named 'SASSA SRD 370' or '370 SRD', plus WhatsApp, SMS and calls showing the agency's name, offer help with the R370 grant or old-age grant and ask for personal details and PIN"
-  },
   {
    "d": "2026-11-25",
    "c": "za",
@@ -1833,6 +1809,31 @@
    "d": "2026-11-30",
    "c": "de",
    "t": "Wittlich police (Mosel region): more shock calls from fake police officers saying a close relative caused an accident; they demand cash or valuables as 'bail' or settlement, handed over at the door"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "us",
+   "t": "Georgetown County Sheriff's Office (South Carolina): calls showing local numbers from fake sheriff's office members say you missed federal jury duty and have active arrest warrants, and offer to 'freeze' the warrants if you pay a fine by phone"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "us",
+   "t": "Rhea County Sheriff's Office (Tennessee): texts headed 'Traffic citation notice' say your outstanding traffic citation requires prompt attention, threaten suspension of driving privileges after a deadline and link to a payment page asking for card details"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "us",
+   "t": "Robeson County Sheriff's Office (North Carolina): callers posing as police, government officials or bank staff threaten arrest, tell you to withdraw large sums of cash, stay on the line and avoid others, then travel to hand the cash to a stranger"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "us",
+   "t": "Idaho Division of Veterans Services: postcards for a fake VA 'Veterans Savings Program' promising up to $185 a month ask you to call within five days, and texts say your VA profile is missing address information with a link to 'update records'; both seek Social Security numbers and dates of birth"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "us",
+   "t": "Ward County Sheriff's Office (Texas): callers claiming to be with the sheriff's office demand money from residents; the office never calls to request or demand money"
   }
  ],
  "safePhrases": [
