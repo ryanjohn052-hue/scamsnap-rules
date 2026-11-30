@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-11-30T10:26",
+ "version": "2026-11-30T11:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1085,11 +1085,6 @@
  "recent": [
   {
    "d": "2026-11-24",
-   "c": "gh",
-   "t": "Ghana Cyber Security Authority: Black Friday lookalike brand shops ranked high in search, fake social-media sellers wanting payment to personal Mobile Money wallets, and SMS/WhatsApp/email links to fake shops that steal card details and passwords"
-  },
-  {
-   "d": "2026-11-24",
    "c": "de",
    "t": "Brandenburg police (Prignitz): 'shock calls' from callers posing as doctors who say a close relative is seriously ill, pressing seniors for money or personal details"
   },
@@ -1832,6 +1827,11 @@
    "d": "2026-11-30",
    "c": "in",
    "t": "Himachal Pradesh Police: fraudsters target online gamers riding the GTA VI craze with fake in-game rewards, bonuses and wallet balances, pushing links, fraudulent apps, 'investments' and requests for OTPs, passwords and bank details"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "ph",
+   "t": "Philippine National Police (Christmas warning): fake online sellers, bogus booking pages, fraudulent ads on familiar platforms and deceptive messages offer limited-time holiday deals to get payments, passwords, one-time PINs or account details"
   }
  ],
  "safePhrases": [
