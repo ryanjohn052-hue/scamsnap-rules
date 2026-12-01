@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-01T21:26",
+ "version": "2026-12-01T22:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1028,7 +1028,8 @@
   "difference back to me today before",
   "this is your chief of police",
   "collecting donations for our christmas outreach",
-  "your security code and prize information must be kept strictly confidential"
+  "your security code and prize information must be kept strictly confidential",
+  "pour y acceder ou l'annuler"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1093,11 +1094,6 @@
   "441933440333"
  ],
  "recent": [
-  {
-   "d": "2026-11-26",
-   "c": "ch",
-   "t": "Obwalden cantonal police: callers posing as Swiss National Bank (SNB) staff say a transfer must go through the SNB or a balance is waiting, then ask for a fee, personal/account data, or cash withdrawals to hand over"
-  },
   {
    "d": "2026-11-26",
    "c": "de",
@@ -1842,6 +1838,11 @@
    "d": "2026-12-01",
    "c": "us",
    "t": "Skagit County Sheriff's Office (Washington): uptick in calls saying a loved one is in custody and demanding payment, sometimes as a 'reduced bail' amount, via gift cards or Venmo; bail is never paid by phone"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "fr",
+   "t": "Gendarmerie de Saone-et-Loire: SMS without accents says 'Paiement accepte' for a 269 EUR purchase you never made and gives a link 'to access or cancel it', leading to a fake site that steals bank details; Amazon 'security verification' variant too"
   }
  ],
  "safePhrases": [
