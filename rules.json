@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-01T10:30",
+ "version": "2026-12-01T11:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1094,11 +1094,6 @@
   {
    "d": "2026-11-25",
    "c": "us",
-   "t": "Adrian Police (Michigan): calls spoofing TLC Community Credit Union caller ID ask members to verify their identity, give account details or share verification codes"
-  },
-  {
-   "d": "2026-11-25",
-   "c": "us",
    "t": "North Carolina Attorney General (Black Friday/Cyber Monday): fake online stores with stolen photos, fabricated reviews and countdown clocks ask for prepaid cards, wire or crypto; texts/emails say a package is delayed and ask for 'additional information or payment'"
   },
   {
@@ -1840,6 +1835,11 @@
    "d": "2026-12-01",
    "c": "us",
    "t": "Carlisle Police (Ohio): callers posing as police officers say you have a warrant, missed a court date or a relative needs bail, and demand money or personal information to avoid arrest; police never call to demand payment"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "us",
+   "t": "Cottonwood County Sheriff's Department (Minnesota): bail bond scam, callers say a loved one is in jail and needs bail, and demand electronic payment or gift cards; bail is never posted over the phone"
   }
  ],
  "safePhrases": [
