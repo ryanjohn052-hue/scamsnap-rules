@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-01T14:30",
+ "version": "2026-12-01T15:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1094,11 +1094,6 @@
  "recent": [
   {
    "d": "2026-11-25",
-   "c": "gb",
-   "t": "Devon County Council Trading Standards (UK): criminals exploit the digital landline switchover, contacting residents about the change to steal money or details; verify any switchover call or message with your provider directly"
-  },
-  {
-   "d": "2026-11-25",
    "c": "us",
    "t": "Parke County Sheriff's Office (Indiana): callers posing as bank employees or 'FDIC members' say your account was compromised and tell you to withdraw cash and hand it to a courier 'as evidence'"
   },
@@ -1841,6 +1836,11 @@
    "d": "2026-12-01",
    "c": "in",
    "t": "Andaman cyber police complaint: Facebook ad for cheap dry fruit (4 kg for Rs 399) leads to a fake D-Mart site and app; installing the app plus calls posing as UCO Bank customer care ('press 1 if genuine, 2 if fraudulent') led to repeated PhonePe transfers draining the account"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "us",
+   "t": "Boone County Sheriff's Office (Kentucky), holiday warning: fake charity appeals, fraudulent shopping sites, false family-emergency pleas and callers impersonating public officials (some AI-assisted calls and emails) ask for cash, gift cards, bitcoin, SSNs or bank details"
   }
  ],
  "safePhrases": [
