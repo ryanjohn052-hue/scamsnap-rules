@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-01T18:25",
+ "version": "2026-12-01T19:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1079,7 +1079,8 @@
   "fedexhlw.com",
   "fedexhlm.com",
   "usps-customs-pay.com",
-  "gov.mc"
+  "gov.mc",
+  "walmartwishgift.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1092,16 +1093,6 @@
   "441933440333"
  ],
  "recent": [
-  {
-   "d": "2026-11-26",
-   "c": "ie",
-   "t": "BPFI FraudSMART (Ireland, Black Friday/Cyber Monday): fake online stores posing as familiar retailers and brands, mostly via social media ads, texts and emails, take payment for discounted goods that never arrive"
-  },
-  {
-   "d": "2026-11-26",
-   "c": "us",
-   "t": "Waco Police (Texas): callers posing as Waco PD or McLennan County Sheriff's Office staff say you owe money for traffic tickets, warrants or missed jury duty and demand immediate payment by phone, payment app or bitcoin"
-  },
   {
    "d": "2026-11-26",
    "c": "au",
@@ -1841,6 +1832,16 @@
    "d": "2026-12-01",
    "c": "us",
    "t": "Huntsville Police (Alabama): holiday scam surge, spoofed local-looking numbers and AI voice clones posing as family, friends or trusted businesses urge you to send money or share personal data"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "us",
+   "t": "Summers County Sheriff's Office (West Virginia): website impersonating Walmart offers holiday giveaways, gift cards and prizes, then asks for personal or banking details or a fee to claim the prize"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "us",
+   "t": "Neshoba County Sheriff (Mississippi): caller claiming to work for the sheriff's office says a loved one is in jail and can go home on an ankle monitor tonight if the family buys a Green Dot card and sends the code"
   }
  ],
  "safePhrases": [
