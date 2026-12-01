@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-01T06:30",
+ "version": "2026-12-01T07:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1087,11 +1087,6 @@
  "recent": [
   {
    "d": "2026-11-25",
-   "c": "ca",
-   "t": "Alberta Securities Commission: fake investment providers build trust for weeks, show online 'profits', then coach victims to ignore bank fraud warnings, use a cover story or fake invoice, split transfers or use crypto, and pay 'fees' or 'taxes' to withdraw"
-  },
-  {
-   "d": "2026-11-25",
    "c": "pt",
    "t": "Portugal PSP: sharp rise in hijacked WhatsApp accounts (185 cases in the first 20 days of November) used to message the owner's friends and family asking for urgent bank transfers; verify by calling"
   },
@@ -1834,6 +1829,11 @@
    "d": "2026-12-01",
    "c": "us",
    "t": "Better Business Bureau (GivingTuesday): overpayment scam on charities, a 'donor' sends a large check (e.g. $20,000) then claims a mistake and asks the nonprofit to wire most of it back before the check bounces"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "us",
+   "t": "Indiana State Police (holiday warning): callers posing as government agencies, police or businesses tell you to buy gift cards to settle a debt or fee and read out the card numbers; also tampered gift cards on store racks are drained before use, so check packaging and barcodes"
   }
  ],
  "safePhrases": [
