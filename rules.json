@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-01T22:35",
+ "version": "2026-12-01T23:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1096,11 +1096,6 @@
  "recent": [
   {
    "d": "2026-11-26",
-   "c": "de",
-   "t": "Pforzheim police (Freudenstadt district): fake bank employee calls about unauthorised withdrawals and says a 'bank manager' will come to collect your bank card; a man then picks up the card and PIN at the door"
-  },
-  {
-   "d": "2026-11-26",
    "c": "hn",
    "t": "Honduras banking regulator CNBS: SMS posing as the DNVT transport authority claims unpaid traffic citations, threatens extra fines or licence suspension, and links to a page asking for card numbers, passwords and security codes"
   },
@@ -1843,6 +1838,11 @@
    "d": "2026-12-01",
    "c": "fr",
    "t": "Gendarmerie de Saone-et-Loire: SMS without accents says 'Paiement accepte' for a 269 EUR purchase you never made and gives a link 'to access or cancel it', leading to a fake site that steals bank details; Amazon 'security verification' variant too"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "us",
+   "t": "Ector County Sheriff's Office (Texas): caller posing as a sheriff's office lieutenant ('Lt. Leyva') says you have an outstanding warrant or asks for money; the office never calls to request money"
   }
  ],
  "safePhrases": [
