@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-01T11:30",
+ "version": "2026-12-01T13:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1027,7 +1027,8 @@
   "wire the difference back to me",
   "difference back to me today before",
   "this is your chief of police",
-  "collecting donations for our christmas outreach"
+  "collecting donations for our christmas outreach",
+  "your security code and prize information must be kept strictly confidential"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1091,11 +1092,6 @@
   "441933440333"
  ],
  "recent": [
-  {
-   "d": "2026-11-25",
-   "c": "us",
-   "t": "North Carolina Attorney General (Black Friday/Cyber Monday): fake online stores with stolen photos, fabricated reviews and countdown clocks ask for prepaid cards, wire or crypto; texts/emails say a package is delayed and ask for 'additional information or payment'"
-  },
   {
    "d": "2026-11-25",
    "c": "us",
@@ -1840,6 +1836,11 @@
    "d": "2026-12-01",
    "c": "us",
    "t": "Cottonwood County Sheriff's Department (Minnesota): bail bond scam, callers say a loved one is in jail and needs bail, and demand electronic payment or gift cards; bail is never posted over the phone"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "us",
+   "t": "Gage County Sheriff's Office (Nebraska): letter from fake Publishers Clearing House with a check (e.g. $9,700.50) for 'insurance and attorney fees' on a multi-million prize, demands the win be kept strictly confidential; secrecy and threats are red flags"
   }
  ],
  "safePhrases": [
