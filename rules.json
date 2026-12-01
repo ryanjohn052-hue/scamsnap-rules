@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-01T20:27",
+ "version": "2026-12-01T21:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1095,16 +1095,6 @@
  "recent": [
   {
    "d": "2026-11-26",
-   "c": "us",
-   "t": "FedEx impersonation (Online Threat Alerts): voicemails and texts about a delivery address problem or refund tell you to verify your order on fedexhlw.com, then ask for card details, ID photos or remote-access apps"
-  },
-  {
-   "d": "2026-11-26",
-   "c": "us",
-   "t": "FBI/IC3 warning: fake FBI agents or IC3 staff, sometimes with AI videos of senior officials, offer crypto-fraud victims recovery of lost funds and ask for fees, personal details, or crypto/gift-card transfers"
-  },
-  {
-   "d": "2026-11-26",
    "c": "ch",
    "t": "Obwalden cantonal police: callers posing as Swiss National Bank (SNB) staff say a transfer must go through the SNB or a balance is waiting, then ask for a fee, personal/account data, or cash withdrawals to hand over"
   },
@@ -1842,6 +1832,16 @@
    "d": "2026-12-01",
    "c": "de",
    "t": "Mittelfranken police (Feuchtwangen, Treuchtlingen area): rising wave of phone calls with invented emergencies and stories pressuring people to hand over their savings; hang up and don't be rushed"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "ca",
+   "t": "PEI RCMP (East Prince): spoofed calls showing the detachment's number from a fake 'detective' say your personal information has been compromised and ask for banking details and social insurance number; RCMP calls show no number"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "us",
+   "t": "Skagit County Sheriff's Office (Washington): uptick in calls saying a loved one is in custody and demanding payment, sometimes as a 'reduced bail' amount, via gift cards or Venmo; bail is never paid by phone"
   }
  ],
  "safePhrases": [
