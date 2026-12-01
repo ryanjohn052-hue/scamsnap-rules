@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-01T05:35",
+ "version": "2026-12-01T06:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1087,26 +1087,6 @@
  "recent": [
   {
    "d": "2026-11-25",
-   "c": "de",
-   "t": "Kleve police (Emmerich): new wave of shock calls saying a close relative caused a serious traffic accident and a large sum of money must be paid; hang up immediately"
-  },
-  {
-   "d": "2026-11-25",
-   "c": "es",
-   "t": "Navarra (Spain) police: WhatsApp 'child in trouble' scam from an unknown number claiming the child changed numbers or broke their phone, then asking parents to urgently pay bills or transfer money"
-  },
-  {
-   "d": "2026-11-25",
-   "c": "de",
-   "t": "Mettmann police (Hilden): callers posing as police warn of robberies in the neighbourhood, then a man with a fake police ID comes to the door to take jewellery and valuables into 'safe custody'"
-  },
-  {
-   "d": "2026-11-25",
-   "c": "ca",
-   "t": "Nanaimo RCMP and BBB (holiday season): fake courier texts and calls say 'Your package is being held at customs' and ask for personal or payment details, alongside fake online stores with too-good-to-be-true deals"
-  },
-  {
-   "d": "2026-11-25",
    "c": "ca",
    "t": "Alberta Securities Commission: fake investment providers build trust for weeks, show online 'profits', then coach victims to ignore bank fraud warnings, use a cover story or fake invoice, split transfers or use crypto, and pay 'fees' or 'taxes' to withdraw"
   },
@@ -1834,6 +1814,26 @@
    "d": "2026-12-01",
    "c": "us",
    "t": "Jacksonville Sheriff's Office (Florida), Cyber Monday: social media ads lead to spoof sites copying well-known retailers that take card and personal details, and fake shipping-problem texts or emails ask for more money; don't click the link"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "us",
+   "t": "Strongsville Police (Ohio): callers use the names of real Strongsville officers and tell residents to call back about an 'urgent matter', seeking personal details such as Social Security number, date of birth or passwords; hang up and call the department's listed number"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "us",
+   "t": "Laurens County Sheriff's Office (South Carolina): spoofed calls using real deputies' names claim missed jury duty, unpaid court fees or active warrants and demand money to avoid arrest; the office never demands money by phone"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "ph",
+   "t": "Sagay and Escalante police (Negros Occidental, Philippines): impostors pose as the police chief, or as a 'doctor' close to him, and ask businesses and residents for money, donations or favors; the chief has authorized no one to solicit donations"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "us",
+   "t": "Better Business Bureau (GivingTuesday): overpayment scam on charities, a 'donor' sends a large check (e.g. $20,000) then claims a mistake and asks the nonprofit to wire most of it back before the check bounces"
   }
  ],
  "safePhrases": [
