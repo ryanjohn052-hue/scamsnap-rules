@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-01T17:26",
+ "version": "2026-12-01T18:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1093,21 +1093,6 @@
  ],
  "recent": [
   {
-   "d": "2026-11-25",
-   "c": "ph",
-   "t": "Philippine National Police Anti-Cybercrime Group: fake texts slip into your real bank's existing SMS thread (e.g. BDO, Metrobank, EastWest) via fake cell towers, with links to fake banking sites that steal usernames, passwords and financial details"
-  },
-  {
-   "d": "2026-11-25",
-   "c": "us",
-   "t": "Wisconsin consumer protection (DATCP): callers posing as the FTC say your name and number are tied to a crime abroad, threaten to deactivate your phone, then a fake 'police' caller claims an arrest warrant and demands a bond payment or that you leave the country"
-  },
-  {
-   "d": "2026-11-26",
-   "c": "au",
-   "t": "Australian Department of Home Affairs: fake website copying the department's design collects personal information; check the address ends in .gov.au and type homeaffairs.gov.au directly"
-  },
-  {
    "d": "2026-11-26",
    "c": "ie",
    "t": "BPFI FraudSMART (Ireland, Black Friday/Cyber Monday): fake online stores posing as familiar retailers and brands, mostly via social media ads, texts and emails, take payment for discounted goods that never arrive"
@@ -1841,6 +1826,21 @@
    "d": "2026-12-01",
    "c": "de",
    "t": "Offenburg police (Bühl area): wave of shock calls from fake Bühl police officers and prosecutors about nearby burglaries asking for personal and financial details; caller ID showed Romanian and Austrian country codes"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "il",
+   "t": "Israel Securities Authority urgent public warning: foreign actors monitor Israeli investors on social networks and approach them with investment offers; don't follow unsolicited investment contacts from social media"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "gb",
+   "t": "DWP impersonation texts after a reported DWP cyber attack: messages say your benefit or pension payment is on hold or ask you to verify your details to keep receiving it, linking to fake sites; forward suspect texts to 7726"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "us",
+   "t": "Huntsville Police (Alabama): holiday scam surge, spoofed local-looking numbers and AI voice clones posing as family, friends or trusted businesses urge you to send money or share personal data"
   }
  ],
  "safePhrases": [
