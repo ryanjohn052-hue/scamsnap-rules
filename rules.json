@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-01T07:30",
+ "version": "2026-12-01T08:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1087,11 +1087,6 @@
  "recent": [
   {
    "d": "2026-11-25",
-   "c": "pt",
-   "t": "Portugal PSP: sharp rise in hijacked WhatsApp accounts (185 cases in the first 20 days of November) used to message the owner's friends and family asking for urgent bank transfers; verify by calling"
-  },
-  {
-   "d": "2026-11-25",
    "c": "hn",
    "t": "Honduras authorities: fake work-visa 'facilitators' and overseas job offers charge extra fees for paperwork or 'medical consultations'; the only fee in a US work-visa process is the embassy consular fee"
   },
@@ -1834,6 +1829,11 @@
    "d": "2026-12-01",
    "c": "us",
    "t": "Indiana State Police (holiday warning): callers posing as government agencies, police or businesses tell you to buy gift cards to settle a debt or fee and read out the card numbers; also tampered gift cards on store racks are drained before use, so check packaging and barcodes"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "us",
+   "t": "FBI San Diego (holiday warning): too-good-to-be-true deals, fake retailer, delivery and charity messages and social media gift-card or contest offers create urgency and ask for payment in crypto or gift cards, card details, passwords or personal information"
   }
  ],
  "safePhrases": [
