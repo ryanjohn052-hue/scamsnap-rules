@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-01T15:27",
+ "version": "2026-12-01T17:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1094,26 +1094,6 @@
  "recent": [
   {
    "d": "2026-11-25",
-   "c": "us",
-   "t": "Parke County Sheriff's Office (Indiana): callers posing as bank employees or 'FDIC members' say your account was compromised and tell you to withdraw cash and hand it to a courier 'as evidence'"
-  },
-  {
-   "d": "2026-11-25",
-   "c": "us",
-   "t": "Broward Sheriff's Office (Florida): callers posing as deputies, detectives, pretrial specialists or agency staff target families of people just arrested, demanding urgent bail/bond, ankle-monitor or diversion fees via Zelle, Cash App, Venmo, wire, crypto, gift cards or ATMs"
-  },
-  {
-   "d": "2026-11-25",
-   "c": "us",
-   "t": "Perry Police (Georgia): scammers posing as the Houston County Detention Center tell inmates' families the jail is overcrowded and the inmate can be released on an ankle monitor for a payment via Cash App, Chime or other apps"
-  },
-  {
-   "d": "2026-11-25",
-   "c": "us",
-   "t": "Chandler Police (Texas): counterfeit cash circulating, plus fear-tactic calls demanding you settle an 'issue' by loading money onto gift cards or paying in Bitcoin"
-  },
-  {
-   "d": "2026-11-25",
    "c": "ph",
    "t": "Philippine National Police Anti-Cybercrime Group: fake texts slip into your real bank's existing SMS thread (e.g. BDO, Metrobank, EastWest) via fake cell towers, with links to fake banking sites that steal usernames, passwords and financial details"
   },
@@ -1841,6 +1821,26 @@
    "d": "2026-12-01",
    "c": "us",
    "t": "Boone County Sheriff's Office (Kentucky), holiday warning: fake charity appeals, fraudulent shopping sites, false family-emergency pleas and callers impersonating public officials (some AI-assisted calls and emails) ask for cash, gift cards, bitcoin, SSNs or bank details"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "ca",
+   "t": "Upper Ottawa Valley OPP (Ontario): callers posing as cellphone service providers offer discounts, upgraded plans or new devices, have you log in during the call and give account details, security codes, driver's licence or SIN, then ask you to ship the delivered phone to an address they give"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "de",
+   "t": "Kiel police: fake buyers of used cars send a fake ID photo and a courier to collect the car, and hand over a fake real-time bank transfer screenshot in exchange for keys and papers; also ask for bank details/IBAN"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "de",
+   "t": "Neumünster police: callers posing as police or prosecutors warn of nearby burglaries (sometimes with a 'codeword'), and fake Commerzbank staff say your assets are at risk; both send collectors for cash and jewelry"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "de",
+   "t": "Offenburg police (Bühl area): wave of shock calls from fake Bühl police officers and prosecutors about nearby burglaries asking for personal and financial details; caller ID showed Romanian and Austrian country codes"
   }
  ],
  "safePhrases": [
