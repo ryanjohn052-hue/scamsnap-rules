@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-01T13:40",
+ "version": "2026-12-01T14:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1094,11 +1094,6 @@
  "recent": [
   {
    "d": "2026-11-25",
-   "c": "us",
-   "t": "FBI (via Maine reporting): holiday scammers use AI to copy real retailers' websites and pose as national or local stores, push social-media 'deals' and AI-written fake charity appeals, and demand gift-card-only payment"
-  },
-  {
-   "d": "2026-11-25",
    "c": "gb",
    "t": "Devon County Council Trading Standards (UK): criminals exploit the digital landline switchover, contacting residents about the change to steal money or details; verify any switchover call or message with your provider directly"
   },
@@ -1841,6 +1836,11 @@
    "d": "2026-12-01",
    "c": "us",
    "t": "Gage County Sheriff's Office (Nebraska): letter from fake Publishers Clearing House with a check (e.g. $9,700.50) for 'insurance and attorney fees' on a multi-million prize, demands the win be kept strictly confidential; secrecy and threats are red flags"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "in",
+   "t": "Andaman cyber police complaint: Facebook ad for cheap dry fruit (4 kg for Rs 399) leads to a fake D-Mart site and app; installing the app plus calls posing as UCO Bank customer care ('press 1 if genuine, 2 if fraudulent') led to repeated PhonePe transfers draining the account"
   }
  ],
  "safePhrases": [
