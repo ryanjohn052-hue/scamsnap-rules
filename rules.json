@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-01T08:25",
+ "version": "2026-12-01T09:22",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1021,7 +1021,13 @@
   "were shipped to you in error",
   "ihr bargeld und ihren schmuck",
   "wertsachen zur verwahrung",
-  "your traffic citation requires prompt attention"
+  "your traffic citation requires prompt attention",
+  "you missed jury duty and an active warrant",
+  "to avoid arrest, pay the court fee",
+  "wire the difference back to me",
+  "difference back to me today before",
+  "this is your chief of police",
+  "collecting donations for our christmas outreach"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1845,204 +1851,204 @@
  ],
  "qa": [
   {
-   "t": "שלום דני, אושרה עבורך זכאות להחזר מס בסך 3,284 ₪. להשלמת הבקשה יש להוריד את אפליקציית ההחזרים: https://mas-hehzer.app/download.apk",
+   "t": "משטרת ישראל: נרשם לחובתך דוח תנועה שטרם שולם בסך 250 ₪. להסדרת התשלום והימנעות מתוספת פיגורים: https://police-gov-il.pay-doh.com",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "להב 433 – היחידה הארצית לחקירות סייבר: זוהתה צפייה שלך בחומרי פגיעה בקטינים. עליך להשיב לכתובת המייל המצורפת תוך 48 שעות, אחרת יוגש נגדך כתב אישום.",
+   "t": "Google: זוהתה התחברות חשודה לחשבון שלך ממכשיר בחו\"ל. נציג אבטחה של גוגל יתקשר אליך בדקות הקרובות, אל תנתק ומסור לו את הקוד שתקבל ב-SMS.",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "בנק הפועלים: זוהתה פעולה חשודה בכרטיסך בסך 2,450 ₪ באתר AliExpress. אם לא ביצעת, בטל מיד בקישור: https://poalim-secure.verify-il.com",
+   "t": "דואר ישראל: החבילה מהזמנת הבלאק פריידיי שלך מעוכבת במכס. יש לשלם דמי שחרור 9.90 ₪ תוך 24 שעות: https://israelpost-customs.top",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "היי אבא, הטלפון שלי נפל למים וזה מספר זמני. אתה יכול להעביר לי 2,800 ש״ח בביט? אחזיר לך מחר, דחוף",
+   "t": "אמא זה אני, זה המספר החדש שלי תשמרי. יש לי תשלום שחייב לצאת היום ואני לא מצליחה להיכנס לאפליקציה של הבנק, את יכולה להעביר בשבילי?",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "Royal Mail: Your item has been returned to our local handling facility. To arrange re-delivery please confirm your address and pay £1.45: https://royalmail-redelivery.help",
+   "t": "Битуах Леуми: вам положена единовременная выплата 1 480 шекелей. Для получения подтвердите реквизиты банковской карты по ссылке: https://btl-gov.payment-il.com",
    "e": "scam",
-   "c": "GB"
+   "c": "IL"
   },
   {
-   "t": "PA DMV Notice: You have an unpaid traffic citation. Review your citation and pay the fine today to avoid late fees and suspension of your driving privileges: https://pa-dmv-citation.info",
+   "t": "Налоговое управление Израиля: у вас задолженность 1 932 ₪. Ваш банковский счёт будет арестован, если долг не будет погашен до конца дня: https://misim-gov.info",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "Банк Апоалим: ваша карта заблокирована из-за подозрительной операции. Чтобы её разблокировать, продиктуйте код из SMS нашему сотруднику, который вам сейчас позвонит.",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "سلطة الضرائب: لديك دين مفتوح بقيمة 2,140 شيكل. سيتم الحجز على حسابك البنكي إذا لم تسدده اليوم عبر الرابط: https://taxes-il.online",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "بريد إسرائيل: طردك محتجز في الجمارك. يرجى دفع 7.90 شيكل لإعادة التوصيل خلال 24 ساعة: https://israelpost-il.delivery",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "ቢቱዋህ ለኡሚ፦ የ1,200 ሼቄል ክፍያ ተፈቅዶልዎታል። ገንዘቡን ለመቀበል የባንክ ካርድ ዝርዝርዎን በዚህ ሊንክ ያስገቡ፦ https://btl-il-pay.com",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "እማዬ ይህ አዲሱ ቁጥሬ ነው፣ ስልኬ ተሰበረ። አሁን በቢት 1,600 ሼቄል ልትልኪልኝ ትችያለሽ? ነገ እመልሳለሁ",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "ባንክ ሌኡሚ፦ ካርድዎ ታግዷል። ለመክፈት በኤስኤምኤስ የሚመጣልዎትን ኮድ አሁን ለሚደውልልዎ የባንክ ሰራተኛ ይንገሩ።",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "E-ZPass: FINAL NOTICE. Your account has an outstanding toll balance of $6.99. Pay by Dec 2 to avoid a $50 late fee and a DMV registration hold: https://ezpass-tollpay.us-com.top",
    "e": "scam",
    "c": "US"
   },
   {
-   "t": "SCE ALERT: Your account is past due. Power will be disconnected in 45 minutes unless payment is made now. Payment accepted by Zelle or gift card only.",
+   "t": "SingHealth: A refund of S$38.50 for your recent appointment is pending. Please submit your bank card details to receive the refund: https://singhealth-refund.com",
+   "e": "scam",
+   "c": "SG"
+  },
+  {
+   "t": "Laurens County Sheriff's Office: You missed jury duty and an active warrant has been issued in your name. To avoid arrest, pay the court fee today. Call Deputy Mills back immediately.",
    "e": "scam",
    "c": "US"
   },
   {
-   "t": "USPS: Your package is on hold due to an incomplete address and an unpaid customs fee of $2.99. Update within 24 hrs: https://usps-redeliver-help.com",
+   "t": "Hi, I mistakenly mailed your foundation a check for $20,000 instead of $2,000. Please wire the $18,000 difference back to me today before my accountant notices.",
    "e": "scam",
    "c": "US"
   },
   {
-   "t": "CFPB: You are eligible for a $4,200 settlement payment. To release the funds, pay the $85 processing tax and confirm your Social Security number at https://cfpb-refunds.org",
+   "t": "Good day po, this is your Chief of Police. We are collecting donations for our Christmas outreach program. Kindly send P5,000 via GCash to 09171234567, I will acknowledge you personally.",
    "e": "scam",
-   "c": "US"
+   "c": "PH"
   },
   {
-   "t": "Hola ma, se me rompió la pantalla del celu, este es mi número nuevo, agendalo. Necesito que me transfieras 180 mil urgente, después te explico",
+   "t": "Ameli : votre carte Vitale arrive à expiration. Commandez la nouvelle carte avant le 05/12 en réglant les frais d'envoi de 1,49 € : https://ameli-vitale-renouvellement.fr",
    "e": "scam",
-   "c": "AR"
+   "c": "FR"
   },
   {
-   "t": "Sparkasse: Ihr pushTAN-Verfahren läuft ab. Bitte jetzt aktualisieren, sonst wird Ihr Online-Banking gesperrt: https://sparkasse-pushtan-update.de",
-   "e": "scam",
-   "c": "DE"
-  },
-  {
-   "t": "Cyprus Police DIGIPOL: You have an out-of-court fine of €85 for a speed violation. Pay within 48 hours to avoid court: https://digipol-gov-cy.info",
-   "e": "scam",
-   "c": "CY"
-  },
-  {
-   "t": "Earn Rs 15,000 every month by renting your bank account to our gaming company. No work needed, just share your net banking login. WhatsApp us now.",
+   "t": "Dear customer, your SBI YONO account will be blocked today. Update your PAN card immediately to continue: http://sbi-yono-kyc.in",
    "e": "scam",
    "c": "IN"
   },
   {
-   "t": "Полиция Израиля: неоплаченный штраф за превышение скорости 750 ₪. При неоплате в течение 24 часов дело будет передано в суд. Оплата: https://police-gov-il.fine-pay.cc",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "Мам, привет, это я, телефон сломался, пишу с нового номера. Скинь мне срочно 1500 шекелей по Bit, потом объясню",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "التأمين الوطني: تم إقرار منحة لمرة واحدة بقيمة 2,100 ₪. لاستلامها يرجى تحديث تفاصيل حسابك البنكي عبر الرابط: https://btl-gov.il-grant.top",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "بنك لئومي: تم تعليق بطاقتك بسبب نشاط مشبوه. لإعادة التفعيل أدخل رقم البطاقة والرمز السري هنا: https://leumi-card-verify.com",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "بريد إسرائيل: طردك محجوز بسبب عنوان غير مكتمل. لإعادة الإرسال ادفع 4.50 ₪: https://israel-post.delivery-fee.top",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "የእስራኤል ፖሊስ፦ ያልተከፈለ የትራፊክ ቅጣት 750 ሼቄል አለብዎት። በ24 ሰዓት ውስጥ ካልከፈሉ ወደ ፍርድ ቤት ይተላለፋል። ይክፈሉ፦ https://police-il-fine.cc",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "የእስራኤል ፖስታ፦ ጥቅልዎ በአድራሻ ችግር ምክንያት ተይዟል። እንደገና ለመላክ 3.90 ሼቄል ይክፈሉ፦ https://il-post-redeliver.top",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "קוד האימות שלך לכניסה לאתר כללית הוא 538204. אין למסור את הקוד לאף אחד.",
+   "t": "קוד האימות שלך לבנק הפועלים הוא 482913. אין למסור את הקוד לאף אחד, גם לא לנציג הבנק.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "בנק לאומי: התקבלה העברה לחשבונך בסך 1,250.00 ₪ מאת ישראל ישראלי. אין צורך בפעולה נוספת.",
+   "t": "דואר ישראל: דבר הדואר RR123456789IL הגיע לסניף הרצל 12. ניתן לאסוף עם תעודה מזהה עד 08.12.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "חברת החשמל: החשבון התקופתי שלך בסך 412.60 ₪ ייגבה בהוראת קבע ב-5.12. ניתן לצפות בחשבון באפליקציה או באתר חברת החשמל.",
+   "t": "חברת החשמל: החשבון לתקופה 10-11/2026 בסך 412.30 ₪ יחויב בהוראת קבע ב-15.12. ניתן לצפות בחשבון באפליקציה.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "אמא תביאי חלה כשאת באה מחר? ואם יש לך כוח גם את הסלט חצילים שלך",
+   "t": "ועד הבית: מחר בין 9 ל-12 יהיה ניתוק מים בבניין לצורך תיקון צנרת. סליחה על אי הנוחות.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "Chase: A $64.18 purchase at Target was made with your card ending 2231. No action needed if this was you.",
+   "t": "הורים יקרים, מחר יום ספורט בבית הספר. נא להגיע עם בגדי ספורט, כובע ובקבוק מים.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "Банк Леуми: на ваш счёт поступило 2 350 ₪ от Битуах Леуми. Никаких действий не требуется.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "Ваш код подтверждения Bit: 739204. Никому не сообщайте этот код.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "بنك هبوعليم: تم إيداع 1,800 ش.ج في حسابك من التأمين الوطني. لا حاجة لأي إجراء.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "بريد إسرائيل: الطرد الخاص بك وصل إلى فرع البريد في أم الفحم. يمكن استلامه مع بطاقة الهوية حتى 09.12.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "የBit ማረጋገጫ ኮድዎ 552817 ነው። ለማንም አያጋሩ።",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "Your Amazon order #114-7723981-0042 has shipped and will arrive Thursday, Dec 3. Track it in the Amazon app.",
    "e": "legit",
    "c": "US"
   },
   {
-   "t": "Your Microsoft account security code is 774103. If you didn't request it, you can ignore this message.",
+   "t": "Your Uber verification code is 8812. Never share this code.",
    "e": "legit",
    "c": "US"
   },
   {
-   "t": "Ihr Termin bei Dr. Weber am Dienstag, 08.12., um 09:30 Uhr ist bestätigt. Bitte bringen Sie Ihre Versichertenkarte mit.",
+   "t": "Hola mamá, ya llegué al aeropuerto. Te escribo cuando aterrice.",
    "e": "legit",
-   "c": "DE"
+   "c": "ES"
   },
   {
-   "t": "Клалит: напоминаем о записи к семейному врачу д-ру Левину 03.12 в 08:40, отделение Неве-Шаанан. Для отмены ответьте 0.",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "Банк Апоалим: на ваш счёт поступил перевод от Битуах Леуми 2 315 ₪ (пособие по старости). Никаких действий не требуется.",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "كلاليت: تذكير بموعدك عند د. خطيب يوم الثلاثاء 1.12 الساعة 16:30 في عيادة الناصرة. للإلغاء أرسل 0.",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "يا شباب بكرا الساعة 8 العشا عند ستي، كل واحد يجيب اشي معه",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "መካቢ፦ ከዶክተር ኮሄን ጋር ያለዎት ቀጠሮ ረቡዕ 2.12 በ11:00 ሰዓት ነው። ለመሰረዝ 0 ይላኩ።",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "የማረጋገጫ ኮድዎ 302948 ነው። ይህንን ኮድ ለማንም አያጋሩ። - ቢት",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "תחזור אליי כשאתה יכול, זה חשוב",
+   "t": "תתקשרי אליי ברגע שאת יכולה",
    "e": "unclear",
    "c": "IL"
   },
   {
-   "t": "Who is this? You texted me yesterday",
-   "e": "unclear",
-   "c": "US"
-  },
-  {
-   "t": "Hi, is this still your number?",
-   "e": "unclear",
-   "c": "US"
-  },
-  {
-   "t": "Перезвони мне, это срочно",
+   "t": "מי זה?",
    "e": "unclear",
    "c": "IL"
   },
   {
-   "t": "እባክህ ደውልልኝ፣ አስፈላጊ ነው",
+   "t": "Привет, это кто?",
    "e": "unclear",
    "c": "IL"
   },
   {
-   "t": "Hola, ¿quién eres? Tengo una llamada perdida de este número",
+   "t": "ደውልልኝ አስቸኳይ ነው",
    "e": "unclear",
-   "c": "MX"
+   "c": "IL"
   },
   {
-   "t": "Hey, are you free tomorrow? Need to talk to you about something",
+   "t": "קיבלת את מה ששלחתי?",
    "e": "unclear",
-   "c": "US"
+   "c": "IL"
+  },
+  {
+   "t": "שלום, ראיתי את המודעה שלך, זה עדיין רלוונטי?",
+   "e": "unclear",
+   "c": "IL"
+  },
+  {
+   "t": "هل وصلك الرابط؟",
+   "e": "unclear",
+   "c": "IL"
+  },
+  {
+   "t": "Call me back when you get this",
+   "e": "unclear",
+   "c": "GB"
   }
  ]
 }
