@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-01T09:22",
+ "version": "2026-12-01T10:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1093,11 +1093,6 @@
  "recent": [
   {
    "d": "2026-11-25",
-   "c": "hn",
-   "t": "Honduras authorities: fake work-visa 'facilitators' and overseas job offers charge extra fees for paperwork or 'medical consultations'; the only fee in a US work-visa process is the embassy consular fee"
-  },
-  {
-   "d": "2026-11-25",
    "c": "us",
    "t": "Adrian Police (Michigan): calls spoofing TLC Community Credit Union caller ID ask members to verify their identity, give account details or share verification codes"
   },
@@ -1802,16 +1797,6 @@
    "t": "Catawba County Sheriff's Office (North Carolina): callers posing as bank employees working with the FBI say your bank account is part of an investigation, threaten arrest and tell you to withdraw cash and hand it over in person, at home or by mail"
   },
   {
-   "d": "2026-12-01",
-   "c": "us",
-   "t": "Grand Junction Police (Colorado): holiday shopping scams with fake retail sites (web address altered by one extra letter) and counterfeit deals pushing deadline urgency and debit-card or gift-card payment; pay by credit card and verify the site"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "us",
-   "t": "Jacksonville Sheriff's Office (Florida), Cyber Monday: social media ads lead to spoof sites copying well-known retailers that take card and personal details, and fake shipping-problem texts or emails ask for more money; don't click the link"
-  },
-  {
    "d": "2026-11-30",
    "c": "us",
    "t": "Strongsville Police (Ohio): callers use the names of real Strongsville officers and tell residents to call back about an 'urgent matter', seeking personal details such as Social Security number, date of birth or passwords; hang up and call the department's listed number"
@@ -1820,6 +1805,16 @@
    "d": "2026-11-30",
    "c": "us",
    "t": "Laurens County Sheriff's Office (South Carolina): spoofed calls using real deputies' names claim missed jury duty, unpaid court fees or active warrants and demand money to avoid arrest; the office never demands money by phone"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "us",
+   "t": "Grand Junction Police (Colorado): holiday shopping scams with fake retail sites (web address altered by one extra letter) and counterfeit deals pushing deadline urgency and debit-card or gift-card payment; pay by credit card and verify the site"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "us",
+   "t": "Jacksonville Sheriff's Office (Florida), Cyber Monday: social media ads lead to spoof sites copying well-known retailers that take card and personal details, and fake shipping-problem texts or emails ask for more money; don't click the link"
   },
   {
    "d": "2026-12-01",
@@ -1840,6 +1835,11 @@
    "d": "2026-12-01",
    "c": "us",
    "t": "FBI San Diego (holiday warning): too-good-to-be-true deals, fake retailer, delivery and charity messages and social media gift-card or contest offers create urgency and ask for payment in crypto or gift cards, card details, passwords or personal information"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "us",
+   "t": "Carlisle Police (Ohio): callers posing as police officers say you have a warrant, missed a court date or a relative needs bail, and demand money or personal information to avoid arrest; police never call to demand payment"
   }
  ],
  "safePhrases": [
