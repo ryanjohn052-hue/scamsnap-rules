@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-02T13:30",
+ "version": "2026-12-02T14:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1034,7 +1034,8 @@
   "you missed out on jury duty, now there's an arrest warrant out for you",
   "do not discuss this with branch staff",
   "paiement accepte : votre achat",
-  "comprovar a origem lícita do dinheiro"
+  "comprovar a origem lícita do dinheiro",
+  "pago pendiente de tarifa administrativa obligatoria"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1100,26 +1101,6 @@
   "441933440333"
  ],
  "recent": [
-  {
-   "d": "2026-11-26",
-   "c": "us",
-   "t": "FBI Boston: spoofed calls showing the real FBI Boston office number, first from a fake bank rep then a fake FBI agent, claim your identity is tied to a confidential criminal investigation and move you to an encrypted messaging app; hang up and call the field office yourself"
-  },
-  {
-   "d": "2026-11-26",
-   "c": "pt",
-   "t": "Portugal PSP (Black Friday): fake online shops built with AI-generated sites, images and identities advertise heavily discounted goods on social media and take payment for items that never arrive"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "cn",
-   "t": "Lanxi (Zhejiang) police: a stranger on a social app sends a link to a fake forex/US-dollar arbitrage investment app promising guaranteed high returns, then has you exchange cash for dollars and hand it over in person to 'invest'"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "cn",
-   "t": "Jinchang (Gansu) police: calls and texts posing as car makers or 4S dealership staff offer a free vehicle recall or repair, then push you to click a link or download an app and give bank card details and SMS verification codes"
-  },
   {
    "d": "2026-11-27",
    "c": "us",
@@ -1849,6 +1830,26 @@
    "d": "2026-12-02",
    "c": "us",
    "t": "FBI PSA: scammers posing as European venture capital investors court US startups for months (NDAs, letters of intent), invite them to Amsterdam or Barcelona, then demand proof of crypto holdings and ask for private keys or wallet connection to a malicious site to steal funds"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "de",
+   "t": "Bad Koetzting police (Cham district): fake postal letters in the name of Raiffeisenbank Bad Koetzting ask businesses and clubs to have their stored business data checked and confirm their trade registration via a printed QR code, aiming to steal online banking logins; the bank sent no such letters"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "es",
+   "t": "University of Seville: at least 20,000 phishing emails to students using the university logo and a fake PDF invoice demand 350 euros in 'mandatory administrative fees' by urgent bank transfer to a foreign account; the university only requests payments via its electronic office"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "pt",
+   "t": "PSP (Portuguese police): holiday-season fake rental ads on online platforms with attractive photos, below-market prices and real addresses push you to pay a deposit or reservation by bank transfer before visiting, then vanish; rental fraud reports up 16%"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "de",
+   "t": "Wiesbaden police: caller posing as police says a burglary is imminent and a colleague will come by; a man then arrives and takes the senior's gold jewellery and coins 'to photograph them'; also fake telecom workers entering homes to steal jewellery"
   }
  ],
  "safePhrases": [
