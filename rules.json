@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-02T05:30",
+ "version": "2026-12-02T06:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1081,7 +1081,8 @@
   "fedexhlm.com",
   "usps-customs-pay.com",
   "gov.mc",
-  "walmartwishgift.com"
+  "walmartwishgift.com",
+  "refundplatform.lol"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1094,11 +1095,6 @@
   "441933440333"
  ],
  "recent": [
-  {
-   "d": "2026-11-26",
-   "c": "pe",
-   "t": "EMAPA San Martin water utility (Peru): phishing billing emails threaten a water cut and a reconnection fee, asking for card payment on unauthorised platforms and card details"
-  },
   {
    "d": "2026-11-26",
    "c": "fr",
@@ -1843,6 +1839,11 @@
    "d": "2026-12-02",
    "c": "qa",
    "t": "Qatar General Authority of Customs: emails and messaging-app texts say your shipment or parcel is pending or delayed and ask you to update personal data or pay fees via a link to complete customs clearance or delivery"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "hk",
+   "t": "HKMA/HKICL alert: fraudulent 'Buyer Online Protection' refund website impersonating Hong Kong Interbank Clearing Limited (refundplatform.lol) lures victims into a fake refund/order process to take payment and banking details"
   }
  ],
  "safePhrases": [
