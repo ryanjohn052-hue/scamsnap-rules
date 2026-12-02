@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-03T00:30",
+ "version": "2026-12-03T01:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1104,21 +1104,6 @@
  "recent": [
   {
    "d": "2026-11-27",
-   "c": "es",
-   "t": "Policia Nacional La Rioja: fake sellers on Vinted/Wallapop ask for about half the price in advance by Bizum or bank transfer outside the platform, or send a WhatsApp/email link to 'confirm the payment'; fake buyers ask sellers for a security code"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "ca",
-   "t": "Cobourg Police (Ontario), holiday season: fake shopping websites with too-good-to-be-true deals, phishing messages and fake delivery notifications ask for payment or card details"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "ca",
-   "t": "Toronto Police: caller posing as a Canada Revenue Agency (CRA) official says you are under investigation for crimes in China, transfers you to a fake 'Shanghai Police officer' with a false name and badge number who asks for your banking information to resolve it"
-  },
-  {
-   "d": "2026-11-27",
    "c": "co",
    "t": "Colombian National Police cyber centre (Black Friday): AI-made fake shop and bank pages, fraudulent links by social media, messaging apps and email, and deepfake videos of well-known people promoting products, to take payments and card details"
   },
@@ -1851,6 +1836,21 @@
    "d": "2026-12-02",
    "c": "us",
    "t": "Lower Saucon Township (Pennsylvania) / FBI: emails posing as the township planning department send invoices citing your real permit, zoning application or property address and demand urgent permit fees by wire, peer-to-peer payment or crypto, threatening permit delays"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "us",
+   "t": "Hopkinton (Rhode Island) town: emails from a non-town address (e.g. ending @usa.com) pose as the town planner or planning/zoning staff and send planning applicants an invoice to pay, possibly also asking for personal information"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "us",
+   "t": "Boston Police holiday alert: texts mimicking FedEx, UPS, USPS or Amazon say a package could not be delivered, or that your account is locked or a refund/overpayment is owed, and ask you to click a link or call a number to steal personal and payment details"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "de",
+   "t": "Suhl police (Thuringia): caller posing as a court employee says your daughter caused a fatal accident and will be jailed unless bail is paid; a senior handed EUR 40,000 cash to a stranger at her building entrance"
   }
  ],
  "safePhrases": [
