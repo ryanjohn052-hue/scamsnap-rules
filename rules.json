@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-02T04:30",
+ "version": "2026-12-02T05:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1096,11 +1096,6 @@
  "recent": [
   {
    "d": "2026-11-26",
-   "c": "es",
-   "t": "Catalonia Cybersecurity Agency: WhatsApp view-once photos from unknown numbers sent en masse; once opened, fake lawyers or 'authorities' claim you viewed private content and threaten a complaint or exposure unless you pay"
-  },
-  {
-   "d": "2026-11-26",
    "c": "pe",
    "t": "EMAPA San Martin water utility (Peru): phishing billing emails threaten a water cut and a reconnection fee, asking for card payment on unauthorised platforms and card details"
   },
@@ -1843,6 +1838,11 @@
    "d": "2026-12-02",
    "c": "ar",
    "t": "INSSSEP (Corrientes social security institute): calls and messages posing as its staff offer pharmacy refunds, prizes, receipts or help getting the digital credential, ask for personal and bank data, passwords and verification codes, then take loans in members' names; INSSSEP never uses WhatsApp for this"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "qa",
+   "t": "Qatar General Authority of Customs: emails and messaging-app texts say your shipment or parcel is pending or delayed and ask you to update personal data or pay fees via a link to complete customs clearance or delivery"
   }
  ],
  "safePhrases": [
