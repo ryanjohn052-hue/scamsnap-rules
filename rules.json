@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-02T01:27",
+ "version": "2026-12-02T02:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1096,21 +1096,6 @@
  "recent": [
   {
    "d": "2026-11-26",
-   "c": "mc",
-   "t": "Monaco Sûreté Publique (festive season): fraudsters posing as bank advisers target bank card holders to obtain card details or the card itself"
-  },
-  {
-   "d": "2026-11-26",
-   "c": "gh",
-   "t": "MTN MoMo Ghana (Mobile Money FinTech): calls claiming to facilitate or confirm an incoming transfer, including from abroad, trick users into revealing their MoMo PIN or approving a payment prompt"
-  },
-  {
-   "d": "2026-11-26",
-   "c": "us",
-   "t": "Franklin/Fulton County Court (Pennsylvania): texts spoofing the court and its president judge say you owe court filing and housing fees and ask for payment by credit card, gift card or other electronic means"
-  },
-  {
-   "d": "2026-11-26",
    "c": "gb",
    "t": "Police Scotland: fake remote 'task-based' job ads on social media and messaging apps (liking videos, rating apps, boosting reviews) promise high daily pay, then ask you to deposit money or crypto to unlock tasks or withdraw 'earnings'"
   },
@@ -1843,6 +1828,21 @@
    "d": "2026-12-01",
    "c": "il",
    "t": "Israel Securities Authority (via newsru.co.il): foreign scammers using foreign or Israeli-looking numbers pose as investment experts on Facebook, Instagram and TikTok, move you into WhatsApp/Telegram groups, then push an urgent 'hot tip' on a thinly traded foreign stock (pump and dump); later 'recovery' offers ask for purchase proof and bank details"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "us",
+   "t": "Batesville Police (Arkansas): spoofed calls showing the police number, posing as officers, deputies or federal court officials, say you must pay immediately over a warrant or missed jury duty or face arrest; demand gift cards, crypto, wire transfers or one-time codes, and may keep you on the line while you drive to a bank"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "de",
+   "t": "Magdeburg police: people posing as postal or parcel couriers ring doorbells and ask for a glass of water ('Haben Sie ein Glas Wasser?') to get inside and scout the home and residents for later burglary; don't let strangers in"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "de",
+   "t": "Gifhorn police (Meinersen): fake charity collectors posing as German Red Cross (DRK) staff take a small cash donation in a car park, then press for your IBAN 'to record the donation' and later debit large amounts from the account"
   }
  ],
  "safePhrases": [
