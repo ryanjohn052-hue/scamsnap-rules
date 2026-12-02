@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-02T19:35",
+ "version": "2026-12-02T20:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1105,21 +1105,6 @@
   {
    "d": "2026-11-27",
    "c": "de",
-   "t": "Rhein-Sieg police (Troisdorf): women phone pensioners about 'investments' and repeatedly send 'couriers' to the front door to collect cash, taking tens of thousands of euros over weeks"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "de",
-   "t": "Ulm police (Deggingen): shock call from a fake hospital employee says a relative needs urgent surgery and demands thousands of euros"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "de",
-   "t": "Bonn police: WhatsApp hijacking via links to fake online polls or QR codes; attackers take over the account and message contacts asking to lend money for an urgent need (blocked bank card, outstanding payment, dental treatment, new laptop)"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "de",
    "t": "Bremerhaven police: fake tradesmen claim a water supply problem to inspect taps and steal jewellery inside; shock calls from fake police or justice officials say a relative caused an accident and was arrested, and demand bail in cash or valuables"
   },
   {
@@ -1851,6 +1836,21 @@
    "d": "2026-12-02",
    "c": "us",
    "t": "FBI Richmond: holiday shopping scams - fake shops and social-media ads, scam paid search ads above real results, bogus marketplace listings, fake charities, non-delivery, and sellers demanding wire transfers or gift cards"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "us",
+   "t": "Kinston Police (North Carolina): callers, possibly spoofing real law-enforcement numbers, say you have an arrest warrant for missing federal jury selection and demand thousands of dollars deposited into a Bitcoin ATM; police never demand payment by phone to clear a warrant"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "us",
+   "t": "Georgia Attorney General: holiday fake shopping sites and social-media ads, callers posing as government officials about taxes or identity demanding gift cards, wire or crypto, fake package-delivery texts linking to look-alike sites, tech-support callers seeking remote access, and fake charities"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "de",
+   "t": "Wesel district police (NRW): counterfeit bank letters, including registered mail with real bank branding, cite new security measures and demand you submit your online banking details by a deadline; banks never ask for login data this way"
   }
  ],
  "safePhrases": [
