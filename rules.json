@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-02T12:33",
+ "version": "2026-12-02T13:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1103,21 +1103,6 @@
   {
    "d": "2026-11-26",
    "c": "us",
-   "t": "Clinton County Sheriff's Office (Missouri): callers posing as the sheriff's office say you missed jury duty and have an active arrest warrant, and demand immediate payment handed over at a specific address"
-  },
-  {
-   "d": "2026-11-26",
-   "c": "mx",
-   "t": "Mexico City SSC cyber police (Black Friday): fake shops, deceptive social-media offers, fake shopping apps and SMS with malicious links use 'too good to be true' deals and urgency to steal card, bank and personal data"
-  },
-  {
-   "d": "2026-11-26",
-   "c": "au",
-   "t": "Energex (Queensland): people in hi-vis posing as Energex workers seek access to homes and premises (meter damage, copper theft), and callers posing as Energex or Ergon Energy ask for personal and financial details; verify on an independently sourced number"
-  },
-  {
-   "d": "2026-11-26",
-   "c": "us",
    "t": "FBI Boston: spoofed calls showing the real FBI Boston office number, first from a fake bank rep then a fake FBI agent, claim your identity is tied to a confidential criminal investigation and move you to an encrypted messaging app; hang up and call the field office yourself"
   },
   {
@@ -1796,6 +1781,11 @@
    "t": "Polizei Nordhessen / Rhineland-Palatinate tax office: phishing emails and letters posing as Elster/Finanzamt with a 'Dokument aufrufen' button or QR code lead to fake MeinELSTER pages stealing logins, TANs and bank details; some follow up by phone as bank staff"
   },
   {
+   "d": "2026-12-01",
+   "c": "il",
+   "t": "Israel National Cyber Directorate: WhatsApp messages from foreign numbers posing as the Israel Tax Authority use your name and promise a refund you are owed; SMS posing as Israel Police demand payment of a traffic ticket via a link and threaten extra fines"
+  },
+  {
    "d": "2026-12-02",
    "c": "ar",
    "t": "Catamarca Provincial Police (cybercrime): fake holiday rentals for the Fiesta de la Virgen del Valle posted on social networks and WhatsApp using names, logos and photos of real lodgings (e.g. 'Aparts y Turismo Catamarca'), ask for an advance deposit by transfer or virtual wallet, then vanish"
@@ -1849,6 +1839,16 @@
    "d": "2026-12-02",
    "c": "us",
    "t": "Boston Police: holiday phishing emails and texts posing as Amazon or Apple offer fake giveaways or free gift cards, or say your account was compromised, to steal personal data or install malware; watch for slightly altered sender addresses"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "es",
+   "t": "Spanish National Police (Tenerife): messages posing as the municipal water company claim an unpaid bill and threaten to cut off supply unless you pay by transfer; may ask for contract numbers and threaten legal action"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "us",
+   "t": "FBI PSA: scammers posing as European venture capital investors court US startups for months (NDAs, letters of intent), invite them to Amsterdam or Barcelona, then demand proof of crypto holdings and ask for private keys or wallet connection to a malicious site to steal funds"
   }
  ],
  "safePhrases": [
