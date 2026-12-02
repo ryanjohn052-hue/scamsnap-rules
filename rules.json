@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-02T22:27",
+ "version": "2026-12-03T00:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1104,11 +1104,6 @@
  "recent": [
   {
    "d": "2026-11-27",
-   "c": "in",
-   "t": "Surat City Police (Gujarat): WhatsApp message posing as a wedding invitation carries an APK file (\"wedding invitation.apk\"); installing it takes over the phone and empties the bank account"
-  },
-  {
-   "d": "2026-11-27",
    "c": "es",
    "t": "Policia Nacional La Rioja: fake sellers on Vinted/Wallapop ask for about half the price in advance by Bizum or bank transfer outside the platform, or send a WhatsApp/email link to 'confirm the payment'; fake buyers ask sellers for a security code"
   },
@@ -1851,6 +1846,11 @@
    "d": "2026-12-02",
    "c": "us",
    "t": "Washoe County Sheriff's Office (Nevada): callers using real deputy or supervisor names and spoofed caller ID claim a warrant or missed jury duty, threaten arrest and demand immediate payment by gift card, crypto or wire, sometimes telling you to withdraw cash and stay on the line"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "us",
+   "t": "Lower Saucon Township (Pennsylvania) / FBI: emails posing as the township planning department send invoices citing your real permit, zoning application or property address and demand urgent permit fees by wire, peer-to-peer payment or crypto, threatening permit delays"
   }
  ],
  "safePhrases": [
