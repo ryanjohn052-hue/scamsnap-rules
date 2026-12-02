@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-02T20:40",
+ "version": "2026-12-02T21:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1105,31 +1105,6 @@
   {
    "d": "2026-11-27",
    "c": "de",
-   "t": "Bremerhaven police: fake tradesmen claim a water supply problem to inspect taps and steal jewellery inside; shock calls from fake police or justice officials say a relative caused an accident and was arrested, and demand bail in cash or valuables"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "de",
-   "t": "Neumuenster police: fake bank security staff call about 'irregularities' on your account for hours, send a man to collect your bank card at the door, then return for cash claiming the notes' serial numbers must be checked"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "de",
-   "t": "Hameln-Pyrmont/Holzminden police: shock calls from fake doctors at the Sana-Klinikum Hameln or fake police/officials say a relative had an accident and needs bail, then a courier collects cash and valuables"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "de",
-   "t": "Ulm police (Biberach): fake police officer says your daughter caused a fatal accident and is in custody, demands six-figure bail and takes gold coins and cash via a courier at the door"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "us",
-   "t": "FBI Nashville (Black Friday): phishing emails and ads with too-good-to-be-true deals take payment and card details for goods that never arrive, while fake charities solicit donations by cold call, email, crowdfunding and fake social accounts"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "de",
    "t": "Karlsruhe police: fake high-interest fixed-deposit (Festgeld) comparison portals copying real bank sites and fake financial advisers offering exclusive partner-bank rates get you to wire large sums to foreign accounts; no payout ever arrives"
   },
   {
@@ -1851,6 +1826,31 @@
    "d": "2026-12-02",
    "c": "de",
    "t": "Wesel district police (NRW): counterfeit bank letters, including registered mail with real bank branding, cite new security measures and demand you submit your online banking details by a deadline; banks never ask for login data this way"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "de",
+   "t": "Neubrandenburg police (Ruegen island): callers claim irregularities on your bank account or a suspicious order, ask for account data and the EC card PIN to 'prevent damage', then someone comes to your door to collect the bank card, sometimes also cash or jewellery"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "de",
+   "t": "Westpfalz police (Kaiserslautern): caller from an unknown number says you joined a prize game and automatically signed a lottery contract, offers a 'special cancellation right' during the call and asks for your bank account details"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "de",
+   "t": "LKA Schleswig-Holstein: highly personalised phishing emails, SMS and WhatsApp messages copying municipal administrations or holiday-apartment/hotel booking platforms, referencing real bookings or appointments, with near-identical sender addresses and links, asking for payment, personal data or logins"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "es",
+   "t": "Guardia Civil Leon: callers posing as your bank say a fraud attempt was detected on your account and tell you to transfer your money to a new 'safe account' they provide"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "ar",
+   "t": "Bariloche prosecutors (Argentina): callers posing as ANSES (by landline, mobile or WhatsApp) say you must update your proof of life at an office next morning and raise a dollar-exchange issue; a fake 'accountant' then visits to collect cash dollars, jewellery or valuables"
   }
  ],
  "safePhrases": [
