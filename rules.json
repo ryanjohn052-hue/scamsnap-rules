@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-02T06:40",
+ "version": "2026-12-02T07:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1097,26 +1097,6 @@
  "recent": [
   {
    "d": "2026-11-26",
-   "c": "fr",
-   "t": "Gendarmerie de la Manche: calls spoofing real gendarmerie unit numbers from a woman posing as a gendarme say a bank-fraud complaint was filed against you, then ask for personal or bank data, security codes or a transfer"
-  },
-  {
-   "d": "2026-11-26",
-   "c": "de",
-   "t": "Essen/Mülheim police: fake police officers call about a nearby burglary, say arrested suspects had a note with your name and address, and tell you to put cash and jewellery in a cooking pot wrapped in foil 'so drones can't find it'; a fake officer with a password then collects it"
-  },
-  {
-   "d": "2026-11-26",
-   "c": "gb",
-   "t": "North Wales Police: fake texts say a parcel delivery was missed and urge you to book a new slot via a link to a fake site that steals personal data, bank details and passwords"
-  },
-  {
-   "d": "2026-11-26",
-   "c": "se",
-   "t": "Swedish Police (several regions): SMS posing as the police says you were caught driving with a phone in hand and must pay a fine through a link"
-  },
-  {
-   "d": "2026-11-26",
    "c": "de",
    "t": "Mittelfranken police (Nuremberg): fake bank employee calls about a large card payment to a shipping service, offers to block the card, asks for name, address and PIN, then a 'pick-up' person collects the card"
   },
@@ -1826,6 +1806,26 @@
    "t": "Varzea Paulista police case (Sao Paulo): callers posing as Ministerio Publico, Federal Police and Central Bank staff say a bank card in your name is linked to the Banco Master investigation, ask for account data and balance screenshots, a Pix transfer 'to prove the lawful origin of the money', then a bank loan"
   },
   {
+   "d": "2026-12-01",
+   "c": "hk",
+   "t": "HKMA/HKICL alert: fraudulent 'Buyer Online Protection' refund website impersonating Hong Kong Interbank Clearing Limited (refundplatform.lol) lures victims into a fake refund/order process to take payment and banking details"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "au",
+   "t": "ASIC: AI voice bots cold-call about superannuation, collect personal details and get agreement to follow-up calls that lead to risky super switches; hang up on unsolicited super calls"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "lu",
+   "t": "Luxembourg police (Niederwampach): fake postman at the door says a parcel needs a small payment by bank transfer only, gets the senior to log into online banking, then takes money plus bank cards and PINs"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "de",
+   "t": "Polizei Nordhessen / Rhineland-Palatinate tax office: phishing emails and letters posing as Elster/Finanzamt with a 'Dokument aufrufen' button or QR code lead to fake MeinELSTER pages stealing logins, TANs and bank details; some follow up by phone as bank staff"
+  },
+  {
    "d": "2026-12-02",
    "c": "ar",
    "t": "Catamarca Provincial Police (cybercrime): fake holiday rentals for the Fiesta de la Virgen del Valle posted on social networks and WhatsApp using names, logos and photos of real lodgings (e.g. 'Aparts y Turismo Catamarca'), ask for an advance deposit by transfer or virtual wallet, then vanish"
@@ -1841,9 +1841,9 @@
    "t": "Qatar General Authority of Customs: emails and messaging-app texts say your shipment or parcel is pending or delayed and ask you to update personal data or pay fees via a link to complete customs clearance or delivery"
   },
   {
-   "d": "2026-12-01",
-   "c": "hk",
-   "t": "HKMA/HKICL alert: fraudulent 'Buyer Online Protection' refund website impersonating Hong Kong Interbank Clearing Limited (refundplatform.lol) lures victims into a fake refund/order process to take payment and banking details"
+   "d": "2026-12-02",
+   "c": "us",
+   "t": "City of Duluth (Minnesota): fake emailed invoices for planning and zoning applications use real staff names and property addresses from public records and ask for payment, sometimes by wire transfer or gift card; verify with the city before paying"
   }
  ],
  "safePhrases": [
