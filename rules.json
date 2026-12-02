@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-02T17:30",
+ "version": "2026-12-02T18:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1035,7 +1035,8 @@
   "do not discuss this with branch staff",
   "paiement accepte : votre achat",
   "comprovar a origem lícita do dinheiro",
-  "pago pendiente de tarifa administrativa obligatoria"
+  "pago pendiente de tarifa administrativa obligatoria",
+  "מבדיקה במערכות הגבייה של העירייה עולה כי קיים בחשבונך חוב עומד שטרם שולם"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1101,21 +1102,6 @@
   "441933440333"
  ],
  "recent": [
-  {
-   "d": "2026-11-27",
-   "c": "de",
-   "t": "Erfurt police (Sömmerda): fake police officer with a forged ID helps an elderly woman with shopping, talks about a neighbourhood burglary wave and asks about cash, jewellery and finances at home"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "de",
-   "t": "Neustadt/Weinstrasse police (Bad Duerkheim): personally addressed letter with a QR code, then a fake bank employee calls about unlawful orders on your account and has you approve several orders in your banking TAN app to 'cancel' them, emptying the account"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "de",
-   "t": "Nienburg police (Rinteln/Auetal): shock calls from a fake emergency-centre worker, a crying 'daughter' and a fake hospital employee say your daughter had an accident and demand bail or thousands of euros for medical costs"
-  },
   {
    "d": "2026-11-27",
    "c": "de",
@@ -1850,6 +1836,21 @@
    "d": "2026-12-02",
    "c": "us",
    "t": "H-E-B (Texas grocer) / BBB: Facebook, Instagram and TikTok posts promise free groceries, big gift cards or an H-E-B shopping spree if you click or share a link, then a quiz site offers chances to win a $500 gift card to harvest data; H-E-B runs no social media giveaways"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "za",
+   "t": "SASSA (South Africa social grants): fake social media pages offering help with the R370 SRD grant around December payment dates use the agency's name to steal personal information and PINs"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "us",
+   "t": "Michigan Lottery: holiday letters, emails, texts or calls say you won a big prize but must first pay a fee (cashier's check, transfer or cash), or a fake winner offers to share winnings for money, then more fees are demanded"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "us",
+   "t": "Washington County Sheriff's Office: callers posing as officers (real names, fake badge numbers, spoofed caller ID) say you have a warrant, missed jury duty or ignored a court order and demand payment by gift cards, crypto/Bitcoin ATM, wire, Zelle, Cash App or Venmo to avoid arrest"
   }
  ],
  "safePhrases": [
