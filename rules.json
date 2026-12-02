@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-02T18:30",
+ "version": "2026-12-02T19:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1105,21 +1105,6 @@
   {
    "d": "2026-11-27",
    "c": "de",
-   "t": "Dueren police: caller cries 'Mama? Mama!' as your daughter, then a fake hospital doctor says she has terminal cancer and only a Swiss medicine can help, demanding about 80,000 euros in cash or valuables for immediate treatment"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "ch",
-   "t": "Nidwalden cantonal police: callers posing as Swiss National Bank staff warn of unusual transactions and a 'mole' at your local bank, get pensioners to withdraw tens of thousands of francs and hand the cash to a courier"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "in",
-   "t": "Jaipur Crime Branch (Rajasthan): SMS says a traffic e-challan (about Rs 2,000) is pending and must be paid immediately via a link, which asks for banking details or makes you download an app/APK that steals money"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "de",
    "t": "Rhein-Sieg police (Troisdorf): women phone pensioners about 'investments' and repeatedly send 'couriers' to the front door to collect cash, taking tens of thousands of euros over weeks"
   },
   {
@@ -1851,6 +1836,21 @@
    "d": "2026-12-02",
    "c": "us",
    "t": "Washington County Sheriff's Office: callers posing as officers (real names, fake badge numbers, spoofed caller ID) say you have a warrant, missed jury duty or ignored a court order and demand payment by gift cards, crypto/Bitcoin ATM, wire, Zelle, Cash App or Venmo to avoid arrest"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "us",
+   "t": "Oregon OSHA: fraudulent texts to employers cite a 'safety notice' saying the employer must take action and include a fake link; verify with Oregon OSHA directly and only trust .gov sites"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "us",
+   "t": "Horry County Sheriff's Office (South Carolina): callers pretending to be deputies phone relatives of people just booked into jail, repeatedly over a day, demanding payment for a bond or drug treatment; bonds are paid only in person or via the booking department"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "us",
+   "t": "FBI Richmond: holiday shopping scams - fake shops and social-media ads, scam paid search ads above real results, bogus marketplace listings, fake charities, non-delivery, and sellers demanding wire transfers or gift cards"
   }
  ],
  "safePhrases": [
