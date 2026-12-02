@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-02T07:30",
+ "version": "2026-12-02T08:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1029,7 +1029,9 @@
   "this is your chief of police",
   "collecting donations for our christmas outreach",
   "your security code and prize information must be kept strictly confidential",
-  "pour y acceder ou l'annuler"
+  "pour y acceder ou l'annuler",
+  "pay me, or i'll share these pictures with people that you know",
+  "you missed out on jury duty, now there's an arrest warrant out for you"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1095,21 +1097,6 @@
   "441933440333"
  ],
  "recent": [
-  {
-   "d": "2026-11-26",
-   "c": "de",
-   "t": "Mittelfranken police (Nuremberg): fake bank employee calls about a large card payment to a shipping service, offers to block the card, asks for name, address and PIN, then a 'pick-up' person collects the card"
-  },
-  {
-   "d": "2026-11-26",
-   "c": "cl",
-   "t": "BancoEstado impersonation (BioBioChile): fake push notification styled as BancoEstado, using a celebrity's image, promotes a 'BancoEstado Casino' betting app and asks you to enter the site and download it"
-  },
-  {
-   "d": "2026-11-26",
-   "c": "de",
-   "t": "Mittelhessen police (Giessen): WhatsApp poll link from a friend's hijacked account ('please vote for my friend's daughter') asks for your phone number and a code or QR scan, takes over your account, then asks your contacts for emergency money"
-  },
   {
    "d": "2026-11-26",
    "c": "de",
@@ -1844,6 +1831,21 @@
    "d": "2026-12-02",
    "c": "us",
    "t": "City of Duluth (Minnesota): fake emailed invoices for planning and zoning applications use real staff names and property addresses from public records and ask for payment, sometimes by wire transfer or gift card; verify with the city before paying"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "us",
+   "t": "University of South Dakota Police: sextortion surge targeting students; flirty contact (often fake identity/location, new account with polished photos) moves you to another app, pressures for intimate photos, then demands money or threatens to share them with your contacts"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "us",
+   "t": "FBI Jacksonville / US Attorney N.D. Florida: holiday fake shopping sites that never deliver, AI-cloned voices, images and spoofed numbers, and calls claiming you missed jury duty and have an arrest warrant unless you pay"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "ru",
+   "t": "Russia (Integral institute via RIA): messenger/social media offers to book Ded Moroz and Snegurochka home visits cheaply, sometimes with video calls, demand prepayment then vanish before the date"
   }
  ],
  "safePhrases": [
