@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-02T15:26",
+ "version": "2026-12-02T16:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1103,16 +1103,6 @@
  "recent": [
   {
    "d": "2026-11-27",
-   "c": "cn",
-   "t": "Luoyang anti-fraud centre: 'local dating' ads on adult websites lead to a dating app; fake customer service takes a small membership fee, then claims 'verification' steps and an 'operation error' that you must fix with large transfers"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "de",
-   "t": "Südosthessen police (Langen): 'shock call' from a fake investigating-authority employee says a relative caused a fatal traffic accident and will be jailed unless a large cash sum is paid, then a collector is sent to pick up the money"
-  },
-  {
-   "d": "2026-11-27",
    "c": "gb",
    "t": "Dyfed-Powys Police (Wales): scam calls spoof the force's genuine phone number on caller ID, then ask for personal financial details, a money transfer or remote access to your computer; verify by calling 101"
   },
@@ -1850,6 +1840,16 @@
    "d": "2026-12-02",
    "c": "de",
    "t": "Bayreuth police: criminals take over WhatsApp accounts (possibly via a manipulated link) and message the owner's contacts in existing chats asking for money or urgent financial help; call the sender to verify and never share confirmation codes"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "us",
+   "t": "St. John Lutheran Church, Luxemburg (Wisconsin) / BBB / local police: texts posing as the church pastor ('Could you do me a favor?') ask members to buy Apple gift cards that evening, supposedly for hospital cancer patients"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "us",
+   "t": "Athens County Sheriff's Office (Ohio): calls spoofing the sheriff's office number, callers posing as deputies with fake names and badge numbers say you have a warrant or missed court and demand money by wire or money card or banking info; deputies never call about warrants"
   }
  ],
  "safePhrases": [
