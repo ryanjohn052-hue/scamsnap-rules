@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-02T16:30",
+ "version": "2026-12-02T17:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1103,16 +1103,6 @@
  "recent": [
   {
    "d": "2026-11-27",
-   "c": "gb",
-   "t": "Dyfed-Powys Police (Wales): scam calls spoof the force's genuine phone number on caller ID, then ask for personal financial details, a money transfer or remote access to your computer; verify by calling 101"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "gb",
-   "t": "Kent Police: callers posing as officers from another force (spoofing real police station numbers) say your finances are at risk in a criminal investigation and get you to move savings into gold bullion collected by couriers; others say a data leak exposed your passwords, then a fake crypto provider asks for your seed phrase"
-  },
-  {
-   "d": "2026-11-27",
    "c": "de",
    "t": "Erfurt police (Sömmerda): fake police officer with a forged ID helps an elderly woman with shopping, talks about a neighbourhood burglary wave and asks about cash, jewellery and finances at home"
   },
@@ -1850,6 +1840,16 @@
    "d": "2026-12-02",
    "c": "us",
    "t": "Athens County Sheriff's Office (Ohio): calls spoofing the sheriff's office number, callers posing as deputies with fake names and badge numbers say you have a warrant or missed court and demand money by wire or money card or banking info; deputies never call about warrants"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "uy",
+   "t": "BPS (Uruguay social security): WhatsApp calls using the BPS name and logo promise delivery of the year-end food basket for retirees and pensioners and ask for debit card details, PIN or personal key; BPS never asks for these"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "us",
+   "t": "H-E-B (Texas grocer) / BBB: Facebook, Instagram and TikTok posts promise free groceries, big gift cards or an H-E-B shopping spree if you click or share a link, then a quiz site offers chances to win a $500 gift card to harvest data; H-E-B runs no social media giveaways"
   }
  ],
  "safePhrases": [
