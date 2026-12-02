@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-02T09:17",
+ "version": "2026-12-02T09:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1102,16 +1102,6 @@
  "recent": [
   {
    "d": "2026-11-26",
-   "c": "de",
-   "t": "Rhein-Erft-Kreis police (Erftstadt): man collecting a small 'charity donation' in a supermarket car park says only card payment works, takes the elderly victim's bank card and debits a much larger amount"
-  },
-  {
-   "d": "2026-11-26",
-   "c": "ar",
-   "t": "TelePASE / Autopista Rosario-Santa Fe: calls, WhatsApp and emails offer to manage your free TelePASE TAG enrollment and ask for personal and card data or money transfers"
-  },
-  {
-   "d": "2026-11-26",
    "c": "us",
    "t": "Jefferson County Sheriff's Office (Alabama), holiday season: callers posing as sheriff's deputies say there is a warrant for your arrest or that you must pay a fine, and demand payment; deputies never call about warrants"
   },
@@ -1849,6 +1839,16 @@
    "d": "2026-12-02",
    "c": "ru",
    "t": "Russia (Integral institute via RIA): messenger/social media offers to book Ded Moroz and Snegurochka home visits cheaply, sometimes with video calls, demand prepayment then vanish before the date"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "ru",
+   "t": "Russian MVD cyberpolice: phishing links open pages that animate a fake hack of your Gosuslugi account (data stolen, SMS scanned, codes intercepted) and urge you to call a \"support service\" number that is really a scam call centre; check only via the official Gosuslugi site/app"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "us",
+   "t": "Chicago (ABC7): callers, emails and letters posing as Social Security and Treasury agents say your SSN is tied to drug trafficking and money laundering, threaten to freeze accounts, tell you to withdraw savings and buy gold \"to keep it safe\", then collect the gold in person (gold bar scam)"
   }
  ],
  "safePhrases": [
