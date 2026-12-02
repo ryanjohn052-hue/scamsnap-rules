@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-02T02:30",
+ "version": "2026-12-02T03:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1096,16 +1096,6 @@
  "recent": [
   {
    "d": "2026-11-26",
-   "c": "gb",
-   "t": "Police Scotland: fake remote 'task-based' job ads on social media and messaging apps (liking videos, rating apps, boosting reviews) promise high daily pay, then ask you to deposit money or crypto to unlock tasks or withdraw 'earnings'"
-  },
-  {
-   "d": "2026-11-26",
-   "c": "de",
-   "t": "Polizei Lippe: 'Ghost Pairing' - a fake voting (Abstimmung) link asks for your phone number and a code or to link a device, hijacking your WhatsApp; criminals then message your contacts asking for emergency money"
-  },
-  {
-   "d": "2026-11-26",
    "c": "ar",
    "t": "ANSES (Argentina): calls, texts, emails and social posts from fake ANSES staff promise bonuses or refunds or demand a 'data update' to avoid pension suspension, then ask for passwords, card/security codes, CBU, verification codes, transfers or remote access"
   },
@@ -1843,6 +1833,16 @@
    "d": "2026-12-01",
    "c": "de",
    "t": "Gifhorn police (Meinersen): fake charity collectors posing as German Red Cross (DRK) staff take a small cash donation in a car park, then press for your IBAN 'to record the donation' and later debit large amounts from the account"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "us",
+   "t": "Davidson County Sheriff's Office (North Carolina): callers posing as your bank's fraud department or federal agents (even 'FDIC') tell you to withdraw cash from several branches and hand it to a courier at a pharmacy; hang up and call your bank directly"
+  },
+  {
+   "d": "2026-12-01",
+   "c": "br",
+   "t": "Varzea Paulista police case (Sao Paulo): callers posing as Ministerio Publico, Federal Police and Central Bank staff say a bank card in your name is linked to the Banco Master investigation, ask for account data and balance screenshots, a Pix transfer 'to prove the lawful origin of the money', then a bank loan"
   }
  ],
  "safePhrases": [
