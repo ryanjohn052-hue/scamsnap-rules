@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-02T03:30",
+ "version": "2026-12-02T04:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1096,16 +1096,6 @@
  "recent": [
   {
    "d": "2026-11-26",
-   "c": "ar",
-   "t": "ANSES (Argentina): calls, texts, emails and social posts from fake ANSES staff promise bonuses or refunds or demand a 'data update' to avoid pension suspension, then ask for passwords, card/security codes, CBU, verification codes, transfers or remote access"
-  },
-  {
-   "d": "2026-11-26",
-   "c": "ar",
-   "t": "Salta (Argentina) older-adults directorate: messages impersonating the provincial health institute IPS offer retirees free computers/tablets via a link that asks for bank and personal data"
-  },
-  {
-   "d": "2026-11-26",
    "c": "es",
    "t": "Catalonia Cybersecurity Agency: WhatsApp view-once photos from unknown numbers sent en masse; once opened, fake lawyers or 'authorities' claim you viewed private content and threaten a complaint or exposure unless you pay"
   },
@@ -1843,6 +1833,16 @@
    "d": "2026-12-01",
    "c": "br",
    "t": "Varzea Paulista police case (Sao Paulo): callers posing as Ministerio Publico, Federal Police and Central Bank staff say a bank card in your name is linked to the Banco Master investigation, ask for account data and balance screenshots, a Pix transfer 'to prove the lawful origin of the money', then a bank loan"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "ar",
+   "t": "Catamarca Provincial Police (cybercrime): fake holiday rentals for the Fiesta de la Virgen del Valle posted on social networks and WhatsApp using names, logos and photos of real lodgings (e.g. 'Aparts y Turismo Catamarca'), ask for an advance deposit by transfer or virtual wallet, then vanish"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "ar",
+   "t": "INSSSEP (Corrientes social security institute): calls and messages posing as its staff offer pharmacy refunds, prizes, receipts or help getting the digital credential, ask for personal and bank data, passwords and verification codes, then take loans in members' names; INSSSEP never uses WhatsApp for this"
   }
  ],
  "safePhrases": [
