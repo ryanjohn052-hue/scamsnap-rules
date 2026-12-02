@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-02T14:40",
+ "version": "2026-12-02T15:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1103,21 +1103,6 @@
  "recent": [
   {
    "d": "2026-11-27",
-   "c": "us",
-   "t": "Tucson Police (Arizona): fake QR code stickers placed over real payment signs in private parking lots and garages lead to a page asking for your Apple ID, personal details and credit card number"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "us",
-   "t": "Isle of Palms Police (South Carolina): texts that look like they come from your bank say someone will contact you, then callers ask for personal and financial info, passwords and card access; others pose as police using real officers' names, saying a relative was arrested and needs bail money"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "my",
-   "t": "East Coast Rail Link (ECRL, Malaysia): fake 'ECRL Malaysia Job Vacancies' Facebook posts ahead of the line's opening lead to a form asking for your full name as on your national ID and the phone number tied to your Telegram account"
-  },
-  {
-   "d": "2026-11-27",
    "c": "cn",
    "t": "Luoyang anti-fraud centre: 'local dating' ads on adult websites lead to a dating app; fake customer service takes a small membership fee, then claims 'verification' steps and an 'operation error' that you must fix with large transfers"
   },
@@ -1850,6 +1835,21 @@
    "d": "2026-12-02",
    "c": "de",
    "t": "Wiesbaden police: caller posing as police says a burglary is imminent and a colleague will come by; a man then arrives and takes the senior's gold jewellery and coins 'to photograph them'; also fake telecom workers entering homes to steal jewellery"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "de",
+   "t": "Verbraucherzentrale NRW / apoBank: fake bank letters sent by registered mail or fax (apoBank, also Volks- und Raiffeisenbanken) say you must confirm your data or access will be blocked, with a QR code leading to a copied bank site that steals login details"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "de",
+   "t": "Rotenburg (Wuemme) police: at least 14 calls in one day from fake police officers claiming a burglary happened nearby and you are also at risk, aiming to get cash, jewellery and valuables handed over; police never ask about your assets by phone"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "de",
+   "t": "Bayreuth police: criminals take over WhatsApp accounts (possibly via a manipulated link) and message the owner's contacts in existing chats asking for money or urgent financial help; call the sender to verify and never share confirmation codes"
   }
  ],
  "safePhrases": [
