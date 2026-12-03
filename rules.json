@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-03T04:35",
+ "version": "2026-12-03T05:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1105,11 +1105,6 @@
  "recent": [
   {
    "d": "2026-11-27",
-   "c": "ca",
-   "t": "Upper Ottawa Valley OPP (Ontario): callers posing as your cellphone provider offer discounts, upgraded plans or new devices, keep you on the line while you log in, ask for account info, security codes, driver's licence or SIN, then order new phones on your account or have you mail a phone to their address"
-  },
-  {
-   "d": "2026-11-27",
    "c": "de",
    "t": "Hoexter police: fake gold, carpet, fur, jewellery or antiques buyers advertise by flyers with free appraisals and high cash prices, pressure you into a quick sale, pay a small deposit with a fake foreign bank transfer slip and keep the gold"
   },
@@ -1852,6 +1847,11 @@
    "d": "2026-12-03",
    "c": "ru",
    "t": "Russian Public Chamber (via TASS): callers posing as Russian Post, SDEK, DHL or other couriers say a parcel from abroad was ordered with your passport data and duty is due, then offer to 'record a refusal' via Gosuslugi and ask you to read out the SMS code"
+  },
+  {
+   "d": "2026-12-02",
+   "c": "us",
+   "t": "Columbus Humane (Ohio animal shelter): callers claim to be from the shelter, say they found your lost pet or it was injured and needs emergency surgery or a vet deposit, and ask for payment over the phone; the shelter never takes payment by phone"
   }
  ],
  "safePhrases": [
