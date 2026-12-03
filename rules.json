@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-03T06:27",
+ "version": "2026-12-03T08:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1105,16 +1105,6 @@
  "recent": [
   {
    "d": "2026-11-27",
-   "c": "us",
-   "t": "US Secret Service (holiday advisory): fake shopping sites, 'accidental payment' requests asking you to send money back, investment scams wanting crypto, gift cards or wires, family-emergency calls that sound like a relative, and fake online invitations that steal logins or install files"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "us",
-   "t": "FBI Baltimore: callers posing as law enforcement or court officials say you failed to report for jury duty and demand money, prepaid cards, card numbers or personal information to avoid arrest"
-  },
-  {
-   "d": "2026-11-27",
    "c": "ca",
    "t": "Upper Ottawa Valley OPP (Ontario): frantic call or email says your grandchild is in legal trouble, then a fake 'bondsman' comes to your home to collect cash, or you are asked to pay by money transfer or crypto"
   },
@@ -1852,6 +1842,16 @@
    "d": "2026-12-03",
    "c": "at",
    "t": "Austrian Federal Criminal Police (BK): 'ghost pairing' - WhatsApp message from a known contact asks you to vote for a child in a dance competition; the link asks for your phone number and a code or a QR scan, which links the criminals' device to your WhatsApp, then they ask your contacts for urgent money (e.g. EUR 800)"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "sg",
+   "t": "Isetan Singapore: unauthorised online accounts, pages and fake online stores using the Isetan name and logo sell goods and collect payment and personal details; Isetan runs no online store or e-commerce platform"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "au",
+   "t": "Commonwealth Bank and AFP: payment redirection scams nearly doubled - fake or compromised emails, texts or calls from a conveyancer, builder or supplier send new or changed bank details or an urgent invoice so your payment goes to the criminals' account"
   }
  ],
  "safePhrases": [
