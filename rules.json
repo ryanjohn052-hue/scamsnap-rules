@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-03T22:35",
+ "version": "2026-12-03T23:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1131,11 +1131,6 @@
   {
    "d": "2026-11-30",
    "c": "ca",
-   "t": "OPP West Region (Chatham, Ontario): calls spoofing the real OPP non-emergency number, caller also claims to be RCMP, say you are tied to a cryptocurrency scam and pressure you for passwords, account info, one-time codes or crypto details"
-  },
-  {
-   "d": "2026-11-30",
-   "c": "ca",
    "t": "Lennox and Addington OPP (Ontario): callers posing as the Canada Revenue Agency, then 'Chinese police', investigators and court officials (some on video in police-like uniforms) say your identity was used for money laundering; they demand ID and bank details, signed fake court papers and a large 'bail' payment, and tell you to keep it secret"
   },
   {
@@ -1877,6 +1872,11 @@
    "d": "2026-12-03",
    "c": "ru",
    "t": "Russia (Zecurion via Vesti): before New Year, callers posing as parcel delivery staff say a gift parcel is waiting and you must pay a customs duty on it, aiming to get a payment or your card/account details"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "us",
+   "t": "Michigan Attorney General: holiday online-shopping scams - drop-shipping stores that misrepresent where items come from, overcharge or never deliver, and porch pirates stealing packages and mail to harvest personal details for identity theft"
   }
  ],
  "safePhrases": [
