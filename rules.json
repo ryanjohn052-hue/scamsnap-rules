@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-03T17:35",
+ "version": "2026-12-03T18:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1129,31 +1129,6 @@
  ],
  "recent": [
   {
-   "d": "2026-11-29",
-   "c": "us",
-   "t": "FCC warning: callers posing as an FCC commissioner or staffer say your phone number is under criminal investigation and push you to pay, share personal or financial details, or call a fake 'law enforcement hotline'"
-  },
-  {
-   "d": "2026-11-29",
-   "c": "il",
-   "t": "Israel National Cyber Directorate: WhatsApp message from a friend's hijacked account asks you to vote for 'Maya', a friend's daughter, for a study-funding prize; the lookalike voting site asks for personal details, phone number and WhatsApp code to take over your account"
-  },
-  {
-   "d": "2026-11-30",
-   "c": "au",
-   "t": "ABC/ACCC Scamwatch: fake Facebook community-noticeboard posts in towns across Australia (e.g. Broome) claim a father's autistic son was robbed and attacked, give bank details for donations, then message donors asking for more money; WA Police say no such attack was reported"
-  },
-  {
-   "d": "2026-11-30",
-   "c": "us",
-   "t": "T-Mobile impersonation (warned by Effingham Shipping, Illinois): iPhones you never ordered are delivered to your home, then a caller posing as T-Mobile tells you to ship them back with a prepaid label to a private address; you end up billed thousands"
-  },
-  {
-   "d": "2026-11-30",
-   "c": "pl",
-   "t": "Polish police (Kamienna Gora/Boleslawiec): messenger texts from a fake child say 'Mom, this is my new number' after losing a phone, ask to keep it secret and pay bills by bank transfer, or for card details and online-banking access"
-  },
-  {
    "d": "2026-11-30",
    "c": "in",
    "t": "Himachal Pradesh Police: fraudsters target online gamers riding the GTA VI craze with fake in-game rewards, bonuses and wallet balances, pushing links, fraudulent apps, 'investments' and requests for OTPs, passwords and bank details"
@@ -1877,6 +1852,31 @@
    "d": "2026-12-03",
    "c": "ir",
    "t": "Iran cyber police (FATA): image of an official-looking 'tax warning and review notice' with stamp and case number threatens to block your business account within 48 hours; the attached file opens a fake tax portal asking for national ID, name, mobile and the messenger login code to hijack your account"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "de",
+   "t": "Siegen-Wittgenstein police (Wilnsdorf): wave of calls from fake police officers claiming a crime happened nearby, asking whether you keep cash or jewellery at home so it can be 'secured' and collected"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "de",
+   "t": "Nuremberg police: two men posing as roofers ring the doorbell, claim a roof defect or offer a free roof/gutter check, get inside and steal cash and jewellery from elderly residents"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "ar",
+   "t": "Rawson municipality (San Juan, Argentina): people falsely claiming to be municipal employees go door to door selling bin bags, saying the money is for the staff's end-of-year party; the municipality never sells or collects door to door"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "co",
+   "t": "Prosperidad Social (Colombia, La Guajira): fake subsidy payments (Colombia Mayor, Renta Ciudadana, Devolucion del IVA, Renta Joven) via links asking for bank/wallet details, a nonexistent 'Bono Mujer' of 500,000-850,000 pesos, and calls threatening loss of your subsidy"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "mx",
+   "t": "Chihuahua municipal cyber police (Mexico): calls spoofing real bank numbers say your money is at risk from unrecognized charges and tell you to move all your funds to a 'temporary' safe account owned by the scammers"
   }
  ],
  "safePhrases": [
