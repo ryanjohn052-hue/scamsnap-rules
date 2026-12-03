@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-03T16:30",
+ "version": "2026-12-03T17:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1130,31 +1130,6 @@
  "recent": [
   {
    "d": "2026-11-29",
-   "c": "de",
-   "t": "Verden/Osterholz police (Oyten): caller posing as a police officer persuaded an elderly woman to leave her cash box outside her front door, where an unknown collector picked it up; real police never ask you to hand over money or valuables"
-  },
-  {
-   "d": "2026-11-29",
-   "c": "de",
-   "t": "Saalekreis police (Braunsbedra): fake bank employee calls about transactions that 'need checking', then a fake police officer says your cash must be inspected and threatens a house search; a fake BKA officer collects the cash at night"
-  },
-  {
-   "d": "2026-11-29",
-   "c": "us",
-   "t": "Delta County Sheriff's Office (Texas): people going door to door unannounced offer solar products and ask to inspect your electric meter and electrical panel; do not share personal information, utility bills or payment details"
-  },
-  {
-   "d": "2026-11-29",
-   "c": "us",
-   "t": "Harrison County Sheriff (Mississippi), holidays: callers spoofing jail or sheriff's office numbers and using real employee names say you missed jury duty and will be arrested unless you pay a fine; fake utility callers say an unpaid bill means your water will be cut off unless you pay by phone"
-  },
-  {
-   "d": "2026-11-29",
-   "c": "ar",
-   "t": "Buenos Aires provincial police (Junin cybercrime): WhatsApp 'new number' scam run from a prison phone poses as a daughter whose phone screen broke, asks the family to save the new number and then send urgent money transfers"
-  },
-  {
-   "d": "2026-11-29",
    "c": "us",
    "t": "FCC warning: callers posing as an FCC commissioner or staffer say your phone number is under criminal investigation and push you to pay, share personal or financial details, or call a fake 'law enforcement hotline'"
   },
@@ -1877,6 +1852,31 @@
    "d": "2026-12-03",
    "c": "ru",
    "t": "Russia (NGS.RU): scammers leave insulting comments under your old social media posts so you visit their profile, whose link leads to a fake messenger/service page asking you to log in again or enter a password or confirmation code to take over your account"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "ar",
+   "t": "Edesur (Argentina power company) impersonators call warning of power cuts within hours that could damage appliances, ask for your WhatsApp number and send a link to a fake 'official Edesur page' where you enter a code sent to your phone - it is your WhatsApp verification code and they take over the account"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "us",
+   "t": "Pennsylvania American Water: callers falsely claiming to represent the utility question your water quality, offer free in-home water testing, then try to sell home filtration systems; the utility does not sell filtration products"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "us",
+   "t": "Harrison County Sheriff's Office (Mississippi): scammers using real names of District Attorney's Office staff and spoofed numbers send fake court documents and demand payment by phone via Cash App, Venmo or bitcoin"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "de",
+   "t": "Nordhausen police (Thuringia): sextortion - chat on social media with an attractive (sometimes AI-made) person leads to exchanging intimate images or videos, then threats to publish them unless you pay, with repeated escalating demands"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "ir",
+   "t": "Iran cyber police (FATA): image of an official-looking 'tax warning and review notice' with stamp and case number threatens to block your business account within 48 hours; the attached file opens a fake tax portal asking for national ID, name, mobile and the messenger login code to hijack your account"
   }
  ],
  "safePhrases": [
