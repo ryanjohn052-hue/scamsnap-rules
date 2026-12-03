@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-03T20:35",
+ "version": "2026-12-03T21:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1131,41 +1131,6 @@
   {
    "d": "2026-11-30",
    "c": "gb",
-   "t": "Scottish Mortgage Investment Trust: fake RNS-style announcements and a fake Official Receiver notice claim compulsory liquidation and a portfolio sale to 'Prudence Consolidated Holdings'; shareholders told to take no action and ignore them"
-  },
-  {
-   "d": "2026-11-30",
-   "c": "de",
-   "t": "Pforzheim police (Horb): SMS posing as American Express, appearing in the real Amex message thread, reports a five-figure card payment; the number in the SMS reaches a fake employee who has you make online-banking transfers to 'reverse' it"
-  },
-  {
-   "d": "2026-11-30",
-   "c": "de",
-   "t": "Viersen and Rheinisch-Bergischer Kreis police: door-to-door fake charity collectors (e.g. for disabled children, sometimes posing as deaf/blind) refuse cash, show 5-10 euros on a mobile card reader, have you tap again and debit a four-figure sum"
-  },
-  {
-   "d": "2026-11-30",
-   "c": "us",
-   "t": "Red River Parish Sheriff's Office (Louisiana): texts and voicemails posing as the Office of Motor Vehicles claim an unpaid traffic citation, threaten extra fees or suspended driving privileges and push payment and personal details on a fake website"
-  },
-  {
-   "d": "2026-11-30",
-   "c": "mc",
-   "t": "Monaco Public Security Department: emails with official government logos from addresses ending @gov.mc (real is @gouv.mc) say an address-change request was registered and urge you to call to 'resolve' it; callers posing as police or officials ask for card numbers and security codes"
-  },
-  {
-   "d": "2026-11-30",
-   "c": "ky",
-   "t": "Royal Cayman Islands Police: fake TikTok account posing as a vehicle sales and Caribbean shipping business ('Smith Auto Sales') moves buyers to WhatsApp with a seller and takes payment for cars that never arrive"
-  },
-  {
-   "d": "2026-11-30",
-   "c": "de",
-   "t": "Wiesbaden police (Biebrich): shock call says your son caused a traffic accident and is in custody, demands tens of thousands of euros 'bail' and sends a courier to collect cash and jewellery at the door; police never demand bail by phone"
-  },
-  {
-   "d": "2026-11-30",
-   "c": "gb",
    "t": "Ofcom (Christmas warning): festive scam texts, including fake Christmas party messages and messages from 'relatives' whose phone broke asking for money; do not reply or pay, verify by calling the person on a known number"
   },
   {
@@ -1877,6 +1842,41 @@
    "d": "2026-12-03",
    "c": "de",
    "t": "Bad Waldsee police (Ravensburg): fake buyers answer an online classifieds listing, then email asking the seller for bank account and ID card details; money is debited from the account and contracts are taken out in the victim's name"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "ca",
+   "t": "Toronto Police: callers posing as bank staff say fraud was detected on your account, ask for your PIN and passwords and tell you to put your bank card in an envelope in your mailbox for 'replacement'; the card is collected and used to drain the account"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "us",
+   "t": "Barren County Sheriff's Office (Kentucky): caller posing as 'Officer Harrison' of the sheriff's office says there is a warrant for you and asks you to send money to pay it off; no such officer exists"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "us",
+   "t": "Medina County Sheriff's Office (Ohio): callers using real staff members' names say you missed jury duty or have an arrest warrant and demand immediate payment by gift cards or Bitcoin ATM deposits"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "us",
+   "t": "Minnesota sheriff's office (Mesabi Tribune): AI-cloned voice of your son says he was in a bad (drunk-driving) crash and hands over to a fake 'bail bondsman' who asks you to pay his bail"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "it",
+   "t": "Carabinieri Cuneo (Langhe): callers posing as Carabinieri say a relative caused a road accident and ask for money or valuables to resolve it; also fake meter readers and fake CUP health-booking SMS pointing to a paid number"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "it",
+   "t": "Sportello dei Diritti (Italy): fake 'Ministero dell'Interno - Dipartimento della Pubblica Sicurezza' notices posted on building doors announce residence checks inside apartments, ordering non-residents to leave and occupants to show ID and rental contracts - a ploy to get into homes"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "ru",
+   "t": "Bank of Russia: calls about the launch of the digital ruble offer to 'convert' or otherwise do something with your savings; nobody is required to convert money, only scammers call about this"
   }
  ],
  "safePhrases": [
