@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-03T19:26",
+ "version": "2026-12-03T20:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1130,21 +1130,6 @@
  "recent": [
   {
    "d": "2026-11-30",
-   "c": "jp",
-   "t": "Tokyo police (Ginza fake cell tower case): a fake mobile base station pushed phishing texts with links to hundreds of nearby phones, including Chinese tourists; do not open links in unexpected texts even if they appear in a trusted sender's thread"
-  },
-  {
-   "d": "2026-11-30",
-   "c": "bd",
-   "t": "BGD e-GOV CIRT (Bangladesh): texts claim errors in your passport application and link to fake passport-office or government sites that ask you to pay to correct the information"
-  },
-  {
-   "d": "2026-11-30",
-   "c": "lb",
-   "t": "Lebanon ISF: SMS posing as Lebanon Post / traffic authorities with a fake speeding-fine report (amount, report number) says the fine doubles and goes to a judge unless paid by 30 Nov, linking to a site that steals bank card details and OTP codes"
-  },
-  {
-   "d": "2026-11-30",
    "c": "gb",
    "t": "Scottish Mortgage Investment Trust: fake RNS-style announcements and a fake Official Receiver notice claim compulsory liquidation and a portfolio sale to 'Prudence Consolidated Holdings'; shareholders told to take no action and ignore them"
   },
@@ -1877,6 +1862,21 @@
    "d": "2026-12-03",
    "c": "ru",
    "t": "Russia (RT/RTU MIREA expert): calls or messages posing as marketplace, bank or seller support claim a glitch - a double charge, failed order or frozen payment - and offer to cancel or refund it, asking for an SMS code or a transfer to a 'refund' account"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "ar",
+   "t": "Argentina (Ministerio Publico Fiscal): callers posing as ANSES staff about your 'fe de vida' proof-of-life update offer to help exchange dollars, learn about savings kept at home, then a fake 'accountant' visits and takes the cash and later calls promising recovery if you stay silent"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "es",
+   "t": "Pamplona Municipal Police (Spain): phone calls to local shops and businesses ask for money or a contribution for a supposed police magazine; the police never request this - hang up and do not give bank details"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "de",
+   "t": "Bad Waldsee police (Ravensburg): fake buyers answer an online classifieds listing, then email asking the seller for bank account and ID card details; money is debited from the account and contracts are taken out in the victim's name"
   }
  ],
  "safePhrases": [
