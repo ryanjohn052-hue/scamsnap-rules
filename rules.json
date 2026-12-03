@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-03T14:27",
+ "version": "2026-12-03T15:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1114,31 +1114,6 @@
  "recent": [
   {
    "d": "2026-11-28",
-   "c": "in",
-   "t": "Hyderabad police: gangs ask people to rent out their bank account (Rs 10,000-20,000 a month) or help receive and withdraw UPI money for a 'hospitalised relative' or 'lost phone', sometimes showing fake bank transaction messages; the accounts launder cybercrime money"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "us",
-   "t": "Hunterdon County Sheriff's Office (New Jersey), holidays: fake package delivery notices, fake online shops, government or police impersonators demanding payment by gift cards, and phony online relationships asking for money"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "ca",
-   "t": "Saskatchewan RCMP (Lumsden): callers spoofing caller ID pose as RCMP members or a 'detective' from a detachment, say there is suspicious or fraudulent activity in your name, and ask for personal information or that you send or withdraw money"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "gb",
-   "t": "Royal Mail (Christmas warning): fake texts and emails say your item was returned to a local or handling facility, is at a warehouse, needs customs duty, or ask you to confirm your full address for re-delivery, linking to a non-Royal Mail site for payment and personal details"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "il",
-   "t": "Israel Police (renewed warning): fake email/SMS posing as the Lahav 433 cyber unit claims you were seen viewing sexual material involving minors and demands you reply to an attached email address; it is phishing, do not reply, click or download"
-  },
-  {
-   "d": "2026-11-28",
    "c": "us",
    "t": "City of San Diego (holiday warning): texts and calls posing as the city ask residents for payment or credit card/banking details; the city never requests payment by unsolicited text or calls for card or bank information"
   },
@@ -1861,6 +1836,31 @@
    "d": "2026-12-03",
    "c": "ru",
    "t": "Irkutsk city administration: fake tour-company websites sell cheap New Year trips to Veliky Ustyug (and tickets to New Year plays, concerts and ice shows); after paying by link the trip or ticket does not exist"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "de",
+   "t": "Apolda police (Thuringia, via LPI Jena): shock call says your son and his wife caused a crash in which a pregnant woman died and demands bail (EUR 22,000) 'to prevent imprisonment'; an 88-year-old handed EUR 20,000 to a stranger"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "de",
+   "t": "Rhein-Sieg police (Niederkassel): Russian-speaking callers, first a fake Bundesbank employee then a fake police officer, say a loan was taken out in your name and must be repaid quickly, then send a 'police officer' to collect your cash or even your whole safe"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "de",
+   "t": "Nordhausen police (Sondershausen): man posing as a criminal police (Kripo) officer comes to the door, is let in and steals cash and jewellery; never let strangers in or hand valuables over 'for inspection'"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "us",
+   "t": "Ohio Lottery: social media direct messages (e.g. on X from 'Lady Luck') say you won the Mega Millions sweepstakes worth millions and ask you to send money, fees or taxes to collect the prize; the lottery never charges fees or asks for account or SSN numbers"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "world",
+   "t": "Kaspersky: emails appearing to come from Meta/Instagram, from lookalike 'support' domains, ask you to 'verify your age' to keep your Instagram account active and lead to a fake page that steals your login and personal details"
   }
  ],
  "safePhrases": [
