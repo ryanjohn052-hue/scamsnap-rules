@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-03T15:30",
+ "version": "2026-12-03T16:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1109,29 +1109,25 @@
   "923117008916",
   "19189230074",
   "919301243571",
-  "441933440333"
+  "441933440333",
+  "542644080558",
+  "5492644080558",
+  "542644080428",
+  "5492644080428",
+  "542644080608",
+  "5492644080608",
+  "542644080577",
+  "5492644080577",
+  "542644080531",
+  "5492644080531",
+  "542644080433",
+  "5492644080433",
+  "542644080521",
+  "5492644080521",
+  "542644080553",
+  "5492644080553"
  ],
  "recent": [
-  {
-   "d": "2026-11-28",
-   "c": "us",
-   "t": "City of San Diego (holiday warning): texts and calls posing as the city ask residents for payment or credit card/banking details; the city never requests payment by unsolicited text or calls for card or bank information"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "de",
-   "t": "Montabaur police (Diez): shock calls from fake police officers claim homes nearby were burgled and urge you to hand over money or valuables for 'safekeeping'; real police never ask for money or valuables by phone"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "us",
-   "t": "Better Business Bureau (Cyber Monday): fake social media ads with huge deals send shoppers to fraudulent shopping websites that take their money or personal and card details"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "us",
-   "t": "Yolo County Sheriff's Office (California): fake emails posing as Sheriff Tom Lopez or the office look like event invitations or carry large files, and push you to open attachments or click links; the sheriff never sends unsolicited emails asking you to open or download files"
-  },
   {
    "d": "2026-11-29",
    "c": "de",
@@ -1861,6 +1857,26 @@
    "d": "2026-12-03",
    "c": "world",
    "t": "Kaspersky: emails appearing to come from Meta/Instagram, from lookalike 'support' domains, ask you to 'verify your age' to keep your Instagram account active and lead to a fake page that steals your login and personal details"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "ch",
+   "t": "Bern cantonal police (Muensingen): callers posing as fedpol (Swiss federal police) and your bank say hackers or bank insiders threaten your assets and ask you to act as a 'decoy', withdrawing cash for pickup by an 'undercover investigator' (a courier)"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "us",
+   "t": "Christian County Sheriff's Office (Kentucky): callers posing as deputies or staff say you have an outstanding federal or state warrant or unpaid fines and demand immediate payment by gift cards, prepaid debit cards or crypto to avoid arrest"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "ar",
+   "t": "San Juan provincial police (Argentina): calls from local numbers (prefix 264 408) posing as bank or financial staff ask for bank passwords, SMS/token codes, card details and information about relatives; police flagged eight such lines"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "ru",
+   "t": "Russia (NGS.RU): scammers leave insulting comments under your old social media posts so you visit their profile, whose link leads to a fake messenger/service page asking you to log in again or enter a password or confirmation code to take over your account"
   }
  ],
  "safePhrases": [
