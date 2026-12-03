@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-03T09:17",
+ "version": "2026-12-03T09:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1045,7 +1045,8 @@
   "einen tödlichen unfall verursacht",
   "ваш аккаунт госуслуг взломан",
   "deposit by card over the phone",
-  "trust account details have changed"
+  "trust account details have changed",
+  "me he equivocado al meter tu número, ¿me lo reenvías?"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1111,21 +1112,6 @@
   "441933440333"
  ],
  "recent": [
-  {
-   "d": "2026-11-27",
-   "c": "ca",
-   "t": "Upper Ottawa Valley OPP (Ontario): frantic call or email says your grandchild is in legal trouble, then a fake 'bondsman' comes to your home to collect cash, or you are asked to pay by money transfer or crypto"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "us",
-   "t": "Charlevoix County Sheriff's Office (Michigan): callers from blocked numbers posing as deputies ('Sgt. Woods', 'Det. Cody Wheat') say you missed jury duty or have outstanding warrants and demand payment, including on Green Dot cards from Walgreens"
-  },
-  {
-   "d": "2026-11-27",
-   "c": "us",
-   "t": "Hardin County Sheriff's Office (Ohio): scam calls spoof the office's real phone number; the office never asks for financial information or payment by phone, gift cards or prepaid cards to pay a fine or clear a warrant"
-  },
   {
    "d": "2026-11-27",
    "c": "us",
@@ -1860,6 +1846,21 @@
    "d": "2026-12-03",
    "c": "au",
    "t": "Commonwealth Bank and AFP: payment redirection scams nearly doubled - fake or compromised emails, texts or calls from a conveyancer, builder or supplier send new or changed bank details or an urgent invoice so your payment goes to the criminals' account"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "es",
+   "t": "Policia Nacional (Spain): WhatsApp message from a contact whose account was already hijacked says 'I entered your number by mistake, can you forward it to me?' to get your 6-digit WhatsApp verification code, then your contacts are asked for urgent money by transfer or Bizum"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "us",
+   "t": "Richland County Sheriff's Department (South Carolina): calls from spoofed numbers impersonating the sheriff's department claim you have an unpaid traffic ticket and demand payment; hang up and call the department on a number you already know"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "nz",
+   "t": "Manage My Health (NZ patient portal): emails offering a '$75 refund' link to a fake site mimicking the patient portal to steal login and personal details; real company emails end in @managemyhealth.co.nz"
   }
  ],
  "safePhrases": [
