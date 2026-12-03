@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-04T00:30",
+ "version": "2026-12-04T01:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1130,26 +1130,6 @@
  "recent": [
   {
    "d": "2026-11-30",
-   "c": "de",
-   "t": "Wittlich police (Mosel region): more shock calls from fake police officers saying a close relative caused an accident; they demand cash or valuables as 'bail' or settlement, handed over at the door"
-  },
-  {
-   "d": "2026-11-30",
-   "c": "us",
-   "t": "Georgetown County Sheriff's Office (South Carolina): calls showing local numbers from fake sheriff's office members say you missed federal jury duty and have active arrest warrants, and offer to 'freeze' the warrants if you pay a fine by phone"
-  },
-  {
-   "d": "2026-11-30",
-   "c": "us",
-   "t": "Rhea County Sheriff's Office (Tennessee): texts headed 'Traffic citation notice' say your outstanding traffic citation requires prompt attention, threaten suspension of driving privileges after a deadline and link to a payment page asking for card details"
-  },
-  {
-   "d": "2026-11-30",
-   "c": "us",
-   "t": "Robeson County Sheriff's Office (North Carolina): callers posing as police, government officials or bank staff threaten arrest, tell you to withdraw large sums of cash, stay on the line and avoid others, then travel to hand the cash to a stranger"
-  },
-  {
-   "d": "2026-11-30",
    "c": "us",
    "t": "Idaho Division of Veterans Services: postcards for a fake VA 'Veterans Savings Program' promising up to $185 a month ask you to call within five days, and texts say your VA profile is missing address information with a link to 'update records'; both seek Social Security numbers and dates of birth"
   },
@@ -1877,6 +1857,26 @@
    "d": "2026-12-03",
    "c": "ca",
    "t": "Northumberland OPP (Ontario): caller posing as a postal service 'senior investigator' says a package in your name was seized and you are suspected of money laundering, then a fake OPP officer (spoofed caller ID) says your bank accounts will be frozen, tells you to keep it secret and deposit cash into Bitcoin ATMs"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "us",
+   "t": "New York State Police / DFS: staged-crash insurance fraud on the NY Thruway - a driver cuts in front of a truck or car and brakes hard to cause a rear-end crash, then files false damage and injury claims"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "ca",
+   "t": "Kingston Police (Ontario): young strangers near student housing ask you to pay for their ride or food delivery with your debit card in exchange for cash, watch your PIN and swap your card for a look-alike, then drain the account"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "us",
+   "t": "Rock County Sheriff's Office (Wisconsin): callers posing as 'Sgt. Andrew Reed' or other sheriff's staff say you are under investigation and try to get your personal information"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "hn",
+   "t": "Honduras (Once Noticias): fake car buyer arranges to meet a seller halfway, then claims his vehicle broke down and asks the seller to send money via Tigo Money for the mechanic, promising to repay at the meeting"
   }
  ],
  "safePhrases": [
