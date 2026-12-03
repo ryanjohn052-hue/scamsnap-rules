@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-03T13:25",
+ "version": "2026-12-03T14:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1114,26 +1114,6 @@
  "recent": [
   {
    "d": "2026-11-28",
-   "c": "de",
-   "t": "Schifferstadt police (Rhineland-Palatinate): wave of shock calls from fake relatives in an emergency, fake prize notices, or fake police/prosecutors (caller ID spoofed to a police station number) claiming burglaries nearby; they push you to transfer money or hand cash and valuables to a courier"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "us",
-   "t": "Georgia Attorney General (Consumer Protection): fake USPS, UPS or FedEx texts say a package could not be delivered due to a wrong address or problem, link to a fake site and demand a redelivery, tax or customs fee to take card or bank details"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "mx",
-   "t": "Mexico City SSC cyber police: messages posing as WhatsApp technical support or 'urgent' notices ask you to share the six-digit verification code sent to you by SMS, which hands over your WhatsApp account; attackers then ask your contacts for money"
-  },
-  {
-   "d": "2026-11-28",
-   "c": "ca",
-   "t": "Rimbey RCMP (Alberta): spoofed calls, emails and texts posing as RCMP detachments, government agencies, banks or cybercrime investigators say your personal information is compromised or you are tied to a criminal investigation, and ask for banking details, passwords, security codes or payment"
-  },
-  {
-   "d": "2026-11-28",
    "c": "in",
    "t": "Hyderabad police: gangs ask people to rent out their bank account (Rs 10,000-20,000 a month) or help receive and withdraw UPI money for a 'hospitalised relative' or 'lost phone', sometimes showing fake bank transaction messages; the accounts launder cybercrime money"
   },
@@ -1861,6 +1841,26 @@
    "d": "2026-12-03",
    "c": "ca",
    "t": "Upper Ottawa Valley OPP (Ontario): grandparent scam resurging - call says your grandchild is in legal trouble, a fake 'bondsman' comes to your home to collect bail cash, or you are pushed to pay by money transfer or crypto and told not to check with family"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "de",
+   "t": "Bamberg police (Upper Franconia): caller posing as a hospital doctor says your daughter is in the emergency room and needs money for an urgent operation; a collector then picks up cash or jewellery at a street meeting point"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "de",
+   "t": "Schifferstadt police (Neuhofen): man posing as a criminal investigator, often after a call about burglaries nearby (spoofed police number), comes to the door and takes seniors' valuables 'for safekeeping'"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "ca",
+   "t": "Chatham-Kent Police (Ontario): calls spoofing real police numbers say you are under investigation or have a warrant and face immediate legal consequences, demanding payment by gift cards, crypto or wire transfer"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "ru",
+   "t": "Irkutsk city administration: fake tour-company websites sell cheap New Year trips to Veliky Ustyug (and tickets to New Year plays, concerts and ice shows); after paying by link the trip or ticket does not exist"
   }
  ],
  "safePhrases": [
