@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-03T09:32",
+ "version": "2026-12-03T10:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1113,11 +1113,6 @@
  ],
  "recent": [
   {
-   "d": "2026-11-27",
-   "c": "us",
-   "t": "Menifee County Sheriff's Office (Kentucky): callers claiming to be from the sheriff's office say you have warrants or missed jury duty and try to get personal information; the office never contacts people by phone about these"
-  },
-  {
    "d": "2026-11-28",
    "c": "us",
    "t": "Southern California Edison: callers posing as SCE representatives threaten an immediate power shutoff unless you pay right away, often by gift cards, crypto or third-party payment apps; scam reports up 31% in 2026"
@@ -1861,6 +1856,11 @@
    "d": "2026-12-03",
    "c": "nz",
    "t": "Manage My Health (NZ patient portal): emails offering a '$75 refund' link to a fake site mimicking the patient portal to steal login and personal details; real company emails end in @managemyhealth.co.nz"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "us",
+   "t": "Greenfield (Massachusetts) police: callers posing as Franklin County Sheriff's Office officials say a warrant was issued for your arrest for missing jury duty and tell you to bring cash to the sheriff's office for bail; the sheriff never demands cash by phone to resolve a warrant"
   }
  ],
  "safePhrases": [
