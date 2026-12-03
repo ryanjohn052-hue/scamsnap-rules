@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-03T05:25",
+ "version": "2026-12-03T06:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1105,11 +1105,6 @@
  "recent": [
   {
    "d": "2026-11-27",
-   "c": "de",
-   "t": "Hoexter police: fake gold, carpet, fur, jewellery or antiques buyers advertise by flyers with free appraisals and high cash prices, pressure you into a quick sale, pay a small deposit with a fake foreign bank transfer slip and keep the gold"
-  },
-  {
-   "d": "2026-11-27",
    "c": "us",
    "t": "US Secret Service (holiday advisory): fake shopping sites, 'accidental payment' requests asking you to send money back, investment scams wanting crypto, gift cards or wires, family-emergency calls that sound like a relative, and fake online invitations that steal logins or install files"
   },
@@ -1839,6 +1834,11 @@
    "t": "DeKalb County Sheriff's Office (Georgia): holiday surge of calls from fake deputies using real deputies' names and badge numbers claim warrants or missed jury duty, ask for SSN and bank numbers, and demand money via prepaid debit cards or Bitcoin ATM deposits; just hang up"
   },
   {
+   "d": "2026-12-02",
+   "c": "us",
+   "t": "Columbus Humane (Ohio animal shelter): callers claim to be from the shelter, say they found your lost pet or it was injured and needs emergency surgery or a vet deposit, and ask for payment over the phone; the shelter never takes payment by phone"
+  },
+  {
    "d": "2026-12-03",
    "c": "ca",
    "t": "New Westminster and Vancouver holiday/farmers markets (B.C.): emails to past vendors, from addresses not tied to the markets and sometimes copying market website wording, ask for a booth security deposit or application fee by e-transfer"
@@ -1849,9 +1849,9 @@
    "t": "Russian Public Chamber (via TASS): callers posing as Russian Post, SDEK, DHL or other couriers say a parcel from abroad was ordered with your passport data and duty is due, then offer to 'record a refusal' via Gosuslugi and ask you to read out the SMS code"
   },
   {
-   "d": "2026-12-02",
-   "c": "us",
-   "t": "Columbus Humane (Ohio animal shelter): callers claim to be from the shelter, say they found your lost pet or it was injured and needs emergency surgery or a vet deposit, and ask for payment over the phone; the shelter never takes payment by phone"
+   "d": "2026-12-03",
+   "c": "at",
+   "t": "Austrian Federal Criminal Police (BK): 'ghost pairing' - WhatsApp message from a known contact asks you to vote for a child in a dance competition; the link asks for your phone number and a code or a QR scan, which links the criminals' device to your WhatsApp, then they ask your contacts for urgent money (e.g. EUR 800)"
   }
  ],
  "safePhrases": [
