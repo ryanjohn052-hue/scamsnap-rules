@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-04T14:26",
+ "version": "2026-12-04T15:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1135,21 +1135,6 @@
  "recent": [
   {
    "d": "2026-12-01",
-   "c": "ca",
-   "t": "Upper Ottawa Valley OPP (Ontario): callers posing as cellphone service providers offer discounts, upgraded plans or new devices, have you log in during the call and give account details, security codes, driver's licence or SIN, then ask you to ship the delivered phone to an address they give"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "de",
-   "t": "Kiel police: fake buyers of used cars send a fake ID photo and a courier to collect the car, and hand over a fake real-time bank transfer screenshot in exchange for keys and papers; also ask for bank details/IBAN"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "de",
-   "t": "Neumünster police: callers posing as police or prosecutors warn of nearby burglaries (sometimes with a 'codeword'), and fake Commerzbank staff say your assets are at risk; both send collectors for cash and jewelry"
-  },
-  {
-   "d": "2026-12-01",
    "c": "de",
    "t": "Offenburg police (Bühl area): wave of shock calls from fake Bühl police officers and prosecutors about nearby burglaries asking for personal and financial details; caller ID showed Romanian and Austrian country codes"
   },
@@ -1882,6 +1867,21 @@
    "d": "2026-12-04",
    "c": "za",
    "t": "FSCA (South Africa) urgent warning: investment scams impersonating EasyEquities - fake representatives on social media and messaging apps promise high returns and ask you to deposit money into personal accounts, then demand 'withdrawal fees'"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "sg",
+   "t": "SPCA Singapore: impersonator posing as an SPCA volunteer posts fake volunteer-recruitment calls on social media to collect contact and personal details; SPCA recruits only via its website and official pages and volunteers never collect personal or financial details"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "cr",
+   "t": "OIJ (Costa Rica): callers with a foreign accent posing as a courier company or reporting an urgent family matter keep shop staff or domestic workers on the landline and their cell, sometimes with a fake owner/relative, and pressure them to hand cash, jewelry or safes to a 'messenger'"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "us",
+   "t": "St. Louis County Sheriff (Minnesota): AI-cloned voice of a son says he was in a bad crash, then a fake bail bondsman says it was a drunk-driving crash and demands bail via gift cards or wire; hang up and verify"
   }
  ],
  "safePhrases": [
