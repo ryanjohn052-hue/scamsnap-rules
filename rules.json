@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-04T18:35",
+ "version": "2026-12-04T19:28",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1138,11 +1138,6 @@
  "recent": [
   {
    "d": "2026-12-01",
-   "c": "ca",
-   "t": "Nanaimo RCMP (BC): emails say you are required to attend court and carry an attachment with 'details of your upcoming court appearance' that may contain malware; don't open unexpected court attachments"
-  },
-  {
-   "d": "2026-12-01",
    "c": "il",
    "t": "Israel Securities Authority (via newsru.co.il): foreign scammers using foreign or Israeli-looking numbers pose as investment experts on Facebook, Instagram and TikTok, move you into WhatsApp/Telegram groups, then push an urgent 'hot tip' on a thinly traded foreign stock (pump and dump); later 'recovery' offers ask for purchase proof and bank details"
   },
@@ -1885,6 +1880,11 @@
    "d": "2026-12-04",
    "c": "ar",
    "t": "Argentina (Santa Cruz police complaint): Facebook ads and WhatsApp chats for a fake 'La Anonima Plus' supermarket page promise discounts of up to 40% after a 'minimum spend' sent by transfer to a virtual wallet, and push links/apps that take over the phone and wallets"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "it",
+   "t": "CERT-AgID (Italy): certified emails (PEC) posing as the Rome public prosecutor's office (Procura di Roma) or Polizia Postale, with a PDF 'court order' bearing stamps and signatures, demand hotels send guest lists, ID copies and payment card data (and real-estate agencies client contracts) within 12 hours, threatening legal action"
   }
  ],
  "safePhrases": [
