@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-04T08:35",
+ "version": "2026-12-04T09:22",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1047,7 +1047,9 @@
   "deposit by card over the phone",
   "trust account details have changed",
   "me he equivocado al meter tu número, ¿me lo reenvías?",
-  "official regulatory verification stamp"
+  "official regulatory verification stamp",
+  "за самую талантливую балерину",
+  "аккаунт на госуслугах взломан"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1889,199 +1891,204 @@
  ],
  "qa": [
   {
-   "t": "רשות המסים: שלום ישראל, לפי בדיקת המערכת מגיע לך החזר מס של 2,365 ₪ על שנת 2025. לקבלת ההחזר יש לאשר את פרטי חשבון הבנק בקישור: https://mas-hahzarim-gov.top/il",
+   "t": "חברת החשמל: זוהתה חריגה בצריכה ונמצא כי מגיע לך זיכוי של 184.60 ₪. לאישור הזיכוי הזינו את מספר הנייד שלכם בקישור: https://iec-zikui.top/h",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "היי, הוספנו אותך לקבוצת ההשקעות VIP של אנליסט מוביל. מחר בבוקר נפרסם המלצה חמה על מניה קטנה בנאסד\"ק עם פוטנציאל של 300% תוך יומיים – חשוב לקנות ב-10 דק' הראשונות",
+   "t": "ערב טוב, אני העוזרת של האנליסט בקבוצת המניות שלנו. הערב תצא המלצה חמה על מניה אמריקאית קטנה, מי שנכנס עכשיו מכפיל תוך שבוע. שלח לי וואטסאפ ואצרף אותך לקבוצה הסגורה",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "דואר ישראל: לא הצלחנו למסור את המשלוח שלך בשל כתובת חסרה. לעדכון הכתובת ותשלום דמי מסירה חוזרת 6.40 ₪: https://il-post-redelivery.cc/",
+   "t": "עיריית חולון: נמצא חוב ארנונה פתוח בסך 742 ₪. למניעת עיקול חשבון יש להסדיר את התשלום עד היום בחצות: https://holon-arnona-pay.com",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "היי! תצביעי בבקשה לבת של חברה שלי בתחרות הריקוד, היא ממש צריכה עוד קולות 🙏 נכנסים כאן ומאשרים עם המספר טלפון והקוד: https://dance-vote-il.site",
+   "t": "דואר ישראל: החבילה שלך מוחזקת במרכז המיון בשל כתובת חסרה. יש לעדכן פרטים ולשלם 3.90 ₪ דמי אחסון: https://israelpost-delivery.cc/he",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "Мама, это мой новый номер, старый телефон утонул. Срочно нужно перевести 3 800 шекелей за аренду, сам не могу зайти в банк. Переведи через Bit на этот номер, вечером верну",
+   "t": "היי! הבת של חברה שלי בגמר תחרות בלט, אפשר להצביע לה? לוקח שנייה 🙏 https://vote-ballet-il.com/n/4471",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "Израиль Почта: на ваше имя поступила посылка из-за границы, оформленная по вашему паспорту. Необходимо оплатить пошлину 23,90 ₪, иначе посылка будет возвращена: https://israelpost-ru.top/poshlina",
+   "t": "Битуах Леуми: вам начислена компенсация 2 340 ₪. Для получения подтвердите данные банковского счёта по ссылке в течение 24 часов: btl-gov-il.info/ru",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "التأمين الوطني: تم إيقاف صرف مخصصاتك مؤقتاً بسبب نقص في المعلومات. لتجنب إلغاء الدفعة يرجى تحديث تفاصيلك البنكية خلال 24 ساعة: https://btl-gov.online/ar",
+   "t": "Здравствуйте! Вас добавили в закрытый инвест-чат «Израильские трейдеры». Сегодня вечером аналитик даст горячую рекомендацию по акции NASDAQ, рост до 250% за неделю. Напишите в WhatsApp, чтобы получить место",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "شارع 6: لديك فاتورة سفر غير مدفوعة بقيمة 48.60 ₪. لتجنب غرامة إضافية ادفع الآن عبر الرابط: https://kvish6-pay.cfd/ar",
+   "t": "Дорога 6: у вас неоплаченный проезд на сумму 46,80 ₪. Во избежание штрафа и пени оплатите сегодня: kvish6-oplata.online",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "مبروك! تم اختيارك للفوز بقسيمة شراء بقيمة 1000 شيكل من شوفرسال بمناسبة الأعياد. أجب على 3 أسئلة وادفع رسوم الشحن 9.90 ₪ فقط: https://shufersal-gift.click",
+   "t": "ماما مرحبا، هاد رقمي الجديد، تلفوني انكسر. احفظيه. بدي منك تحوليلي 2,500 شيكل ع البيت هلأ ضروري، بكرا برجعهم",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "እማዬ ይህ አዲሱ ቁጥሬ ነው፣ ስልኬ ተበላሸ። ዛሬ 1,900 ሸቅል በቢት ላኪልኝ፣ በጣም አስቸኳይ ነው። ለማንም አትንገሪ",
+   "t": "شركة الكهرباء: لديك فاتورة غير مدفوعة بقيمة 318 ₪. سيتم فصل التيار غداً صباحاً إذا لم يتم الدفع عبر الرابط: iec-pay-ar.top",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "ሰላም፣ ከባንክ ሌኡሚ የደህንነት ክፍል ነው የምደውለው። ከሂሳብዎ ያልተፈቀደ ዝውውር ተሞክሯል። ለማስቆም አሁን በኤስኤምኤስ የሚመጣልዎትን ኮድ ይንገሩኝ",
+   "t": "ቢቱዋህ ለኡሚ፡ የ1,900 ₪ የአንድ ጊዜ ድጎማ ተፈቅዶልዎታል። ለመቀበል የባንክ ሂሳብዎን በ24 ሰዓት ውስጥ በዚህ ሊንክ ያረጋግጡ፡ btl-am.info",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "DWP: Your Universal Credit payment has been placed on hold following a security review. To continue receiving payments verify your details today: https://dwp-uc-verify.co/claim",
+   "t": "የእስራኤል ፖስታ፡ ጥቅልዎ በአድራሻ ችግር ምክንያት ቆሟል። እባክዎ አድራሻዎን ያዘምኑ እና 5 ₪ ክፍያ ይክፈሉ፡ israelpost-am.top",
    "e": "scam",
-   "c": "GB"
+   "c": "IL"
   },
   {
-   "t": "Could you do me a favor? I'm in meetings all day and need 4 Apple gift cards ($100 each) for patients at the hospital this evening. Please send me the codes, I'll repay you. Pastor Mike",
+   "t": "USPS: Your package could not be delivered due to an incomplete address. Update your details within 12 hours to avoid return: https://usps-redeliver-help.com",
    "e": "scam",
    "c": "US"
   },
   {
-   "t": "This is Deputy Harris, Washoe County Sheriff. You missed federal jury duty and a warrant has been issued. To avoid arrest today you must pay a $2,400 bond via Bitcoin ATM. Do not hang up.",
+   "t": "Amazon: your account has been locked due to an unpaid balance of $4.99. Resolve now to restore access and receive your $49 overpayment refund: amzn-account-resolve.net",
    "e": "scam",
    "c": "US"
   },
   {
-   "t": "Hallo, hier ist Frau Weber vom Amtsgericht. Ihre Tochter hat einen tödlichen Unfall verursacht und kommt in Haft, wenn heute keine Kaution von 40.000 Euro bezahlt wird. Ein Kollege holt das Geld ab.",
+   "t": "Hola! Te he enviado un código de 6 dígitos por error, ¿me lo reenvías? Es urgente 🙏",
    "e": "scam",
-   "c": "DE"
+   "c": "ES"
   },
   {
-   "t": "Qatar Customs: Your shipment is pending clearance. Update your details and pay the clearance fee of QAR 12 to complete delivery: https://qa-customs-clear.com/pay",
+   "t": "CY ALERT: You have an unpaid traffic fine of €85. Pay within 24 hours to avoid court action: cy-fines-gov.com",
    "e": "scam",
-   "c": "QA"
+   "c": "CY"
   },
   {
-   "t": "BPS: Usted fue seleccionado para recibir la canasta de fin de año para jubilados. Para coordinar la entrega confirme los datos de su tarjeta de débito y su PIN por este WhatsApp.",
+   "t": "Intesa Sanpaolo: bonifico in uscita di 1.980,00 EUR in elaborazione. Se non riconosci l'operazione chiama subito il numero 02 3046 8812 per bloccarla.",
+   "e": "scam",
+   "c": "IT"
+  },
+  {
+   "t": "BPS: Su canasta de fin de año para jubilados está lista para entrega. Para coordinar confirme el número de su tarjeta de débito y su PIN por este medio.",
    "e": "scam",
    "c": "UY"
   },
   {
-   "t": "CommBank: Hi, it's Sarah from Coastline Conveyancing. Please note our trust account details have changed for your settlement. New BSB 062-914 Acc 1047 3381 – please transfer the deposit today.",
+   "t": "SASSA SRD R370: Your December payment is on hold. Verify your ID number and banking PIN on our page to release it: sassa-srd-update.co",
    "e": "scam",
-   "c": "AU"
+   "c": "ZA"
   },
   {
-   "t": "קוד האימות שלך לכניסה לאפליקציית לאומי הוא 482913. אין למסור את הקוד לאף אחד, כולל נציגי הבנק.",
+   "t": "קוד האימות שלך לאתר בנק הפועלים הוא 482917. אין למסור את הקוד לאף אדם, גם לא לנציגי הבנק.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "דואר ישראל: החבילה שלך הגיעה לנקודת המסירה 'סופר יודה' ברח' הרצל 14 ותמתין לך 7 ימים. יש להציג תעודה מזהה.",
+   "t": "חברת החשמל: החשבון התקופתי שלך בסך 412.30 ₪ ייגבה בהוראת קבע ב-15.12. אין צורך בפעולה מצידך.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "פזגז: החשבון לתקופה 10-11/2026 בסך 96.20 ₪ ייגבה בכרטיס האשראי ב-15.12. לפרטים באזור האישי באתר פזגז.",
+   "t": "ועד הבית: ביום שלישי בין 9 ל-12 תהיה הפסקת מים בבניין בגלל החלפת משאבה. סליחה על אי הנוחות",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "ישראייר: שינוי בזמן הטיסה 6H 527 לבודפשט ב-10.12 – ההמראה תתקיים ב-06:40 במקום 06:10. פרטים באזור ההזמנות באתר.",
+   "t": "אל על: טיסה LY315 לפריז ב-8.12 יוצאת בזמן. הצ'ק-אין באפליקציה נפתח 24 שעות לפני ההמראה.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "Your Lyft driver Marco is arriving in 3 minutes in a gray Toyota Camry, plate 8KJT221.",
-   "e": "legit",
-   "c": "US"
-  },
-  {
-   "t": "Reminder from Riverside Vet Clinic: Bella is due for her annual vaccines. Call us at your convenience to book an appointment.",
+   "t": "Your Uber Eats order from Shake Shack is on its way. Track it in the app.",
    "e": "legit",
    "c": "US"
   },
   {
-   "t": "Votre code de connexion Doctolib est 418 552. Il expire dans 10 minutes.",
+   "t": "Hi team, reminder that the holiday party is Thursday at 6pm in the 4th floor lounge. RSVP on the sheet if you haven't yet.",
    "e": "legit",
-   "c": "FR"
+   "c": "US"
   },
   {
-   "t": "Больничная касса Клалит: результаты ваших анализов готовы. Их можно посмотреть в приложении или на сайте в личном кабинете.",
+   "t": "Mamá, ya llegué a casa. Mañana te llamo 😘",
    "e": "legit",
-   "c": "IL"
+   "c": "ES"
   },
   {
-   "t": "Сынок, купи по дороге хлеб и молоко, у нас закончилось. Папа уже дома",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "مكابي: تذكير بموعد التطعيم ضد الإنفلونزا يوم الثلاثاء 8.12 الساعة 17:00 في فرع شفاعمرو. للإلغاء أرسل 2.",
+   "t": "Больничная касса Клалит: напоминаем о записи к семейному врачу д-ру Коэну 7.12 в 08:20, отделение Неве Шаанан. Для отмены ответьте 1.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "إدارة المدرسة: غداً الخميس رحلة الصف الخامس إلى حيفا، الرجاء تجهيز وجبة وماء والحضور الساعة 7:45",
+   "t": "Банк Леуми: на ваш счёт поступило 3 450 ₪ от Битуах Леуми (пособие на детей). Никаких действий не требуется.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "የክላሊት የላብራቶሪ ውጤቶችዎ ዝግጁ ናቸው። በክላሊት መተግበሪያ ወይም ድረ-ገጽ በግል አካባቢዎ ማየት ይችላሉ።",
+   "t": "كلاليت: تذكير بموعدك عند طبيب الأسنان يوم الإثنين 7.12 الساعة 16:30 في عيادة الناصرة. لإلغاء الموعد اضغط 2 بالرد.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "ወንድሜ፣ ዛሬ ማታ የገና ዝግጅት ልምምድ አለ በ19:00 በቤተክርስቲያን። ትመጣለህ?",
+   "t": "بريد إسرائيل: الطرد رقم RR778812345IL وصل إلى فرع البريد في أم الفحم ويمكن استلامه حتى 13.12 مع بطاقة الهوية.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "תתקשרי אליי ברגע שאת רואה את זה",
+   "t": "ሰላም እማዬ፣ ዛሬ ማታ ለእራት እመጣለሁ። ምንም ነገር ከገበያ ልግዛ?",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "የቤተክርስቲያን ማሳሰቢያ፡ የዚህ እሁድ ቅዳሴ በ8:00 ይጀምራል። ከዚያ በኋላ የቡና ስነ ስርዓት አለ።",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "תתקשר אליי דחוף כשאתה רואה",
    "e": "unclear",
    "c": "IL"
   },
   {
-   "t": "https://bit.ly/3xK9pQa",
-   "e": "unclear",
-   "c": "IL"
-  },
-  {
-   "t": "Hey, is this still your number?",
+   "t": "who is this?",
    "e": "unclear",
    "c": "US"
   },
   {
-   "t": "Кто это? Мне пропущенный звонок с этого номера",
+   "t": "Перезвоните мне, пожалуйста",
    "e": "unclear",
    "c": "IL"
   },
   {
-   "t": "مين معي؟",
+   "t": "ሰላም ማን ነህ?",
    "e": "unclear",
    "c": "IL"
   },
   {
-   "t": "ማን ነዎት? ቁጥሬን ከየት አገኙት?",
+   "t": "שלחתי לך מייל, תבדוק",
    "e": "unclear",
    "c": "IL"
   },
   {
-   "t": "Bonjour, c'est bien vous qui avez appelé ce matin ?",
+   "t": "Hola, ¿quién eres?",
    "e": "unclear",
-   "c": "FR"
+   "c": "ES"
   },
   {
-   "t": "Sent you the document, check your email",
+   "t": "Hallo, ich habe deine Nummer von einem Freund bekommen.",
    "e": "unclear",
-   "c": "US"
+   "c": "DE"
+  },
+  {
+   "t": "اتصل فيني لما تفضى ضروري",
+   "e": "unclear",
+   "c": "IL"
   }
  ]
 }
