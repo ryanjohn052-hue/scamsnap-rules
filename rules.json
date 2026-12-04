@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-04T23:30",
+ "version": "2026-12-05T01:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1137,11 +1137,6 @@
  ],
  "recent": [
   {
-   "d": "2026-12-01",
-   "c": "il",
-   "t": "Israel National Cyber Directorate: WhatsApp messages from foreign numbers posing as the Israel Tax Authority use your name and promise a refund you are owed; SMS posing as Israel Police demand payment of a traffic ticket via a link and threaten extra fines"
-  },
-  {
    "d": "2026-12-02",
    "c": "ar",
    "t": "Catamarca Provincial Police (cybercrime): fake holiday rentals for the Fiesta de la Virgen del Valle posted on social networks and WhatsApp using names, logos and photos of real lodgings (e.g. 'Aparts y Turismo Catamarca'), ask for an advance deposit by transfer or virtual wallet, then vanish"
@@ -1885,6 +1880,11 @@
    "d": "2026-12-04",
    "c": "ru",
    "t": "Chelyabinsk police (GU MVD): fake messages styled as from schools and kindergartens ask parents to confirm their child's attendance at a New Year party via an online form link that steals personal and payment details"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "us",
+   "t": "Oklahoma City Police: grandparent scam where a caller says a loved one was in a car wreck, a fake attorney demands money (e.g. $12,500), the victim withdraws cash for a courier (sometimes an unwitting rideshare driver), then follow-up calls ask for more"
   }
  ],
  "safePhrases": [
