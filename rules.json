@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-04T15:40",
+ "version": "2026-12-04T16:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1135,26 +1135,6 @@
  "recent": [
   {
    "d": "2026-12-01",
-   "c": "de",
-   "t": "Offenburg police (Bühl area): wave of shock calls from fake Bühl police officers and prosecutors about nearby burglaries asking for personal and financial details; caller ID showed Romanian and Austrian country codes"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "il",
-   "t": "Israel Securities Authority urgent public warning: foreign actors monitor Israeli investors on social networks and approach them with investment offers; don't follow unsolicited investment contacts from social media"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "gb",
-   "t": "DWP impersonation texts after a reported DWP cyber attack: messages say your benefit or pension payment is on hold or ask you to verify your details to keep receiving it, linking to fake sites; forward suspect texts to 7726"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "us",
-   "t": "Huntsville Police (Alabama): holiday scam surge, spoofed local-looking numbers and AI voice clones posing as family, friends or trusted businesses urge you to send money or share personal data"
-  },
-  {
-   "d": "2026-12-01",
    "c": "us",
    "t": "Summers County Sheriff's Office (West Virginia): website impersonating Walmart offers holiday giveaways, gift cards and prizes, then asks for personal or banking details or a fee to claim the prize"
   },
@@ -1882,6 +1862,26 @@
    "d": "2026-12-04",
    "c": "us",
    "t": "St. Louis County Sheriff (Minnesota): AI-cloned voice of a son says he was in a bad crash, then a fake bail bondsman says it was a drunk-driving crash and demands bail via gift cards or wire; hang up and verify"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "za",
+   "t": "SAPS (Safer Festive Season): fake holiday accommodation listings on social media, classifieds and WhatsApp use stolen photos of real properties or copy letting agencies' branding, offer below-market rates and push an upfront deposit by bank transfer to a personal account; on arrival the place does not exist or is occupied"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "es",
+   "t": "Ourense (Spain, La Region): fake couriers ring at a neighbour's door saying they have a parcel for an absent resident and ask you to pay 50 euros in cash to collect it for them; the neighbour ordered nothing"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "de",
+   "t": "Neubrandenburg police (Mecklenburg): fake heating-meter readers get into homes and steal cash; callers posing as bank staff claim account irregularities, ask for your bank card and PIN, then a 'bank employee' collects card or cash at the door"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "ua",
+   "t": "Ukraine NSDC: mass trap messages in Telegram groups invite members to 'move to a new channel', then ask for the Telegram login verification code to take over the account"
   }
  ],
  "safePhrases": [
