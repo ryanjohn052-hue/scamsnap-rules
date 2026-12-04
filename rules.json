@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-04T17:26",
+ "version": "2026-12-04T18:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1051,7 +1051,10 @@
   "за самую талантливую балерину",
   "аккаунт на госуслугах взломан",
   "suspension of social security number due to criminal activities",
-  "alert: social security account issues detected"
+  "alert: social security account issues detected",
+  "crawford county process service division",
+  "la anónima plus",
+  "la anonima plus"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1133,36 +1136,6 @@
   "5492644080553"
  ],
  "recent": [
-  {
-   "d": "2026-12-01",
-   "c": "us",
-   "t": "Glasgow Police (Kentucky): unsolicited plain checks arrive by mail, one per household member, marked 'final attempt to notify', apparently to lure recipients into handing over bank account and routing numbers; the bank confirmed they are fraudulent"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "de",
-   "t": "Mittelfranken police (Feuchtwangen, Treuchtlingen area): rising wave of phone calls with invented emergencies and stories pressuring people to hand over their savings; hang up and don't be rushed"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "ca",
-   "t": "PEI RCMP (East Prince): spoofed calls showing the detachment's number from a fake 'detective' say your personal information has been compromised and ask for banking details and social insurance number; RCMP calls show no number"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "us",
-   "t": "Skagit County Sheriff's Office (Washington): uptick in calls saying a loved one is in custody and demanding payment, sometimes as a 'reduced bail' amount, via gift cards or Venmo; bail is never paid by phone"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "fr",
-   "t": "Gendarmerie de Saone-et-Loire: SMS without accents says 'Paiement accepte' for a 269 EUR purchase you never made and gives a link 'to access or cancel it', leading to a fake site that steals bank details; Amazon 'security verification' variant too"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "us",
-   "t": "Ector County Sheriff's Office (Texas): caller posing as a sheriff's office lieutenant ('Lt. Leyva') says you have an outstanding warrant or asks for money; the office never calls to request money"
-  },
   {
    "d": "2026-12-01",
    "c": "ca",
@@ -1882,6 +1855,36 @@
    "d": "2026-12-04",
    "c": "us",
    "t": "Jefferson County Sheriff (Missouri): caller posing as an officer/captain 'Matt Moore' says you missed federal jury duty and will go to jail unless you pay a fine immediately, sends a fake document and a number to call"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "ch",
+   "t": "Thurgau cantonal police (Switzerland): new wave of calls, often showing a spoofed Swiss 071 number, from fake police saying burglars are active near your home, or fake bank staff reporting unusual transfers; they aim to collect money or valuables"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "at",
+   "t": "Carinthia police (Wolfsberg, Austria): fake police officers call saying burglars were arrested nearby with a list naming you and three more are at large, and ask you to pack your valuables for 'police' to collect for safekeeping"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "de",
+   "t": "Jena police (Eisenberg, Saale-Holzland): caller posing as a lottery company says an uncancelled lottery subscription renewed for a year and offers to end it if you pay three monthly instalments of 89 euros, asking for your bank details"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "us",
+   "t": "Crawford County Sheriff's Office (Wisconsin): calls and voicemails from a fake 'Crawford County Process Service Division' say a legal complaint is being filed against you or your property and tell you to call a toll-free number with a case number, to get personal or financial details"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "uy",
+   "t": "Banco de Prevision Social (Uruguay): emails say you have money owed to you from supposed Fonasa surpluses and ask you to click a link that collects personal data used to empty bank accounts; BPS never asks for personal data, cards or PIN"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "ar",
+   "t": "Argentina (Santa Cruz police complaint): Facebook ads and WhatsApp chats for a fake 'La Anonima Plus' supermarket page promise discounts of up to 40% after a 'minimum spend' sent by transfer to a virtual wallet, and push links/apps that take over the phone and wallets"
   }
  ],
  "safePhrases": [
