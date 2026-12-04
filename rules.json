@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-04T09:27",
+ "version": "2026-12-04T10:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1134,16 +1134,6 @@
   {
    "d": "2026-12-01",
    "c": "us",
-   "t": "Indiana State Police (holiday warning): callers posing as government agencies, police or businesses tell you to buy gift cards to settle a debt or fee and read out the card numbers; also tampered gift cards on store racks are drained before use, so check packaging and barcodes"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "us",
-   "t": "FBI San Diego (holiday warning): too-good-to-be-true deals, fake retailer, delivery and charity messages and social media gift-card or contest offers create urgency and ask for payment in crypto or gift cards, card details, passwords or personal information"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "us",
    "t": "Carlisle Police (Ohio): callers posing as police officers say you have a warrant, missed a court date or a relative needs bail, and demand money or personal information to avoid arrest; police never call to demand payment"
   },
   {
@@ -1880,6 +1870,16 @@
    "d": "2026-12-04",
    "c": "in",
    "t": "Indore Crime Branch (India): fraudsters build trust over repeated calls and messages pitching a high-return solar business partnership, get money sent to a bank account, then go silent"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "de",
+   "t": "Heidekreis police (Lower Saxony): WhatsApp 'ghost pairing' - a message seemingly from a known contact or official sender links to a fake site that asks you to confirm your number and enter an 8-digit pairing code, linking the scammer's device; contacts then get money requests claiming the owner's bank transfer limit was reached"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "us",
+   "t": "USPS / Postal Inspection Service (holiday crime campaign): fake 'package cannot be delivered' texts seek personal and payment details, plus voice-cloned calls, counterfeit stamps sold online at 20-50% off, and look-alike charity sites"
   }
  ],
  "safePhrases": [
