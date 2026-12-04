@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-04T20:28",
+ "version": "2026-12-04T21:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1138,26 +1138,6 @@
  "recent": [
   {
    "d": "2026-12-01",
-   "c": "us",
-   "t": "Batesville Police (Arkansas): spoofed calls showing the police number, posing as officers, deputies or federal court officials, say you must pay immediately over a warrant or missed jury duty or face arrest; demand gift cards, crypto, wire transfers or one-time codes, and may keep you on the line while you drive to a bank"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "de",
-   "t": "Magdeburg police: people posing as postal or parcel couriers ring doorbells and ask for a glass of water ('Haben Sie ein Glas Wasser?') to get inside and scout the home and residents for later burglary; don't let strangers in"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "de",
-   "t": "Gifhorn police (Meinersen): fake charity collectors posing as German Red Cross (DRK) staff take a small cash donation in a car park, then press for your IBAN 'to record the donation' and later debit large amounts from the account"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "us",
-   "t": "Davidson County Sheriff's Office (North Carolina): callers posing as your bank's fraud department or federal agents (even 'FDIC') tell you to withdraw cash from several branches and hand it to a courier at a pharmacy; hang up and call your bank directly"
-  },
-  {
-   "d": "2026-12-01",
    "c": "br",
    "t": "Varzea Paulista police case (Sao Paulo): callers posing as Ministerio Publico, Federal Police and Central Bank staff say a bank card in your name is linked to the Banco Master investigation, ask for account data and balance screenshots, a Pix transfer 'to prove the lawful origin of the money', then a bank loan"
   },
@@ -1885,6 +1865,26 @@
    "d": "2026-12-04",
    "c": "de",
    "t": "Fuerstenfeldbruck police (Bavaria): fake police officers call saying you must help catch a fraudulent bank employee or that burglars struck nearby, then have you withdraw cash and leave it in a pot outside your door or in a bin near the station for pickup; real police never call from 110"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "de",
+   "t": "Landau police (Bad Bergzabern, Rhineland-Palatinate): surge of calls to older residents from people posing as police officers, seeking personal and financial details and cash or valuables; never hand money to strangers at the door"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "at",
+   "t": "Innsbruck police (Tyrol): callers posing as police officers, criminal investigators or clinic staff demand cash and valuables as 'bail' for a relative or for a relative's urgent hospital treatment"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "jp",
+   "t": "Japan Cybercrime Control Center (JC3): SMS and emails imitating Apple and Google sign-in alerts ('your account was signed in elsewhere', 'confirm your identity with a security code') lead to fake login pages that steal passwords and verification codes"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "pa",
+   "t": "Panama National Police (Christmas shopping): Marketplace listings for phones, computers, sound gear and vehicles at unusually low prices lure buyers or sellers to meetups where they are robbed, or ask for advance deposits with no guarantee"
   }
  ],
  "safePhrases": [
@@ -2097,3 +2097,4 @@
   }
  ]
 }
+
