@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-04T21:30",
+ "version": "2026-12-04T22:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1138,21 +1138,6 @@
  "recent": [
   {
    "d": "2026-12-01",
-   "c": "br",
-   "t": "Varzea Paulista police case (Sao Paulo): callers posing as Ministerio Publico, Federal Police and Central Bank staff say a bank card in your name is linked to the Banco Master investigation, ask for account data and balance screenshots, a Pix transfer 'to prove the lawful origin of the money', then a bank loan"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "hk",
-   "t": "HKMA/HKICL alert: fraudulent 'Buyer Online Protection' refund website impersonating Hong Kong Interbank Clearing Limited (refundplatform.lol) lures victims into a fake refund/order process to take payment and banking details"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "au",
-   "t": "ASIC: AI voice bots cold-call about superannuation, collect personal details and get agreement to follow-up calls that lead to risky super switches; hang up on unsolicited super calls"
-  },
-  {
-   "d": "2026-12-01",
    "c": "lu",
    "t": "Luxembourg police (Niederwampach): fake postman at the door says a parcel needs a small payment by bank transfer only, gets the senior to log into online banking, then takes money plus bank cards and PINs"
   },
@@ -1885,6 +1870,21 @@
    "d": "2026-12-04",
    "c": "pa",
    "t": "Panama National Police (Christmas shopping): Marketplace listings for phones, computers, sound gear and vehicles at unusually low prices lure buyers or sellers to meetups where they are robbed, or ask for advance deposits with no guarantee"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "ca",
+   "t": "Thunder Bay Police (Ontario): phone calls asking residents to donate to a 'teddy bear campaign' presented as a police fundraiser; police are not running it, do not pay"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "us",
+   "t": "Benton County Sheriff: emails titled 'Official Court Correspondence - Hearing Summon' say you are summoned to a hearing and urge you to click a link (no account needed) to review a legal document before you miss your court date; sender is not an official court domain"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "th",
+   "t": "Thailand (Whoscall, Revenue Department, police): December surge of SMS posing as Kerry, Flash Express, Thailand Post or cross-border couriers about a failed delivery or customs fee, Revenue Department tax-refund texts with links (it sends none), and AI-cloned relatives asking for transfers"
   }
  ],
  "safePhrases": [
@@ -2097,4 +2097,3 @@
   }
  ]
 }
-
