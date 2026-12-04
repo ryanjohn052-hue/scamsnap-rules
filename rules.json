@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-04T01:25",
+ "version": "2026-12-04T02:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1046,7 +1046,8 @@
   "ваш аккаунт госуслуг взломан",
   "deposit by card over the phone",
   "trust account details have changed",
-  "me he equivocado al meter tu número, ¿me lo reenvías?"
+  "me he equivocado al meter tu número, ¿me lo reenvías?",
+  "official regulatory verification stamp"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1128,26 +1129,6 @@
   "5492644080553"
  ],
  "recent": [
-  {
-   "d": "2026-11-30",
-   "c": "us",
-   "t": "Idaho Division of Veterans Services: postcards for a fake VA 'Veterans Savings Program' promising up to $185 a month ask you to call within five days, and texts say your VA profile is missing address information with a link to 'update records'; both seek Social Security numbers and dates of birth"
-  },
-  {
-   "d": "2026-11-30",
-   "c": "us",
-   "t": "Ward County Sheriff's Office (Texas): callers claiming to be with the sheriff's office demand money from residents; the office never calls to request or demand money"
-  },
-  {
-   "d": "2026-11-30",
-   "c": "us",
-   "t": "Better Business Bureau: surge in unsolicited calls, texts and voicemails offering 'preapproved loans' or guaranteed approval that demand upfront fees or sensitive personal information"
-  },
-  {
-   "d": "2026-11-30",
-   "c": "us",
-   "t": "Nevada State Contractors Board: fake emails posing as the board say licensees owe money and face legal consequences, demand immediate payment (sometimes in Bitcoin/crypto) and carry attachments that may contain malware"
-  },
   {
    "d": "2026-11-30",
    "c": "us",
@@ -1877,6 +1858,26 @@
    "d": "2026-12-03",
    "c": "hn",
    "t": "Honduras (Once Noticias): fake car buyer arranges to meet a seller halfway, then claims his vehicle broke down and asks the seller to send money via Tigo Money for the mechanic, promising to repay at the meeting"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "us",
+   "t": "Kansas State Treasurer's Office: fake notices with official-looking seals, letterhead and signatures demand a $1,000 fee for 'official regulatory verification stamps' to release unclaimed property; the office never charges to claim property"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "us",
+   "t": "Kwik Trip (Wisconsin/Midwest): fake social media posts using copied logos offer high-value Kwik Trip gift cards or anniversary giveaways and link to an outside site that steals logins, card numbers and personal details"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "us",
+   "t": "Utah State Tax Commission: automated calls and voicemails demand immediate payment of a fake unpaid traffic citation, threatening late fees and suspended driving privileges, with links to sites mimicking the Utah DMV"
+  },
+  {
+   "d": "2026-12-03",
+   "c": "gb",
+   "t": "Gloucestershire Constabulary (UK): phone calls from fraudsters posing as police officers target older people, alongside fake bank, HMRC/DWP and grandchild-in-trouble calls urging fast payment and secrecy"
   }
  ],
  "safePhrases": [
