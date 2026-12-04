@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-04T16:30",
+ "version": "2026-12-04T17:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1136,16 +1136,6 @@
   {
    "d": "2026-12-01",
    "c": "us",
-   "t": "Summers County Sheriff's Office (West Virginia): website impersonating Walmart offers holiday giveaways, gift cards and prizes, then asks for personal or banking details or a fee to claim the prize"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "us",
-   "t": "Neshoba County Sheriff (Mississippi): caller claiming to work for the sheriff's office says a loved one is in jail and can go home on an ankle monitor tonight if the family buys a Green Dot card and sends the code"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "us",
    "t": "Glasgow Police (Kentucky): unsolicited plain checks arrive by mail, one per household member, marked 'final attempt to notify', apparently to lure recipients into handing over bank account and routing numbers; the bank confirmed they are fraudulent"
   },
   {
@@ -1882,6 +1872,16 @@
    "d": "2026-12-04",
    "c": "ua",
    "t": "Ukraine NSDC: mass trap messages in Telegram groups invite members to 'move to a new channel', then ask for the Telegram login verification code to take over the account"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "us",
+   "t": "DoorDash data breach (phones, emails, delivery addresses exposed via AI-assisted attack): expect polished fake DoorDash texts, emails and calls using your real name and address that ask you to click a link or share a password or sign-in code"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "us",
+   "t": "Jefferson County Sheriff (Missouri): caller posing as an officer/captain 'Matt Moore' says you missed federal jury duty and will go to jail unless you pay a fine immediately, sends a fake document and a number to call"
   }
  ],
  "safePhrases": [
