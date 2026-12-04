@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-04T19:28",
+ "version": "2026-12-04T20:28",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1138,11 +1138,6 @@
  "recent": [
   {
    "d": "2026-12-01",
-   "c": "il",
-   "t": "Israel Securities Authority (via newsru.co.il): foreign scammers using foreign or Israeli-looking numbers pose as investment experts on Facebook, Instagram and TikTok, move you into WhatsApp/Telegram groups, then push an urgent 'hot tip' on a thinly traded foreign stock (pump and dump); later 'recovery' offers ask for purchase proof and bank details"
-  },
-  {
-   "d": "2026-12-01",
    "c": "us",
    "t": "Batesville Police (Arkansas): spoofed calls showing the police number, posing as officers, deputies or federal court officials, say you must pay immediately over a warrant or missed jury duty or face arrest; demand gift cards, crypto, wire transfers or one-time codes, and may keep you on the line while you drive to a bank"
   },
@@ -1885,6 +1880,11 @@
    "d": "2026-12-04",
    "c": "it",
    "t": "CERT-AgID (Italy): certified emails (PEC) posing as the Rome public prosecutor's office (Procura di Roma) or Polizia Postale, with a PDF 'court order' bearing stamps and signatures, demand hotels send guest lists, ID copies and payment card data (and real-estate agencies client contracts) within 12 hours, threatening legal action"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "de",
+   "t": "Fuerstenfeldbruck police (Bavaria): fake police officers call saying you must help catch a fraudulent bank employee or that burglars struck nearby, then have you withdraw cash and leave it in a pot outside your door or in a bin near the station for pickup; real police never call from 110"
   }
  ],
  "safePhrases": [
