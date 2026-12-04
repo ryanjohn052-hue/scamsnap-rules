@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-04T11:27",
+ "version": "2026-12-04T13:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1133,16 +1133,6 @@
  "recent": [
   {
    "d": "2026-12-01",
-   "c": "us",
-   "t": "Cottonwood County Sheriff's Department (Minnesota): bail bond scam, callers say a loved one is in jail and needs bail, and demand electronic payment or gift cards; bail is never posted over the phone"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "us",
-   "t": "Gage County Sheriff's Office (Nebraska): letter from fake Publishers Clearing House with a check (e.g. $9,700.50) for 'insurance and attorney fees' on a multi-million prize, demands the win be kept strictly confidential; secrecy and threats are red flags"
-  },
-  {
-   "d": "2026-12-01",
    "c": "in",
    "t": "Andaman cyber police complaint: Facebook ad for cheap dry fruit (4 kg for Rs 399) leads to a fake D-Mart site and app; installing the app plus calls posing as UCO Bank customer care ('press 1 if genuine, 2 if fraudulent') led to repeated PhonePe transfers draining the account"
   },
@@ -1880,6 +1870,16 @@
    "d": "2026-12-04",
    "c": "ru",
    "t": "F6 (via Lenta/78.ru): before New Year, fake sellers of red caviar and seafood posing as neighbours in local, building and dacha chats, as official suppliers or via ads in Telegram channels take prepayment for delicacies that never arrive; order only in official stores/apps, not via a messenger 'manager'"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "ph",
+   "t": "Philippines BIR: people posing as Bureau of Internal Revenue officers demand tax payments from business owners without a valid Letter of Authority (LOA); verify any audit or payment demand directly with your BIR Revenue District Office"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "ph",
+   "t": "Philippine National Police: AI-cloned voices (and possibly faked video calls) of relatives or friends say they are in trouble and urgently need money sent, pressuring you not to verify; call the person back on a known number"
   }
  ],
  "safePhrases": [
