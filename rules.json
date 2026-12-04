@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-04T09:22",
+ "version": "2026-12-04T09:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1133,16 +1133,6 @@
  "recent": [
   {
    "d": "2026-12-01",
-   "c": "ph",
-   "t": "Sagay and Escalante police (Negros Occidental, Philippines): impostors pose as the police chief, or as a 'doctor' close to him, and ask businesses and residents for money, donations or favors; the chief has authorized no one to solicit donations"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "us",
-   "t": "Better Business Bureau (GivingTuesday): overpayment scam on charities, a 'donor' sends a large check (e.g. $20,000) then claims a mistake and asks the nonprofit to wire most of it back before the check bounces"
-  },
-  {
-   "d": "2026-12-01",
    "c": "us",
    "t": "Indiana State Police (holiday warning): callers posing as government agencies, police or businesses tell you to buy gift cards to settle a debt or fee and read out the card numbers; also tampered gift cards on store racks are drained before use, so check packaging and barcodes"
   },
@@ -1880,6 +1870,16 @@
    "d": "2026-12-04",
    "c": "ru",
    "t": "Russia (RIA Novosti): fake tour-operator chatbots in messengers ask your holiday budget and send payment links for New Year tours, plus cloned hotel/holiday-base sites with low prices urging you to pay the booking urgently; the money goes to scammers"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "au",
+   "t": "Woolworths Group breach (up to 14 million records: names, birth dates, addresses, emails, phones, Everyday Rewards numbers): expect follow-up calls, texts and emails posing as Woolworths/Everyday Rewards or fake breach notices; IDCARE: verify via a separate channel, never give remote access or codes"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "in",
+   "t": "Indore Crime Branch (India): fraudsters build trust over repeated calls and messages pitching a high-return solar business partnership, get money sent to a bank account, then go silent"
   }
  ],
  "safePhrases": [
