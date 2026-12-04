@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-04T22:30",
+ "version": "2026-12-04T23:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1138,16 +1138,6 @@
  "recent": [
   {
    "d": "2026-12-01",
-   "c": "lu",
-   "t": "Luxembourg police (Niederwampach): fake postman at the door says a parcel needs a small payment by bank transfer only, gets the senior to log into online banking, then takes money plus bank cards and PINs"
-  },
-  {
-   "d": "2026-12-01",
-   "c": "de",
-   "t": "Polizei Nordhessen / Rhineland-Palatinate tax office: phishing emails and letters posing as Elster/Finanzamt with a 'Dokument aufrufen' button or QR code lead to fake MeinELSTER pages stealing logins, TANs and bank details; some follow up by phone as bank staff"
-  },
-  {
-   "d": "2026-12-01",
    "c": "il",
    "t": "Israel National Cyber Directorate: WhatsApp messages from foreign numbers posing as the Israel Tax Authority use your name and promise a refund you are owed; SMS posing as Israel Police demand payment of a traffic ticket via a link and threaten extra fines"
   },
@@ -1885,6 +1875,16 @@
    "d": "2026-12-04",
    "c": "th",
    "t": "Thailand (Whoscall, Revenue Department, police): December surge of SMS posing as Kerry, Flash Express, Thailand Post or cross-border couriers about a failed delivery or customs fee, Revenue Department tax-refund texts with links (it sends none), and AI-cloned relatives asking for transfers"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "us",
+   "t": "Indiana State Police: callers posing as government officials (e.g. FDIC) cite a sting operation, a family medical issue or your account being closed in a fraud probe, tell you to withdraw $10,000-$50,000 in cash and hand it to a courier who comes to collect it"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "ru",
+   "t": "Chelyabinsk police (GU MVD): fake messages styled as from schools and kindergartens ask parents to confirm their child's attendance at a New Year party via an online form link that steals personal and payment details"
   }
  ],
  "safePhrases": [
