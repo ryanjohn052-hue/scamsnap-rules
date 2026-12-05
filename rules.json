@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-05T01:30",
+ "version": "2026-12-05T02:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1138,26 +1138,6 @@
  "recent": [
   {
    "d": "2026-12-02",
-   "c": "ar",
-   "t": "Catamarca Provincial Police (cybercrime): fake holiday rentals for the Fiesta de la Virgen del Valle posted on social networks and WhatsApp using names, logos and photos of real lodgings (e.g. 'Aparts y Turismo Catamarca'), ask for an advance deposit by transfer or virtual wallet, then vanish"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "ar",
-   "t": "INSSSEP (Corrientes social security institute): calls and messages posing as its staff offer pharmacy refunds, prizes, receipts or help getting the digital credential, ask for personal and bank data, passwords and verification codes, then take loans in members' names; INSSSEP never uses WhatsApp for this"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "qa",
-   "t": "Qatar General Authority of Customs: emails and messaging-app texts say your shipment or parcel is pending or delayed and ask you to update personal data or pay fees via a link to complete customs clearance or delivery"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "us",
-   "t": "City of Duluth (Minnesota): fake emailed invoices for planning and zoning applications use real staff names and property addresses from public records and ask for payment, sometimes by wire transfer or gift card; verify with the city before paying"
-  },
-  {
-   "d": "2026-12-02",
    "c": "us",
    "t": "University of South Dakota Police: sextortion surge targeting students; flirty contact (often fake identity/location, new account with polished photos) moves you to another app, pressures for intimate photos, then demands money or threatens to share them with your contacts"
   },
@@ -1885,6 +1865,26 @@
    "d": "2026-12-04",
    "c": "us",
    "t": "Oklahoma City Police: grandparent scam where a caller says a loved one was in a car wreck, a fake attorney demands money (e.g. $12,500), the victim withdraws cash for a courier (sometimes an unwitting rideshare driver), then follow-up calls ask for more"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "us",
+   "t": "Virginia Lottery: calls, emails and social-media messages from fake lottery agents say you won a huge jackpot (sometimes with a luxury car) and demand 'taxes' or a 'vehicle transfer fee' by gift card or wire before you can collect; real winnings never require upfront payment"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "us",
+   "t": "County of San Luis Obispo (California): emails impersonating the Department of Planning and Building demand 'approval fees' from planning applicants by wire transfer; the County never requests wire payments"
+  },
+  {
+   "d": "2026-12-04",
+   "c": "us",
+   "t": "Macon County Sheriff's Office (Illinois): spoofed calls from fake lieutenants 'Barrows' and 'Flannery' say you must post a bond and demand bail payment over the phone"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "au",
+   "t": "ACCC/Scamwatch (Australia): fake parents post last-minute babysitting jobs on Facebook, move to WhatsApp and ask the sitter to buy nappies and gaming gift cards (e.g. Razer) on the way and send photos of the codes, promising repayment; nobody is home"
   }
  ],
  "safePhrases": [
