@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-05T14:30",
+ "version": "2026-12-05T15:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1142,16 +1142,6 @@
  "recent": [
   {
    "d": "2026-12-02",
-   "c": "uy",
-   "t": "BPS (Uruguay social security): WhatsApp calls using the BPS name and logo promise delivery of the year-end food basket for retirees and pensioners and ask for debit card details, PIN or personal key; BPS never asks for these"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "us",
-   "t": "H-E-B (Texas grocer) / BBB: Facebook, Instagram and TikTok posts promise free groceries, big gift cards or an H-E-B shopping spree if you click or share a link, then a quiz site offers chances to win a $500 gift card to harvest data; H-E-B runs no social media giveaways"
-  },
-  {
-   "d": "2026-12-02",
    "c": "za",
    "t": "SASSA (South Africa social grants): fake social media pages offering help with the R370 SRD grant around December payment dates use the agency's name to steal personal information and PINs"
   },
@@ -1889,6 +1879,16 @@
    "d": "2026-12-05",
    "c": "mx",
    "t": "SSPC cyber unit (Mexico): people who already lost money to a scam are contacted by fake authorities, lawyers or 'cybersecurity specialists' (some claiming foreign agencies) with forged documents and logos who say the money was found and demand upfront fees, taxes or commissions, bank codes or remote access to recover it"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "us",
+   "t": "Kentucky Court of Justice (Boyd County): callers posing as jail or court staff say a loved one can be released within 45 minutes if you pay a 'hardship bond' (e.g. $650) by Venmo, or threaten arrest over missed jury duty and demand payment; warrants are never served by phone, text or email"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "us",
+   "t": "Shenandoah County Sheriff's Office (Virginia): unexpected packages arrive at homes with no recipient name, then strangers come to collect them (fraudulent orders shipped to your address); do not hand them over, document and report"
   }
  ],
  "safePhrases": [
