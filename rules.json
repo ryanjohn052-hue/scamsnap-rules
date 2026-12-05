@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-05T22:40",
+ "version": "2026-12-05T23:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1147,11 +1147,6 @@
  "recent": [
   {
    "d": "2026-12-02",
-   "c": "es",
-   "t": "Guardia Civil Leon: callers posing as your bank say a fraud attempt was detected on your account and tell you to transfer your money to a new 'safe account' they provide"
-  },
-  {
-   "d": "2026-12-02",
    "c": "ar",
    "t": "Bariloche prosecutors (Argentina): callers posing as ANSES (by landline, mobile or WhatsApp) say you must update your proof of life at an office next morning and raise a dollar-exchange issue; a fake 'accountant' then visits to collect cash dollars, jewellery or valuables"
   },
@@ -1894,6 +1889,11 @@
    "d": "2026-12-05",
    "c": "es",
    "t": "Policía Nacional (Spain): callers or messages impersonating a public utility/state company say you have an outstanding debt and must transfer money right away to avoid service cuts or penalties; verify through the company's official channels"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "gb",
+   "t": "Royal Mail: fake 'Something for you' missed-delivery cards pushed through letterboxes ask you to scan a QR code and pay a small (e.g. £3) redelivery or customs fee on a copy of the Royal Mail site that steals bank details; genuine cards never ask for payment to rearrange delivery"
   }
  ],
  "safePhrases": [
