@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-05T04:25",
+ "version": "2026-12-05T05:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1139,21 +1139,6 @@
   {
    "d": "2026-12-02",
    "c": "us",
-   "t": "FBI Jacksonville / US Attorney N.D. Florida: holiday fake shopping sites that never deliver, AI-cloned voices, images and spoofed numbers, and calls claiming you missed jury duty and have an arrest warrant unless you pay"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "ru",
-   "t": "Russia (Integral institute via RIA): messenger/social media offers to book Ded Moroz and Snegurochka home visits cheaply, sometimes with video calls, demand prepayment then vanish before the date"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "ru",
-   "t": "Russian MVD cyberpolice: phishing links open pages that animate a fake hack of your Gosuslugi account (data stolen, SMS scanned, codes intercepted) and urge you to call a \"support service\" number that is really a scam call centre; check only via the official Gosuslugi site/app"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "us",
    "t": "Chicago (ABC7): callers, emails and letters posing as Social Security and Treasury agents say your SSN is tied to drug trafficking and money laundering, threaten to freeze accounts, tell you to withdraw savings and buy gold \"to keep it safe\", then collect the gold in person (gold bar scam)"
   },
   {
@@ -1885,6 +1870,21 @@
    "d": "2026-12-05",
    "c": "de",
    "t": "Lower Bavaria police (Niederbayern): wave of shock calls from people posing as police officers since Friday morning, pressuring residents to hand over cash or valuables; more calls expected, hang up if pressured"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "co",
+   "t": "SIMIT / Fedemunicipios (Colombia): SMS from short codes (e.g. 893181, 85980, 87295, 890911) impersonate SIMIT or a city mobility office about unpaid traffic fines, with links to fake payment pages that steal personal data and card payments"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "jp",
+   "t": "Hokkaido police (NHK): calls from a fake Japan Post customer center hand victims to fake police who say they are under investigation, a run of six cases in a week aimed at getting money or assets transferred"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "ph",
+   "t": "CICC / Scam Watch Pilipinas: Christmas warning on fake shopping sites and sellers, fake delivery notices, love, investment, charity, job, loan and travel scams and impersonators; report to the 1326 anti-scam hotline"
   }
  ],
  "safePhrases": [
