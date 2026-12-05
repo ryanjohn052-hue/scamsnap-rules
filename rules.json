@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-05T20:23",
+ "version": "2026-12-05T21:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1147,26 +1147,6 @@
  "recent": [
   {
    "d": "2026-12-02",
-   "c": "us",
-   "t": "Kinston Police (North Carolina): callers, possibly spoofing real law-enforcement numbers, say you have an arrest warrant for missing federal jury selection and demand thousands of dollars deposited into a Bitcoin ATM; police never demand payment by phone to clear a warrant"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "us",
-   "t": "Georgia Attorney General: holiday fake shopping sites and social-media ads, callers posing as government officials about taxes or identity demanding gift cards, wire or crypto, fake package-delivery texts linking to look-alike sites, tech-support callers seeking remote access, and fake charities"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "de",
-   "t": "Wesel district police (NRW): counterfeit bank letters, including registered mail with real bank branding, cite new security measures and demand you submit your online banking details by a deadline; banks never ask for login data this way"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "de",
-   "t": "Neubrandenburg police (Ruegen island): callers claim irregularities on your bank account or a suspicious order, ask for account data and the EC card PIN to 'prevent damage', then someone comes to your door to collect the bank card, sometimes also cash or jewellery"
-  },
-  {
-   "d": "2026-12-02",
    "c": "de",
    "t": "Westpfalz police (Kaiserslautern): caller from an unknown number says you joined a prize game and automatically signed a lottery contract, offers a 'special cancellation right' during the call and asks for your bank account details"
   },
@@ -1894,6 +1874,26 @@
    "d": "2026-12-05",
    "c": "ar",
    "t": "San Juan (Argentina): a contact 'Maica' joins local business WhatsApp groups offering 'safe and legitimate' crypto investments that turn a small deposit into a huge payout within minutes, with fake client screenshots and videos and pressure to pay today."
+  },
+  {
+   "d": "2026-12-05",
+   "c": "us",
+   "t": "New York State Police: 'swoop and squat' staged crashes on highways (e.g. NYS Thruway, Yonkers) - a driver cuts in front of you and brakes hard to cause a rear-end collision, then files fraudulent insurance and injury claims; use a dashcam and call police"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "lv",
+   "t": "Latvian State Police: year-end wave of calls from fake couriers (lost parcel) and utility providers (connection contract problem), fake Datamed screening sites promoted by paid search ads, fake 'positive cancer test' lab links and SMS saying your 2nd pension pillar is frozen - all ask you to log in via internet bank"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "us",
+   "t": "Lumpkin County Sheriff's Office (Georgia): callers tell families of people who were arrested that they must pay a bond or buy an ankle monitor for the inmate; the sheriff never calls asking for money, payment or personal information"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "world",
+   "t": "CTM360 'FameBait': sponsored social ads with AI images of MrBeast, Jake Paul or Post Malone claim the star 'just launched' an online casino with a $450 welcome bonus, linking to fake Google Play / App Store pages that install a web app and push 'jackpot' alerts to unlicensed casinos that block withdrawals until you deposit more"
   }
  ],
  "safePhrases": [
