@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-05T09:18",
+ "version": "2026-12-05T09:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1142,16 +1142,6 @@
  "recent": [
   {
    "d": "2026-12-02",
-   "c": "es",
-   "t": "Spanish National Police (Tenerife): messages posing as the municipal water company claim an unpaid bill and threaten to cut off supply unless you pay by transfer; may ask for contract numbers and threaten legal action"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "us",
-   "t": "FBI PSA: scammers posing as European venture capital investors court US startups for months (NDAs, letters of intent), invite them to Amsterdam or Barcelona, then demand proof of crypto holdings and ask for private keys or wallet connection to a malicious site to steal funds"
-  },
-  {
-   "d": "2026-12-02",
    "c": "de",
    "t": "Bad Koetzting police (Cham district): fake postal letters in the name of Raiffeisenbank Bad Koetzting ask businesses and clubs to have their stored business data checked and confirm their trade registration via a printed QR code, aiming to steal online banking logins; the bank sent no such letters"
   },
@@ -1889,6 +1879,16 @@
    "d": "2026-12-05",
    "c": "us",
    "t": "Casper Police (Wyoming): 'virtual kidnapping' calls claim a family member is being held and demand ransom, often by money order (one resident sent over $10,000); check on the loved one directly and do not pay"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "ec",
+   "t": "UAFE (Ecuador financial analysis unit): fake officials using forged documents, logos and real officials' names, often via personal WhatsApp numbers, announce international transfers waiting to be credited and demand advance 'administrative' or processing fees; UAFE never asks for money"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "us",
+   "t": "Chattooga County Sheriff (Georgia): holiday calls, texts, emails and social messages claim an unpaid bill, fine or family emergency and tell you to buy gift cards and send the numbers on the back; police and government never take gift cards"
   }
  ],
  "safePhrases": [
