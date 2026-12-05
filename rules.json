@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-05T02:26",
+ "version": "2026-12-05T04:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1139,11 +1139,6 @@
   {
    "d": "2026-12-02",
    "c": "us",
-   "t": "University of South Dakota Police: sextortion surge targeting students; flirty contact (often fake identity/location, new account with polished photos) moves you to another app, pressures for intimate photos, then demands money or threatens to share them with your contacts"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "us",
    "t": "FBI Jacksonville / US Attorney N.D. Florida: holiday fake shopping sites that never deliver, AI-cloned voices, images and spoofed numbers, and calls claiming you missed jury duty and have an arrest warrant unless you pay"
   },
   {
@@ -1885,6 +1880,11 @@
    "d": "2026-12-05",
    "c": "au",
    "t": "ACCC/Scamwatch (Australia): fake parents post last-minute babysitting jobs on Facebook, move to WhatsApp and ask the sitter to buy nappies and gaming gift cards (e.g. Razer) on the way and send photos of the codes, promising repayment; nobody is home"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "de",
+   "t": "Lower Bavaria police (Niederbayern): wave of shock calls from people posing as police officers since Friday morning, pressuring residents to hand over cash or valuables; more calls expected, hang up if pressured"
   }
  ],
  "safePhrases": [
