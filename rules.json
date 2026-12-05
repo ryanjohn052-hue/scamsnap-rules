@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-05T23:26",
+ "version": "2026-12-06T00:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1147,16 +1147,6 @@
  "recent": [
   {
    "d": "2026-12-02",
-   "c": "ar",
-   "t": "Bariloche prosecutors (Argentina): callers posing as ANSES (by landline, mobile or WhatsApp) say you must update your proof of life at an office next morning and raise a dollar-exchange issue; a fake 'accountant' then visits to collect cash dollars, jewellery or valuables"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "sg",
-   "t": "Singapore Police advisory: business email compromise - emails posing as your CEO or boss ask you to buy gift cards with your own money (reimbursed later) and send the codes; messages from spoofed vendor accounts say their bank details changed and ask to pay to an 'updated' account"
-  },
-  {
-   "d": "2026-12-02",
    "c": "us",
    "t": "Washoe County Sheriff's Office (Nevada): callers using real deputy or supervisor names and spoofed caller ID claim a warrant or missed jury duty, threaten arrest and demand immediate payment by gift card, crypto or wire, sometimes telling you to withdraw cash and stay on the line"
   },
@@ -1894,6 +1884,16 @@
    "d": "2026-12-05",
    "c": "gb",
    "t": "Royal Mail: fake 'Something for you' missed-delivery cards pushed through letterboxes ask you to scan a QR code and pay a small (e.g. £3) redelivery or customs fee on a copy of the Royal Mail site that steals bank details; genuine cards never ask for payment to rearrange delivery"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "us",
+   "t": "Chippewa County Sheriff and Bloomer Police (Wisconsin): calls from a fake 'Sergeant Walker' demand fines for missed jury duty or warrants by phone, and fake Xcel Energy / Bloomer Electric staff threaten shut-off unless a past-due bill is paid by gift card"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "world",
+   "t": "Apple: fake 'your Apple Account is compromised' security alerts by email, text or iPhone browser pop-up lead to fake sign-in pages or ask for your password or verification code; check only by signing in at account.apple.com"
   }
  ],
  "safePhrases": [
