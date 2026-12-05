@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-05T07:25",
+ "version": "2026-12-05T08:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1140,16 +1140,6 @@
  "recent": [
   {
    "d": "2026-12-02",
-   "c": "us",
-   "t": "Louisiana and six other state attorneys general: holiday texts claim a package delivery problem and link to look-alike shipping-company sites asking you to pay a redelivery fee; never pay redelivery fees through a text link"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "us",
-   "t": "Boston Police: holiday phishing emails and texts posing as Amazon or Apple offer fake giveaways or free gift cards, or say your account was compromised, to steal personal data or install malware; watch for slightly altered sender addresses"
-  },
-  {
-   "d": "2026-12-02",
    "c": "es",
    "t": "Spanish National Police (Tenerife): messages posing as the municipal water company claim an unpaid bill and threaten to cut off supply unless you pay by transfer; may ask for contract numbers and threaten legal action"
   },
@@ -1887,6 +1877,16 @@
    "d": "2026-12-05",
    "c": "om",
    "t": "Royal Oman Police (Traffic): iMessages titled 'Traffic Violation Notice' say a speed camera caught you, offer a 50% discount if you pay within 24 hours via a lookalike site (rop.govom.ink) that steals bank card details, and threaten court referral"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "gb",
+   "t": "Sussex Police: callers spoofing genuine police numbers (sometimes naming a different police unit) claim to be Sussex Police officers and ask for personal and sensitive information; police never ask for passwords, bank details or PINs by phone"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "us",
+   "t": "Casper Police (Wyoming): 'virtual kidnapping' calls claim a family member is being held and demand ransom, often by money order (one resident sent over $10,000); check on the loved one directly and do not pay"
   }
  ],
  "safePhrases": [
