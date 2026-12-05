@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-05T18:42",
+ "version": "2026-12-05T19:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1057,7 +1057,8 @@
   "la anonima plus",
   "phone number registered in your name is being used",
   "hearing summon",
-  "guilford county sheriff's department barcode"
+  "guilford county sheriff's department barcode",
+  "comiencen hoy y aseguren su inversión"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1138,19 +1139,10 @@
   "542644080521",
   "5492644080521",
   "542644080553",
-  "5492644080553"
+  "5492644080553",
+  "34638632498"
  ],
  "recent": [
-  {
-   "d": "2026-12-02",
-   "c": "us",
-   "t": "Horry County Sheriff's Office (South Carolina): callers pretending to be deputies phone relatives of people just booked into jail, repeatedly over a day, demanding payment for a bond or drug treatment; bonds are paid only in person or via the booking department"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "us",
-   "t": "FBI Richmond: holiday shopping scams - fake shops and social-media ads, scam paid search ads above real results, bogus marketplace listings, fake charities, non-delivery, and sellers demanding wire transfers or gift cards"
-  },
   {
    "d": "2026-12-02",
    "c": "us",
@@ -1890,6 +1882,16 @@
    "d": "2026-12-05",
    "c": "fr",
    "t": "Orne gendarmerie (Normandy, France): several complaints this weekend over 'fake courier' fraud - callers posing as your bank or police say your card is compromised and send a courier to your home to collect the card (and PIN); banks never collect cards"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "es",
+   "t": "Arahal Local Police (Seville, Spain): vishing calls from 638 632 498 posing as your bank or another trusted service ask for account numbers and card PINs; hang up and call your bank."
+  },
+  {
+   "d": "2026-12-05",
+   "c": "ar",
+   "t": "San Juan (Argentina): a contact 'Maica' joins local business WhatsApp groups offering 'safe and legitimate' crypto investments that turn a small deposit into a huge payout within minutes, with fake client screenshots and videos and pressure to pay today."
   }
  ],
  "safePhrases": [
