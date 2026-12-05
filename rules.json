@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-05T13:26",
+ "version": "2026-12-05T14:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1142,11 +1142,6 @@
  "recent": [
   {
    "d": "2026-12-02",
-   "c": "us",
-   "t": "Athens County Sheriff's Office (Ohio): calls spoofing the sheriff's office number, callers posing as deputies with fake names and badge numbers say you have a warrant or missed court and demand money by wire or money card or banking info; deputies never call about warrants"
-  },
-  {
-   "d": "2026-12-02",
    "c": "uy",
    "t": "BPS (Uruguay social security): WhatsApp calls using the BPS name and logo promise delivery of the year-end food basket for retirees and pensioners and ask for debit card details, PIN or personal key; BPS never asks for these"
   },
@@ -1889,6 +1884,11 @@
    "d": "2026-12-05",
    "c": "world",
    "t": "Interpol: scam centres now staffed from 90 countries (incl. Arab states) use callers with your own dialect and deepfake video calls from fake police stations or banks to get bank details; also fake overseas jobs (customer service, translation, marketing, $1,000-1,500/month plus free housing and flights) that trap recruits"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "mx",
+   "t": "SSPC cyber unit (Mexico): people who already lost money to a scam are contacted by fake authorities, lawyers or 'cybersecurity specialists' (some claiming foreign agencies) with forged documents and logos who say the money was found and demand upfront fees, taxes or commissions, bank codes or remote access to recover it"
   }
  ],
  "safePhrases": [
