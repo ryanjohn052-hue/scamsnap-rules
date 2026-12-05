@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-05T12:35",
+ "version": "2026-12-05T13:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1142,16 +1142,6 @@
  "recent": [
   {
    "d": "2026-12-02",
-   "c": "de",
-   "t": "Bayreuth police: criminals take over WhatsApp accounts (possibly via a manipulated link) and message the owner's contacts in existing chats asking for money or urgent financial help; call the sender to verify and never share confirmation codes"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "us",
-   "t": "St. John Lutheran Church, Luxemburg (Wisconsin) / BBB / local police: texts posing as the church pastor ('Could you do me a favor?') ask members to buy Apple gift cards that evening, supposedly for hospital cancer patients"
-  },
-  {
-   "d": "2026-12-02",
    "c": "us",
    "t": "Athens County Sheriff's Office (Ohio): calls spoofing the sheriff's office number, callers posing as deputies with fake names and badge numbers say you have a warrant or missed court and demand money by wire or money card or banking info; deputies never call about warrants"
   },
@@ -1889,6 +1879,16 @@
    "d": "2026-12-05",
    "c": "us",
    "t": "FBI Cincinnati (Ohio): holiday wave of non-delivery scams (paid items never arrive), counterfeit goods sold as genuine, gift cards bought off unofficial sites and demanded as payment, and fake charity websites or pushy donation requests"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "us",
+   "t": "FBI Richmond (Virginia): holiday warning on paid-for goods that never ship, fake shopping sites and social-media ads, sellers pressured to ship before payment clears, fake charities and gift-card promotions, and texts or emails about orders or deliveries asking for fees, passwords or bank details"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "world",
+   "t": "Interpol: scam centres now staffed from 90 countries (incl. Arab states) use callers with your own dialect and deepfake video calls from fake police stations or banks to get bank details; also fake overseas jobs (customer service, translation, marketing, $1,000-1,500/month plus free housing and flights) that trap recruits"
   }
  ],
  "safePhrases": [
