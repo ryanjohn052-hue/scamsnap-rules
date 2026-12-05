@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-05T17:31",
+ "version": "2026-12-05T18:42",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1144,16 +1144,6 @@
   {
    "d": "2026-12-02",
    "c": "us",
-   "t": "Washington County Sheriff's Office: callers posing as officers (real names, fake badge numbers, spoofed caller ID) say you have a warrant, missed jury duty or ignored a court order and demand payment by gift cards, crypto/Bitcoin ATM, wire, Zelle, Cash App or Venmo to avoid arrest"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "us",
-   "t": "Oregon OSHA: fraudulent texts to employers cite a 'safety notice' saying the employer must take action and include a fake link; verify with Oregon OSHA directly and only trust .gov sites"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "us",
    "t": "Horry County Sheriff's Office (South Carolina): callers pretending to be deputies phone relatives of people just booked into jail, repeatedly over a day, demanding payment for a bond or drug treatment; bonds are paid only in person or via the booking department"
   },
   {
@@ -1890,6 +1880,16 @@
    "d": "2026-12-05",
    "c": "us",
    "t": "Burlington/Guilford County (North Carolina): caller posing as a sheriff's deputy says you missed grand jury duty and face arrest, then emails barcodes labeled 'Guilford County Sheriff's Department Barcode' from a Gmail 'Office of Attorney General' account to load cash via the Chime app at stores"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "br",
+   "t": "Detran / CNH Digital (Brazil, national): WhatsApp messages from foreign numbers (e.g. Colombian) claim pending charges on your vehicle or driver's licence (CNH) and threaten suspension, with a fake protocol number and a link to a Denatran look-alike page asking for your CPF and mobile number"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "fr",
+   "t": "Orne gendarmerie (Normandy, France): several complaints this weekend over 'fake courier' fraud - callers posing as your bank or police say your card is compromised and send a courier to your home to collect the card (and PIN); banks never collect cards"
   }
  ],
  "safePhrases": [
