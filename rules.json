@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-05T10:30",
+ "version": "2026-12-05T11:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1142,16 +1142,6 @@
  "recent": [
   {
    "d": "2026-12-02",
-   "c": "pt",
-   "t": "PSP (Portuguese police): holiday-season fake rental ads on online platforms with attractive photos, below-market prices and real addresses push you to pay a deposit or reservation by bank transfer before visiting, then vanish; rental fraud reports up 16%"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "de",
-   "t": "Wiesbaden police: caller posing as police says a burglary is imminent and a colleague will come by; a man then arrives and takes the senior's gold jewellery and coins 'to photograph them'; also fake telecom workers entering homes to steal jewellery"
-  },
-  {
-   "d": "2026-12-02",
    "c": "de",
    "t": "Verbraucherzentrale NRW / apoBank: fake bank letters sent by registered mail or fax (apoBank, also Volks- und Raiffeisenbanken) say you must confirm your data or access will be blocked, with a QR code leading to a copied bank site that steals login details"
   },
@@ -1889,6 +1879,16 @@
    "d": "2026-12-05",
    "c": "us",
    "t": "BBB with Tampa Electric, Peoples Gas and Duke Energy Florida: impostor utility websites and fake customer-service numbers planted in search results and AI answers; calls, texts and emails demand immediate payment or account credentials"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "us",
+   "t": "FBI San Diego: calls from fake bank or card-company staff hand you to a fake FBI agent (spoofed field-office numbers, fake badge numbers, FBI seals on video calls) who says you are tied to illegal gun buys or cartel money laundering and demands payment or bank details"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "hk",
+   "t": "HKICPA data breach (about 110,000 members and students: names, ID, addresses, contacts, emails): expect calls, emails, texts and links posing as HKICPA asking for personal data, account details or logins; report to HK Police Anti-Scam Helpline 18222"
   }
  ],
  "safePhrases": [
