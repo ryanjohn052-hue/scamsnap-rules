@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-05T09:50",
+ "version": "2026-12-05T10:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1142,16 +1142,6 @@
  "recent": [
   {
    "d": "2026-12-02",
-   "c": "de",
-   "t": "Bad Koetzting police (Cham district): fake postal letters in the name of Raiffeisenbank Bad Koetzting ask businesses and clubs to have their stored business data checked and confirm their trade registration via a printed QR code, aiming to steal online banking logins; the bank sent no such letters"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "es",
-   "t": "University of Seville: at least 20,000 phishing emails to students using the university logo and a fake PDF invoice demand 350 euros in 'mandatory administrative fees' by urgent bank transfer to a foreign account; the university only requests payments via its electronic office"
-  },
-  {
-   "d": "2026-12-02",
    "c": "pt",
    "t": "PSP (Portuguese police): holiday-season fake rental ads on online platforms with attractive photos, below-market prices and real addresses push you to pay a deposit or reservation by bank transfer before visiting, then vanish; rental fraud reports up 16%"
   },
@@ -1889,6 +1879,16 @@
    "d": "2026-12-05",
    "c": "us",
    "t": "Chattooga County Sheriff (Georgia): holiday calls, texts, emails and social messages claim an unpaid bill, fine or family emergency and tell you to buy gift cards and send the numbers on the back; police and government never take gift cards"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "kz",
+   "t": "East Kazakhstan police cyber unit: callers posing as a polyclinic say your district doctor is being changed and ask you to turn on your camera for a 'video check', capturing your face and personal data to take out loans in your name"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "us",
+   "t": "BBB with Tampa Electric, Peoples Gas and Duke Energy Florida: impostor utility websites and fake customer-service numbers planted in search results and AI answers; calls, texts and emails demand immediate payment or account credentials"
   }
  ],
  "safePhrases": [
