@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-05T05:35",
+ "version": "2026-12-05T07:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1107,7 +1107,9 @@
   "usps-customs-pay.com",
   "gov.mc",
   "walmartwishgift.com",
-  "refundplatform.lol"
+  "refundplatform.lol",
+  "rop.govom.ink",
+  "govom.click"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1136,11 +1138,6 @@
   "5492644080553"
  ],
  "recent": [
-  {
-   "d": "2026-12-02",
-   "c": "us",
-   "t": "Chicago (ABC7): callers, emails and letters posing as Social Security and Treasury agents say your SSN is tied to drug trafficking and money laundering, threaten to freeze accounts, tell you to withdraw savings and buy gold \"to keep it safe\", then collect the gold in person (gold bar scam)"
-  },
   {
    "d": "2026-12-02",
    "c": "us",
@@ -1885,6 +1882,11 @@
    "d": "2026-12-05",
    "c": "ph",
    "t": "CICC / Scam Watch Pilipinas: Christmas warning on fake shopping sites and sellers, fake delivery notices, love, investment, charity, job, loan and travel scams and impersonators; report to the 1326 anti-scam hotline"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "om",
+   "t": "Royal Oman Police (Traffic): iMessages titled 'Traffic Violation Notice' say a speed camera caught you, offer a 50% discount if you pay within 24 hours via a lookalike site (rop.govom.ink) that steals bank card details, and threaten court referral"
   }
  ],
  "safePhrases": [
