@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-05T11:30",
+ "version": "2026-12-05T12:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1143,16 +1143,6 @@
   {
    "d": "2026-12-02",
    "c": "de",
-   "t": "Verbraucherzentrale NRW / apoBank: fake bank letters sent by registered mail or fax (apoBank, also Volks- und Raiffeisenbanken) say you must confirm your data or access will be blocked, with a QR code leading to a copied bank site that steals login details"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "de",
-   "t": "Rotenburg (Wuemme) police: at least 14 calls in one day from fake police officers claiming a burglary happened nearby and you are also at risk, aiming to get cash, jewellery and valuables handed over; police never ask about your assets by phone"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "de",
    "t": "Bayreuth police: criminals take over WhatsApp accounts (possibly via a manipulated link) and message the owner's contacts in existing chats asking for money or urgent financial help; call the sender to verify and never share confirmation codes"
   },
   {
@@ -1889,6 +1879,16 @@
    "d": "2026-12-05",
    "c": "hk",
    "t": "HKICPA data breach (about 110,000 members and students: names, ID, addresses, contacts, emails): expect calls, emails, texts and links posing as HKICPA asking for personal data, account details or logins; report to HK Police Anti-Scam Helpline 18222"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "at",
+   "t": "Klagenfurt police (Carinthia, Austria): caller posing as a bank employee says unauthorised withdrawals just hit your account and the money can be recovered, then talks you into approving several transactions in your online-banking app that send tens of thousands of euros to other accounts"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "us",
+   "t": "FBI Cincinnati (Ohio): holiday wave of non-delivery scams (paid items never arrive), counterfeit goods sold as genuine, gift cards bought off unofficial sites and demanded as payment, and fake charity websites or pushy donation requests"
   }
  ],
  "safePhrases": [
