@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-06T00:25",
+ "version": "2026-12-06T01:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1148,16 +1148,6 @@
   {
    "d": "2026-12-02",
    "c": "us",
-   "t": "Washoe County Sheriff's Office (Nevada): callers using real deputy or supervisor names and spoofed caller ID claim a warrant or missed jury duty, threaten arrest and demand immediate payment by gift card, crypto or wire, sometimes telling you to withdraw cash and stay on the line"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "us",
-   "t": "Lower Saucon Township (Pennsylvania) / FBI: emails posing as the township planning department send invoices citing your real permit, zoning application or property address and demand urgent permit fees by wire, peer-to-peer payment or crypto, threatening permit delays"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "us",
    "t": "Hopkinton (Rhode Island) town: emails from a non-town address (e.g. ending @usa.com) pose as the town planner or planning/zoning staff and send planning applicants an invoice to pay, possibly also asking for personal information"
   },
   {
@@ -1894,6 +1884,16 @@
    "d": "2026-12-05",
    "c": "world",
    "t": "Apple: fake 'your Apple Account is compromised' security alerts by email, text or iPhone browser pop-up lead to fake sign-in pages or ask for your password or verification code; check only by signing in at account.apple.com"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "world",
+   "t": "Superb (Danish restaurant booking platform) breach, ~30,000 diners in 20 European countries (Denmark, Norway, Italy): WhatsApp, SMS and email messages using your real name and booking demand up to EUR 200 within 24 hours to 'confirm' a reservation, linking to fake payment pages that take card details; call the restaurant yourself"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "us",
+   "t": "Juneau County Sheriff's Office (Wisconsin): spoofed calls from fake 'Deputy Meyer' / 'Deputy Monroe' demand electronic (ankle) monitoring fees by credit card or Venmo; the office has no electronic monitoring program and never calls for such fees"
   }
  ],
  "safePhrases": [
