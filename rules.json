@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-05T21:35",
+ "version": "2026-12-05T22:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1147,16 +1147,6 @@
  "recent": [
   {
    "d": "2026-12-02",
-   "c": "de",
-   "t": "Westpfalz police (Kaiserslautern): caller from an unknown number says you joined a prize game and automatically signed a lottery contract, offers a 'special cancellation right' during the call and asks for your bank account details"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "de",
-   "t": "LKA Schleswig-Holstein: highly personalised phishing emails, SMS and WhatsApp messages copying municipal administrations or holiday-apartment/hotel booking platforms, referencing real bookings or appointments, with near-identical sender addresses and links, asking for payment, personal data or logins"
-  },
-  {
-   "d": "2026-12-02",
    "c": "es",
    "t": "Guardia Civil Leon: callers posing as your bank say a fraud attempt was detected on your account and tell you to transfer your money to a new 'safe account' they provide"
   },
@@ -1894,6 +1884,16 @@
    "d": "2026-12-05",
    "c": "world",
    "t": "CTM360 'FameBait': sponsored social ads with AI images of MrBeast, Jake Paul or Post Malone claim the star 'just launched' an online casino with a $450 welcome bonus, linking to fake Google Play / App Store pages that install a web app and push 'jackpot' alerts to unlicensed casinos that block withdrawals until you deposit more"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "us",
+   "t": "Brunswick County Sheriff (North Carolina): residents receive fabricated 'federal arrest warrant' documents with government seals, signatures and case numbers, threatening immediate arrest unless a large payment is made, often via Bitcoin/crypto kiosks, with orders to stay on the line and tell no one"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "es",
+   "t": "Policía Nacional (Spain): callers or messages impersonating a public utility/state company say you have an outstanding debt and must transfer money right away to avoid service cuts or penalties; verify through the company's official channels"
   }
  ],
  "safePhrases": [
