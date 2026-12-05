@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-05T15:27",
+ "version": "2026-12-05T17:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1056,7 +1056,8 @@
   "la anónima plus",
   "la anonima plus",
   "phone number registered in your name is being used",
-  "hearing summon"
+  "hearing summon",
+  "guilford county sheriff's department barcode"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1140,16 +1141,6 @@
   "5492644080553"
  ],
  "recent": [
-  {
-   "d": "2026-12-02",
-   "c": "za",
-   "t": "SASSA (South Africa social grants): fake social media pages offering help with the R370 SRD grant around December payment dates use the agency's name to steal personal information and PINs"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "us",
-   "t": "Michigan Lottery: holiday letters, emails, texts or calls say you won a big prize but must first pay a fee (cashier's check, transfer or cash), or a fake winner offers to share winnings for money, then more fees are demanded"
-  },
   {
    "d": "2026-12-02",
    "c": "us",
@@ -1889,6 +1880,16 @@
    "d": "2026-12-05",
    "c": "us",
    "t": "Shenandoah County Sheriff's Office (Virginia): unexpected packages arrive at homes with no recipient name, then strangers come to collect them (fraudulent orders shipped to your address); do not hand them over, document and report"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "ye",
+   "t": "Hadramout Wadi and Desert Police (Yemen): sellers receive photos of genuine bank deposit slips altered with editing/AI tools (beneficiary, amount, date) as fake proof of payment in sales deals; a slip photo never proves the transfer arrived"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "us",
+   "t": "Burlington/Guilford County (North Carolina): caller posing as a sheriff's deputy says you missed grand jury duty and face arrest, then emails barcodes labeled 'Guilford County Sheriff's Department Barcode' from a Gmail 'Office of Attorney General' account to load cash via the Chime app at stores"
   }
  ],
  "safePhrases": [
