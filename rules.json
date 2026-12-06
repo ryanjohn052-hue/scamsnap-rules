@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-06T05:26",
+ "version": "2026-12-06T06:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1115,7 +1115,9 @@
   "walmartwishgift.com",
   "refundplatform.lol",
   "rop.govom.ink",
-  "govom.click"
+  "govom.click",
+  "school-battles.com",
+  "minidancer.biz.id"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1145,16 +1147,6 @@
   "34638632498"
  ],
  "recent": [
-  {
-   "d": "2026-12-02",
-   "c": "us",
-   "t": "Boston Police holiday alert: texts mimicking FedEx, UPS, USPS or Amazon say a package could not be delivered, or that your account is locked or a refund/overpayment is owed, and ask you to click a link or call a number to steal personal and payment details"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "de",
-   "t": "Suhl police (Thuringia): caller posing as a court employee says your daughter caused a fatal accident and will be jailed unless bail is paid; a senior handed EUR 40,000 cash to a stranger at her building entrance"
-  },
   {
    "d": "2026-12-02",
    "c": "us",
@@ -1894,6 +1886,16 @@
    "d": "2026-12-06",
    "c": "in",
    "t": "Dehradun (India): caller posing as a MakeMyTrip agent sells a cheap Lakshadweep holiday package for late December, takes payment in several UPI/net-banking instalments, then switches off his phone; book only through the official app or site"
+  },
+  {
+   "d": "2026-12-06",
+   "c": "us",
+   "t": "Estherville police (Iowa): callers claiming to be from the 'Mexican Mafia' tell parents their child is being held and will be killed unless money is wired right away (virtual kidnapping); hang up and contact your child directly"
+  },
+  {
+   "d": "2026-12-06",
+   "c": "at",
+   "t": "Salzburg police (Austria): WhatsApp message from a friend's hijacked account asks you to vote for a young dancer in an online contest; the fake voting page asks for your phone number and an 8-digit pairing code/QR that links your WhatsApp to the scammers, who then ask your contacts for urgent transfers (e.g. dental bill)"
   }
  ],
  "safePhrases": [
