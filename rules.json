@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-06T18:30",
+ "version": "2026-12-06T19:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1160,11 +1160,6 @@
  "recent": [
   {
    "d": "2026-12-03",
-   "c": "jp",
-   "t": "Council of Anti-Phishing Japan: fake emails impersonating the Council itself claim to help prevent phishing damage and push links to install a malicious app; do not open the links"
-  },
-  {
-   "d": "2026-12-03",
    "c": "co",
    "t": "Unidad para las Victimas (Colombia): emails from Gmail accounts (e.g. named 'Unida En linea') send fake official resolutions announcing a compensation payment, ask for a power of attorney, your home address with a signed document, or small fees; real emails end in @unidadvictimas.gov.co"
   },
@@ -1907,6 +1902,11 @@
    "d": "2026-12-06",
    "c": "ru",
    "t": "Murmansk operational HQ (Russia): links to fake Gosuslugi pages (incl. a fake 'My health' section) show a video of your SMS codes 'leaking' and urge you to call a fake support number, then fake tech support, bank or police staff push you to transfer money or hand cash to a courier"
+  },
+  {
+   "d": "2026-12-06",
+   "c": "ph",
+   "t": "Comelec (Philippines): people falsely claiming to represent Comelec Chairman George Garcia solicit money or Christmas donations to be sent to a private bank account; the chairman's office authorized no solicitations - ignore and do not click links"
   }
  ],
  "safePhrases": [
