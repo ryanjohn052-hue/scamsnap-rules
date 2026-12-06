@@ -57,12 +57,17 @@
     if (D.officialBrand(host) || D.isGov(host) || D.isPopular(host)) return null;
     if (D.isTenant && D.isTenant(host)) host = D.registrable(host);
     var tk = tokens(host.replace(/\.[a-z]{2,}$/, ''));
+    var reg = D.registrable(host), regTk = tokens(reg.split('.')[0]);
+    var TOOLS = /\b(transcript|thumbnail|grabber|download|downloader|converter|mp3|mp4|video|videos|saver|viewer|stats|fan|fans|news|blog|watch|whats|guide|wiki|tips|forum|academy|tools|toolkit|unblocked|roms|music|lyrics|charts)\b/;
     var STRONG = /^(secure|security|login|log|signin|sign|verify|verification|validate|confirm|update|account|accounts|billing|refund|refunds|wallet|auth|kyc|unlock|locked|suspend|suspended|recovery|reset|support|helpdesk)$/;
     var strongLure = function (b) { var re = D.WEAK_BRANDS && D.WEAK_BRANDS[b] ? STRONG : LURE; return tk.some(function (t) { return t !== b && re.test(t); }); };
     for (var b in BR) {
       var key = b.replace(/-/g, '');
       if (officialFor(b, host)) return null;
-      var hit = tk.some(function (t) {
+      // Shop names only count in the site's own name ("iphone.example.jp" is not a fake Apple shop).
+      var words = D.BRANDS[b] ? tk : regTk;
+      if (TOOLS.test(regTk.join(' ')) && !strongLure(b)) continue;
+      var hit = words.some(function (t) {
         if (t === b || t === key) return true;
         if (BR[b].weak || key.length < 5) return false;
         // "amazondeals", "paypalsecure", "secure-paypal" glued together

@@ -105,7 +105,7 @@
     chase: ['chase.com', 'jpmorganchase.com', 'jpmorgan.com'], wellsfargo: ['wellsfargo.com', 'wellsfargojobs.com'], bankofamerica: ['bankofamerica.com', 'bofa.com'], citi: ['citi.com', 'citibank.com'],
     hsbc: ['hsbc.com', 'hsbc.co.uk', 'hsbc.com.hk', '*', 'hsbc.bank.in', '*'], barclays: ['barclays.co.uk', 'barclays.com', 'barclaysus.com', 'barclays', '*'], lloyds: ['lloydsbank.com', 'lloydsbankinggroup.com', 'lloydsbank.co.uk', 'lloydsbank.com', 'lloydsbankinggroup.com'],
     natwest: ['natwest.com', 'natwestgroup.com', '*'], santander: ['santander.com', 'santander.co.uk', 'santander.com.br', 'santander.es', '*', 'santanderopenacademy.com', 'santanderconsumerusa.com', 'gruposantander.es', 'bancosantander.es', 'santanderfinanciamentos.com.br', '*'], revolut: ['revolut.com', 'revolut.me'],
-    wise: ['wise.com'], monzo: ['monzo.com'], sberbank: ['sberbank.ru', 'sber.ru', 'sberbank.com', 'sber.ru', '*'], sber: ['sber.ru', 'sberbank.ru', 'sber.ru', 'sberbank.ru'],
+    wise: ['wise.com'], monzo: ['monzo.com'], sberbank: ['sberbank.ru', 'sber.ru', 'sberbank.com', 'sber.ru', '*', 'sber-bank.by'], sber: ['sber.ru', 'sberbank.ru', 'sber.ru', 'sberbank.ru'],
     tinkoff: ['tinkoff.ru', 'tbank.ru'], vtb: ['vtb.ru', '*'], alfabank: ['alfabank.ru', '*'], privatbank: ['privatbank.ua'], monobank: ['monobank.ua'],
     westernunion: ['westernunion.com'], moneygram: ['moneygram.com'], visa: ['visa.com', '*'], mastercard: ['mastercard.com', 'mastercard.us', '*'],
     americanexpress: ['americanexpress.com', 'aexp.com'], amex: ['americanexpress.com'],
@@ -113,7 +113,7 @@
     kucoin: ['kucoin.com'], crypto: ['crypto.com'], metamask: ['metamask.io'], trustwallet: ['trustwallet.com'], ledger: ['ledger.com'],
     trezor: ['trezor.io'], phantom: ['phantom.app', 'phantom.com'], uniswap: ['uniswap.org', 'app.uniswap.org'], opensea: ['opensea.io'],
     steam: ['steampowered.com', 'steamcommunity.com'], steamcommunity: ['steamcommunity.com'], roblox: ['roblox.com'], epicgames: ['epicgames.com'],
-    linkedin: ['linkedin.com', 'lnkd.in'], tiktok: ['tiktok.com'], twitter: ['twitter.com', 'x.com', 't.co'],
+    linkedin: ['linkedin.com', 'lnkd.in'], tiktok: ['tiktok.com', 'tiktokshop.com', 'tiktokshopglobalselling.com'], twitter: ['twitter.com', 'x.com', 't.co'],
     yandex: ['yandex.ru', 'yandex.com', 'ya.ru', '*', 'yandex', '*'], vk: ['vk.com', 'vk.ru'], ozon: ['ozon.ru', '*'], wildberries: ['wildberries.ru', 'wb.ru'], avito: ['avito.ru', '*'],
     gosuslugi: ['gosuslugi.ru'], noon: ['noon.com', 'noon.partners', 'noon.team'], careem: ['careem.com'], stcpay: ['stcpay.com.sa'],
     // Israel
@@ -130,7 +130,7 @@
   // Platforms where anyone can create a page. Their name says nothing about who made the page.
   // Big service companies whose sub-addresses carry their customers' names ("youtube.fandom.com", "lowes.syf.com").
   var TENANT = ['fandom.com', 'medallia.com', 'paradox.ai', 'dlocal.com', 'syf.com', 'myworkdayjobs.com', 'icims.com', 'exceedlms.com', 'softonic.com',
-    'uptodown.com', 'aptoide.com', 'mcas.ms', 'app.link', 'discoveryeducation.com', 'schoology.com', 'zuvio.com.tw', 'thsrc.com.tw', 'medrefill.com', 'cashstar.com'];
+    'uptodown.com', 'aptoide.com', 'mcas.ms', 'app.link', 'discoveryeducation.com', 'schoology.com', 'zuvio.com.tw', 'thsrc.com.tw', 'medrefill.com', 'cashstar.com', 'token.io'];
   function isTenant(host) { var h = cleanHost(host); return TENANT.some(function (d) { return h !== d && endsWith(h, d); }); }
 
   var HOSTING = ['sites.google.com', 'docs.google.com', 'forms.gle', 'drive.google.com', 'storage.googleapis.com', 'firebaseapp.com',
@@ -146,7 +146,7 @@
     'shrtco.de', 'urlz.fr', 'tinu.be', 'shorturl.com', 'clck.ru', 'qps.ru', 'u.to', 's.id', 'lnk.to', 'buff.ly', 'surl.li', 'lihi.cc', 'reurl.cc'];
 
   // Large, well-established sites (beyond the brands above). Pages on these are not "unknown websites".
-  var POPULAR = [
+  var POPULAR = ['9to5google.com', 'telegram.hr', 'lloydsonline.com.au', 'whats-on-netflix.com', 'cell.com', 'supercell.com',
     // 1.9.8: couriers, shops and banks in Europe whose real notifications were flagged before (their own sites only).
     'postnl.nl', 'postnl.com', 'myhermes.de', 'hermesworld.com', 'amzn.eu', 'amazon.de', 'amazon.fr', 'amazon.es', 'amazon.it', 'amazon.nl', 'amazon.pl',
     'amazon.com.br', 'ameli.fr', 'seur.com', 'seur.io', 'gls-group.eu', 'gls-group.com', 'gls-spain.es', 'gls-italy.com', 'dpd.de', 'dpd.fr', 'dpd.nl', 'dpd.com',

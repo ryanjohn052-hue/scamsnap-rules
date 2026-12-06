@@ -94,14 +94,17 @@
   // A brand glued to words fake sites add ("paypalsecure", "amazon-refund24"). Other glued words ("revolution", "purchase",
   // "petroleum", "telegramme", "teleamazonas") are ordinary words that happen to contain a brand name: not counted.
   var GLUE = /^(login|log|signin|sign|secure|security|verify|verification|validate|confirm|update|account|accounts|support|help|helpdesk|service|services|customer|care|official|online|web|app|pay|payment|payments|billing|bill|refund|refunds|gift|gifts|promo|bonus|reward|rewards|wallet|auth|kyc|track|tracking|delivery|parcel|post|sale|sales|deal|deals|shop|store|offer|offers|free|win|winner|prize|claim|unlock|locked|suspend|suspended|alert|alerts|notice|recovery|reset|id|team|cs|my|us|uk|eu|usa|global|vip|express|plus|new|now|center|centre|portal|mail|card|cards|bank|banking|hk|in|ru|br|mx|de|fr|es|it|cn|jp|ca|au|tr|the|get|go)+$/;
+  var TOOL_WORDS = /\b(transcript|thumbnail|grabber|download|downloader|converter|mp3|mp4|video|videos|saver|viewer|stats|fan|fans|news|blog|watch|whats|guide|wiki|tips|forum|academy|tools|toolkit|unblocked|roms|music|lyrics|charts)\b/;
   function gluedBrand(t, b) {
     var i = t.indexOf(b);
     if (i === -1 || t === b) return false;
     var rest = (t.slice(0, i) + t.slice(i + b.length)).replace(/[0-9]/g, '');
     return rest === '' || GLUE.test(rest);
   }
-  function brandInHost(host) {
-    var tokens = host.split(/[.\-_]/).filter(Boolean);
+  function brandInHost(host, isPath) {
+    // The ending (".com", ".co.uk") is not part of the name: "cell.com" is not "cellcom".
+    var reg0 = isPath ? '' : D.registrable(host), tld = reg0.indexOf('.') === -1 ? '' : reg0.slice(reg0.indexOf('.'));
+    var tokens = (tld && host.slice(-tld.length) === tld ? host.slice(0, -tld.length) : host).split(/[.\-_]/).filter(Boolean);
     // Customer pages on big service sites ("youtube.fandom.com", "lowes.syf.com"): only the site's own name counts.
     var tenant = D.isTenant && D.isTenant(host);
     var regTokens = D.registrable(host).split(/[.\-_]/);
@@ -115,6 +118,8 @@
       if (!inTokens && !inFlat) return false;
       if (tenant && regTokens.indexOf(b) === -1 && !regTokens.some(function (t) { return gluedBrand(t, b); })) return false;
       if (weak && !(inTokens && LOGIN_WORDS.test(host))) return false;
+      // Fan sites and tools named after a brand ("youtube-transcript.io", "whats-on-netflix.com"): the brand is described, not copied.
+      if (inTokens && !LOGIN_WORDS.test(host) && TOOL_WORDS.test(regTokens.join(' ')) && regTokens.indexOf(b) !== -1) return false;
       if (D.brandOfficial(b, host)) return false;
       found = b; return true;
     });
@@ -159,7 +164,7 @@
     if (D.isHosting(host)) {
       s.push({ id: 'hosting', sev: 'info' });
       // A free page-builder page that uses a brand's name ("sites.google.com/view/paypal-help").
-      var pathBrand = brandInHost(l.path.toLowerCase().replace(/[\/]/g, '.'));
+      var pathBrand = brandInHost(l.path.toLowerCase().replace(/[\/]/g, '.'), true);
       if (pathBrand && !D.isHosting(pathBrand)) s.push({ id: 'brand', sev: 'strong', p: { brand: prettyBrand(pathBrand) } });
     }
     if (DOWNLOAD.test(l.path)) s.push({ id: 'download', sev: /\.(apk|xapk|exe|msi|scr|bat|cmd|vbs|ps1|jar)$/i.test(l.path) ? 'strong' : 'medium' });
