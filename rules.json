@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-06T22:35",
+ "version": "2026-12-06T23:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1161,21 +1161,6 @@
  "recent": [
   {
    "d": "2026-12-03",
-   "c": "ru",
-   "t": "Irkutsk city administration: fake tour-company websites sell cheap New Year trips to Veliky Ustyug (and tickets to New Year plays, concerts and ice shows); after paying by link the trip or ticket does not exist"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "de",
-   "t": "Apolda police (Thuringia, via LPI Jena): shock call says your son and his wife caused a crash in which a pregnant woman died and demands bail (EUR 22,000) 'to prevent imprisonment'; an 88-year-old handed EUR 20,000 to a stranger"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "de",
-   "t": "Rhein-Sieg police (Niederkassel): Russian-speaking callers, first a fake Bundesbank employee then a fake police officer, say a loan was taken out in your name and must be repaid quickly, then send a 'police officer' to collect your cash or even your whole safe"
-  },
-  {
-   "d": "2026-12-03",
    "c": "de",
    "t": "Nordhausen police (Sondershausen): man posing as a criminal police (Kripo) officer comes to the door, is let in and steals cash and jewellery; never let strangers in or hand valuables over 'for inspection'"
   },
@@ -1805,6 +1790,11 @@
    "t": "Central Bank of Kuwait: official-sounding texts or calls threaten unpaid fines, a travel ban or legal action and demand immediate payment via a link or a phone number; ignore them and check fines only through official government apps"
   },
   {
+   "d": "2026-12-05",
+   "c": "us",
+   "t": "Las Vegas hotels (Golden Nugget, Circa, The D) after a third-party booking-data breach: texts and WhatsApp messages quoting your real reservation ask you to 'validate' it via a link, pay a temporary card authorization within 24 hours or give card details/codes, or the room is cancelled; hotels never confirm bookings this way"
+  },
+  {
    "d": "2026-12-06",
    "c": "in",
    "t": "Dehradun (India): caller posing as a MakeMyTrip agent sells a cheap Lakshadweep holiday package for late December, takes payment in several UPI/net-banking instalments, then switches off his phone; book only through the official app or site"
@@ -1908,6 +1898,16 @@
    "d": "2026-12-06",
    "c": "gb",
    "t": "Middlesbrough Trading Standards / Which?: WhatsApp messages that seem to come from a contact offer a free M&S Christmas food hamper or Cadbury treats; the link leads to a fake survey site that collects your personal details and asks you to forward it to your contacts"
+  },
+  {
+   "d": "2026-12-06",
+   "c": "ua",
+   "t": "National Bank of Ukraine: spoofed calls or texts showing a real bank number (sometimes a robot voice asking you to contact a 'bank specialist') claim suspicious operations on your account and ask for SMS codes, CVV2/CVC2 or online-banking login; hang up and call the bank yourself"
+  },
+  {
+   "d": "2026-12-06",
+   "c": "de",
+   "t": "Rottenburg police (Lower Bavaria): hijacked WhatsApp/messenger accounts message the owner's contacts asking for money to pay supposedly open invoices; accounts are taken over via links or fake websites - call the person before paying"
   }
  ],
  "safePhrases": [
