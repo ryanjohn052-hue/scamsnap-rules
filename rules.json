@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-06T19:30",
+ "version": "2026-12-06T20:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1069,7 +1069,8 @@
   "aldi shopper benefits team",
   "datenabgleich: termin für ein kurzes telefonat",
   "handlungsbedarf: ihr kontozugang wird bald eingeschränkt",
-  "steuerliche festsetzung 2025 – ergebnis der prüfung"
+  "steuerliche festsetzung 2025 – ergebnis der prüfung",
+  "استنادا إلى أحكام قانون السير وفي حال عدم تسوية هذه المخالفة قبل نهاية اليوم"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1158,31 +1159,6 @@
   "34638632498"
  ],
  "recent": [
-  {
-   "d": "2026-12-03",
-   "c": "co",
-   "t": "Unidad para las Victimas (Colombia): emails from Gmail accounts (e.g. named 'Unida En linea') send fake official resolutions announcing a compensation payment, ask for a power of attorney, your home address with a signed document, or small fees; real emails end in @unidadvictimas.gov.co"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "cy",
-   "t": "Cyprus Civil Defence: SMS from sender name 'CY ALERT' claims you owe a vehicle/traffic fine and asks you to pay through a link; the real CY ALERT system never asks for payments"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "de",
-   "t": "Rhein-Erft police (Bergheim): caller posing as a bank employee reports unusual account activity, offers to reverse the transfers together, has you install a remote-access program and log into online banking, then empties the account"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "ca",
-   "t": "Upper Ottawa Valley OPP (Ontario): grandparent scam resurging - call says your grandchild is in legal trouble, a fake 'bondsman' comes to your home to collect bail cash, or you are pushed to pay by money transfer or crypto and told not to check with family"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "de",
-   "t": "Bamberg police (Upper Franconia): caller posing as a hospital doctor says your daughter is in the emergency room and needs money for an urgent operation; a collector then picks up cash or jewellery at a street meeting point"
-  },
   {
    "d": "2026-12-03",
    "c": "de",
@@ -1907,6 +1883,31 @@
    "d": "2026-12-06",
    "c": "ph",
    "t": "Comelec (Philippines): people falsely claiming to represent Comelec Chairman George Garcia solicit money or Christmas donations to be sent to a private bank account; the chairman's office authorized no solicitations - ignore and do not click links"
+  },
+  {
+   "d": "2026-12-06",
+   "c": "ru",
+   "t": "Federation Council (Sen. Sheikin): after New Year shows are cancelled, messages naming the real show and date offer a ticket 'refund' via a link that asks for card details and an SMS code, which actually confirms a payment or transfer; check refunds only on the theatre's official site or where you bought"
+  },
+  {
+   "d": "2026-12-06",
+   "c": "de",
+   "t": "Nordhausen police (Thuringia): TikTok profile posing as a famous Hollywood actor promises a parcel with EUR 150,000 cash, then demands prepaid gift-card codes for 'delivery fees'; celebrities never send cash parcels"
+  },
+  {
+   "d": "2026-12-06",
+   "c": "us",
+   "t": "FTC: home-warranty mailers marked 'final notice' / 'immediate response required' pose as notices from your mortgage servicer or electric utility to push an optional warranty contract; call your lender or utility on the number from your statement"
+  },
+  {
+   "d": "2026-12-06",
+   "c": "world",
+   "t": "Trezor (crypto wallet) shipping-partner breach (~27,000 orders): scam calls, texts, emails or letters quote real order details; Trezor never cold-calls or asks for your wallet backup/recovery seed - contact support only via its website"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "lb",
+   "t": "Lebanese ISF: SMS posing as Liban Post says an unpaid traffic fine will double by end of day and go to a traffic judge, with a fake payment link"
   }
  ],
  "safePhrases": [
