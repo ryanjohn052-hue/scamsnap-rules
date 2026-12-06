@@ -45,6 +45,8 @@
     if (p.length <= 2) return h;
     var last2 = p.slice(-2).join('.');
     if (MULTI.indexOf(last2) !== -1) return p.slice(-3).join('.');
+    // Any country ending with a common second level (walmart.co.cr, adidas.co.ma, walmart.com.gt).
+    if (/^(co|com|net|org|gov|gob|edu|ac|or|ne|go)\.[a-z]{2}$/.test(last2)) return p.slice(-3).join('.');
     return last2;
   }
   // The name part of the registrable domain: "paypal" for "paypal.co.uk"
@@ -60,7 +62,7 @@
     'gob.ar', 'gob.pe', 'gob.cl', 'gob.ec', 'gov.br', 'gov.co', 'gc.ca', 'canada.ca', 'gov.au', 'govt.nz', 'go.jp', 'go.kr',
     'gov.in', 'nic.in', 'gov.cn', 'gov.hk', 'gov.sg', 'gov.my', 'go.th', 'gov.ph', 'go.id', 'gov.vn', 'gov.pk', 'gov.za',
     'gov.ng', 'go.ke', 'gov.eg', 'gov.sa', 'gov.ae', 'gov.tr', 'gov.ua', 'gov.by', 'gov.qa', 'gov.kw', 'gov.jo', 'gov.lb',
-    'gov.ma', 'gov.tn', 'gv.at', 'gov.pl', 'gov.gr', 'gov.cy', 'gov.mt', 'gov.ie', 'bund.de', 'admin.ch', 'gov.it',
+    'gov.ma', 'gov.tn', 'gov.pt', 'gv.at', 'gov.pl', 'gov.gr', 'gov.cy', 'gov.mt', 'gov.ie', 'bund.de', 'admin.ch', 'gov.it',
     'europa.eu', 'gosuslugi.ru', 'kremlin.ru', 'nalog.gov.ru', 'gov.ru', 'gov.kz', 'gov.az', 'gov.ge', 'gov.am'];
 
   // Well-known brands: name -> official registrable domains. A brand that owns its name in many countries
@@ -69,51 +71,51 @@
     paypal: ['paypal.com', 'paypal.me', 'paypalobjects.com', '*'],
     amazon: ['amazon.com', 'amazon.co.uk', 'amazon.de', 'amazon.fr', 'amazon.es', 'amazon.it', 'amazon.ca', 'amazon.com.au',
       'amazon.co.jp', 'amazon.in', 'amazon.com.br', 'amazon.com.mx', 'amazon.ae', 'amazon.sa', 'amazon.nl', 'amazon.pl',
-      'amazon.se', 'amazon.com.tr', 'amazon.eg', 'amazon.sg', 'amazon.com.be', 'amzn.to', 'amzn.com', 'amazonaws.com', 'a.co', '*', 'aboutamazon.com', 'amazon'],
+      'amazon.se', 'amazon.com.tr', 'amazon.eg', 'amazon.sg', 'amazon.com.be', 'amzn.to', 'amzn.com', 'amazonaws.com', 'a.co', '*', 'aboutamazon.com', 'amazon', 'amazon.jobs', 'jobsatamazon.co.uk', 'amazonlogistics.eu', 'amazon.dev', 'amazon.work', 'amazonoperations.app', 'amazonfiretvapp.com'],
     apple: ['apple.com', 'icloud.com', 'apple.co', 'mzstatic.com', '*', 'icloud.com.cn', 'apple'],
     icloud: ['icloud.com'],
     microsoft: ['microsoft.com', 'live.com', 'outlook.com', 'office.com', 'microsoftonline.com', 'office365.com', 'msn.com', 'aka.ms', 'bing.com', '*', 'microsoft365.com', 'microsoft'],
     outlook: ['outlook.com', 'live.com', 'microsoft.com', 'office.com'],
     office365: ['office.com', 'microsoft.com', 'office365.com'],
-    google: ['google.com', 'goo.gl', 'g.co', 'youtube.com', 'gmail.com', 'googleusercontent.com', 'google.play', 'google', 'goog', 'youtube', 'android', 'chrome', '*', 'googleadservices.com', 'googleapis.com', 'gstatic.com'],
+    google: ['google.com', 'goo.gl', 'g.co', 'youtube.com', 'gmail.com', 'googleusercontent.com', 'google.play', 'google', 'goog', 'youtube', 'android', 'chrome', '*', 'googleadservices.com', 'googleapis.com', 'gstatic.com', 'withgoogle.com', 'google.dev', 'googleblog.com', 'googleapps.com', 'googlevideo.com'],
     gmail: ['gmail.com', 'google.com'],
-    youtube: ['youtube.com', 'youtu.be'],
-    facebook: ['facebook.com', 'fb.com', 'fb.me', 'messenger.com', 'meta.com'],
+    youtube: ['youtube.com', 'youtu.be', 'youtube-nocookie.com', 'youtubekids.com', 'youtube'],
+    facebook: ['facebook.com', 'fb.com', 'fb.me', 'messenger.com', 'meta.com', 'facebookblueprint.com'],
     instagram: ['instagram.com'],
     whatsapp: ['whatsapp.com', 'whatsapp.net', 'wa.me'],
-    telegram: ['telegram.org', 't.me', 'telegram.me'],
+    telegram: ['telegram.org', 't.me', 'telegram.me', 'telegram.dog', 'telegram.me', 'telegram.org', 't.me'],
     netflix: ['netflix.com', 'nflxext.com', '*'],
     spotify: ['spotify.com'],
     ebay: ['ebay.com', 'ebay.co.uk', 'ebay.de', 'ebay.fr', 'ebay.it', 'ebay.es', 'ebay.com.au', 'ebay.ca', '*'],
-    aliexpress: ['aliexpress.com', 'aliexpress.ru', 'alibaba.com'],
-    alibaba: ['alibaba.com', 'aliexpress.com'],
-    temu: ['temu.com'], shein: ['shein.com', 'shein.co.uk'],
+    aliexpress: ['aliexpress.com', 'aliexpress.ru', 'alibaba.com', 'aliexpress.us', 'aliexpress.ru'],
+    alibaba: ['alibaba.com', 'aliexpress.com', 'alibabacloud.com', '*'],
+    temu: ['temu.com'], shein: ['shein.com', 'shein.co.uk', 'sheinindia.in', '*'],
     mercadolibre: ['mercadolibre.com', 'mercadolibre.com.ar', 'mercadolibre.com.mx', 'mercadolibre.com.co', 'mercadolibre.cl', 'mercadolivre.com.br', 'mercadopago.com', '*'],
     mercadopago: ['mercadopago.com', 'mercadopago.com.ar', 'mercadopago.com.mx', 'mercadopago.com.br', '*'],
     booking: ['booking.com'], airbnb: ['airbnb.com', 'airbnb.co.uk', '*'],
     dhl: ['dhl.com', 'dhl.de', 'dhl.co.uk', 'dhl.fr', 'dhl.co.il', 'dhl.nl', '*', 'dhl'],
-    fedex: ['fedex.com'], ups: ['ups.com'], usps: ['usps.com', 'usps.gov'], tnt: ['tnt.com'],
+    fedex: ['fedex.com'], ups: ['ups.com'], usps: ['usps.com', 'usps.gov'], tnt: ['tnt.com', '*'],
     royalmail: ['royalmail.com', 'royalmail.co.uk'], evri: ['evri.com'], parcelforce: ['parcelforce.com'],
-    laposte: ['laposte.fr', 'laposte.net'], chronopost: ['chronopost.fr'], correos: ['correos.es', 'correos.com'],
-    poste: ['poste.it'], posteitaliane: ['poste.it'], deutschepost: ['deutschepost.de'], canadapost: ['canadapost-postescanada.ca', 'canadapost.ca'],
+    laposte: ['laposte.fr', 'laposte.net', 'lapostemobile.fr', 'laposte.net'], chronopost: ['chronopost.fr'], correos: ['correos.es', 'correos.com', 'correosexpress.com', 'correosexpress.es', 'correos.cl'],
+    poste: ['poste.it'], posteitaliane: ['poste.it', 'posteitaliane.it', 'poste.it'], deutschepost: ['deutschepost.de'], canadapost: ['canadapost-postescanada.ca', 'canadapost.ca'],
     auspost: ['auspost.com.au'], israelpost: ['israelpost.co.il'], pochta: ['pochta.ru'], novaposhta: ['novaposhta.ua', 'nova.global'],
     aramex: ['aramex.com'],
-    hmrc: ['gov.uk'], irs: ['irs.gov'], dvla: ['gov.uk'], ezpass: ['e-zpassny.com', 'ezpassnj.com', 'e-zpassiag.com', 'ezpassva.com', 'ezpassmd.com', 'paytollnow.com'],
+    hmrc: ['gov.uk'], irs: ['irs.gov'], dvla: ['gov.uk'], ezpass: ['e-zpassny.com', 'ezpassnj.com', 'e-zpassiag.com', 'ezpassva.com', 'ezpassmd.com', 'paytollnow.com', 'paturnpike.com'],
     sunpass: ['sunpass.com'], fastrak: ['bayareafastrak.org', 'thetollroads.com'],
-    chase: ['chase.com'], wellsfargo: ['wellsfargo.com'], bankofamerica: ['bankofamerica.com', 'bofa.com'], citi: ['citi.com', 'citibank.com'],
-    hsbc: ['hsbc.com', 'hsbc.co.uk', 'hsbc.com.hk', '*'], barclays: ['barclays.co.uk', 'barclays.com'], lloyds: ['lloydsbank.com', 'lloydsbankinggroup.com'],
-    natwest: ['natwest.com'], santander: ['santander.com', 'santander.co.uk', 'santander.com.br', 'santander.es', '*'], revolut: ['revolut.com', 'revolut.me'],
-    wise: ['wise.com'], monzo: ['monzo.com'], sberbank: ['sberbank.ru', 'sber.ru', 'sberbank.com'], sber: ['sber.ru', 'sberbank.ru'],
-    tinkoff: ['tinkoff.ru', 'tbank.ru'], vtb: ['vtb.ru'], alfabank: ['alfabank.ru'], privatbank: ['privatbank.ua'], monobank: ['monobank.ua'],
+    chase: ['chase.com', 'jpmorganchase.com', 'jpmorgan.com'], wellsfargo: ['wellsfargo.com', 'wellsfargojobs.com'], bankofamerica: ['bankofamerica.com', 'bofa.com'], citi: ['citi.com', 'citibank.com'],
+    hsbc: ['hsbc.com', 'hsbc.co.uk', 'hsbc.com.hk', '*', 'hsbc.bank.in', '*'], barclays: ['barclays.co.uk', 'barclays.com', 'barclaysus.com', 'barclays', '*'], lloyds: ['lloydsbank.com', 'lloydsbankinggroup.com', 'lloydsbank.co.uk', 'lloydsbank.com', 'lloydsbankinggroup.com'],
+    natwest: ['natwest.com', 'natwestgroup.com', '*'], santander: ['santander.com', 'santander.co.uk', 'santander.com.br', 'santander.es', '*', 'santanderopenacademy.com', 'santanderconsumerusa.com', 'gruposantander.es', 'bancosantander.es', 'santanderfinanciamentos.com.br', '*'], revolut: ['revolut.com', 'revolut.me'],
+    wise: ['wise.com'], monzo: ['monzo.com'], sberbank: ['sberbank.ru', 'sber.ru', 'sberbank.com', 'sber.ru', '*'], sber: ['sber.ru', 'sberbank.ru', 'sber.ru', 'sberbank.ru'],
+    tinkoff: ['tinkoff.ru', 'tbank.ru'], vtb: ['vtb.ru', '*'], alfabank: ['alfabank.ru', '*'], privatbank: ['privatbank.ua'], monobank: ['monobank.ua'],
     westernunion: ['westernunion.com'], moneygram: ['moneygram.com'], visa: ['visa.com', '*'], mastercard: ['mastercard.com', 'mastercard.us', '*'],
     americanexpress: ['americanexpress.com', 'aexp.com'], amex: ['americanexpress.com'],
-    coinbase: ['coinbase.com'], binance: ['binance.com', 'binance.us'], kraken: ['kraken.com'], bybit: ['bybit.com'], okx: ['okx.com'],
+    coinbase: ['coinbase.com'], binance: ['binance.com', 'binance.us', '*'], kraken: ['kraken.com'], bybit: ['bybit.com'], okx: ['okx.com'],
     kucoin: ['kucoin.com'], crypto: ['crypto.com'], metamask: ['metamask.io'], trustwallet: ['trustwallet.com'], ledger: ['ledger.com'],
     trezor: ['trezor.io'], phantom: ['phantom.app', 'phantom.com'], uniswap: ['uniswap.org', 'app.uniswap.org'], opensea: ['opensea.io'],
     steam: ['steampowered.com', 'steamcommunity.com'], steamcommunity: ['steamcommunity.com'], roblox: ['roblox.com'], epicgames: ['epicgames.com'],
     linkedin: ['linkedin.com', 'lnkd.in'], tiktok: ['tiktok.com'], twitter: ['twitter.com', 'x.com', 't.co'],
-    yandex: ['yandex.ru', 'yandex.com', 'ya.ru', '*'], vk: ['vk.com', 'vk.ru'], ozon: ['ozon.ru'], wildberries: ['wildberries.ru', 'wb.ru'], avito: ['avito.ru'],
-    gosuslugi: ['gosuslugi.ru'], noon: ['noon.com'], careem: ['careem.com'], stcpay: ['stcpay.com.sa'],
+    yandex: ['yandex.ru', 'yandex.com', 'ya.ru', '*', 'yandex', '*'], vk: ['vk.com', 'vk.ru'], ozon: ['ozon.ru', '*'], wildberries: ['wildberries.ru', 'wb.ru'], avito: ['avito.ru', '*'],
+    gosuslugi: ['gosuslugi.ru'], noon: ['noon.com', 'noon.partners', 'noon.team'], careem: ['careem.com'], stcpay: ['stcpay.com.sa'],
     // Israel
     leumi: ['leumi.co.il', 'bankleumi.co.il', 'leumit.co.il'], poalim: ['bankhapoalim.co.il', 'poalim.co.il'], bankhapoalim: ['bankhapoalim.co.il'],
     discount: ['discountbank.co.il', 'telebank.co.il'], discountbank: ['discountbank.co.il'], mizrahi: ['mizrahi-tefahot.co.il'],
@@ -123,9 +125,14 @@
     meuhedet: ['meuhedet.co.il'], doar: ['israelpost.co.il']
   };
   // Brand names that are also ordinary words: only count as a brand if the address also uses login/payment words.
-  var WEAK_BRANDS = { cal: 1, max: 1, bit: 1, partner: 1, discount: 1, apple: 1, crypto: 1, visa: 1, poste: 1, wise: 1, booking: 1, ups: 1, citi: 1, steam: 1, vk: 1, google: 0 };
+  var WEAK_BRANDS = { cal: 1, max: 1, bit: 1, partner: 1, discount: 1, apple: 1, crypto: 1, visa: 1, poste: 1, wise: 1, booking: 1, ups: 1, citi: 1, steam: 1, vk: 1, google: 0, irs: 1, iec: 1, doar: 1, tnt: 1, noon: 1, btl: 1 };
 
   // Platforms where anyone can create a page. Their name says nothing about who made the page.
+  // Big service companies whose sub-addresses carry their customers' names ("youtube.fandom.com", "lowes.syf.com").
+  var TENANT = ['fandom.com', 'medallia.com', 'paradox.ai', 'dlocal.com', 'syf.com', 'myworkdayjobs.com', 'icims.com', 'exceedlms.com', 'softonic.com',
+    'uptodown.com', 'aptoide.com', 'mcas.ms', 'app.link', 'discoveryeducation.com', 'schoology.com', 'zuvio.com.tw', 'thsrc.com.tw', 'medrefill.com', 'cashstar.com'];
+  function isTenant(host) { var h = cleanHost(host); return TENANT.some(function (d) { return h !== d && endsWith(h, d); }); }
+
   var HOSTING = ['sites.google.com', 'docs.google.com', 'forms.gle', 'drive.google.com', 'storage.googleapis.com', 'firebaseapp.com',
     'web.app', 'appspot.com', 'github.io', 'gitlab.io', 'pages.dev', 'workers.dev', 'vercel.app', 'netlify.app', 'herokuapp.com',
     'onrender.com', 'glitch.me', 'repl.co', 'wixsite.com', 'weebly.com', 'blogspot.com', 'wordpress.com', 'square.site', 'webflow.io',
@@ -186,7 +193,7 @@
 
   g.MGDomains = {
     cleanHost: cleanHost, registrable: registrable, label: label, isIp: isIp, isGov: isGov, isHosting: isHosting,
-    isShortener: isShortener, officialBrand: officialBrand, isPopular: isPopular, isKnownOfficial: isKnownOfficial,
+    isShortener: isShortener, isTenant: isTenant, officialBrand: officialBrand, isPopular: isPopular, isKnownOfficial: isKnownOfficial,
     brandOfficial: brandOfficial, BRANDS: BRANDS, WEAK_BRANDS: WEAK_BRANDS
   };
 })(typeof window !== 'undefined' ? window : globalThis);

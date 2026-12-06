@@ -91,16 +91,29 @@
 
   function deLeet(s) { return s.replace(/0/g, 'o').replace(/1/g, 'l').replace(/3/g, 'e').replace(/4/g, 'a').replace(/5/g, 's').replace(/7/g, 't').replace(/\$/g, 's').replace(/rn/g, 'm').replace(/vv/g, 'w'); }
 
+  // A brand glued to words fake sites add ("paypalsecure", "amazon-refund24"). Other glued words ("revolution", "purchase",
+  // "petroleum", "telegramme", "teleamazonas") are ordinary words that happen to contain a brand name: not counted.
+  var GLUE = /^(login|log|signin|sign|secure|security|verify|verification|validate|confirm|update|account|accounts|support|help|helpdesk|service|services|customer|care|official|online|web|app|pay|payment|payments|billing|bill|refund|refunds|gift|gifts|promo|bonus|reward|rewards|wallet|auth|kyc|track|tracking|delivery|parcel|post|sale|sales|deal|deals|shop|store|offer|offers|free|win|winner|prize|claim|unlock|locked|suspend|suspended|alert|alerts|notice|recovery|reset|id|team|cs|my|us|uk|eu|usa|global|vip|express|plus|new|now|center|centre|portal|mail|card|cards|bank|banking|hk|in|ru|br|mx|de|fr|es|it|cn|jp|ca|au|tr|the|get|go)+$/;
+  function gluedBrand(t, b) {
+    var i = t.indexOf(b);
+    if (i === -1 || t === b) return false;
+    var rest = (t.slice(0, i) + t.slice(i + b.length)).replace(/[0-9]/g, '');
+    return rest === '' || GLUE.test(rest);
+  }
   function brandInHost(host) {
-    var tokens = host.split(/[.\-_]/);
-    var flat = host.replace(/[.\-_]/g, '');
+    var tokens = host.split(/[.\-_]/).filter(Boolean);
+    // Customer pages on big service sites ("youtube.fandom.com", "lowes.syf.com"): only the site's own name counts.
+    var tenant = D.isTenant && D.isTenant(host);
+    var regTokens = D.registrable(host).split(/[.\-_]/);
     var found = null;
     Object.keys(D.BRANDS).some(function (b) {
       if (b.length < 3) return false;
       var weak = D.WEAK_BRANDS[b];
       var inTokens = tokens.indexOf(b) !== -1;
-      var inFlat = b.length >= 5 && flat.indexOf(b) !== -1;
+      var inFlat = b.length >= 5 && (tokens.some(function (t) { return gluedBrand(t, b); }) ||
+        tokens.some(function (t, i) { return i + 1 < tokens.length && (t + tokens[i + 1] === b || (i + 2 < tokens.length && t + tokens[i + 1] + tokens[i + 2] === b)); }));
       if (!inTokens && !inFlat) return false;
+      if (tenant && regTokens.indexOf(b) === -1 && !regTokens.some(function (t) { return gluedBrand(t, b); })) return false;
       if (weak && !(inTokens && LOGIN_WORDS.test(host))) return false;
       if (D.brandOfficial(b, host)) return false;
       found = b; return true;

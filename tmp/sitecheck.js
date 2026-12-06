@@ -14,12 +14,12 @@
     nike: ['nike.com', '*'], adidas: ['adidas.com', '*'], zara: ['zara.com', '*'], ikea: ['ikea.com', '*'], walmart: ['walmart.com', '*'],
     bestbuy: ['bestbuy.com', 'bestbuy.ca'], lego: ['lego.com'], rayban: ['ray-ban.com'], 'ray-ban': ['ray-ban.com'], samsung: ['samsung.com'],
     dyson: ['dyson.com', '*'], lululemon: ['lululemon.com', '*'], uniqlo: ['uniqlo.com'], sephora: ['sephora.com', '*'], asos: ['asos.com'],
-    zalando: ['zalando.com', '*'], decathlon: ['decathlon.com', '*'], primark: ['primark.com'], newbalance: ['newbalance.com', '*'],
+    zalando: ['zalando.com', '*'], decathlon: ['decathlon.com', '*', 'decathlonpro.fr'], primark: ['primark.com'], newbalance: ['newbalance.com', '*'],
     skechers: ['skechers.com', '*'], crocs: ['crocs.com', '*'], converse: ['converse.com', '*'], timberland: ['timberland.com', '*'],
-    northface: ['thenorthface.com'], patagonia: ['patagonia.com'], levis: ['levi.com', '*'], gucci: ['gucci.com'], prada: ['prada.com'],
-    louisvuitton: ['louisvuitton.com'], rolex: ['rolex.com'], casio: ['casio.com', '*'], stanley: ['stanley1913.com'], yeti: ['yeti.com'],
-    shopee: ['shopee.com', '*'], lazada: ['lazada.com', '*'], flipkart: ['flipkart.com'], wish: ['wish.com'], etsy: ['etsy.com'],
-    costco: ['costco.com', '*'], homedepot: ['homedepot.com'], lowes: ['lowes.com'], macys: ['macys.com'], kohls: ['kohls.com'],
+    northface: ['thenorthface.com'], patagonia: ['patagonia.com', '*'], levis: ['levi.com', '*'], gucci: ['gucci.com'], prada: ['prada.com'],
+    louisvuitton: ['louisvuitton.com'], rolex: ['rolex.com'], casio: ['casio.com', '*', 'casio-intl.com'], stanley: ['stanley1913.com'], yeti: ['yeti.com'],
+    shopee: ['shopee.com', '*', 'shopeepay.co.id', 'shopeepay.com.my', 'shopeepay.vn', 'shopeepay.co.th'], lazada: ['lazada.com', '*'], flipkart: ['flipkart.com', 'flipkart.net'], wish: ['wish.com'], etsy: ['etsy.com'],
+    costco: ['costco.com', '*'], homedepot: ['homedepot.com', '*'], lowes: ['lowes.com', '*'], macys: ['macys.com', 'macys.net'], kohls: ['kohls.com'],
     castro: ['castro.com'], terminalx: ['terminalx.com'], ksp: ['ksp.co.il'], shufersal: ['shufersal.co.il'], foxhome: ['foxhome.co.il'],
     playstation: ['playstation.com'], xbox: ['xbox.com'], nintendo: ['nintendo.com', '*'], iphone: ['apple.com'], airpods: ['apple.com']
   };
@@ -28,7 +28,7 @@
     nike: 'Nike', adidas: 'Adidas', zara: 'Zara', ikea: 'IKEA', walmart: 'Walmart', lego: 'LEGO', 'ray-ban': 'Ray-Ban', rayban: 'Ray-Ban',
     northface: 'The North Face', louisvuitton: 'Louis Vuitton', homedepot: 'Home Depot', playstation: 'PlayStation', iphone: 'Apple', airpods: 'Apple' };
   // Legitimate sites whose name contains a brand word.
-  var OK = ['youtube-nocookie.com', 'ytimg.com', 'googleapis.com', 'googlevideo.com', 'gstatic.com', 'fbcdn.net', 'fbsbx.com', 'nflxvideo.net', 'nflximg.net',
+  var OK = ['max.ru', 'talabat.com', 'zalando-lounge.com', 'zalando-prive.com', 'youtube-nocookie.com', 'ytimg.com', 'googleapis.com', 'googlevideo.com', 'gstatic.com', 'fbcdn.net', 'fbsbx.com', 'nflxvideo.net', 'nflximg.net',
     'paypal-community.com', 'kleinanzeigen.de', 'ebay-kleinanzeigen.de', 'amazontrust.com', 'media-amazon.com', 'ssl-images-amazon.com', 'aboutamazon.com',
     'appleid.cdn-apple.com', 'cdn-apple.com', 'apple-dns.net', 'mzstatic.com', 'microsoftonline.com', 'msftauth.net', 'windowsupdate.com',
     'whatsapp.net', 'netflix.net', 'pypl.com', 'paypalobjects.com', 'aliexpress-media.com', 'aliexpress.us', 'aliexpress.ru', 'adidas-group.com', 'nike.net', 'zara.net', 'inditex.com', 'ikea.net', 'lego.net', 'alicdn.com', 'samsungcloud.com', 'samsungapps.com'];
@@ -47,7 +47,7 @@
     if (D.BRANDS[brand]) return D.brandOfficial(brand, host);
     var list = SHOPS[brand] || [], reg = D.registrable(host);
     if (list.some(function (d) { return d !== '*' && (host === d || host.slice(-(d.length + 1)) === '.' + d || reg === d); })) return true;
-    if (list.indexOf('*') !== -1 && D.label(host) === brand) return true;
+    if (list.indexOf('*') !== -1 && (D.label(host) === brand || D.label(host).indexOf(brand + '-') === 0 && /^(lounge|prive)$/.test(D.label(host).slice(brand.length + 1)))) return true;
     return false;
   }
   // Which brand does this address pretend to be? (null if none)
@@ -55,7 +55,10 @@
     if (!BR) BR = allBrands();
     if (OK.some(function (d) { return host === d || host.slice(-(d.length + 1)) === '.' + d; })) return null;
     if (D.officialBrand(host) || D.isGov(host) || D.isPopular(host)) return null;
-    var tk = tokens(host.replace(/\.[a-z]{2,}$/, '')), hasLure = tk.some(function (t) { return LURE.test(t); });
+    if (D.isTenant && D.isTenant(host)) host = D.registrable(host);
+    var tk = tokens(host.replace(/\.[a-z]{2,}$/, ''));
+    var STRONG = /^(secure|security|login|log|signin|sign|verify|verification|validate|confirm|update|account|accounts|billing|refund|refunds|wallet|auth|kyc|unlock|locked|suspend|suspended|recovery|reset|support|helpdesk)$/;
+    var strongLure = function (b) { return tk.some(function (t) { return t !== b && STRONG.test(t); }); };
     for (var b in BR) {
       var key = b.replace(/-/g, '');
       if (officialFor(b, host)) return null;
@@ -68,7 +71,7 @@
         return false;
       });
       if (!hit) continue;
-      if (BR[b].weak && !hasLure) continue;
+      if (BR[b].weak && !strongLure(b)) continue;
       return { name: NICE[b] || (b.charAt(0).toUpperCase() + b.slice(1)), key: b };
     }
     return null;
