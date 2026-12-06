@@ -58,7 +58,7 @@
     if (D.isTenant && D.isTenant(host)) host = D.registrable(host);
     var tk = tokens(host.replace(/\.[a-z]{2,}$/, ''));
     var STRONG = /^(secure|security|login|log|signin|sign|verify|verification|validate|confirm|update|account|accounts|billing|refund|refunds|wallet|auth|kyc|unlock|locked|suspend|suspended|recovery|reset|support|helpdesk)$/;
-    var strongLure = function (b) { return tk.some(function (t) { return t !== b && STRONG.test(t); }); };
+    var strongLure = function (b) { var re = D.WEAK_BRANDS && D.WEAK_BRANDS[b] ? STRONG : LURE; return tk.some(function (t) { return t !== b && re.test(t); }); };
     for (var b in BR) {
       var key = b.replace(/-/g, '');
       if (officialFor(b, host)) return null;
