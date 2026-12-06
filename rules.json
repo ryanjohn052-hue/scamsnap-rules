@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-06T06:30",
+ "version": "2026-12-06T07:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1150,11 +1150,6 @@
   {
    "d": "2026-12-02",
    "c": "us",
-   "t": "DeKalb County Sheriff's Office (Georgia): holiday surge of calls from fake deputies using real deputies' names and badge numbers claim warrants or missed jury duty, ask for SSN and bank numbers, and demand money via prepaid debit cards or Bitcoin ATM deposits; just hang up"
-  },
-  {
-   "d": "2026-12-02",
-   "c": "us",
    "t": "Columbus Humane (Ohio animal shelter): callers claim to be from the shelter, say they found your lost pet or it was injured and needs emergency surgery or a vet deposit, and ask for payment over the phone; the shelter never takes payment by phone"
   },
   {
@@ -1881,6 +1876,11 @@
    "d": "2026-12-05",
    "c": "us",
    "t": "Juneau County Sheriff's Office (Wisconsin): spoofed calls from fake 'Deputy Meyer' / 'Deputy Monroe' demand electronic (ankle) monitoring fees by credit card or Venmo; the office has no electronic monitoring program and never calls for such fees"
+  },
+  {
+   "d": "2026-12-05",
+   "c": "kw",
+   "t": "Central Bank of Kuwait: official-sounding texts or calls threaten unpaid fines, a travel ban or legal action and demand immediate payment via a link or a phone number; ignore them and check fines only through official government apps"
   },
   {
    "d": "2026-12-06",
