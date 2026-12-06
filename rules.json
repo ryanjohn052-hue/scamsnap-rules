@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-06T21:30",
+ "version": "2026-12-06T22:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1161,11 +1161,6 @@
  "recent": [
   {
    "d": "2026-12-03",
-   "c": "ca",
-   "t": "Chatham-Kent Police (Ontario): calls spoofing real police numbers say you are under investigation or have a warrant and face immediate legal consequences, demanding payment by gift cards, crypto or wire transfer"
-  },
-  {
-   "d": "2026-12-03",
    "c": "ru",
    "t": "Irkutsk city administration: fake tour-company websites sell cheap New Year trips to Veliky Ustyug (and tickets to New Year plays, concerts and ice shows); after paying by link the trip or ticket does not exist"
   },
@@ -1908,6 +1903,11 @@
    "d": "2026-12-06",
    "c": "de",
    "t": "Dresden and Zwickau police (Saxony): shock calls where a 'crying daughter' and a fake doctor say she has cancer and needs an expensive Swiss medicine, then a courier collects cash and valuables; plus fake bank staff who get remote-access software installed to empty online banking"
+  },
+  {
+   "d": "2026-12-06",
+   "c": "gb",
+   "t": "Middlesbrough Trading Standards / Which?: WhatsApp messages that seem to come from a contact offer a free M&S Christmas food hamper or Cadbury treats; the link leads to a fake survey site that collects your personal details and asks you to forward it to your contacts"
   }
  ],
  "safePhrases": [
