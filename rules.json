@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-06T17:26",
+ "version": "2026-12-06T18:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1160,21 +1160,6 @@
  "recent": [
   {
    "d": "2026-12-03",
-   "c": "us",
-   "t": "Richland County Sheriff's Department (South Carolina): calls from spoofed numbers impersonating the sheriff's department claim you have an unpaid traffic ticket and demand payment; hang up and call the department on a number you already know"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "nz",
-   "t": "Manage My Health (NZ patient portal): emails offering a '$75 refund' link to a fake site mimicking the patient portal to steal login and personal details; real company emails end in @managemyhealth.co.nz"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "us",
-   "t": "Greenfield (Massachusetts) police: callers posing as Franklin County Sheriff's Office officials say a warrant was issued for your arrest for missing jury duty and tell you to bring cash to the sheriff's office for bail; the sheriff never demands cash by phone to resolve a warrant"
-  },
-  {
-   "d": "2026-12-03",
    "c": "jp",
    "t": "Council of Anti-Phishing Japan: fake emails impersonating the Council itself claim to help prevent phishing damage and push links to install a malicious app; do not open the links"
   },
@@ -1907,6 +1892,21 @@
    "d": "2026-12-06",
    "c": "gt",
    "t": "Guatemala PNC: extortion gang uses AI-generated police images and fake police IDs to pose as PNC officers and demand money or make threats; verify only through official police channels"
+  },
+  {
+   "d": "2026-12-06",
+   "c": "us",
+   "t": "DeKalb County Sheriff's Office (Georgia): holiday surge of calls from fake deputies using real officers' names and badge numbers threaten arrest over warrants or missed jury duty and demand cash via prepaid debit cards, bitcoin ATMs, or your SSN and bank numbers; just hang up"
+  },
+  {
+   "d": "2026-12-06",
+   "c": "br",
+   "t": "Correios (Brazil): year-end return of 'package held' SMS, email and WhatsApp notices saying a parcel will be released only after paying a fee by Pix; Correios never sends direct payment links - check only on correios.com.br"
+  },
+  {
+   "d": "2026-12-06",
+   "c": "ru",
+   "t": "Murmansk operational HQ (Russia): links to fake Gosuslugi pages (incl. a fake 'My health' section) show a video of your SMS codes 'leaking' and urge you to call a fake support number, then fake tech support, bank or police staff push you to transfer money or hand cash to a courier"
   }
  ],
  "safePhrases": [
