@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-06T10:35",
+ "version": "2026-12-06T12:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1159,11 +1159,6 @@
  ],
  "recent": [
   {
-   "d": "2026-12-02",
-   "c": "us",
-   "t": "Columbus Humane (Ohio animal shelter): callers claim to be from the shelter, say they found your lost pet or it was injured and needs emergency surgery or a vet deposit, and ask for payment over the phone; the shelter never takes payment by phone"
-  },
-  {
    "d": "2026-12-03",
    "c": "ca",
    "t": "New Westminster and Vancouver holiday/farmers markets (B.C.): emails to past vendors, from addresses not tied to the markets and sometimes copying market website wording, ask for a booth security deposit or application fee by e-transfer"
@@ -1907,6 +1902,11 @@
    "d": "2026-12-06",
    "c": "at",
    "t": "Salzburg police (Austria): WhatsApp message from a friend's hijacked account asks you to vote for a young dancer in an online contest; the fake voting page asks for your phone number and an 8-digit pairing code/QR that links your WhatsApp to the scammers, who then ask your contacts for urgent transfers (e.g. dental bill)"
+  },
+  {
+   "d": "2026-12-06",
+   "c": "kr",
+   "t": "Korea Prosecution Service: after a leak of 13,927 prosecution employees' names, units and ranks, expect calls or texts from fake prosecutors or staff using real names who demand money transfers or send you to a website; prosecutors never ask for money by phone or text"
   }
  ],
  "safePhrases": [
