@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-06T20:30",
+ "version": "2026-12-06T21:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1161,11 +1161,6 @@
  "recent": [
   {
    "d": "2026-12-03",
-   "c": "de",
-   "t": "Schifferstadt police (Neuhofen): man posing as a criminal investigator, often after a call about burglaries nearby (spoofed police number), comes to the door and takes seniors' valuables 'for safekeeping'"
-  },
-  {
-   "d": "2026-12-03",
    "c": "ca",
    "t": "Chatham-Kent Police (Ontario): calls spoofing real police numbers say you are under investigation or have a warrant and face immediate legal consequences, demanding payment by gift cards, crypto or wire transfer"
   },
@@ -1905,9 +1900,14 @@
    "t": "Trezor (crypto wallet) shipping-partner breach (~27,000 orders): scam calls, texts, emails or letters quote real order details; Trezor never cold-calls or asks for your wallet backup/recovery seed - contact support only via its website"
   },
   {
-   "d": "2026-11-30",
-   "c": "lb",
-   "t": "Lebanese ISF: SMS posing as Liban Post says an unpaid traffic fine will double by end of day and go to a traffic judge, with a fake payment link"
+   "d": "2026-12-06",
+   "c": "ru",
+   "t": "Russian MVD: messages in messengers (incl. MAX) from fake 'support service' warn your personal data is about to leak and urge you to 'disable the code' and confirm details by forwarding the SMS/push code, which hands over your account; real support never asks for codes"
+  },
+  {
+   "d": "2026-12-06",
+   "c": "de",
+   "t": "Dresden and Zwickau police (Saxony): shock calls where a 'crying daughter' and a fake doctor say she has cancer and needs an expensive Swiss medicine, then a courier collects cash and valuables; plus fake bank staff who get remote-access software installed to empty online banking"
   }
  ],
  "safePhrases": [
