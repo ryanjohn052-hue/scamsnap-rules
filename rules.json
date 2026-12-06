@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-06T16:26",
+ "version": "2026-12-06T17:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1160,16 +1160,6 @@
  "recent": [
   {
    "d": "2026-12-03",
-   "c": "au",
-   "t": "Commonwealth Bank and AFP: payment redirection scams nearly doubled - fake or compromised emails, texts or calls from a conveyancer, builder or supplier send new or changed bank details or an urgent invoice so your payment goes to the criminals' account"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "es",
-   "t": "Policia Nacional (Spain): WhatsApp message from a contact whose account was already hijacked says 'I entered your number by mistake, can you forward it to me?' to get your 6-digit WhatsApp verification code, then your contacts are asked for urgent money by transfer or Bizum"
-  },
-  {
-   "d": "2026-12-03",
    "c": "us",
    "t": "Richland County Sheriff's Department (South Carolina): calls from spoofed numbers impersonating the sheriff's department claim you have an unpaid traffic ticket and demand payment; hang up and call the department on a number you already know"
   },
@@ -1907,6 +1897,16 @@
    "d": "2026-12-06",
    "c": "us",
    "t": "Holmes County Sheriff's Office (Ohio): callers impersonating deputies say you missed a court appearance or have an arrest warrant and demand $500 to prevent the arrest; verify directly with the sheriff's office"
+  },
+  {
+   "d": "2026-12-06",
+   "c": "in",
+   "t": "Delhi Police: caller posing as BSES (electricity company) asks you to pay Rs 13 for an electricity meter renewal via a link; the link compromises the phone and fraudsters take loans and transfers in your name"
+  },
+  {
+   "d": "2026-12-06",
+   "c": "gt",
+   "t": "Guatemala PNC: extortion gang uses AI-generated police images and fake police IDs to pose as PNC officers and demand money or make threats; verify only through official police channels"
   }
  ],
  "safePhrases": [
