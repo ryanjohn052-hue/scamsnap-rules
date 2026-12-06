@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-06T14:30",
+ "version": "2026-12-06T15:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1160,11 +1160,6 @@
  "recent": [
   {
    "d": "2026-12-03",
-   "c": "ru",
-   "t": "Russian Public Chamber (via TASS): callers posing as Russian Post, SDEK, DHL or other couriers say a parcel from abroad was ordered with your passport data and duty is due, then offer to 'record a refusal' via Gosuslugi and ask you to read out the SMS code"
-  },
-  {
-   "d": "2026-12-03",
    "c": "at",
    "t": "Austrian Federal Criminal Police (BK): 'ghost pairing' - WhatsApp message from a known contact asks you to vote for a child in a dance competition; the link asks for your phone number and a code or a QR scan, which links the criminals' device to your WhatsApp, then they ask your contacts for urgent money (e.g. EUR 800)"
   },
@@ -1907,6 +1902,11 @@
    "d": "2026-12-06",
    "c": "us",
    "t": "BBB (Canton, Ohio): text or email that looks like it comes from a friend, relative or pastor who is 'busy or traveling' asks you to quickly buy gift cards (e.g. eBay cards 'for cancer patients') and send photos of the codes/PIN, promising repayment; call the person on a known number first"
+  },
+  {
+   "d": "2026-12-06",
+   "c": "es",
+   "t": "Guardia Civil (Tenerife, Spain): WhatsApp messages from a known contact's (possibly hijacked) account share a live location and urge you to go there quickly; do not go, call the person directly on another channel first"
   }
  ],
  "safePhrases": [
