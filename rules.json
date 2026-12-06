@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-06T15:30",
+ "version": "2026-12-06T16:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1160,16 +1160,6 @@
  "recent": [
   {
    "d": "2026-12-03",
-   "c": "at",
-   "t": "Austrian Federal Criminal Police (BK): 'ghost pairing' - WhatsApp message from a known contact asks you to vote for a child in a dance competition; the link asks for your phone number and a code or a QR scan, which links the criminals' device to your WhatsApp, then they ask your contacts for urgent money (e.g. EUR 800)"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "sg",
-   "t": "Isetan Singapore: unauthorised online accounts, pages and fake online stores using the Isetan name and logo sell goods and collect payment and personal details; Isetan runs no online store or e-commerce platform"
-  },
-  {
-   "d": "2026-12-03",
    "c": "au",
    "t": "Commonwealth Bank and AFP: payment redirection scams nearly doubled - fake or compromised emails, texts or calls from a conveyancer, builder or supplier send new or changed bank details or an urgent invoice so your payment goes to the criminals' account"
   },
@@ -1907,6 +1897,16 @@
    "d": "2026-12-06",
    "c": "es",
    "t": "Guardia Civil (Tenerife, Spain): WhatsApp messages from a known contact's (possibly hijacked) account share a live location and urge you to go there quickly; do not go, call the person directly on another channel first"
+  },
+  {
+   "d": "2026-12-06",
+   "c": "us",
+   "t": "Buchanan County Sheriff's Office (Virginia): callers aimed only at medical professionals pose as deputies (using names of real injured deputies) and say you have an outstanding warrant for failing to appear in court, demanding money so you won't go to jail"
+  },
+  {
+   "d": "2026-12-06",
+   "c": "us",
+   "t": "Holmes County Sheriff's Office (Ohio): callers impersonating deputies say you missed a court appearance or have an arrest warrant and demand $500 to prevent the arrest; verify directly with the sheriff's office"
   }
  ],
  "safePhrases": [
