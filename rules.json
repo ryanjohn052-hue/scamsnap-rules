@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-07T05:40",
+ "version": "2026-12-07T06:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1070,7 +1070,8 @@
   "datenabgleich: termin für ein kurzes telefonat",
   "handlungsbedarf: ihr kontozugang wird bald eingeschränkt",
   "steuerliche festsetzung 2025 – ergebnis der prüfung",
-  "استنادا إلى أحكام قانون السير وفي حال عدم تسوية هذه المخالفة قبل نهاية اليوم"
+  "استنادا إلى أحكام قانون السير وفي حال عدم تسوية هذه المخالفة قبل نهاية اليوم",
+  "宛てのお荷物を配達いたしかねました。配送状況をご確認ください"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1159,16 +1160,6 @@
   "34638632498"
  ],
  "recent": [
-  {
-   "d": "2026-12-03",
-   "c": "us",
-   "t": "Pennsylvania American Water: callers falsely claiming to represent the utility question your water quality, offer free in-home water testing, then try to sell home filtration systems; the utility does not sell filtration products"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "us",
-   "t": "Harrison County Sheriff's Office (Mississippi): scammers using real names of District Attorney's Office staff and spoofed numbers send fake court documents and demand payment by phone via Cash App, Venmo or bitcoin"
-  },
   {
    "d": "2026-12-03",
    "c": "de",
@@ -1908,6 +1899,16 @@
    "d": "2026-12-07",
    "c": "ar",
    "t": "Corrientes (Argentina): a WhatsApp number using a well-known local journalist's name and profile photo contacts people to build trust before asking for money or data; verify messages from new numbers by asking for a voice note or calling the person's known number"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "jp",
+   "t": "Yamato Transport (Japan): SMS posing as Yamato says a parcel addressed to the phone number ending in your last four digits could not be delivered and links to 'check delivery status' on a fake site; Yamato does not send such SMS - delete without clicking"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "jp",
+   "t": "Japan National Police Agency: emails, SMS and social ads push you to install apps from outside the official store (fake National Tax Agency e-Tax app, fake 'NPA-recommended' app, adult-content 'TikTok', point-earning apps) and grant permissions; criminals then remote-control the phone for unauthorized transfers and cashless payments"
   }
  ],
  "safePhrases": [
