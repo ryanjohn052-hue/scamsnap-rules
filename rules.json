@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-07T23:30",
+ "version": "2026-12-08T00:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1175,16 +1175,6 @@
  "recent": [
   {
    "d": "2026-12-04",
-   "c": "ru",
-   "t": "F6 (via Lenta/78.ru): before New Year, fake sellers of red caviar and seafood posing as neighbours in local, building and dacha chats, as official suppliers or via ads in Telegram channels take prepayment for delicacies that never arrive; order only in official stores/apps, not via a messenger 'manager'"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "ph",
-   "t": "Philippines BIR: people posing as Bureau of Internal Revenue officers demand tax payments from business owners without a valid Letter of Authority (LOA); verify any audit or payment demand directly with your BIR Revenue District Office"
-  },
-  {
-   "d": "2026-12-04",
    "c": "ph",
    "t": "Philippine National Police: AI-cloned voices (and possibly faked video calls) of relatives or friends say they are in trouble and urgently need money sent, pressuring you not to verify; call the person back on a known number"
   },
@@ -1922,6 +1912,16 @@
    "d": "2026-12-07",
    "c": "ca",
    "t": "Nanaimo RCMP (BC, Canada): romance scammers on dating apps and Facebook use fake names and photos, quickly declare love, avoid meeting or video calls, then claim an emergency and ask for money, gift cards, crypto or bank access"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "us",
+   "t": "Arlington County Fire Department (Virginia): fake fire chiefs, fire marshals or inspectors call businesses and residents about an urgent inspection, equipment delivery or permit renewal, ask for photos, ID numbers or equipment details, and invent fire-safety emergencies to demand cash, transfers or crypto; real fire marshals never take payment via personal accounts or crypto"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "us",
+   "t": "Fishers Police (Indiana): callers posing as police or officials use jail booking data to phone spouses and relatives of people just arrested, demanding immediate payment for bail/bond, early release, electronic monitoring or alternative sentencing via Zelle, Venmo, Cash App, gift cards or crypto"
   }
  ],
  "safePhrases": [
