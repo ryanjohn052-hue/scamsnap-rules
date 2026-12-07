@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-07T14:30",
+ "version": "2026-12-07T15:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1174,16 +1174,6 @@
  "recent": [
   {
    "d": "2026-12-03",
-   "c": "us",
-   "t": "Minnesota sheriff's office (Mesabi Tribune): AI-cloned voice of your son says he was in a bad (drunk-driving) crash and hands over to a fake 'bail bondsman' who asks you to pay his bail"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "it",
-   "t": "Carabinieri Cuneo (Langhe): callers posing as Carabinieri say a relative caused a road accident and ask for money or valuables to resolve it; also fake meter readers and fake CUP health-booking SMS pointing to a paid number"
-  },
-  {
-   "d": "2026-12-03",
    "c": "it",
    "t": "Sportello dei Diritti (Italy): fake 'Ministero dell'Interno - Dipartimento della Pubblica Sicurezza' notices posted on building doors announce residence checks inside apartments, ordering non-residents to leave and occupants to show ID and rental contracts - a ploy to get into homes"
   },
@@ -1921,6 +1911,16 @@
    "d": "2026-12-06",
    "c": "il",
    "t": "ReasonLabs/Mozo via Israel Hayom: Black Friday 'you won' SMS/emails (supplements, gummies, bracelet, hair-removal raffle, $1,000 Costco gift card, 'reply Yes') and Facebook ads cloning a real Tel Aviv liquor store ('Black Friday for whisky lovers', 5 bottles for 753 NIS) take card payments; goods never arrive"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "gh",
+   "t": "DVLA Ghana: fake TraffiTech-GH traffic-offence texts offer a 'discount for early payment' of a fine, ask you to enter your car number via a link and pay into a personal Mobile Money account; real fines go only to the official NIB account and DVLA sends no such texts"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "cn",
+   "t": "China National Data Group: fake apps and websites using the group's name claim to handle 'data business transfers' or offer points-for-gifts, with forged notices and seals; the group never authorized such platforms - do not download or pay"
   }
  ],
  "safePhrases": [
