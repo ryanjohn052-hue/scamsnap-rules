@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-07T21:26",
+ "version": "2026-12-07T22:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1083,7 +1083,8 @@
   "רציתי לוודא שלא פספסת שזכית בגאמיז",
   "זכית בצמיד לכבוד הבלאק פריידי",
   "אנחנו מחלקים היום כרטיס מתנה של 1,000 דולר",
-  "כרטיס המתנה שלך לבלאק פריידי ממתין, השב yes"
+  "כרטיס המתנה שלך לבלאק פריידי ממתין, השב yes",
+  "could qualify for a six-month ankle monitoring program"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1172,21 +1173,6 @@
   "34638632498"
  ],
  "recent": [
-  {
-   "d": "2026-12-04",
-   "c": "ru",
-   "t": "UserGate (via TASS): year-end phishing emails posing as a familiar venue or contractor about corporate parties, bonus confirmations or gift choices, with links to fake login pages or attachments ('event program', 'participant list', 'estimate') to steal work credentials; aimed at HR and accounting staff"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "ru",
-   "t": "Russia (RIA Novosti): fake tour-operator chatbots in messengers ask your holiday budget and send payment links for New Year tours, plus cloned hotel/holiday-base sites with low prices urging you to pay the booking urgently; the money goes to scammers"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "au",
-   "t": "Woolworths Group breach (up to 14 million records: names, birth dates, addresses, emails, phones, Everyday Rewards numbers): expect follow-up calls, texts and emails posing as Woolworths/Everyday Rewards or fake breach notices; IDCARE: verify via a separate channel, never give remote access or codes"
-  },
   {
    "d": "2026-12-04",
    "c": "in",
@@ -1921,6 +1907,21 @@
    "d": "2026-12-07",
    "c": "cr",
    "t": "Costa Rica (San Jose): callers with foreign accents posing as a well-known courier company, a relative or the business owner on a three-way call ring the landline, move you to your mobile to isolate you, and urge you to gather cash, jewelry or even safes to hand to a 'messenger'"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "us",
+   "t": "Sedgwick County DA's Office (Kansas): callers posing as DA's office staff tell relatives a jailed loved one could qualify for a six-month ankle-monitoring program and demand an upfront 'refundable' payment (e.g. $960); the DA never calls to demand payment"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "us",
+   "t": "Boston Police: holiday grandparent scams - calls, texts or emails from a 'grandchild in trouble' or their 'lawyer' demand urgent payment by gift cards, wire, crypto or even gold and tell you not to tell anyone; call family directly to verify"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "us",
+   "t": "Samaritan Health (New York): phishing emails with Samaritan branding impersonate CEO Tom Carman and are sent to staff and outside recipients; do not click links, open attachments or share personal information"
   }
  ],
  "safePhrases": [
