@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-07T22:35",
+ "version": "2026-12-07T23:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1175,21 +1175,6 @@
  "recent": [
   {
    "d": "2026-12-04",
-   "c": "in",
-   "t": "Indore Crime Branch (India): fraudsters build trust over repeated calls and messages pitching a high-return solar business partnership, get money sent to a bank account, then go silent"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "de",
-   "t": "Heidekreis police (Lower Saxony): WhatsApp 'ghost pairing' - a message seemingly from a known contact or official sender links to a fake site that asks you to confirm your number and enter an 8-digit pairing code, linking the scammer's device; contacts then get money requests claiming the owner's bank transfer limit was reached"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "us",
-   "t": "USPS / Postal Inspection Service (holiday crime campaign): fake 'package cannot be delivered' texts seek personal and payment details, plus voice-cloned calls, counterfeit stamps sold online at 20-50% off, and look-alike charity sites"
-  },
-  {
-   "d": "2026-12-04",
    "c": "ru",
    "t": "F6 (via Lenta/78.ru): before New Year, fake sellers of red caviar and seafood posing as neighbours in local, building and dacha chats, as official suppliers or via ads in Telegram channels take prepayment for delicacies that never arrive; order only in official stores/apps, not via a messenger 'manager'"
   },
@@ -1922,6 +1907,21 @@
    "d": "2026-12-07",
    "c": "us",
    "t": "Samaritan Health (New York): phishing emails with Samaritan branding impersonate CEO Tom Carman and are sent to staff and outside recipients; do not click links, open attachments or share personal information"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "mx",
+   "t": "SSC-CDMX Cyber Police (Mexico City): messages from people posing as property administrators or landlords tell tenants about non-existent fines or rent debts and demand immediate payment or threaten sanctions; confirm directly with your landlord before paying"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "fr",
+   "t": "Maizieres-les-Metz gendarmerie (France): fake bank advisers call from mobile or spoofed branch numbers about a suspicious 'foreign withdrawal', push you to give logins or validate operations in your banking app, then send a fake bank agent home to collect your card or cash; hang up and call your branch yourself"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "ca",
+   "t": "Nanaimo RCMP (BC, Canada): romance scammers on dating apps and Facebook use fake names and photos, quickly declare love, avoid meeting or video calls, then claim an emergency and ask for money, gift cards, crypto or bank access"
   }
  ],
  "safePhrases": [
