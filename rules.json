@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-07T00:30",
+ "version": "2026-12-07T02:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1161,11 +1161,6 @@
  "recent": [
   {
    "d": "2026-12-03",
-   "c": "us",
-   "t": "Ohio Lottery: social media direct messages (e.g. on X from 'Lady Luck') say you won the Mega Millions sweepstakes worth millions and ask you to send money, fees or taxes to collect the prize; the lottery never charges fees or asks for account or SSN numbers"
-  },
-  {
-   "d": "2026-12-03",
    "c": "world",
    "t": "Kaspersky: emails appearing to come from Meta/Instagram, from lookalike 'support' domains, ask you to 'verify your age' to keep your Instagram account active and lead to a fake page that steals your login and personal details"
   },
@@ -1908,6 +1903,11 @@
    "d": "2026-12-06",
    "c": "ca",
    "t": "Check Point / Air Canada (Canada): fake airline customer-service phone numbers (Air Canada, Air Transat, WestJet) planted on trusted university, charity and association websites; callers are charged fees or give payment and personal details to impersonators - use only numbers from the airline's official site or app"
+  },
+  {
+   "d": "2026-12-06",
+   "c": "us",
+   "t": "Cedar Park Police (Texas): callers claiming to be from ICE (Immigration and Customs Enforcement), sometimes spoofing the police non-emergency number, say you have an arrest warrant and demand money; hang up and never call back a number the caller gives"
   }
  ],
  "safePhrases": [
