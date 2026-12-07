@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-07T06:27",
+ "version": "2026-12-07T07:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1163,16 +1163,6 @@
   {
    "d": "2026-12-03",
    "c": "de",
-   "t": "Nordhausen police (Thuringia): sextortion - chat on social media with an attractive (sometimes AI-made) person leads to exchanging intimate images or videos, then threats to publish them unless you pay, with repeated escalating demands"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "ir",
-   "t": "Iran cyber police (FATA): image of an official-looking 'tax warning and review notice' with stamp and case number threatens to block your business account within 48 hours; the attached file opens a fake tax portal asking for national ID, name, mobile and the messenger login code to hijack your account"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "de",
    "t": "Siegen-Wittgenstein police (Wilnsdorf): wave of calls from fake police officers claiming a crime happened nearby, asking whether you keep cash or jewellery at home so it can be 'secured' and collected"
   },
   {
@@ -1909,6 +1899,16 @@
    "d": "2026-12-07",
    "c": "jp",
    "t": "Japan National Police Agency: emails, SMS and social ads push you to install apps from outside the official store (fake National Tax Agency e-Tax app, fake 'NPA-recommended' app, adult-content 'TikTok', point-earning apps) and grant permissions; criminals then remote-control the phone for unauthorized transfers and cashless payments"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "jp",
+   "t": "Ippodo Tea, Marukyu Koyamaen and Chateraise (Japan): fake online shops copy the brand's name, logo, address, phone and product pages exactly and take orders and card payments; goods never arrive and card data is misused - check the URL is the official site before buying"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "ru",
+   "t": "Federation Council (Sen. Sheikin, Russia): fake New Year fair organizers tell craftsmen their application is approved and demand a prepayment, 'booking fee' or 'refundable deposit' to hold a stall 'only until evening'; confirm with the organizer via contacts from the official announcement"
   }
  ],
  "safePhrases": [
