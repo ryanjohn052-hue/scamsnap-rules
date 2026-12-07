@@ -991,11 +991,50 @@ export async function netcraftWeekly(env, deps = {}, now = Date.now()) {
     status = r.status; ok = r.ok;
   } catch (e) { status = -1; }
   if (ok) { todo.forEach(([h]) => { fk[h].rep = true; }); }
+  // Spamhaus (owner's account, 7.12): the same triple-checked pages, one URL each, with the phishing threat type.
+  // Only when the owner put SPAMHAUS_KEY in Cloudflare. "Already reported" (208) counts as done.
+  const sh = env.SPAMHAUS_KEY ? await spamhausSend(env, todo.map(([, v]) => v.url), deps) : null;
   const keep = Object.entries(fk).filter(([, v]) => now - Date.parse(v.d) < 90 * 864e5);
   await env.MG_KV.put('fake:list', JSON.stringify(Object.fromEntries(keep)));
-  await env.MG_KV.put('netcraft:last', JSON.stringify({ at: new Date(now).toISOString(), n: todo.length, ok, status }), { expirationTtl: 120 * 864e5 });
+  await env.MG_KV.put('netcraft:last', JSON.stringify({ at: new Date(now).toISOString(), n: todo.length, ok, status, spamhaus: sh }), { expirationTtl: 120 * 864e5 });
   if (!ok) await alertOwner(env, 'netcraft', 'הדיווח השבועי ל-Netcraft לא הצליח (קוד ' + status + '). השרת ינסה שוב בשבוע הבא.', deps, now);
-  return { reported: ok ? todo.length : 0, status };
+  if (sh && sh.failed) await alertOwner(env, 'spamhaus', 'הדיווח השבועי ל-Spamhaus לא הצליח (' + sh.failed + '). השרת ינסה שוב בשבוע הבא.', deps, now);
+  return { reported: ok ? todo.length : 0, status, spamhaus: sh };
+}
+
+const SPAMHAUS_API = 'https://submit.spamhaus.org/portal/api/v1/';
+export async function spamhausSend(env, urls, deps = {}) {
+  const f = deps.fetch || fetch;
+  const H = { 'Authorization': 'Bearer ' + env.SPAMHAUS_KEY, 'Content-Type': 'application/json', 'User-Agent': 'ScamSnap-worker' };
+  let type = 'phishing';
+  try {
+    const r = await f(SPAMHAUS_API + 'lookup/threats-types', { headers: H });
+    if (r.status === 401) return { sent: 0, failed: 'key-401' };
+    const list = await r.json();
+    const t = Array.isArray(list) && list.find(x => /phish/i.test(x.code + ' ' + x.desc) && (x.type === '*' || x.type === 'url'));
+    if (!t) return { sent: 0, failed: 'no-phishing-type' };
+    type = t.code;
+  } catch (e) { return { sent: 0, failed: 'types-error' }; }
+  let sent = 0, dup = 0, bad = 0;
+  for (const u of urls.slice(0, 50)) {
+    try {
+      const r = await f(SPAMHAUS_API + 'submissions/add/url', { method: 'POST', headers: H,
+        body: JSON.stringify({ threat_type: type, reason: 'Fake login page impersonating a known company. Seen fake twice at least 2 hours apart, confirmed by two independent reviews and checked again right before reporting. Found by the ScamSnap scam checker.', source: { object: u } }) });
+      if (r.status === 200) sent++; else if (r.status === 208) dup++; else bad++;
+    } catch (e) { bad++; }
+  }
+  return { sent, dup, bad, type, failed: urls.length && !sent && !dup ? 'all-failed' : '' };
+}
+
+// The owner (or Claude for him) sees what the next weekly report would send, without sending: GET /report/preview?key=STORIES_KEY
+export async function reportPreview(env, key, now = Date.now()) {
+  if (!env.STORIES_KEY || !env.MG_KV) return new Response('Not set up', { status: 503 });
+  if (String(key || '') !== env.STORIES_KEY) return new Response('Not found', { status: 404 });
+  const fk = JSON.parse((await env.MG_KV.get('fake:list')) || '{}');
+  const top = await topSet(env, now);
+  const next = Object.entries(fk).filter(([h, v]) => !v.rep && !MGD.isKnownOfficial(h) && !MGD.isGov(h) && !isTopSite(h, top)).slice(0, 50).map(([h, v]) => ({ host: h, url: v.url, brand: v.brand || '', since: v.d }));
+  const last = JSON.parse((await env.MG_KV.get('netcraft:last')) || 'null');
+  return new Response(JSON.stringify({ next, last, spamhausKey: !!env.SPAMHAUS_KEY, abusechKey: !!env.ABUSECH_KEY }, null, 1), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });
 }
 
 // The second look at sites seen once as fake (double check): a few per cron run, at least 2 hours after the first look.
@@ -1933,6 +1972,7 @@ export async function handle(req, env, deps = {}) {
   if (req.method === 'GET' && new URL(req.url).pathname.replace(/\/+$/, '').endsWith('/features')) return featuresPage(env, new URL(req.url).searchParams.get('key'));
   if (req.method === 'GET' && new URL(req.url).pathname.replace(/\/+$/, '').endsWith('/bench/result')) return new Response(JSON.stringify(await benchResult(env)), { headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' } });
   if (req.method === 'GET' && new URL(req.url).pathname.replace(/\/+$/, '').endsWith('/rulewatch')) return ruleWatchPage(env, new URL(req.url).searchParams.get('key'));
+  if (req.method === 'GET' && new URL(req.url).pathname.replace(/\/+$/, '').endsWith('/report/preview')) return reportPreview(env, new URL(req.url).searchParams.get('key'));
   if (req.method === 'GET' && new URL(req.url).pathname.replace(/\/+$/, '').endsWith('/learned')) {   // for the owner: sites the server learned by itself
     const k = new URL(req.url).searchParams.get('key');
     if (!env.STORIES_KEY || k !== env.STORIES_KEY) return json({ error: 'not found' }, 404);
