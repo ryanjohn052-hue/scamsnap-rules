@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-07T09:18",
+ "version": "2026-12-07T09:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1167,16 +1167,6 @@
  "recent": [
   {
    "d": "2026-12-03",
-   "c": "co",
-   "t": "Prosperidad Social (Colombia, La Guajira): fake subsidy payments (Colombia Mayor, Renta Ciudadana, Devolucion del IVA, Renta Joven) via links asking for bank/wallet details, a nonexistent 'Bono Mujer' of 500,000-850,000 pesos, and calls threatening loss of your subsidy"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "mx",
-   "t": "Chihuahua municipal cyber police (Mexico): calls spoofing real bank numbers say your money is at risk from unrecognized charges and tell you to move all your funds to a 'temporary' safe account owned by the scammers"
-  },
-  {
-   "d": "2026-12-03",
    "c": "it",
    "t": "Carabinieri Piacenza: SMS reports a large outgoing bank transfer and gives a number to call; a fake Polizia Postale officer then guides you in your banking app to 'block' the charge, moving your money to mule accounts"
   },
@@ -1914,6 +1904,16 @@
    "d": "2026-12-07",
    "c": "vn",
    "t": "Dong Thap police (Vietnam): calls from unknown numbers posing as local police tell parents to update ID numbers for children's electronic student records, then urgently demand fees, ID photos, bank details or OTP codes, or ask them to install an app or scan a QR code"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "ru",
+   "t": "Financial University expert via NEWS.ru (Russia): fake marketplace notices say your order cannot be delivered due to warehouse overload or a sale-time glitch and offer a refund via a link that asks for bank card details; check cancellations only in the official app or site"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "ru",
+   "t": "'Voyna s feykami' via Vremya Voronezha (Russia): social-media and messenger offers of cheap ice-rink tickets with 'limited spots' link to fake sites imitating official ticket services, taking payment or installing malware; buy only from official sellers or the rink itself"
   }
  ],
  "safePhrases": [
