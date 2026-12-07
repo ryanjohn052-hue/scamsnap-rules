@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-07T16:35",
+ "version": "2026-12-07T17:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1175,26 +1175,6 @@
   {
    "d": "2026-12-03",
    "c": "us",
-   "t": "Michigan Attorney General: holiday online-shopping scams - drop-shipping stores that misrepresent where items come from, overcharge or never deliver, and porch pirates stealing packages and mail to harvest personal details for identity theft"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "ca",
-   "t": "Northumberland OPP (Ontario): caller posing as a postal service 'senior investigator' says a package in your name was seized and you are suspected of money laundering, then a fake OPP officer (spoofed caller ID) says your bank accounts will be frozen, tells you to keep it secret and deposit cash into Bitcoin ATMs"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "us",
-   "t": "New York State Police / DFS: staged-crash insurance fraud on the NY Thruway - a driver cuts in front of a truck or car and brakes hard to cause a rear-end crash, then files false damage and injury claims"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "ca",
-   "t": "Kingston Police (Ontario): young strangers near student housing ask you to pay for their ride or food delivery with your debit card in exchange for cash, watch your PIN and swap your card for a look-alike, then drain the account"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "us",
    "t": "Rock County Sheriff's Office (Wisconsin): callers posing as 'Sgt. Andrew Reed' or other sheriff's staff say you are under investigation and try to get your personal information"
   },
   {
@@ -1921,6 +1901,26 @@
    "d": "2026-12-07",
    "c": "mx",
    "t": "Yucatan SSP (Mexico): web pages and messages using Gobierno de Mexico logos fake collection of fees, taxes and traffic/photo fines; photo-fines carry no charge until 28 Feb 2027 - pay only on official platforms, report to 089"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "us",
+   "t": "Monroe Police (New York): fake TikTok rental listings copy real home listings and repost them as cheap rentals far below market rent, then pressure you to pay a deposit or rent upfront by gift card, crypto, wire or payment app; see the home and verify the owner before paying"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "us",
+   "t": "Tazewell County Sheriff's Office (Virginia): callers posing as deputies, probation/parole or pre-trial officers or bail bondsmen say you have outstanding warrants and will be arrested unless you pay now, or use recent arrest details to demand money from relatives, via gift cards or payment; the office never calls to demand money"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "us",
+   "t": "Idaho (Ada County jail area): scammers take names from the jail roster and call relatives of recently arrested people posing as bail bondsmen, police or probation officers, demanding an extra release fee or upfront GPS ankle-monitor payment via Venmo, Cash App, Zelle, gift cards or crypto"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "cn",
+   "t": "China: fake vehicle-recall texts/iMessages posing as 20+ carmakers (BYD, Tesla, Volvo, BMW, Mercedes, Xiaomi, Li Auto etc.) use your real name and plate, claim a safety defect with a short deadline and a cloned site asking for ID and bank card, then screen-sharing and transfers for 'compensation'"
   }
  ],
  "safePhrases": [
