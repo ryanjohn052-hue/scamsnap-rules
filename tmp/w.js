@@ -974,7 +974,6 @@ export async function netcraftWeekly(env, deps = {}, now = Date.now()) {
   if (!env.MG_KV) return { skipped: 'no-kv' };
   const p = ilParts(now);
   if (+p.hour < 11) return { skipped: 'not-time' };
-  if (p.weekday === 'Sun') await reportWeekSummary(env, deps, now);
   const day = new Date(now + 2 * 3600e3).toISOString().slice(0, 10);
   const sent = 'netcraft:d:' + day;
   if (await env.MG_KV.get(sent)) return { skipped: 'sent' };
@@ -1013,24 +1012,6 @@ export async function netcraftWeekly(env, deps = {}, now = Date.now()) {
   return { reported: ok ? todo.length : 0, status, spamhaus: sh };
 }
 
-// Sunday: one e-mail to the owner with last week's totals (sent once).
-export async function reportWeekSummary(env, deps = {}, now = Date.now()) {
-  const lastWeek = weekKey(now - 7 * 864e5);
-  const flag = 'rep:mailed:' + lastWeek;
-  if (await env.MG_KV.get(flag)) return { skipped: 'mailed' };
-  await env.MG_KV.put(flag, '1', { expirationTtl: 30 * 864e5 });
-  const c = JSON.parse((await env.MG_KV.get('rep:week:' + lastWeek)) || '{"netcraft":0,"spamhaus":0,"sites":[]}');
-  const to = ownerEmail(env);
-  if (!to) return { skipped: 'no-email' };
-  const text = 'סיכום הדיווחים של השבוע שעבר (מ-' + lastWeek + '):\n\n' +
-    'נשלחו ל-Netcraft: ' + c.netcraft + ' אתרים מזויפים\n' +
-    'נשלחו ל-Spamhaus: ' + c.spamhaus + ' אתרים מזויפים\n\n' +
-    (c.sites.length ? 'האתרים:\n' + c.sites.join('\n') + '\n\n' : 'השבוע לא נמצאו אתרים מזויפים חדשים שעברו את כל הבדיקות.\n\n') +
-    'כל אתר נשלח רק אחרי שנראה מזויף פעמיים בהפרש של שעתיים, שני AI אישרו, ונבדק שוב ממש לפני השליחה.';
-  await sendMail(env, to, 'בודק הונאות – כמה הונאות דיווחנו השבוע', text, deps);
-  return { mailed: true, c };
-}
-
 const SPAMHAUS_API = 'https://submit.spamhaus.org/portal/api/v1/';
 export async function spamhausSend(env, urls, deps = {}) {
   const f = deps.fetch || fetch;
@@ -1063,7 +1044,10 @@ export async function reportPreview(env, key, now = Date.now()) {
   const top = await topSet(env, now);
   const next = Object.entries(fk).filter(([h, v]) => !v.rep && !MGD.isKnownOfficial(h) && !MGD.isGov(h) && !isTopSite(h, top)).slice(0, 50).map(([h, v]) => ({ host: h, url: v.url, brand: v.brand || '', since: v.d }));
   const last = JSON.parse((await env.MG_KV.get('netcraft:last')) || 'null');
-  return new Response(JSON.stringify({ next, last, spamhausKey: !!env.SPAMHAUS_KEY, abusechKey: !!env.ABUSECH_KEY }, null, 1), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });
+  await flushStats(env, now, true);
+  const p = ilParts(now), today = (await readJson(env, 'stats:d:' + p.year + '-' + p.month + '-' + p.day)) || {};
+  const week = (await readJson(env, 'rep:week:' + weekKey(now))) || {};
+  return new Response(JSON.stringify({ today, reportedThisWeek: week, next, last, spamhausKey: !!env.SPAMHAUS_KEY, abusechKey: !!env.ABUSECH_KEY }, null, 1), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });
 }
 
 // The second look at sites seen once as fake (double check): a few per cron run, at least 2 hours after the first look.
@@ -1907,6 +1891,10 @@ export async function flushStats(env, now = Date.now(), force = false) {
   const key = 'stats:w:' + weekKey(now), cur = (await readJson(env, key)) || { checks: 0, scams: 0, fails: 0 };
   for (const k of Object.keys(add)) cur[k] = (cur[k] || 0) + add[k];
   await env.MG_KV.put(key, JSON.stringify(cur), { expirationTtl: 60 * 24 * 3600 });
+  // per day too (owner, 7.12: "how many real scams each day, and the week is the summary")
+  const p = ilParts(now), dk = 'stats:d:' + p.year + '-' + p.month + '-' + p.day, dc = (await readJson(env, dk)) || { checks: 0, scams: 0, fails: 0 };
+  for (const k of Object.keys(add)) dc[k] = (dc[k] || 0) + add[k];
+  await env.MG_KV.put(dk, JSON.stringify(dc), { expirationTtl: 60 * 24 * 3600 });
 }
 function ownerEmail(env) { return String(env.ALERT_EMAIL || env.REVIEW_EMAILS || '').split(/[\s,]+/).find(x => x.includes('@')) || ''; }
 // One e-mail per problem every 12 hours at most; silent when all is well.
@@ -1980,8 +1968,22 @@ export async function weeklyRun(env, deps = {}, now = Date.now()) {
   const h = (await readJson(env, 'health:last')) || {};
   const ok = !(h.problems && h.problems.length);
   const line = 'השבוע: ' + (w.checks || 0) + ' בדיקות AI, ' + (w.scams || 0) + ' הונאות נתפסו, דיוק ' + (q.pct != null ? q.pct + '%' : 'לא נבדק') + ', ' + learned + ' אתרים מזויפים נלמדו לבד. ' + (ok ? 'הכל תקין ✅' : 'יש משהו לבדוק ⚠️');
+  // day by day (owner, 7.12) + what was reported to Netcraft and Spamhaus
+  const names = ['ראשון', 'שני', 'שלישי', 'רביעי', 'חמישי', 'שישי', 'שבת'];
+  const days = [];
+  for (let i = 0; i < 7; i++) {
+    const d = new Date(Date.parse(prevWeek + 'T12:00:00Z') + i * 864e5).toISOString().slice(0, 10);
+    const c = (await readJson(env, 'stats:d:' + d)) || {};
+    days.push('יום ' + names[i] + ' ' + d.slice(8, 10) + '/' + d.slice(5, 7) + ': ' + (c.scams || 0) + ' הונאות נתפסו מתוך ' + (c.checks || 0) + ' בדיקות');
+  }
+  const rep = (await readJson(env, 'rep:week:' + prevWeek)) || { netcraft: 0, spamhaus: 0, sites: [] };
+  const body = line + '\n\nכל יום בשבוע שעבר:\n' + days.join('\n') +
+    '\n\n(נספרות בדיקות שעברו דרך השרת. הונאות שהאפליקציה תפסה לבד בטלפון בלי אינטרנט לא נספרות כאן.)' +
+    '\n\nדיווחים לגופים חיצוניים:\nנשלחו ל-Netcraft: ' + rep.netcraft + ' אתרים מזויפים\nנשלחו ל-Spamhaus: ' + rep.spamhaus + ' אתרים מזויפים' +
+    (rep.sites && rep.sites.length ? '\n' + rep.sites.join('\n') : '') +
+    '\n\nגרסת הרשימה: ' + (q.list || '?');
   const to = ownerEmail(env);
-  const mailed = to ? await sendMail(env, to, 'בודק הונאות – סיכום שבועי', line + '\nגרסת הרשימה: ' + (q.list || '?'), deps) : false;
+  const mailed = to ? await sendMail(env, to, 'בודק הונאות – סיכום שבועי', body, deps) : false;
   return { line, mailed };
 }
 
