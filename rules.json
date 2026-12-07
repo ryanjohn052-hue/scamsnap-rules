@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-07T03:30",
+ "version": "2026-12-07T04:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1161,11 +1161,6 @@
  "recent": [
   {
    "d": "2026-12-03",
-   "c": "ar",
-   "t": "San Juan provincial police (Argentina): calls from local numbers (prefix 264 408) posing as bank or financial staff ask for bank passwords, SMS/token codes, card details and information about relatives; police flagged eight such lines"
-  },
-  {
-   "d": "2026-12-03",
    "c": "ru",
    "t": "Russia (NGS.RU): scammers leave insulting comments under your old social media posts so you visit their profile, whose link leads to a fake messenger/service page asking you to log in again or enter a password or confirmation code to take over your account"
   },
@@ -1908,6 +1903,11 @@
    "d": "2026-12-07",
    "c": "ru",
    "t": "Russian MVD: messages say you have won a prize, but to receive it you must first pay 'taxes', customs duties or delivery costs to an e-wallet; afterwards they vanish or demand more money to 'process' the win"
+  },
+  {
+   "d": "2026-12-06",
+   "c": "tw",
+   "t": "Taiwan CIB: texts posing as Ho-Hsin bus line, cosmetics chain 小三美日 or Apple claim a ticket/purchase charge or card misuse and send you to fake LINE customer service, which has you open online banking, enter an 'order number' as a transfer account, or share your screen via LINE video 'party mode'"
   }
  ],
  "safePhrases": [
