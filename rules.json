@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-07T19:40",
+ "version": "2026-12-07T21:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1173,21 +1173,6 @@
  ],
  "recent": [
   {
-   "d": "2026-12-03",
-   "c": "us",
-   "t": "Beaumont Police (Texas): callers giving an officer's name and rank, spoofing the police non-emergency number, say you have an arrest warrant for missing federal jury duty, send fake warrants, claim a 'gag order' bars you from telling anyone, and push you to withdraw cash for Bitcoin machines"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "fr",
-   "t": "Flers (France) town hall: callers posing as officers of the Flers police station, spoofing its real number, call residents by name, say their bank account was hacked and ask for bank details, codes or transactions; hang up and call the station yourself"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "us",
-   "t": "Boston Police: fake temporary holiday job listings posing as real companies ask applicants to pay for supplies, training or application fees, or to hand over personal and bank details, often promising unusually high pay"
-  },
-  {
    "d": "2026-12-04",
    "c": "ru",
    "t": "UserGate (via TASS): year-end phishing emails posing as a familiar venue or contractor about corporate parties, bonus confirmations or gift choices, with links to fake login pages or attachments ('event program', 'participant list', 'estimate') to steal work credentials; aimed at HR and accounting staff"
@@ -1921,6 +1906,21 @@
    "d": "2026-12-07",
    "c": "gg",
    "t": "Guernsey Financial Services Commission: phone and WhatsApp callers posing as financial regulators say a new law requires islanders to confirm personal and bank account details, threatening accounts and cards will be blocked for five years; the GFSC never asks for bank details, passwords or PINs"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "us",
+   "t": "Brunswick County Sheriff (North Carolina): fake law-enforcement and federal court officials send official-looking federal arrest warrants (seals, signatures, case numbers), threaten immediate arrest, demand you stay on the line, tell no one and pay via Bitcoin/crypto kiosk; the sheriff never demands payment by phone or kiosk"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "kr",
+   "t": "South Korea: social-media posts offering free investment tips lead to a NAVER Band 'securities strategy sharing' group where fakes pose as a well-known brokerage's CEO and staff, promise guaranteed or 600% returns, then have you install a fake trading app and wire money to a 'designated account'; withdrawals are blocked for a 'system upgrade'"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "cr",
+   "t": "Costa Rica (San Jose): callers with foreign accents posing as a well-known courier company, a relative or the business owner on a three-way call ring the landline, move you to your mobile to isolate you, and urge you to gather cash, jewelry or even safes to hand to a 'messenger'"
   }
  ],
  "safePhrases": [
