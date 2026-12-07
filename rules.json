@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-07T07:26",
+ "version": "2026-12-07T08:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1162,21 +1162,6 @@
  "recent": [
   {
    "d": "2026-12-03",
-   "c": "de",
-   "t": "Siegen-Wittgenstein police (Wilnsdorf): wave of calls from fake police officers claiming a crime happened nearby, asking whether you keep cash or jewellery at home so it can be 'secured' and collected"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "de",
-   "t": "Nuremberg police: two men posing as roofers ring the doorbell, claim a roof defect or offer a free roof/gutter check, get inside and steal cash and jewellery from elderly residents"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "ar",
-   "t": "Rawson municipality (San Juan, Argentina): people falsely claiming to be municipal employees go door to door selling bin bags, saying the money is for the staff's end-of-year party; the municipality never sells or collects door to door"
-  },
-  {
-   "d": "2026-12-03",
    "c": "co",
    "t": "Prosperidad Social (Colombia, La Guajira): fake subsidy payments (Colombia Mayor, Renta Ciudadana, Devolucion del IVA, Renta Joven) via links asking for bank/wallet details, a nonexistent 'Bono Mujer' of 500,000-850,000 pesos, and calls threatening loss of your subsidy"
   },
@@ -1909,6 +1894,21 @@
    "d": "2026-12-07",
    "c": "ru",
    "t": "Federation Council (Sen. Sheikin, Russia): fake New Year fair organizers tell craftsmen their application is approved and demand a prepayment, 'booking fee' or 'refundable deposit' to hold a stall 'only until evening'; confirm with the organizer via contacts from the official announcement"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "in",
+   "t": "Jammu & Kashmir Police (India): WhatsApp messages send APK files disguised as wedding invitations; installing the file lets criminals take over the phone and its data - never install APKs from chats, report on cybercrime.gov.in or 1930"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "jp",
+   "t": "Shizuoka Prefectural Police license center (Japan): emails claim a driver's licence design renewal or format revision and link to a suspicious site to 'apply'; no licence design change is planned - do not open the links"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "vn",
+   "t": "Dong Thap police (Vietnam): calls from unknown numbers posing as local police tell parents to update ID numbers for children's electronic student records, then urgently demand fees, ID photos, bank details or OTP codes, or ask them to install an app or scan a QR code"
   }
  ],
  "safePhrases": [
