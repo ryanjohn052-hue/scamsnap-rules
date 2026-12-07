@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-07T09:55",
+ "version": "2026-12-07T10:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1076,7 +1076,8 @@
   "giving away free christmas food hampers",
   "группу израильских инвесторов",
   "горячие рекомендации по акциям",
-  "האפליקציה החדשה כדי להמשיך לקבל התרעות"
+  "האפליקציה החדשה כדי להמשיך לקבל התרעות",
+  "hospital service.apk"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1165,21 +1166,6 @@
   "34638632498"
  ],
  "recent": [
-  {
-   "d": "2026-12-03",
-   "c": "it",
-   "t": "Carabinieri Piacenza: SMS reports a large outgoing bank transfer and gives a number to call; a fake Polizia Postale officer then guides you in your banking app to 'block' the charge, moving your money to mule accounts"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "ru",
-   "t": "Russia (RT/RTU MIREA expert): calls or messages posing as marketplace, bank or seller support claim a glitch - a double charge, failed order or frozen payment - and offer to cancel or refund it, asking for an SMS code or a transfer to a 'refund' account"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "ar",
-   "t": "Argentina (Ministerio Publico Fiscal): callers posing as ANSES staff about your 'fe de vida' proof-of-life update offer to help exchange dollars, learn about savings kept at home, then a fake 'accountant' visits and takes the cash and later calls promising recovery if you stay silent"
-  },
   {
    "d": "2026-12-03",
    "c": "es",
@@ -1914,6 +1900,21 @@
    "d": "2026-12-07",
    "c": "ru",
    "t": "'Voyna s feykami' via Vremya Voronezha (Russia): social-media and messenger offers of cheap ice-rink tickets with 'limited spots' link to fake sites imitating official ticket services, taking payment or installing malware; buy only from official sellers or the rink itself"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "ru",
+   "t": "Russian MVD (UBK): fake messenger accounts of company executives tell employees about an unscheduled inspection, internal investigation or confidential task, say the boss is busy and that a 'security service', 'curator' or police officer will call; call your manager on a known number"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "in",
+   "t": "India: searching online for a hospital's phone number leads to fake 'hospital staff' who say booking needs an app sent via WhatsApp (e.g. 'hospital service.apk'); the app takes SMS/accessibility permissions, steals OTPs and empties bank accounts; report on 1930 or cybercrime.gov.in"
+  },
+  {
+   "d": "2026-12-06",
+   "c": "us",
+   "t": "Saudi Consulate in Houston: calls that spoof the consulate's official number demand urgent money transfers, personal data or bank details under various pretexts; contact the consulate only via its official channels"
   }
  ],
  "safePhrases": [
