@@ -969,19 +969,23 @@ export async function typoWatch(env, deps = {}, now = Date.now()) {
 // the server saw with its own eyes as fake login pages; never real/official/top sites. At most 50 a week.
 const NETCRAFT_URL = 'https://report.netcraft.com/api/v3/report/urls';
 export async function netcraftWeekly(env, deps = {}, now = Date.now()) {
+  // Daily since 7.12 (owner's choice): every day from 11:00 Israel time the confirmed fakes go to Netcraft and Spamhaus;
+  // every Sunday the owner gets one e-mail with how many were sent last week. Name kept for the cron and tests.
   if (!env.MG_KV) return { skipped: 'no-kv' };
   const p = ilParts(now);
-  if (p.weekday !== 'Sun' || +p.hour < 11) return { skipped: 'not-time' };
-  const sent = 'netcraft:' + weekKey(now);
+  if (+p.hour < 11) return { skipped: 'not-time' };
+  if (p.weekday === 'Sun') await reportWeekSummary(env, deps, now);
+  const day = new Date(now + 2 * 3600e3).toISOString().slice(0, 10);
+  const sent = 'netcraft:d:' + day;
   if (await env.MG_KV.get(sent)) return { skipped: 'sent' };
   const fk = JSON.parse((await env.MG_KV.get('fake:list')) || '{}');
   const top = await topSet(env, now);
-  let todo = Object.entries(fk).filter(([h, v]) => !v.rep && !MGD.isKnownOfficial(h) && !MGD.isGov(h) && !isTopSite(h, top)).slice(0, 50);
+  let todo = Object.entries(fk).filter(([h, v]) => !v.rep && !MGD.isKnownOfficial(h) && !MGD.isGov(h) && !isTopSite(h, top)).slice(0, 15);
   // third look right before reporting: only pages that are STILL fake now are reported
   const still = [];
-  for (const [h, v] of todo.slice(0, 15)) { await env.MG_KV.delete('page:' + h); const r = await (deps.pageCheck || pageCheck)(v.url, env, { ...deps, noLearn: true }, now); if (r && r.fake) still.push([h, v]); }
+  for (const [h, v] of todo) { await env.MG_KV.delete('page:' + h); const r = await (deps.pageCheck || pageCheck)(v.url, env, { ...deps, noLearn: true }, now); if (r && r.fake) still.push([h, v]); }
   todo = still;
-  await env.MG_KV.put(sent, '1', { expirationTtl: 20 * 864e5 });
+  await env.MG_KV.put(sent, '1', { expirationTtl: 3 * 864e5 });
   if (!todo.length) return { reported: 0 };
   const email = env.REPORT_EMAIL || 'scamsnap26@gmail.com';
   let ok = false, status = 0;
@@ -990,16 +994,41 @@ export async function netcraftWeekly(env, deps = {}, now = Date.now()) {
       body: JSON.stringify({ email, reason: 'Fake login page impersonating a known company, found by the ScamSnap scam checker', urls: todo.map(([, v]) => ({ url: v.url, country: 'IL' })) }) });
     status = r.status; ok = r.ok;
   } catch (e) { status = -1; }
-  if (ok) { todo.forEach(([h]) => { fk[h].rep = true; }); }
   // Spamhaus (owner's account, 7.12): the same triple-checked pages, one URL each, with the phishing threat type.
   // Only when the owner put SPAMHAUS_KEY in Cloudflare. "Already reported" (208) counts as done.
   const sh = env.SPAMHAUS_KEY ? await spamhausSend(env, todo.map(([, v]) => v.url), deps) : null;
+  if (ok || (sh && (sh.sent || sh.dup))) todo.forEach(([h]) => { fk[h].rep = true; });
   const keep = Object.entries(fk).filter(([, v]) => now - Date.parse(v.d) < 90 * 864e5);
   await env.MG_KV.put('fake:list', JSON.stringify(Object.fromEntries(keep)));
   await env.MG_KV.put('netcraft:last', JSON.stringify({ at: new Date(now).toISOString(), n: todo.length, ok, status, spamhaus: sh }), { expirationTtl: 120 * 864e5 });
-  if (!ok) await alertOwner(env, 'netcraft', 'הדיווח השבועי ל-Netcraft לא הצליח (קוד ' + status + '). השרת ינסה שוב בשבוע הבא.', deps, now);
-  if (sh && sh.failed) await alertOwner(env, 'spamhaus', 'הדיווח השבועי ל-Spamhaus לא הצליח (' + sh.failed + '). השרת ינסה שוב בשבוע הבא.', deps, now);
+  // running count for the Sunday e-mail
+  const wk = 'rep:week:' + weekKey(now);
+  const c = JSON.parse((await env.MG_KV.get(wk)) || '{"netcraft":0,"spamhaus":0,"sites":[]}');
+  if (ok) c.netcraft += todo.length;
+  if (sh) c.spamhaus += (sh.sent || 0);
+  c.sites = c.sites.concat(todo.map(([h]) => h)).slice(-100);
+  await env.MG_KV.put(wk, JSON.stringify(c), { expirationTtl: 30 * 864e5 });
+  if (!ok) await alertOwner(env, 'netcraft', 'הדיווח היומי ל-Netcraft לא הצליח (קוד ' + status + '). השרת ינסה שוב מחר.', deps, now);
+  if (sh && sh.failed) await alertOwner(env, 'spamhaus', 'הדיווח היומי ל-Spamhaus לא הצליח (' + sh.failed + '). השרת ינסה שוב מחר.', deps, now);
   return { reported: ok ? todo.length : 0, status, spamhaus: sh };
+}
+
+// Sunday: one e-mail to the owner with last week's totals (sent once).
+export async function reportWeekSummary(env, deps = {}, now = Date.now()) {
+  const lastWeek = weekKey(now - 7 * 864e5);
+  const flag = 'rep:mailed:' + lastWeek;
+  if (await env.MG_KV.get(flag)) return { skipped: 'mailed' };
+  await env.MG_KV.put(flag, '1', { expirationTtl: 30 * 864e5 });
+  const c = JSON.parse((await env.MG_KV.get('rep:week:' + lastWeek)) || '{"netcraft":0,"spamhaus":0,"sites":[]}');
+  const to = ownerEmail(env);
+  if (!to) return { skipped: 'no-email' };
+  const text = 'סיכום הדיווחים של השבוע שעבר (מ-' + lastWeek + '):\n\n' +
+    'נשלחו ל-Netcraft: ' + c.netcraft + ' אתרים מזויפים\n' +
+    'נשלחו ל-Spamhaus: ' + c.spamhaus + ' אתרים מזויפים\n\n' +
+    (c.sites.length ? 'האתרים:\n' + c.sites.join('\n') + '\n\n' : 'השבוע לא נמצאו אתרים מזויפים חדשים שעברו את כל הבדיקות.\n\n') +
+    'כל אתר נשלח רק אחרי שנראה מזויף פעמיים בהפרש של שעתיים, שני AI אישרו, ונבדק שוב ממש לפני השליחה.';
+  await sendMail(env, to, 'בודק הונאות – כמה הונאות דיווחנו השבוע', text, deps);
+  return { mailed: true, c };
 }
 
 const SPAMHAUS_API = 'https://submit.spamhaus.org/portal/api/v1/';
