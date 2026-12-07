@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-07T10:27",
+ "version": "2026-12-07T11:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1168,16 +1168,6 @@
  "recent": [
   {
    "d": "2026-12-03",
-   "c": "es",
-   "t": "Pamplona Municipal Police (Spain): phone calls to local shops and businesses ask for money or a contribution for a supposed police magazine; the police never request this - hang up and do not give bank details"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "de",
-   "t": "Bad Waldsee police (Ravensburg): fake buyers answer an online classifieds listing, then email asking the seller for bank account and ID card details; money is debited from the account and contracts are taken out in the victim's name"
-  },
-  {
-   "d": "2026-12-03",
    "c": "ca",
    "t": "Toronto Police: callers posing as bank staff say fraud was detected on your account, ask for your PIN and passwords and tell you to put your bank card in an envelope in your mailbox for 'replacement'; the card is collected and used to drain the account"
   },
@@ -1915,6 +1905,16 @@
    "d": "2026-12-06",
    "c": "us",
    "t": "Saudi Consulate in Houston: calls that spoof the consulate's official number demand urgent money transfers, personal data or bank details under various pretexts; contact the consulate only via its official channels"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "il",
+   "t": "Israel National Cyber Directorate: SMS demanding payment of a traffic-fine debt (e.g. 250 NIS) with threats of extra fines and restrictions arrives inside the existing 'GOV IL' message thread and links to a site imitating gov.il; a familiar thread is no proof - pay only via gov.il, check links with the 119 hotline"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "cn",
+   "t": "Hangzhou police (China): a long-lost 'friend' on a chat app draws elderly people into online health lectures, then a fake 'AI computing power' wealth platform (AI智富通) shows huge task returns and asks for the payment-app account and password to 'withdraw' them"
   }
  ],
  "safePhrases": [
