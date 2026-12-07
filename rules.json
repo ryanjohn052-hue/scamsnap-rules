@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-07T18:26",
+ "version": "2026-12-07T19:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1174,21 +1174,6 @@
  "recent": [
   {
    "d": "2026-12-03",
-   "c": "gb",
-   "t": "Gloucestershire Constabulary (UK): phone calls from fraudsters posing as police officers target older people, alongside fake bank, HMRC/DWP and grandchild-in-trouble calls urging fast payment and secrecy"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "ca",
-   "t": "Nanaimo police (BC): emails and look-alike websites posing as the School District 68 Career Technical Centre or another Nanaimo training school ask students to pay upfront tuition; the real centre never charges or requests tuition"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "us",
-   "t": "Blair County Sheriff (Pennsylvania): callers posing as FBI Special Agents spoof a real FBI office number (Albany, NY), say the call is about a firearms purchase in New York, and ask for your bank account information"
-  },
-  {
-   "d": "2026-12-03",
    "c": "us",
    "t": "Beaumont Police (Texas): callers giving an officer's name and rank, spoofing the police non-emergency number, say you have an arrest warrant for missing federal jury duty, send fake warrants, claim a 'gag order' bars you from telling anyone, and push you to withdraw cash for Bitcoin machines"
   },
@@ -1921,6 +1906,21 @@
    "d": "2026-12-07",
    "c": "ru",
    "t": "Bank of Russia expert (Pskov): emails and SMS posing as the Federal Tax Service (FNS) demand you 'pay taxes', plus fake paper tax receipts and declaration reminders linking to forms or malware that steal bank-app logins and intercept notifications"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "ch",
+   "t": "Basel-Landschaft police (Switzerland): fake police or bank staff call and now appear on FaceTime/Zoom video calls in fake uniforms, check if you are alone, show fake police letters to justify large cash withdrawals, then send a courier to collect cash, bank cards with PIN or valuables; police never collect valuables"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "ca",
+   "t": "West Shore RCMP (BC, Canada): callers tell businesses a delivery is pending until shipping fees are paid and urge staff to deposit money into a Bitcoin account or buy Apple gift cards and send the card details; verify with the supplier on a known number"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "gg",
+   "t": "Guernsey Financial Services Commission: phone and WhatsApp callers posing as financial regulators say a new law requires islanders to confirm personal and bank account details, threatening accounts and cards will be blocked for five years; the GFSC never asks for bank details, passwords or PINs"
   }
  ],
  "safePhrases": [
