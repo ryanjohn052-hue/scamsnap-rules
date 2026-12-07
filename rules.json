@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-07T15:30",
+ "version": "2026-12-07T16:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1174,26 +1174,6 @@
  "recent": [
   {
    "d": "2026-12-03",
-   "c": "it",
-   "t": "Sportello dei Diritti (Italy): fake 'Ministero dell'Interno - Dipartimento della Pubblica Sicurezza' notices posted on building doors announce residence checks inside apartments, ordering non-residents to leave and occupants to show ID and rental contracts - a ploy to get into homes"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "ru",
-   "t": "Bank of Russia: calls about the launch of the digital ruble offer to 'convert' or otherwise do something with your savings; nobody is required to convert money, only scammers call about this"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "us",
-   "t": "BBB Wisconsin: fake social media ads and websites sell Advent calendars (including sold-out ones) at too-good-to-be-true prices; buyers pay and get nothing, a poor-quality item or no refund"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "ru",
-   "t": "Russia (Zecurion via Vesti): before New Year, callers posing as parcel delivery staff say a gift parcel is waiting and you must pay a customs duty on it, aiming to get a payment or your card/account details"
-  },
-  {
-   "d": "2026-12-03",
    "c": "us",
    "t": "Michigan Attorney General: holiday online-shopping scams - drop-shipping stores that misrepresent where items come from, overcharge or never deliver, and porch pirates stealing packages and mail to harvest personal details for identity theft"
   },
@@ -1808,6 +1788,16 @@
    "t": "Taiwan CIB: texts posing as Ho-Hsin bus line, cosmetics chain 小三美日 or Apple claim a ticket/purchase charge or card misuse and send you to fake LINE customer service, which has you open online banking, enter an 'order number' as a transfer account, or share your screen via LINE video 'party mode'"
   },
   {
+   "d": "2026-12-06",
+   "c": "us",
+   "t": "Saudi Consulate in Houston: calls that spoof the consulate's official number demand urgent money transfers, personal data or bank details under various pretexts; contact the consulate only via its official channels"
+  },
+  {
+   "d": "2026-12-06",
+   "c": "il",
+   "t": "ReasonLabs/Mozo via Israel Hayom: Black Friday 'you won' SMS/emails (supplements, gummies, bracelet, hair-removal raffle, $1,000 Costco gift card, 'reply Yes') and Facebook ads cloning a real Tel Aviv liquor store ('Black Friday for whisky lovers', 5 bottles for 753 NIS) take card payments; goods never arrive"
+  },
+  {
    "d": "2026-12-07",
    "c": "do",
    "t": "ESET via Ensegundos (Dominican Republic): WhatsApp video calls from fake bank staff, tech support, WhatsApp reps or relatives in trouble claim a suspicious charge or blocked account and ask you to share your screen or install AnyDesk/TeamViewer, then read your codes to take over WhatsApp and bank accounts"
@@ -1883,11 +1873,6 @@
    "t": "India: searching online for a hospital's phone number leads to fake 'hospital staff' who say booking needs an app sent via WhatsApp (e.g. 'hospital service.apk'); the app takes SMS/accessibility permissions, steals OTPs and empties bank accounts; report on 1930 or cybercrime.gov.in"
   },
   {
-   "d": "2026-12-06",
-   "c": "us",
-   "t": "Saudi Consulate in Houston: calls that spoof the consulate's official number demand urgent money transfers, personal data or bank details under various pretexts; contact the consulate only via its official channels"
-  },
-  {
    "d": "2026-12-07",
    "c": "il",
    "t": "Israel National Cyber Directorate: SMS demanding payment of a traffic-fine debt (e.g. 250 NIS) with threats of extra fines and restrictions arrives inside the existing 'GOV IL' message thread and links to a site imitating gov.il; a familiar thread is no proof - pay only via gov.il, check links with the 119 hotline"
@@ -1908,11 +1893,6 @@
    "t": "Lawyer on Channel One (Russia): messenger/SMS messages with your bank's logo and its real INN/registration numbers in the profile offer 5,000 rubles, higher cashback or partner discounts for joining a 'promotion'; the link installs remote-access software that steals bank, Gosuslugi and marketplace logins - call the bank's hotline"
   },
   {
-   "d": "2026-12-06",
-   "c": "il",
-   "t": "ReasonLabs/Mozo via Israel Hayom: Black Friday 'you won' SMS/emails (supplements, gummies, bracelet, hair-removal raffle, $1,000 Costco gift card, 'reply Yes') and Facebook ads cloning a real Tel Aviv liquor store ('Black Friday for whisky lovers', 5 bottles for 753 NIS) take card payments; goods never arrive"
-  },
-  {
    "d": "2026-12-07",
    "c": "gh",
    "t": "DVLA Ghana: fake TraffiTech-GH traffic-offence texts offer a 'discount for early payment' of a fine, ask you to enter your car number via a link and pay into a personal Mobile Money account; real fines go only to the official NIB account and DVLA sends no such texts"
@@ -1921,6 +1901,26 @@
    "d": "2026-12-07",
    "c": "cn",
    "t": "China National Data Group: fake apps and websites using the group's name claim to handle 'data business transfers' or offer points-for-gifts, with forged notices and seals; the group never authorized such platforms - do not download or pay"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "ch",
+   "t": "FINMA (Swiss financial regulator): fake emails (posing as senior officials or an 'international FINMA') and spoofed calls showing FINMA's real number ask for personal details or promise compensation for losses; FINMA does not contact private individuals, has no offices abroad and pays no compensation - real emails end in @finma.ch"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "au",
+   "t": "DFAT / National Anti-Scam Centre (Australia): holiday travel scams - fake hotel listings asking for extra payments to 'confirm' or upgrade bookings, fake visa sites overcharging for UK ETA or US ESTA, and fake airline staff after cancellations asking for payment to rebook; use only official sites"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "co",
+   "t": "Coordinadora (Colombia): SMS from short codes using the courier's name say your address was not found and the package is about to expire, with a link (numeric address) to verify data or pay to avoid return; Coordinadora never asks for payments or bank details by SMS"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "mx",
+   "t": "Yucatan SSP (Mexico): web pages and messages using Gobierno de Mexico logos fake collection of fees, taxes and traffic/photo fines; photo-fines carry no charge until 28 Feb 2027 - pay only on official platforms, report to 089"
   }
  ],
  "safePhrases": [
