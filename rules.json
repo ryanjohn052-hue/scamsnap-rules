@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-08T00:30",
+ "version": "2026-12-08T01:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1175,16 +1175,6 @@
  "recent": [
   {
    "d": "2026-12-04",
-   "c": "ph",
-   "t": "Philippine National Police: AI-cloned voices (and possibly faked video calls) of relatives or friends say they are in trouble and urgently need money sent, pressuring you not to verify; call the person back on a known number"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "us",
-   "t": "SSA Office of the Inspector General: emails titled 'Alert: Social Security Account Issues Detected' with a fake OIG-letterhead attachment say your SSN will be suspended within 24 hours and referred for prosecution, urging you to call a number where fake SSA staff ask for personal information and money"
-  },
-  {
-   "d": "2026-12-04",
    "c": "za",
    "t": "FSCA (South Africa) urgent warning: investment scams impersonating EasyEquities - fake representatives on social media and messaging apps promise high returns and ask you to deposit money into personal accounts, then demand 'withdrawal fees'"
   },
@@ -1922,6 +1912,16 @@
    "d": "2026-12-07",
    "c": "us",
    "t": "Fishers Police (Indiana): callers posing as police or officials use jail booking data to phone spouses and relatives of people just arrested, demanding immediate payment for bail/bond, early release, electronic monitoring or alternative sentencing via Zelle, Venmo, Cash App, gift cards or crypto"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "us",
+   "t": "Ludington Police (Michigan): voicemails say you have an unpaid parking ticket and link to a fake site resembling the Michigan Department of State asking for a $7 payment; do not click or enter card details - delete and block"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "us",
+   "t": "Hillsborough County Property Appraiser (Florida): calls and texts tell property owners they must 'sign up' or 'take action' to get the new Amendment 3 homestead property-tax savings and ask for personal details; no application is needed, the benefit is automatic"
   }
  ],
  "safePhrases": [
