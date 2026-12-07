@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-07T04:30",
+ "version": "2026-12-07T05:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1161,16 +1161,6 @@
  "recent": [
   {
    "d": "2026-12-03",
-   "c": "ru",
-   "t": "Russia (NGS.RU): scammers leave insulting comments under your old social media posts so you visit their profile, whose link leads to a fake messenger/service page asking you to log in again or enter a password or confirmation code to take over your account"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "ar",
-   "t": "Edesur (Argentina power company) impersonators call warning of power cuts within hours that could damage appliances, ask for your WhatsApp number and send a link to a fake 'official Edesur page' where you enter a code sent to your phone - it is your WhatsApp verification code and they take over the account"
-  },
-  {
-   "d": "2026-12-03",
    "c": "us",
    "t": "Pennsylvania American Water: callers falsely claiming to represent the utility question your water quality, offer free in-home water testing, then try to sell home filtration systems; the utility does not sell filtration products"
   },
@@ -1895,6 +1885,11 @@
    "t": "CICPC (Venezuela): calls from international numbers ask for a service, then claim a relative is being held and demand money immediately (virtual kidnapping); refuse international calls, ask callers for a national number and contact your relative directly"
   },
   {
+   "d": "2026-12-06",
+   "c": "tw",
+   "t": "Taiwan CIB: texts posing as Ho-Hsin bus line, cosmetics chain 小三美日 or Apple claim a ticket/purchase charge or card misuse and send you to fake LINE customer service, which has you open online banking, enter an 'order number' as a transfer account, or share your screen via LINE video 'party mode'"
+  },
+  {
    "d": "2026-12-07",
    "c": "do",
    "t": "ESET via Ensegundos (Dominican Republic): WhatsApp video calls from fake bank staff, tech support, WhatsApp reps or relatives in trouble claim a suspicious charge or blocked account and ask you to share your screen or install AnyDesk/TeamViewer, then read your codes to take over WhatsApp and bank accounts"
@@ -1905,9 +1900,14 @@
    "t": "Russian MVD: messages say you have won a prize, but to receive it you must first pay 'taxes', customs duties or delivery costs to an e-wallet; afterwards they vanish or demand more money to 'process' the win"
   },
   {
-   "d": "2026-12-06",
-   "c": "tw",
-   "t": "Taiwan CIB: texts posing as Ho-Hsin bus line, cosmetics chain 小三美日 or Apple claim a ticket/purchase charge or card misuse and send you to fake LINE customer service, which has you open online banking, enter an 'order number' as a transfer account, or share your screen via LINE video 'party mode'"
+   "d": "2026-12-07",
+   "c": "ru",
+   "t": "FSB (Sverdlovsk region, Russia): messages from unknown or hijacked contacts send a file with a harmless-looking hook such as 'Do you remember?' or 'Isn't that you in the photo?'; opening it installs malware that steals data and accounts - do not open unexpected files"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "ar",
+   "t": "Corrientes (Argentina): a WhatsApp number using a well-known local journalist's name and profile photo contacts people to build trust before asking for money or data; verify messages from new numbers by asking for a voice note or calling the person's known number"
   }
  ],
  "safePhrases": [
