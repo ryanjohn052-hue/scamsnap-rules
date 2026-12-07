@@ -500,6 +500,7 @@ export async function checkUrls(urls, env, deps = {}) {
     // 1.9.7: every list is shown simply as "ScamSnap" (people don't need to know which list).
     out.flags = [].concat(out.webRisk.threats.map(t => ({ source: 'ScamSnap', threat: t })), out.urlhaus ? out.urlhaus.threats.map(t => ({ source: 'ScamSnap', threat: t })) : []);
     if (targets.some(t => { const h = hostOfUrl(t); return inSet(h, feeds) || inSet(h, liveHosts); })) out.flags.push({ source: 'ScamSnap', threat: 'SOCIAL_ENGINEERING' });
+    else if (!out.flags.length) { try { const pg = await (deps.pageCheck || pageCheck)(final || s.url, env, deps); if (pg && pg.fake) out.flags.push({ source: 'ScamSnap', threat: 'SOCIAL_ENGINEERING' }); } catch (e) {} }
     out.flags = out.flags.filter((f, i, a) => a.findIndex(x => x.threat === f.threat) === i);
     if (out.webRisk.status === 'failed' || out.webRisk.status === 'not-configured' || (out.urlhaus && out.urlhaus.status === 'failed')) out.error = out.webRisk.status === 'not-configured' ? 'not-configured' : 'failed';
     return out;
@@ -719,6 +720,310 @@ export async function topSet(env, now = Date.now()) {
   return set;
 }
 const isTopSite = (h, top) => top.size > 0 && !MGD.isHosting(h) && top.has(MGD.registrable(String(h).toLowerCase().replace(/^www\./, '')));
+
+// ---------- 1.9.12: phishing-kit fingerprints and "bad neighbours" ----------
+// Fake sites are made from ready-made kits: the same form field names and the same script/style file names on hundreds of
+// sites. When a page is confirmed fake (twice + both AIs), its fingerprint and its server address are kept. A new page with
+// a password/card form that matches a known kit, or sits on a known bad server, becomes a candidate even if it does not
+// name a company — it still has to pass the same double check and both AIs before anything is added.
+export function kitPrint(html) {
+  const h = String(html || '').slice(0, 300000).toLowerCase(), t = new Set();
+  for (const m of h.matchAll(/<input[^>]+name=["']?([a-z0-9_\-\[\]]{2,40})/g)) t.add('f:' + m[1]);
+  for (const m of h.matchAll(/(?:src|href)=["']([^"'?#]+\.(?:js|css))/g)) t.add('s:' + m[1].split('/').pop());
+  for (const m of h.matchAll(/<form[^>]+action=["']([^"'?#]{1,80})/g)) t.add('a:' + m[1].split('/').pop());
+  return [...t].slice(0, 60);
+}
+const jaccard = (a, b) => { const A = new Set(a), B = new Set(b); let i = 0; A.forEach(x => { if (B.has(x)) i++; }); return i / Math.max(1, A.size + B.size - i); };
+async function ipOf(host, deps) {
+  try { const r = await (deps.fetch || fetch)('https://cloudflare-dns.com/dns-query?name=' + encodeURIComponent(host) + '&type=A', { headers: { Accept: 'application/dns-json' } });
+    if (!r.ok) return null; const j = await r.json(); const a = (j.Answer || []).find(x => x.type === 1); return a ? a.data : null; } catch (e) { return null; }
+}
+async function rememberFake(env, host, html, deps) {
+  const kits = (await readJson(env, 'kit:list')) || [];
+  const kp = kitPrint(html); if (kp.length >= 6 && !kits.some(k => jaccard(k, kp) > 0.9)) { kits.push(kp); await env.MG_KV.put('kit:list', JSON.stringify(kits.slice(-300))); }
+  const ip = await ipOf(host, deps);
+  if (ip) { const ips = (await readJson(env, 'badip:list')) || {}; ips[ip] = (ips[ip] || 0) + 1; await env.MG_KV.put('badip:list', JSON.stringify(Object.fromEntries(Object.entries(ips).slice(-500)))); }
+}
+async function kitOrNeighbour(env, host, html, deps) {
+  const kp = kitPrint(html);
+  const kits = (await readJson(env, 'kit:list')) || [];
+  if (kp.length >= 6 && kits.some(k => jaccard(k, kp) >= 0.8)) return 'kit';
+  const ips = (await readJson(env, 'badip:list')) || {};
+  if (Object.keys(ips).length) { const ip = await ipOf(host, deps); if (ip && ips[ip] >= 2) return 'neighbour'; }
+  return null;
+}
+
+// ---------- 1.9.12: the server opens the page (like the big security apps) ----------
+// A page that asks for a password or card number, says it is a known company in its title, sits on a site that is NOT that
+// company's real site and was registered in the last year = a fake login page. Never for real/official/top sites.
+const PAGE_TTL = 24 * 3600;
+const BRAND_NAMES = () => Object.keys(MGD.BRANDS).filter(b => b.length >= 4 && !(MGD.WEAK_BRANDS || {})[b]);
+export function pageSigns(html, host) {
+  const h = String(html || '').slice(0, 300000).toLowerCase();
+  const title = ((h.match(/<title[^>]*>([^<]{0,300})/) || [])[1] || '') + ' ' + ((h.match(/property=["']og:site_name["'][^>]*content=["']([^"']{0,120})/) || [])[1] || '');
+  const cred = /<input[^>]+type=["']?password/.test(h) || /autocomplete=["']?cc-(number|csc|exp)/.test(h) || /name=["']?(card_?number|cardnumber|cc_?num|cvv|cvc|otp|pin)\b/.test(h);
+  if (!cred) return null;
+  const t = title.replace(/(sign|log) ?in with \w+|continue with \w+/g, ' ');
+  const brand = BRAND_NAMES().find(b => new RegExp('(^|[^a-z])' + b + '([^a-z]|$)').test(t));
+  if (!brand || MGD.brandOfficial(brand, host)) return null;
+  return { brand, cred: true };
+}
+export async function pageCheck(url, env, deps = {}, now = Date.now()) {
+  const host = hostOfUrl(url); if (!host) return null;
+  if (MGD.isGov(host) || MGD.isKnownOfficial(host) || MGD.isPopular(host)) return null;
+  const top = await topSet(env, now); if (isTopSite(host, top)) return null;
+  const key = 'page:' + MGD.registrable(host);
+  if (env.MG_KV) { const c = await readJson(env, key); if (c && now - c.at < PAGE_TTL * 1000) return c.r; }
+  let r = null;
+  try {
+    const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 6000);
+    let html = '';
+    try {
+      const res = await (deps.fetch || fetch)(url, { headers: { 'User-Agent': 'Mozilla/5.0 (Linux; Android 14) ScamSnap-check', Accept: 'text/html' }, redirect: 'follow', signal: ctl.signal });
+      if (res.ok && /html/i.test(res.headers && res.headers.get ? res.headers.get('content-type') || 'text/html' : 'text/html')) html = (await res.text()).slice(0, 300000);
+    } finally { clearTimeout(tm); }
+    let sg = pageSigns(html, host);
+    if (!sg && env.MG_KV && /<input[^>]+type=["']?password|autocomplete=["']?cc-|name=["']?(card_?number|cardnumber|cvv|cvc)/i.test(html)) {
+      const why = await kitOrNeighbour(env, host, html, deps); if (why) sg = { brand: '', via: why };
+    }
+    if (sg) {
+      const age = await (deps.domainAge || domainAge)(MGD.registrable(host), deps);
+      const young = age.status === 'done' && now - Date.parse(age.created) < 365 * 864e5;
+      if (young) r = { fake: true, brand: sg.brand, via: sg.via || 'brand', _html: html, created: age.created,
+        title: ((html.match(/<title[^>]*>([^<]{0,200})/i) || [])[1] || '').trim(),
+        text: html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 1500),
+        fields: (html.match(/<input[^>]*>/gi) || []).slice(0, 12).map(x => ((x.match(/(type|name|placeholder|autocomplete)=["']?[^"'\s>]+/gi) || []).join(' '))).join(' | ').slice(0, 600) };
+    }
+  } catch (e) { r = null; }
+  // A positive result is kept only 2 hours, so the page is looked at again later (double check); a clean one a day.
+  if (env.MG_KV) await env.MG_KV.put(key, JSON.stringify({ at: now, r: r ? { fake: r.fake, brand: r.brand } : null }), { expirationTtl: r && r.fake ? 7200 : PAGE_TTL });
+  if (r && r.fake && env.MG_KV && !deps.noLearn) {
+    // Double check (owner's rule 7.12): a site joins the scam list and the Netcraft report only after the page was seen
+    // as fake TWICE, at least 2 hours apart. Until then it only warns the person who opened the link.
+    try {
+      const reg = MGD.registrable(host), day = new Date(now).toISOString().slice(0, 10);
+      const seenKey = 'fakeseen:' + reg, seen = (await readJson(env, seenKey)) || { first: now, n: 0, url };
+      if (seen.n === 0 || now - seen.last >= 2 * 3600 * 1000) { seen.n++; seen.last = now; }
+      await env.MG_KV.put(seenKey, JSON.stringify(seen), { expirationTtl: 14 * 864e5 });
+      const pend = JSON.parse((await env.MG_KV.get('fake:pending')) || '{}');
+      if (seen.n >= 2 && !seen.ai) {
+        // AI check + the AI checking itself (owner's rule 7.12): a first AI says whether the page is a fake login page,
+        // a second, independent AI looks for any reason it could be real. Both must agree, or nothing is added.
+        const ai = await (deps.aiConfirm || aiConfirm)(env, { host, url, ...r }, deps);
+        seen.ai = ai.ok ? 'yes' : 'no'; seen.why = ai.why || '';
+        await env.MG_KV.put(seenKey, JSON.stringify(seen), { expirationTtl: 14 * 864e5 });
+      }
+      if (seen.n >= 2 && seen.ai === 'no') { if (pend[reg]) { delete pend[reg]; await env.MG_KV.put('fake:pending', JSON.stringify(pend)); } }
+      else if (seen.n >= 2) {
+        const list = JSON.parse((await env.MG_KV.get('learn:list')) || '{}'); if (!list[reg]) { list[reg] = day; await env.MG_KV.put('learn:list', JSON.stringify(list)); }
+        const fk = JSON.parse((await env.MG_KV.get('fake:list')) || '{}'); if (!fk[reg]) { fk[reg] = { d: day, url: seen.url || url, rep: false }; await env.MG_KV.put('fake:list', JSON.stringify(fk)); await rememberFake(env, host, r._html, deps); }
+        if (pend[reg]) { delete pend[reg]; await env.MG_KV.put('fake:pending', JSON.stringify(pend)); }
+      } else if (!pend[reg]) { pend[reg] = seen.url || url; await env.MG_KV.put('fake:pending', JSON.stringify(Object.fromEntries(Object.entries(pend).slice(-200)))); }
+    } catch (e) {}
+  }
+  return r;
+}
+
+// ---------- 1.9.12: new server rules in "watch" mode — count which rule WOULD have warned (rule id only, never text) ----------
+export async function ruleWatch(body, env, now = Date.now()) {
+  if (!env.MG_KV) return { status: 503, body: { error: 'not-configured' } };
+  const ids = (Array.isArray(body.ids) ? body.ids : []).filter(x => typeof x === 'string' && /^x-[a-z0-9-]{2,40}$/.test(x)).slice(0, 10);
+  if (!ids.length) return { status: 400, body: { error: 'bad' } };
+  const lvl = ['high', 'medium', 'low', 'unknown'].includes(body.level) ? body.level : 'unknown';
+  const key = 'rw:' + new Date(now).toISOString().slice(0, 10), d = (await readJson(env, key)) || {};
+  ids.forEach(id => { d[id] = d[id] || { n: 0, high: 0, medium: 0, low: 0, unknown: 0 }; d[id].n++; d[id][lvl]++; });
+  await env.MG_KV.put(key, JSON.stringify(d), { expirationTtl: 30 * 24 * 3600 });
+  return { status: 200, body: { ok: true } };
+}
+export async function ruleWatchPage(env, key, now = Date.now()) {
+  if (!env.STORIES_KEY || !env.MG_KV) return new Response('Not set up', { status: 503 });
+  if (String(key || '') !== env.STORIES_KEY) return new Response('Not found', { status: 404 });
+  const days = [...Array(14)].map((_, i) => new Date(now - i * 864e5).toISOString().slice(0, 10));
+  const out = {}; for (const d of days) out[d] = (await readJson(env, 'rw:' + d)) || {};
+  return new Response(JSON.stringify(out), { headers: { 'Content-Type': 'application/json' } });
+}
+
+// ---------- 1.9.12: new-site watch (certificate logs) ----------
+// Every new website gets a security certificate, and the certificate logs are public. Once a day the server looks for
+// new sites whose name contains a protected company name + a typical fake word ("leumi-secure-pay.com"), opens them
+// (pageCheck) and adds only those that really show a fake login page. A name alone never puts a site on the list.
+const CT_LURE = /(login|log-in|signin|secure|verify|verification|update|account|support|refund|pay|payment|billing|wallet|auth|confirm|bonus|gift|delivery|parcel|track|customs)/;
+export async function ctWatch(env, deps = {}, now = Date.now()) {
+  if (!env.MG_KV) return { skipped: 'no-kv' };
+  const st = (await readJson(env, 'ct:state')) || { at: 0, i: 0 };
+  if (now - st.at < 3 * 3600 * 1000) return { skipped: 'fresh' };
+  const brands = BRAND_NAMES(); const b = brands[st.i % brands.length];
+  await env.MG_KV.put('ct:state', JSON.stringify({ at: now, i: st.i + 1 }));
+  let names = [];
+  try {
+    const r = await (deps.fetch || fetch)('https://crt.sh/?q=' + encodeURIComponent('%' + b + '%') + '&output=json&exclude=expired', { headers: { 'User-Agent': 'ScamSnap-worker' } });
+    if (r.ok) { const d = await r.json(); const since = now - 3 * 864e5;
+      names = [...new Set(d.filter(x => Date.parse(x.not_before || x.entry_timestamp || 0) > since).flatMap(x => String(x.name_value || '').toLowerCase().split('\n')).map(n => n.replace(/^\*\./, '')))]; }
+  } catch (e) { return { brand: b, failed: true }; }
+  const cands = names.filter(n => CT_LURE.test(n) && !MGD.brandOfficial(b, n) && !MGD.isKnownOfficial(n) && !MGD.isHosting(n)).slice(0, 3);
+  let added = 0;
+  for (const n of cands) { const r = await pageCheck('https://' + n + '/', env, deps, now); if (r && r.fake) added++; }
+  return { brand: b, seen: names.length, checked: cands.length, added };
+}
+
+// ---------- 1.9.12: daily accuracy test like the independent labs (AV-Comparatives style) ----------
+// Every cron run tests a few fresh, live phishing links (PhishStats public list — not one of our own lists) and a few
+// real sites (from the world's most-visited list). Result: % of phishing caught (with our lists, and without them —
+// Google Web Risk + page check only) and how many real sites were wrongly flagged. GET /bench/result shows today's numbers.
+const BENCH_SRC = 'https://phishstats.info/phish_score.csv';
+export async function benchRun(env, deps = {}, now = Date.now()) {
+  if (!env.MG_KV) return { skipped: 'no-kv' };
+  const day = new Date(now).toISOString().slice(0, 10), key = 'bench:' + day;
+  const b = (await readJson(env, key)) || { day, phish: { n: 0, caught: 0, caughtNoLists: 0 }, legit: { n: 0, flagged: 0, wrong: [] }, done: [] };
+  if (b.phish.n >= 60 && b.legit.n >= 60) return { skipped: 'done' };
+  let src = await readJson(env, 'bench:src');
+  if (!src || src.day !== day) {
+    let urls = [];
+    try {
+      const r = await (deps.fetch || fetch)(BENCH_SRC, { headers: { 'User-Agent': 'ScamSnap-worker' } });
+      if (r.ok) for (const line of (await r.text()).split('\n')) {
+        if (line.startsWith('#')) continue;
+        const m = line.match(/^"?([^",]+)"?,"?([\d.]+)"?,"?(https?:\/\/[^",]+)"?/); if (!m || +m[2] < 5) continue;
+        urls.push(m[3]); if (urls.length >= 300) break;
+      }
+    } catch (e) {}
+    src = { day, urls };
+    await env.MG_KV.put('bench:src', JSON.stringify(src), { expirationTtl: 3 * 864e5 });
+  }
+  const top = [...(await topSet(env, now))];
+  const feeds = await feedSet(env, now);
+  const pickPhish = src.urls.filter(u => !b.done.includes(u)).slice(0, b.phish.n < 60 ? 2 : 0);
+  const pickLegit = b.legit.n < 60 && top.length ? [0, 1].map(() => top[Math.floor(Math.random() * top.length)]).filter(h => !b.done.includes(h)) : [];
+  for (const u of pickPhish) {
+    b.done.push(u);
+    const res = (await checkUrls([u], env, deps)).results[0] || {};
+    if (res.reason) continue;                                   // not a real website address
+    const h = hostOfUrl(u);
+    const listed = inSet(h, feeds);
+    const flagged = (res.flags || []).length > 0;
+    const noLists = (res.webRisk && res.webRisk.threats && res.webRisk.threats.length) || (!listed && flagged);
+    b.phish.n++; if (flagged) b.phish.caught++; if (noLists) b.phish.caughtNoLists++;
+  }
+  for (const h of pickLegit) {
+    b.done.push(h);
+    const res = (await checkUrls(['https://' + h + '/'], env, deps)).results[0] || {};
+    b.legit.n++; if ((res.flags || []).length) { b.legit.flagged++; if (b.legit.wrong.length < 30) b.legit.wrong.push(h); }
+  }
+  b.done = b.done.slice(-400);
+  await env.MG_KV.put(key, JSON.stringify(b), { expirationTtl: 40 * 864e5 });
+  if (b.legit.flagged) await alertOwner(env, 'bench-legit', 'בבדיקה היומית אתר אמיתי סומן כהונאה: ' + b.legit.wrong.join(', '), deps, now);
+  return b;
+}
+export async function benchResult(env, now = Date.now()) {
+  const days = [...Array(7)].map((_, i) => new Date(now - i * 864e5).toISOString().slice(0, 10));
+  const out = [];
+  for (const d of days) { const b = env.MG_KV ? await readJson(env, 'bench:' + d) : null; if (b) out.push({ day: d, phish: b.phish, legit: { n: b.legit.n, flagged: b.legit.flagged, wrong: b.legit.wrong },
+    pct: { caught: b.phish.n ? Math.round(100 * b.phish.caught / b.phish.n) : null, caughtNoLists: b.phish.n ? Math.round(100 * b.phish.caughtNoLists / b.phish.n) : null } }); }
+  return out;
+}
+
+// ---------- 1.9.12: look-alike addresses made in advance (like the big security companies) ----------
+// From each protected company's real address the server makes the typical fake spellings (leumi → leurni, 1eumi,
+// leumi-secure, leumi.online …), asks the public DNS which of them exist, and opens only those (pageCheck). A site joins
+// the scam list only if its page really is a fake login page — an existing look-alike name alone is never enough.
+export function typoVariants(domain) {
+  const reg = MGD.registrable(domain); const dot = reg.indexOf('.'); if (dot < 3) return [];
+  const label = reg.slice(0, dot), tail = reg.slice(dot);
+  const v = new Set();
+  for (let i = 0; i < label.length; i++) {
+    v.add(label.slice(0, i) + label.slice(i + 1) + tail);                                   // a letter missing
+    v.add(label.slice(0, i) + label[i] + label[i] + label.slice(i + 1) + tail);             // a letter twice
+    if (i < label.length - 1) v.add(label.slice(0, i) + label[i + 1] + label[i] + label.slice(i + 2) + tail);  // two letters swapped
+  }
+  const glyph = { m: 'rn', l: '1', o: '0', i: 'l', e: '3', a: '4', s: '5' };
+  for (const [a, b] of Object.entries(glyph)) if (label.includes(a)) v.add(label.replace(a, b) + tail);
+  for (const w of ['secure', 'login', 'verify', 'pay', 'online', 'support', 'refund', 'update']) { v.add(label + '-' + w + tail); v.add(w + '-' + label + tail); v.add(label + '-' + w + '.com'); }
+  for (const t of ['.com', '.net', '.info', '.online', '.site', '.top', '.xyz', '.co', '.org', '.app']) if (t !== tail) v.add(label + t);
+  v.delete(reg);
+  return [...v].filter(h => /^(?=.{4,100}$)([a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,24}$/.test(h) && !MGD.isKnownOfficial(h));
+}
+export async function typoWatch(env, deps = {}, now = Date.now()) {
+  if (!env.MG_KV) return { skipped: 'no-kv' };
+  const st = (await readJson(env, 'typo:state')) || { at: 0, i: 0, j: 0 };
+  if (now - st.at < 3 * 3600 * 1000) return { skipped: 'fresh' };
+  const domains = [...new Set(Object.values(MGD.BRANDS).map(l => l.find(d => d !== '*' && d.includes('.'))).filter(Boolean))];
+  const d = domains[st.i % domains.length], all = typoVariants(d);
+  const batch = all.slice(st.j, st.j + 6);
+  const next = st.j + 6 >= all.length ? { i: st.i + 1, j: 0 } : { i: st.i, j: st.j + 6 };
+  await env.MG_KV.put('typo:state', JSON.stringify({ at: now, ...next }));
+  let live = 0, added = 0;
+  for (const h of batch) {
+    let exists = false;
+    try { const r = await (deps.fetch || fetch)('https://cloudflare-dns.com/dns-query?name=' + encodeURIComponent(h) + '&type=A', { headers: { Accept: 'application/dns-json' } });
+      if (r.ok) { const j = await r.json(); exists = j.Status === 0 && Array.isArray(j.Answer) && j.Answer.length > 0; } } catch (e) {}
+    if (!exists) continue;
+    live++;
+    const pg = await pageCheck('https://' + h + '/', env, deps, now); if (pg && pg.fake) added++;
+  }
+  return { domain: d, tried: batch.length, live, added };
+}
+
+// ---------- 1.9.12: weekly reporting to Netcraft (owner's choice, 7.12) ----------
+// Every Sunday the server reports the fake pages it confirmed itself (page check) to Netcraft, which passes them on to
+// browsers and hosting companies so they get blocked and taken down — also for people without ScamSnap. Only sites
+// the server saw with its own eyes as fake login pages; never real/official/top sites. At most 50 a week.
+const NETCRAFT_URL = 'https://report.netcraft.com/api/v3/report/urls';
+export async function netcraftWeekly(env, deps = {}, now = Date.now()) {
+  if (!env.MG_KV) return { skipped: 'no-kv' };
+  const p = ilParts(now);
+  if (p.weekday !== 'Sun' || +p.hour < 11) return { skipped: 'not-time' };
+  const sent = 'netcraft:' + weekKey(now);
+  if (await env.MG_KV.get(sent)) return { skipped: 'sent' };
+  const fk = JSON.parse((await env.MG_KV.get('fake:list')) || '{}');
+  const top = await topSet(env, now);
+  let todo = Object.entries(fk).filter(([h, v]) => !v.rep && !MGD.isKnownOfficial(h) && !MGD.isGov(h) && !isTopSite(h, top)).slice(0, 50);
+  // third look right before reporting: only pages that are STILL fake now are reported
+  const still = [];
+  for (const [h, v] of todo.slice(0, 15)) { await env.MG_KV.delete('page:' + h); const r = await (deps.pageCheck || pageCheck)(v.url, env, { ...deps, noLearn: true }, now); if (r && r.fake) still.push([h, v]); }
+  todo = still;
+  await env.MG_KV.put(sent, '1', { expirationTtl: 20 * 864e5 });
+  if (!todo.length) return { reported: 0 };
+  const email = env.REPORT_EMAIL || 'scamsnap26@gmail.com';
+  let ok = false, status = 0;
+  try {
+    const r = await (deps.fetch || fetch)(NETCRAFT_URL, { method: 'POST', headers: { 'Content-Type': 'application/json', 'User-Agent': 'ScamSnap-worker' },
+      body: JSON.stringify({ email, reason: 'Fake login page impersonating a known company, found by the ScamSnap scam checker', urls: todo.map(([, v]) => ({ url: v.url, country: 'IL' })) }) });
+    status = r.status; ok = r.ok;
+  } catch (e) { status = -1; }
+  if (ok) { todo.forEach(([h]) => { fk[h].rep = true; }); }
+  const keep = Object.entries(fk).filter(([, v]) => now - Date.parse(v.d) < 90 * 864e5);
+  await env.MG_KV.put('fake:list', JSON.stringify(Object.fromEntries(keep)));
+  await env.MG_KV.put('netcraft:last', JSON.stringify({ at: new Date(now).toISOString(), n: todo.length, ok, status }), { expirationTtl: 120 * 864e5 });
+  if (!ok) await alertOwner(env, 'netcraft', 'הדיווח השבועי ל-Netcraft לא הצליח (קוד ' + status + '). השרת ינסה שוב בשבוע הבא.', deps, now);
+  return { reported: ok ? todo.length : 0, status };
+}
+
+// The second look at sites seen once as fake (double check): a few per cron run, at least 2 hours after the first look.
+export async function recheckPending(env, deps = {}, now = Date.now()) {
+  if (!env.MG_KV) return { skipped: 'no-kv' };
+  const pend = JSON.parse((await env.MG_KV.get('fake:pending')) || '{}'); let done = 0, confirmed = 0;
+  for (const [reg, url] of Object.entries(pend).slice(0, 3)) {
+    const seen = (await readJson(env, 'fakeseen:' + reg)) || null;
+    if (seen && now - seen.last < 2 * 3600 * 1000) continue;
+    await env.MG_KV.delete('page:' + reg);                       // force a fresh look
+    const r = await pageCheck(url, env, deps, now); done++;
+    if (r && r.fake) confirmed++;
+    else { delete pend[reg]; await env.MG_KV.put('fake:pending', JSON.stringify(pend)); }   // not fake the second time: dropped
+  }
+  return { done, confirmed };
+}
+
+export async function aiConfirm(env, p, deps = {}) {
+  if (!env.ANTHROPIC_KEY && !deps.claude) return { ok: false, why: 'no-ai' };
+  const facts = 'Address: ' + p.host + '\nPage title: ' + (p.title || '') + '\nCompany named in the title: ' + (p.brand || '') +
+    '\nThe company\'s real sites: ' + ((MGD.BRANDS[p.brand] || []).filter(d => d !== '*').slice(0, 8).join(', ') || 'unknown') +
+    '\nSite registered: ' + (p.created || 'unknown') + '\nForm fields: ' + (p.fields || '') + '\nVisible text (start): ' + (p.text || '');
+  const a = await claude(env, 'You check web pages for a scam-protection service. Decide if this page is a FAKE login or payment page pretending to be the named company (phishing). Real pages of the company, its partners, resellers, a login page of a different real service, a news or fan page: NOT fake. If you are not sure, say unsure. Reply only JSON: {"verdict":"fake"|"not-fake"|"unsure","reason":"short"}', facts, 200, deps);
+  if (!a || !a.data || a.data.verdict !== 'fake') return { ok: false, why: 'first:' + ((a && a.data && a.data.verdict) || 'error') };
+  const b = await claude(env, 'You are a second, independent reviewer for a scam-protection service. Another reviewer said the page below is a fake (phishing) page. Marking a real site as fake is the worst possible mistake. Look hard for any reason this could be a real or harmless page (the real company, a partner, a reseller, another real service, a parked or test page). Reply only JSON: {"agree":true|false,"reason":"short"}', facts + '\n\nFirst reviewer: ' + (a.data.reason || ''), 200, deps);
+  if (!b || !b.data || b.data.agree !== true) return { ok: false, why: 'second:' + ((b && b.data && b.data.reason) || 'error') };
+  return { ok: true, why: a.data.reason || '' };
+}
 
 export async function liveList(env, deps = {}, now = Date.now()) {
   try { const r = await rulesFeed(env, deps, now); const d = JSON.parse(await r.text()); return d && d.v === 1 ? d : null; } catch (e) { return null; }
@@ -990,8 +1295,29 @@ async function uidTag(uid) {
     'adobe.com', 'zara.com', 'ikea.com', 'walmart.com', 'target.com', 'bestbuy.com', 'etsy.com', 'rakuten.co.jp', 'flipkart.com',
     'jumia.com.ng', 'souq.com', 'zap.co.il', 'yad2.co.il', 'shufersal.co.il', 'rami-levy.co.il', 'gov.il'];
 
+  // 1.9.12: real sites added from the server list ("officialHosts" in rules.json), so a false alarm on a real site
+  // is fixed the same day without an app update.
+  var REMOTE_OK = [];
+  function setRemoteOfficial(list) {
+    REMOTE_OK = (Array.isArray(list) ? list : []).map(function (h) { return String(h).toLowerCase().trim().replace(/^www\./, ''); })
+      .filter(function (h) { return /^(?=.{4,100}$)([a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,24}$/.test(h) && !/^(co|com|net|org|gov|gob|ac|edu|or|ne|go)\.[a-z]{2}$/.test(h) && !isHosting(h) && !isShortener(h); })
+      .slice(0, 2000);
+    return REMOTE_OK.length;
+  }
+  // Brands, hosting and customer-page sites added from the server list (1.9.12).
+  var BASE_BRANDS = null, BASE_HOSTING = null, BASE_TENANT = null;
+  function setRemoteLists(o) {
+    o = o || {};
+    if (!BASE_BRANDS) { BASE_BRANDS = {}; Object.keys(BRANDS).forEach(function (k) { BASE_BRANDS[k] = BRANDS[k].slice(); }); BASE_HOSTING = HOSTING.slice(); BASE_TENANT = TENANT.slice(); }
+    Object.keys(BRANDS).forEach(function (k) { if (!BASE_BRANDS[k]) delete BRANDS[k]; else BRANDS[k] = BASE_BRANDS[k].slice(); });
+    Object.keys(o.brands || {}).forEach(function (k) { BRANDS[k] = (BRANDS[k] || []).concat(o.brands[k].filter(function (d) { return (BRANDS[k] || []).indexOf(d) === -1; })); });
+    HOSTING.length = 0; BASE_HOSTING.concat(o.hosting || []).forEach(function (d) { if (HOSTING.indexOf(d) === -1) HOSTING.push(d); });
+    TENANT.length = 0; BASE_TENANT.concat(o.tenants || []).forEach(function (d) { if (TENANT.indexOf(d) === -1) TENANT.push(d); });
+  }
+  function remoteOfficial(host) { var h = cleanHost(host); return REMOTE_OK.some(function (d) { return endsWith(h, d); }); }
   function brandOfficial(brand, host) {
     var list = BRANDS[brand]; if (!list) return false;
+    if (remoteOfficial(host)) return true;
     var reg = registrable(host);
     if (list.some(function (d) { return d !== '*' && (endsWith(host, d) || reg === d); })) return true;
     // "*": the brand's exact name under a country ending, e.g. amazon.de, paypal.fr, santander.com.br
@@ -1012,7 +1338,7 @@ async function uidTag(uid) {
     for (var b in BRANDS) if (brandOfficial(b, h)) return b;
     return null;
   }
-  function isPopular(host) { var h = cleanHost(host); return POPULAR.some(function (d) { return endsWith(h, d); }); }
+  function isPopular(host) { var h = cleanHost(host); return POPULAR.some(function (d) { return endsWith(h, d); }) || remoteOfficial(h); }
 
   // A known, trustworthy organization's own address (not a page that anyone can publish on it).
   function isKnownOfficial(host) {
@@ -1023,7 +1349,7 @@ async function uidTag(uid) {
 
   g.MGDomains = {
     cleanHost: cleanHost, registrable: registrable, label: label, isIp: isIp, isGov: isGov, isHosting: isHosting,
-    isShortener: isShortener, isTenant: isTenant, officialBrand: officialBrand, isPopular: isPopular, isKnownOfficial: isKnownOfficial,
+    isShortener: isShortener, isTenant: isTenant, setRemoteOfficial: setRemoteOfficial, setRemoteLists: setRemoteLists, remoteOfficial: remoteOfficial, officialBrand: officialBrand, isPopular: isPopular, isKnownOfficial: isKnownOfficial,
     brandOfficial: brandOfficial, BRANDS: BRANDS, WEAK_BRANDS: WEAK_BRANDS
   };
 })(typeof window !== 'undefined' ? window : globalThis);
@@ -1080,16 +1406,40 @@ export async function report(body, env, uid) {
   if (n >= 10) return { status: 429, body: { error: 'busy' } };
   await env.MG_KV.put(day, String(n + 1), { expirationTtl: 90000 });
   const tag = await uidTag(uid);
-  for (const key of hosts.map(h => 'rep:h:' + h).concat(phones.map(p => 'rep:p:' + p))) {
+  // 1.9.12: reporting a real site (official / one of the world's most-visited) lowers that reporter's weight and is ignored.
+  const top = await topSet(env);
+  const real = hosts.filter(h => MGD.isGov(h) || MGD.isKnownOfficial(h) || isTopSite(h, top));
+  if (real.length) await trustAdd(env, tag, 'bad');
+  for (const key of hosts.filter(h => !real.includes(h)).map(h => 'rep:h:' + h).concat(phones.map(p => 'rep:p:' + p))) {
     const cur = JSON.parse((await env.MG_KV.get(key)) || '{"u":[]}');
-    if (!cur.u.includes(tag)) { cur.u = cur.u.concat(tag).slice(-50); cur.last = new Date().toISOString(); await env.MG_KV.put(key, JSON.stringify(cur), { expirationTtl: REPORT_TTL }); }
+    if (!cur.u.includes(tag)) {
+      cur.u = cur.u.concat(tag).slice(-50); cur.last = new Date().toISOString();
+      // when an item first reaches the bar, everyone who reported it gets more weight next time
+      if (!cur.ok && (await weightOf(env, cur.u)) >= 3) { cur.ok = true; for (const t of cur.u) await trustAdd(env, t, 'good'); }
+      await env.MG_KV.put(key, JSON.stringify(cur), { expirationTtl: REPORT_TTL });
+    }
   }
   console.log(JSON.stringify({ event: 'report', hosts: hosts.length, phones: phones.length }));
   return { status: 200, body: { ok: true } };
 }
+// 1.9.12: reporters who were right before count more (up to 2), reporters who reported real sites count less (down to 0).
+async function trustAdd(env, tag, k) {
+  const key = 'trust:' + tag, t = (await readJson(env, key)) || { good: 0, bad: 0 };
+  t[k] = (t[k] || 0) + 1; await env.MG_KV.put(key, JSON.stringify(t), { expirationTtl: 400 * 864e5 / 1000 });
+}
+async function weightOf(env, tags) {
+  let w = 0;
+  for (const tag of tags.slice(-20)) { const t = (await readJson(env, 'trust:' + tag)) || { good: 0, bad: 0 }; w += Math.max(0, Math.min(2, 1 + 0.25 * t.good - t.bad)); }
+  return w;
+}
 async function reportsFor(env, key) {
   if (!env.MG_KV) return 0;
-  try { const v = await env.MG_KV.get(key); return v ? (JSON.parse(v).u || []).length : 0; } catch (e) { return 0; }
+  try {
+    const v = await env.MG_KV.get(key); if (!v) return 0;
+    const u = JSON.parse(v).u || [];
+    // the number shown is still "how many people reported it", but it only reaches 3 when their combined weight does
+    return (await weightOf(env, u)) >= 3 ? u.length : Math.min(u.length, 2);
+  } catch (e) { return 0; }
 }
 export async function reported(body, env) {
   const phones = [...new Set((Array.isArray(body.phones) ? body.phones : []).map(String).filter(h => PHONE_HASH_RE.test(h)))].slice(0, 4);
@@ -1581,6 +1931,8 @@ export async function handle(req, env, deps = {}) {
     return json(JSON.parse((await env.MG_KV.get('qa:result')) || '{"none":true}'));
   }
   if (req.method === 'GET' && new URL(req.url).pathname.replace(/\/+$/, '').endsWith('/features')) return featuresPage(env, new URL(req.url).searchParams.get('key'));
+  if (req.method === 'GET' && new URL(req.url).pathname.replace(/\/+$/, '').endsWith('/bench/result')) return new Response(JSON.stringify(await benchResult(env)), { headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' } });
+  if (req.method === 'GET' && new URL(req.url).pathname.replace(/\/+$/, '').endsWith('/rulewatch')) return ruleWatchPage(env, new URL(req.url).searchParams.get('key'));
   if (req.method === 'GET' && new URL(req.url).pathname.replace(/\/+$/, '').endsWith('/learned')) {   // for the owner: sites the server learned by itself
     const k = new URL(req.url).searchParams.get('key');
     if (!env.STORIES_KEY || k !== env.STORIES_KEY) return json({ error: 'not found' }, 404);
@@ -1599,6 +1951,7 @@ export async function handle(req, env, deps = {}) {
   if (path_.endsWith('/feedback/stats')) { const r = await feedbackStats(env, now); return json(r.body, r.status); }
   if (path_.endsWith('/pay')) { const r = await payStat(body, env, now); return json(r.body, r.status); }
   if (path_.endsWith('/features')) { const r = await featureStat(body, env, now); return json(r.body, r.status); }
+  if (path_.endsWith('/rulewatch')) { const r = await ruleWatch(body, env, now); return json(r.body, r.status); }
   if (path_.endsWith('/story')) { const r = await story(body, env, ip, now); return json(r.body, r.status); }
   if (path_.endsWith('/feedback')) { const r = await feedback(body, env, ip, now); return json(r.body, r.status); }
   if (path_.endsWith('/account/reset/request') || path_.endsWith('/account/reset/confirm')) {
@@ -1752,5 +2105,5 @@ export async function qaRun(env, deps = {}, now = Date.now()) {
 
 export default {
   fetch: (req, env) => handle(req, env),
-  scheduled: (event, env, ctx) => ctx.waitUntil(event && event.cron === '0 9 1 * *' ? keepAlive(env) : topRefresh(env).then(() => Promise.all([refreshFeeds(env), qaRun(env), healthRun(env), weeklyRun(env)])))
+  scheduled: (event, env, ctx) => ctx.waitUntil(event && event.cron === '0 9 1 * *' ? keepAlive(env) : topRefresh(env).then(() => Promise.all([refreshFeeds(env), qaRun(env), healthRun(env), weeklyRun(env), ctWatch(env), benchRun(env), typoWatch(env), recheckPending(env), netcraftWeekly(env)])))
 };
