@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-07T17:30",
+ "version": "2026-12-07T18:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1174,31 +1174,6 @@
  "recent": [
   {
    "d": "2026-12-03",
-   "c": "us",
-   "t": "Rock County Sheriff's Office (Wisconsin): callers posing as 'Sgt. Andrew Reed' or other sheriff's staff say you are under investigation and try to get your personal information"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "hn",
-   "t": "Honduras (Once Noticias): fake car buyer arranges to meet a seller halfway, then claims his vehicle broke down and asks the seller to send money via Tigo Money for the mechanic, promising to repay at the meeting"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "us",
-   "t": "Kansas State Treasurer's Office: fake notices with official-looking seals, letterhead and signatures demand a $1,000 fee for 'official regulatory verification stamps' to release unclaimed property; the office never charges to claim property"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "us",
-   "t": "Kwik Trip (Wisconsin/Midwest): fake social media posts using copied logos offer high-value Kwik Trip gift cards or anniversary giveaways and link to an outside site that steals logins, card numbers and personal details"
-  },
-  {
-   "d": "2026-12-03",
-   "c": "us",
-   "t": "Utah State Tax Commission: automated calls and voicemails demand immediate payment of a fake unpaid traffic citation, threatening late fees and suspended driving privileges, with links to sites mimicking the Utah DMV"
-  },
-  {
-   "d": "2026-12-03",
    "c": "gb",
    "t": "Gloucestershire Constabulary (UK): phone calls from fraudsters posing as police officers target older people, alongside fake bank, HMRC/DWP and grandchild-in-trouble calls urging fast payment and secrecy"
   },
@@ -1921,6 +1896,31 @@
    "d": "2026-12-07",
    "c": "cn",
    "t": "China: fake vehicle-recall texts/iMessages posing as 20+ carmakers (BYD, Tesla, Volvo, BMW, Mercedes, Xiaomi, Li Auto etc.) use your real name and plate, claim a safety defect with a short deadline and a cloned site asking for ID and bank card, then screen-sharing and transfers for 'compensation'"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "br",
+   "t": "Policia Civil de Alagoas (Brazil): sponsored search ads lead to fake BRK (water utility) pages offering a 'segunda via' of your water bill; paying the generated boleto/payment code sends money to criminals while the bill stays unpaid - use only BRK's official channels and check the payee"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "de",
+   "t": "Maerkischer Kreis police (Germany): hijacked WhatsApp accounts send contacts a link to 'vote in a poll' that asks for WhatsApp login data ('ghost pairing'); the attackers link their own device, read chats and ask friends for instant transfers to a Dutch account - check Linked Devices and enable two-step verification"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "de",
+   "t": "Bochum police (Germany): a woman calls older people saying their bank (EC) cards have security problems and must be replaced, gets account details, then a man comes to the door to 'collect the cards for blocking' and disappears; banks never collect cards at home"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "us",
+   "t": "Lexington Police (Kentucky): holiday fake delivery texts/emails with links to steal personal data, and callers posing as police over missed jury duty or citations demanding gift cards or crypto; police never call to demand payment - contact the entity directly"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "ru",
+   "t": "Bank of Russia expert (Pskov): emails and SMS posing as the Federal Tax Service (FNS) demand you 'pay taxes', plus fake paper tax receipts and declaration reminders linking to forms or malware that steal bank-app logins and intercept notifications"
   }
  ],
  "safePhrases": [
