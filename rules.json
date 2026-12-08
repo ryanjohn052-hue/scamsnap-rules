@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-08T23:25",
+ "version": "2026-12-09T00:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1188,11 +1188,6 @@
  "recent": [
   {
    "d": "2026-12-05",
-   "c": "ye",
-   "t": "Hadramout Wadi and Desert Police (Yemen): sellers receive photos of genuine bank deposit slips altered with editing/AI tools (beneficiary, amount, date) as fake proof of payment in sales deals; a slip photo never proves the transfer arrived"
-  },
-  {
-   "d": "2026-12-05",
    "c": "us",
    "t": "Burlington/Guilford County (North Carolina): caller posing as a sheriff's deputy says you missed grand jury duty and face arrest, then emails barcodes labeled 'Guilford County Sheriff's Department Barcode' from a Gmail 'Office of Attorney General' account to load cash via the Chime app at stores"
   },
@@ -1935,6 +1930,11 @@
    "d": "2026-12-08",
    "c": "de",
    "t": "Osthessen and Pforzheim police (Germany): callers posing as Sparkasse/bank staff claim a suspicious debit or that your bank card must be replaced, ask for your PIN by phone, then send a 'courier' to your door within minutes to collect the card; one 84-year-old lost 4,200 euros"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "de",
+   "t": "Miesbach police (Bavaria, Germany): a caller posing as an officer of the local police station says there were break-ins in the neighbourhood and police must take 'measurements', tells the senior to put gold jewellery and cash in a pot outside the door for an 'officer' and stay in the living room; one woman lost about 100,000 euros"
   }
  ],
  "safePhrases": [
