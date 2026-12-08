@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-08T20:30",
+ "version": "2026-12-08T21:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1188,21 +1188,6 @@
  "recent": [
   {
    "d": "2026-12-05",
-   "c": "us",
-   "t": "BBB with Tampa Electric, Peoples Gas and Duke Energy Florida: impostor utility websites and fake customer-service numbers planted in search results and AI answers; calls, texts and emails demand immediate payment or account credentials"
-  },
-  {
-   "d": "2026-12-05",
-   "c": "us",
-   "t": "FBI San Diego: calls from fake bank or card-company staff hand you to a fake FBI agent (spoofed field-office numbers, fake badge numbers, FBI seals on video calls) who says you are tied to illegal gun buys or cartel money laundering and demands payment or bank details"
-  },
-  {
-   "d": "2026-12-05",
-   "c": "hk",
-   "t": "HKICPA data breach (about 110,000 members and students: names, ID, addresses, contacts, emails): expect calls, emails, texts and links posing as HKICPA asking for personal data, account details or logins; report to HK Police Anti-Scam Helpline 18222"
-  },
-  {
-   "d": "2026-12-05",
    "c": "at",
    "t": "Klagenfurt police (Carinthia, Austria): caller posing as a bank employee says unauthorised withdrawals just hit your account and the money can be recovered, then talks you into approving several transactions in your online-banking app that send tens of thousands of euros to other accounts"
   },
@@ -1935,6 +1920,21 @@
    "d": "2026-12-08",
    "c": "za",
    "t": "Cape Town CBD (South Africa): well-dressed men posing as officials tell tourists an entrance fee, tourism tax or free 'permit' is needed (street closed for filming/VIP visit), take their bank card on a card-machine-like device and steal PINs; one couple lost about R200,000"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "ca",
+   "t": "Thunder Bay Police (Ontario): phone calls ask residents to donate to a fake teddy bear fundraiser; give no payment details, hang up and report"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "us",
+   "t": "Xcel Energy / La Crosse-area police (Wisconsin): callers posing as Xcel staff demand immediate payment of a past-due bill by prepaid debit card or service will be disconnected, and may ask for personal or financial details; Xcel never requires prepaid cards"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "pt",
+   "t": "PSP police (Portugal): fake-accident scam - someone claims you hit their car (often while reversing in shopping-centre car parks) or broke their phone/glasses, and pressures you to pay cash or by a portable card terminal on the spot without police or insurance"
   }
  ],
  "safePhrases": [
