@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-08T14:25",
+ "version": "2026-12-08T15:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1185,16 +1185,6 @@
   {
    "d": "2026-12-04",
    "c": "us",
-   "t": "Virginia Lottery: calls, emails and social-media messages from fake lottery agents say you won a huge jackpot (sometimes with a luxury car) and demand 'taxes' or a 'vehicle transfer fee' by gift card or wire before you can collect; real winnings never require upfront payment"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "us",
-   "t": "County of San Luis Obispo (California): emails impersonating the Department of Planning and Building demand 'approval fees' from planning applicants by wire transfer; the County never requests wire payments"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "us",
    "t": "Macon County Sheriff's Office (Illinois): spoofed calls from fake lieutenants 'Barrows' and 'Flannery' say you must post a bond and demand bail payment over the phone"
   },
   {
@@ -1931,6 +1921,16 @@
    "d": "2026-12-08",
    "c": "au",
    "t": "Woolworths (Australia): after a breach of ~14M customer records (names, addresses, emails, phones, dates of birth, Everyday Rewards card numbers) and a site/app shutdown on 8 Dec, expect convincing emails, texts and calls posing as Woolworths or Everyday Rewards (refunds, cancelled orders, account checks); never give passwords or bank details"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "ke",
+   "t": "HELB (Kenya Higher Education Loans Board): fraudsters ask students for Ksh500 to speed up loan processing/disbursement, plus fake agents, fake HELB social pages and calls asking for PINs/passwords; HELB charges no application or acceleration fees"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "ru",
+   "t": "Russian MVD cybercrime unit: hijacked Telegram accounts create a group with the owner's contacts and post a request to 'vote' for a contest entrant or professional rating; the link is phishing to steal Telegram logins, with bots faking reactions and 'successful vote' screenshots"
   }
  ],
  "safePhrases": [
