@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-09T00:26",
+ "version": "2026-12-09T01:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1188,26 +1188,6 @@
  "recent": [
   {
    "d": "2026-12-05",
-   "c": "us",
-   "t": "Burlington/Guilford County (North Carolina): caller posing as a sheriff's deputy says you missed grand jury duty and face arrest, then emails barcodes labeled 'Guilford County Sheriff's Department Barcode' from a Gmail 'Office of Attorney General' account to load cash via the Chime app at stores"
-  },
-  {
-   "d": "2026-12-05",
-   "c": "br",
-   "t": "Detran / CNH Digital (Brazil, national): WhatsApp messages from foreign numbers (e.g. Colombian) claim pending charges on your vehicle or driver's licence (CNH) and threaten suspension, with a fake protocol number and a link to a Denatran look-alike page asking for your CPF and mobile number"
-  },
-  {
-   "d": "2026-12-05",
-   "c": "fr",
-   "t": "Orne gendarmerie (Normandy, France): several complaints this weekend over 'fake courier' fraud - callers posing as your bank or police say your card is compromised and send a courier to your home to collect the card (and PIN); banks never collect cards"
-  },
-  {
-   "d": "2026-12-05",
-   "c": "es",
-   "t": "Arahal Local Police (Seville, Spain): vishing calls from 638 632 498 posing as your bank or another trusted service ask for account numbers and card PINs; hang up and call your bank."
-  },
-  {
-   "d": "2026-12-05",
    "c": "ar",
    "t": "San Juan (Argentina): a contact 'Maica' joins local business WhatsApp groups offering 'safe and legitimate' crypto investments that turn a small deposit into a huge payout within minutes, with fake client screenshots and videos and pressure to pay today."
   },
@@ -1935,6 +1915,26 @@
    "d": "2026-12-08",
    "c": "de",
    "t": "Miesbach police (Bavaria, Germany): a caller posing as an officer of the local police station says there were break-ins in the neighbourhood and police must take 'measurements', tells the senior to put gold jewellery and cash in a pot outside the door for an 'officer' and stay in the living room; one woman lost about 100,000 euros"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "gb",
+   "t": "Avon and Somerset Police (UK): callers posing as its officers say your data is compromised, your bank account is at risk or your details are linked to crime (sometimes citing an arrested suspect and a case reference) and push you to move money to a 'safe account', withdraw cash, buy gift cards or hand over bank cards"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "us",
+   "t": "Grand Haven Department of Public Safety (Michigan): texts posing as state DMV offices claim unpaid traffic or parking tickets and threaten to suspend your license, registration or driving privileges unless you pay immediately via a link and give personal/financial details"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "de",
+   "t": "Karlsruhe police (Germany): shock call from a man posing as a doctor says your son is seriously ill and urgently needs an expensive medicine from Switzerland; a courier then comes to your home to collect cash or valuables (here a safe worth several thousand euros)"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "de",
+   "t": "Upper Franconia police (Coburg, Germany): callers posing as bank staff claim a stranger is trying to take out a loan in your name and, to 'check and secure' your savings, ask you to hand cash to men who come to collect it"
   }
  ],
  "safePhrases": [
