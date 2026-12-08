@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-08T12:30",
+ "version": "2026-12-08T13:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1090,7 +1090,8 @@
   "закрытый чат инвесторов",
   "fuiste seleccionado para recibir un regalo",
   "damit wir ihr bargeld sichern",
-  "konfirmoni të dhënat e kartës"
+  "konfirmoni të dhënat e kartës",
+  "wedding_invite.apk"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1179,31 +1180,6 @@
   "34638632498"
  ],
  "recent": [
-  {
-   "d": "2026-12-04",
-   "c": "pa",
-   "t": "Panama National Police (Christmas shopping): Marketplace listings for phones, computers, sound gear and vehicles at unusually low prices lure buyers or sellers to meetups where they are robbed, or ask for advance deposits with no guarantee"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "ca",
-   "t": "Thunder Bay Police (Ontario): phone calls asking residents to donate to a 'teddy bear campaign' presented as a police fundraiser; police are not running it, do not pay"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "us",
-   "t": "Benton County Sheriff: emails titled 'Official Court Correspondence - Hearing Summon' say you are summoned to a hearing and urge you to click a link (no account needed) to review a legal document before you miss your court date; sender is not an official court domain"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "th",
-   "t": "Thailand (Whoscall, Revenue Department, police): December surge of SMS posing as Kerry, Flash Express, Thailand Post or cross-border couriers about a failed delivery or customs fee, Revenue Department tax-refund texts with links (it sends none), and AI-cloned relatives asking for transfers"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "us",
-   "t": "Indiana State Police: callers posing as government officials (e.g. FDIC) cite a sting operation, a family medical issue or your account being closed in a fraud probe, tell you to withdraw $10,000-$50,000 in cash and hand it to a courier who comes to collect it"
-  },
   {
    "d": "2026-12-04",
    "c": "ru",
@@ -1928,6 +1904,31 @@
    "d": "2026-12-08",
    "c": "ph",
    "t": "Police Regional Office 6 / RACU-6 (Western Visayas, Philippines): people approach villagers saying an e-wallet account is needed to receive government aid, have them open accounts and hand over valid IDs and personal details, then take control of the accounts for further fraud"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "in",
+   "t": "Ludhiana Police (Punjab, India): fake digital wedding invitations on WhatsApp arrive as an app file (e.g. 'Wedding_invite.apk'); installing it lets attackers take over WhatsApp and drain bank accounts - never open .apk files from chats, report on 1930"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "de",
+   "t": "Steinfurt police (Rheine, Germany): a woman posing as an officer from the local police station calls seniors' landlines saying their daughter caused a fatal accident and bail is needed; accomplices call the mobile with fake case numbers, then a courier collects cash and coins at home"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "de",
+   "t": "Warendorf police (Telgte, Germany): websites promise commissions for writing hotel reviews, but the earnings are only 'paid out' after you first pay a fee; criminals aimed for several thousand euros"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "au",
+   "t": "Australia Post data breach (names, addresses, emails of ~5M customers): expect phishing posing as Australia Post (redelivery fees, 'verify your postcode', reply 'Y'); Australia Post never calls, texts or emails asking for payment - track only in the AusPost app"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "es",
+   "t": "Policia Nacional (Aragon, Spain): fake job offers on social media promise high pay, remote work and instant hiring, sometimes in a known company's name, then move you to WhatsApp/Telegram where fake HR asks for a photo of your ID, Social Security number, bank details or upfront fees for training/equipment"
   }
  ],
  "safePhrases": [
