@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-08T09:17",
+ "version": "2026-12-08T10:49",
  "words": {
   "ORGS": [
    "abn amro",
@@ -2138,6 +2138,30 @@
    "t": "Hello dear, how are you today?",
    "e": "unclear",
    "c": "US"
+  }
+ ],
+ "extraRules": [
+  {
+   "id": "x-fake-warrant",
+   "mode": "watch",
+   "points": 3,
+   "words": [
+    "missed jury duty",
+    "warrant for your arrest",
+    "warrant out for your arrest",
+    "arrest warrant in your name",
+    "failure to appear for jury duty"
+   ],
+   "label": {
+    "he": "התחזות לשוטר או לבית משפט: 'צו מעצר' ודרישת תשלום",
+    "en": "Fake police or court: 'arrest warrant' and a demand to pay",
+    "ru": "Фальшивая полиция или суд: «ордер на арест» и требование оплаты",
+    "ar": "انتحال صفة الشرطة أو المحكمة: «مذكرة اعتقال» وطلب دفع"
+   },
+   "detail": {
+    "he": "משטרה ובתי משפט לא דורשים כסף בהודעה או בטלפון כדי לבטל צו מעצר או קנס על אי-הופעה לחבר מושבעים. נתקו ובדקו מול המספר הרשמי.",
+    "en": "Police and courts never demand money by text or phone to cancel an arrest warrant or a missed jury-duty fine. Hang up and check with the official number."
+   }
   }
  ]
 }
