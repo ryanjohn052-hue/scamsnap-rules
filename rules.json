@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-08T17:30",
+ "version": "2026-12-08T18:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1152,7 +1152,8 @@
   "minidancer.biz.id",
   "aldirewardclub.com",
   "alibonusbox.com",
-  "legitjobs.xyz"
+  "legitjobs.xyz",
+  "bankaeshqiperise.app"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1182,16 +1183,6 @@
   "34638632498"
  ],
  "recent": [
-  {
-   "d": "2026-12-05",
-   "c": "ph",
-   "t": "CICC / Scam Watch Pilipinas: Christmas warning on fake shopping sites and sellers, fake delivery notices, love, investment, charity, job, loan and travel scams and impersonators; report to the 1326 anti-scam hotline"
-  },
-  {
-   "d": "2026-12-05",
-   "c": "om",
-   "t": "Royal Oman Police (Traffic): iMessages titled 'Traffic Violation Notice' say a speed camera caught you, offer a 50% discount if you pay within 24 hours via a lookalike site (rop.govom.ink) that steals bank card details, and threaten court referral"
-  },
   {
    "d": "2026-12-05",
    "c": "gb",
@@ -1931,6 +1922,16 @@
    "d": "2026-12-08",
    "c": "in",
    "t": "Maharashtra Cyber (India): 'Sponsored' search-engine ads promise up to 50% off phones and other products and lead to fake look-alike shopping sites that steal card and bank details, followed by unauthorised debits; report on 1930"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "al",
+   "t": "Albania National Cybersecurity Authority: SMS using the Bank of Albania name and logo says your bank account has been suspended and links to a fake site (bankaeshqiperise[.]app) that steals banking data"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "gy",
+   "t": "Guyana Police Force: people operating as 'Air Bus Transportation Services' rent private vehicles from owners, then sell the cars to others without consent; verify any business before signing a rental agreement or handing over a vehicle"
   }
  ],
  "safePhrases": [
