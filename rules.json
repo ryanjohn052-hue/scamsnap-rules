@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-08T06:30",
+ "version": "2026-12-08T07:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1175,11 +1175,6 @@
  "recent": [
   {
    "d": "2026-12-04",
-   "c": "us",
-   "t": "Crawford County Sheriff's Office (Wisconsin): calls and voicemails from a fake 'Crawford County Process Service Division' say a legal complaint is being filed against you or your property and tell you to call a toll-free number with a case number, to get personal or financial details"
-  },
-  {
-   "d": "2026-12-04",
    "c": "uy",
    "t": "Banco de Prevision Social (Uruguay): emails say you have money owed to you from supposed Fonasa surpluses and ask you to click a link that collects personal data used to empty bank accounts; BPS never asks for personal data, cards or PIN"
   },
@@ -1874,6 +1869,11 @@
    "t": "Koblenz police (Simmern/Hahn, Germany): live wave of calls from fake police officers; real police never ask you for money - end the call and phone your local station yourself"
   },
   {
+   "d": "2026-12-07",
+   "c": "mx",
+   "t": "SSPC Sonora Cyber Unit (Mexico): WhatsApp messages impersonating a relative or friend, sometimes inside an existing chat after a hijacked/linked device, urgently ask for money; call the person on their known number before paying"
+  },
+  {
    "d": "2026-12-08",
    "c": "us",
    "t": "Pearl River County Sheriff (Mississippi): callers posing as law enforcement or government agencies target relatives of recently arrested people and registry members, threaten arrest and demand immediate payment, your SSN or bank account details; police never call to demand payment"
@@ -1899,11 +1899,6 @@
    "t": "Santa Cruz Police cybercrime division (Argentina): WhatsApp messages posing as a La Anonima supermarket Christmas promotion promise gifts and prizes via a suspicious link; it is not official and is phishing for your data"
   },
   {
-   "d": "2026-12-07",
-   "c": "mx",
-   "t": "SSPC Sonora Cyber Unit (Mexico): WhatsApp messages impersonating a relative or friend, sometimes inside an existing chat after a hijacked/linked device, urgently ask for money; call the person on their known number before paying"
-  },
-  {
    "d": "2026-12-08",
    "c": "ph",
    "t": "Philippine Police Regional Office 6 (Western Visayas): scammers use AI-cloned voices and faked videos of family members, officials or police to fake an emergency and demand urgent money; verify via the person's usual number"
@@ -1922,6 +1917,11 @@
    "d": "2026-12-08",
    "c": "us",
    "t": "Grand Junction Police (Colorado): fake FBI, FDIC or bank staff say your account is compromised and money must be moved to a 'secured location', then have you withdraw large sums to wire, mail, or leave cash in a box on your porch for pickup; they never ask you to hand over cash for safekeeping"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "us",
+   "t": "Scottsdale Police (Arizona): holiday surge of fake FedEx 'package could not be delivered' texts with links that may install malware, and calls from fake police or court staff saying you have a warrant and demanding gift cards, wire or crypto-ATM payment; courts never take warrant payments that way"
   }
  ],
  "safePhrases": [
