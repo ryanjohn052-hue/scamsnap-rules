@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-08T07:30",
+ "version": "2026-12-08T08:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1175,16 +1175,6 @@
  "recent": [
   {
    "d": "2026-12-04",
-   "c": "uy",
-   "t": "Banco de Prevision Social (Uruguay): emails say you have money owed to you from supposed Fonasa surpluses and ask you to click a link that collects personal data used to empty bank accounts; BPS never asks for personal data, cards or PIN"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "ar",
-   "t": "Argentina (Santa Cruz police complaint): Facebook ads and WhatsApp chats for a fake 'La Anonima Plus' supermarket page promise discounts of up to 40% after a 'minimum spend' sent by transfer to a virtual wallet, and push links/apps that take over the phone and wallets"
-  },
-  {
-   "d": "2026-12-04",
    "c": "it",
    "t": "CERT-AgID (Italy): certified emails (PEC) posing as the Rome public prosecutor's office (Procura di Roma) or Polizia Postale, with a PDF 'court order' bearing stamps and signatures, demand hotels send guest lists, ID copies and payment card data (and real-estate agencies client contracts) within 12 hours, threatening legal action"
   },
@@ -1922,6 +1912,16 @@
    "d": "2026-12-08",
    "c": "us",
    "t": "Scottsdale Police (Arizona): holiday surge of fake FedEx 'package could not be delivered' texts with links that may install malware, and calls from fake police or court staff saying you have a warrant and demanding gift cards, wire or crypto-ATM payment; courts never take warrant payments that way"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "us",
+   "t": "Luxemburg Police / BBB (Wisconsin): texts posing as a local pastor ('This is Pastor ... Could you do me a favor?') urgently ask church members to buy Apple gift cards the same night and send the codes; call your pastor on a known number"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "us",
+   "t": "Laurel County Sheriff (Kentucky): a man posing as a courier for a local bank comes to the victim's home 'on behalf of the bank' to collect cash (attempted $22,000) after a fake bank-fraud call; banks never send couriers to collect money"
   }
  ],
  "safePhrases": [
