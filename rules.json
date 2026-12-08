@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-08T04:26",
+ "version": "2026-12-08T05:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1175,16 +1175,6 @@
  "recent": [
   {
    "d": "2026-12-04",
-   "c": "us",
-   "t": "DoorDash data breach (phones, emails, delivery addresses exposed via AI-assisted attack): expect polished fake DoorDash texts, emails and calls using your real name and address that ask you to click a link or share a password or sign-in code"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "us",
-   "t": "Jefferson County Sheriff (Missouri): caller posing as an officer/captain 'Matt Moore' says you missed federal jury duty and will go to jail unless you pay a fine immediately, sends a fake document and a number to call"
-  },
-  {
-   "d": "2026-12-04",
    "c": "ch",
    "t": "Thurgau cantonal police (Switzerland): new wave of calls, often showing a spoofed Swiss 071 number, from fake police saying burglars are active near your home, or fake bank staff reporting unusual transfers; they aim to collect money or valuables"
   },
@@ -1922,6 +1912,16 @@
    "d": "2026-12-08",
    "c": "ar",
    "t": "Santa Cruz Police cybercrime division (Argentina): WhatsApp messages posing as a La Anonima supermarket Christmas promotion promise gifts and prizes via a suspicious link; it is not official and is phishing for your data"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "mx",
+   "t": "SSPC Sonora Cyber Unit (Mexico): WhatsApp messages impersonating a relative or friend, sometimes inside an existing chat after a hijacked/linked device, urgently ask for money; call the person on their known number before paying"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "ph",
+   "t": "Philippine Police Regional Office 6 (Western Visayas): scammers use AI-cloned voices and faked videos of family members, officials or police to fake an emergency and demand urgent money; verify via the person's usual number"
   }
  ],
  "safePhrases": [
