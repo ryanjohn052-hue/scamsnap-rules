@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-08T10:49",
+ "version": "2026-12-08T12:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1181,31 +1181,6 @@
  "recent": [
   {
    "d": "2026-12-04",
-   "c": "it",
-   "t": "CERT-AgID (Italy): certified emails (PEC) posing as the Rome public prosecutor's office (Procura di Roma) or Polizia Postale, with a PDF 'court order' bearing stamps and signatures, demand hotels send guest lists, ID copies and payment card data (and real-estate agencies client contracts) within 12 hours, threatening legal action"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "de",
-   "t": "Fuerstenfeldbruck police (Bavaria): fake police officers call saying you must help catch a fraudulent bank employee or that burglars struck nearby, then have you withdraw cash and leave it in a pot outside your door or in a bin near the station for pickup; real police never call from 110"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "de",
-   "t": "Landau police (Bad Bergzabern, Rhineland-Palatinate): surge of calls to older residents from people posing as police officers, seeking personal and financial details and cash or valuables; never hand money to strangers at the door"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "at",
-   "t": "Innsbruck police (Tyrol): callers posing as police officers, criminal investigators or clinic staff demand cash and valuables as 'bail' for a relative or for a relative's urgent hospital treatment"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "jp",
-   "t": "Japan Cybercrime Control Center (JC3): SMS and emails imitating Apple and Google sign-in alerts ('your account was signed in elsewhere', 'confirm your identity with a security code') lead to fake login pages that steal passwords and verification codes"
-  },
-  {
-   "d": "2026-12-04",
    "c": "pa",
    "t": "Panama National Police (Christmas shopping): Marketplace listings for phones, computers, sound gear and vehicles at unusually low prices lure buyers or sellers to meetups where they are robbed, or ask for advance deposits with no guarantee"
   },
@@ -1928,6 +1903,31 @@
    "d": "2026-12-08",
    "c": "us",
    "t": "Laurel County Sheriff (Kentucky): a man posing as a courier for a local bank comes to the victim's home 'on behalf of the bank' to collect cash (attempted $22,000) after a fake bank-fraud call; banks never send couriers to collect money"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "kz",
+   "t": "National Bank of Kazakhstan: people posing as National Bank staff offer loans, send fake documents on NBK letterhead with leaders' names and forged seals, then ask for an arrangement fee plus personal and bank details; the National Bank never issues loans to citizens"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "ru",
+   "t": "Russian MVD: fake event-ticket sites take payment by QR code via the Fast Payment System (SBP) but send no ticket; fake 'support' says the money is frozen and you must 'confirm your card' by paying the ticket price again as a check"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "de",
+   "t": "Verden/Osterholz police (Lower Saxony, Germany): hijacked WhatsApp accounts send contacts a link to 'vote in a poll'; the fake page asks for your phone number and pairing code to link the scammers' device ('ghost pairing'), who then ask contacts (e.g. an employer) to transfer money with an invented story"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "de",
+   "t": "Westpfalz police (Kaiserslautern, Germany): caller claims you took out a six-month subscription that must now be paid, offers to shorten the term, then asks for your bank account number; never give bank details to unknown callers"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "ph",
+   "t": "Police Regional Office 6 / RACU-6 (Western Visayas, Philippines): people approach villagers saying an e-wallet account is needed to receive government aid, have them open accounts and hand over valid IDs and personal details, then take control of the accounts for further fraud"
   }
  ],
  "safePhrases": [
