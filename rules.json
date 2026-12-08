@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-08T01:30",
+ "version": "2026-12-08T02:45",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1175,16 +1175,6 @@
  "recent": [
   {
    "d": "2026-12-04",
-   "c": "za",
-   "t": "FSCA (South Africa) urgent warning: investment scams impersonating EasyEquities - fake representatives on social media and messaging apps promise high returns and ask you to deposit money into personal accounts, then demand 'withdrawal fees'"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "sg",
-   "t": "SPCA Singapore: impersonator posing as an SPCA volunteer posts fake volunteer-recruitment calls on social media to collect contact and personal details; SPCA recruits only via its website and official pages and volunteers never collect personal or financial details"
-  },
-  {
-   "d": "2026-12-04",
    "c": "cr",
    "t": "OIJ (Costa Rica): callers with a foreign accent posing as a courier company or reporting an urgent family matter keep shop staff or domestic workers on the landline and their cell, sometimes with a fake owner/relative, and pressure them to hand cash, jewelry or safes to a 'messenger'"
   },
@@ -1922,6 +1912,16 @@
    "d": "2026-12-07",
    "c": "us",
    "t": "Hillsborough County Property Appraiser (Florida): calls and texts tell property owners they must 'sign up' or 'take action' to get the new Amendment 3 homestead property-tax savings and ask for personal details; no application is needed, the benefit is automatic"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "us",
+   "t": "Boston Police: holiday fake charities use familiar-sounding names or impersonate well-known charities to solicit donations by phone, text, email or social media; check the charity on Charity Navigator/BBB Wise Giving before giving"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "mx",
+   "t": "SSC-CDMX (Mexico City): seemingly harmless images and WhatsApp stickers sent in private chats, groups or from unknown accounts may exploit phone/app flaws to steal photos, contacts, passwords and bank data, then impersonate you to ask contacts for money"
   }
  ],
  "safePhrases": [
