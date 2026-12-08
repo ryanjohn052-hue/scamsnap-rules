@@ -843,6 +843,30 @@ export async function ruleWatchPage(env, key, now = Date.now()) {
   return new Response(JSON.stringify(out), { headers: { 'Content-Type': 'application/json' } });
 }
 
+// Public daily status (8.12): numbers only, no messages, no user data — so the daily check can read everything
+// in one place without a key: lab test, accuracy test, watch-mode rule counts, today's counts, reports this week.
+export async function dailyStatus(env, now = Date.now()) {
+  if (!env.MG_KV) return json({ error: 'not set up' }, 503);
+  await flushStats(env, now, true);
+  const days = [...Array(14)].map((_, i) => new Date(now - i * 864e5).toISOString().slice(0, 10));
+  const rw = {}; for (const d of days) { const x = await readJson(env, 'rw:' + d); if (x && Object.keys(x).length) rw[d] = x; }
+  const p = ilParts(now);
+  const bench = [];
+  for (const d of days.slice(0, 7)) { const b = await readJson(env, 'bench:' + d); if (b) bench.push({ day: d, phish: b.phish, legit: { n: b.legit.n, flagged: b.legit.flagged, wrong: b.legit.wrong } }); }
+  const src = await readJson(env, 'bench:src');
+  return json({
+    at: new Date(now).toISOString(),
+    health: await healthProblems(env, now).catch(() => ['error']),
+    bench, benchSource: src ? { day: src.day, urls: (src.urls || []).length } : null,
+    qa: await readJson(env, 'qa:result'),
+    today: (await readJson(env, 'stats:d:' + p.year + '-' + p.month + '-' + p.day)) || {},
+    week: (await readJson(env, 'stats:w:' + weekKey(now))) || {},
+    reportsThisWeek: (await readJson(env, 'rep:week:' + weekKey(now))) || {},
+    lastReport: await readJson(env, 'netcraft:last'),
+    ruleWatch: rw
+  });
+}
+
 // ---------- 1.9.12: new-site watch (certificate logs) ----------
 // Every new website gets a security certificate, and the certificate logs are public. Once a day the server looks for
 // new sites whose name contains a protected company name + a typical fake word ("leumi-secure-pay.com"), opens them
@@ -870,7 +894,8 @@ export async function ctWatch(env, deps = {}, now = Date.now()) {
 // Every cron run tests a few fresh, live phishing links (PhishStats public list — not one of our own lists) and a few
 // real sites (from the world's most-visited list). Result: % of phishing caught (with our lists, and without them —
 // Google Web Risk + page check only) and how many real sites were wrongly flagged. GET /bench/result shows today's numbers.
-const BENCH_SRC = 'https://phishstats.info/phish_score.csv';
+// PhishStats retired its CSV feed (HTTP 410, 8.12). phishunt.io: live phishing URLs, hourly, CC0, not one of our own feeds.
+const BENCH_SRC = 'https://phishunt.io/feed.txt';
 export async function benchRun(env, deps = {}, now = Date.now()) {
   if (!env.MG_KV) return { skipped: 'no-kv' };
   const day = new Date(now).toISOString().slice(0, 10), key = 'bench:' + day;
@@ -882,9 +907,8 @@ export async function benchRun(env, deps = {}, now = Date.now()) {
     try {
       const r = await (deps.fetch || fetch)(BENCH_SRC, { headers: { 'User-Agent': 'ScamSnap-worker' } });
       if (r.ok) for (const line of (await r.text()).split('\n')) {
-        if (line.startsWith('#')) continue;
-        const m = line.match(/^"?([^",]+)"?,"?([\d.]+)"?,"?(https?:\/\/[^",]+)"?/); if (!m || +m[2] < 5) continue;
-        urls.push(m[3]); if (urls.length >= 300) break;
+        const u = line.trim(); if (!/^https?:\/\/[^\s"]+$/.test(u)) continue;
+        urls.push(u); if (urls.length >= 300) break;
       }
     } catch (e) {}
     src = { day, urls };
@@ -2003,6 +2027,7 @@ export async function handle(req, env, deps = {}) {
   if (req.method === 'GET' && new URL(req.url).pathname.replace(/\/+$/, '').endsWith('/features')) return featuresPage(env, new URL(req.url).searchParams.get('key'));
   if (req.method === 'GET' && new URL(req.url).pathname.replace(/\/+$/, '').endsWith('/bench/result')) return new Response(JSON.stringify(await benchResult(env)), { headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' } });
   if (req.method === 'GET' && new URL(req.url).pathname.replace(/\/+$/, '').endsWith('/rulewatch')) return ruleWatchPage(env, new URL(req.url).searchParams.get('key'));
+  if (req.method === 'GET' && new URL(req.url).pathname.replace(/\/+$/, '').endsWith('/status/daily')) return dailyStatus(env);
   if (req.method === 'GET' && new URL(req.url).pathname.replace(/\/+$/, '').endsWith('/report/preview')) return reportPreview(env, new URL(req.url).searchParams.get('key'));
   if (req.method === 'GET' && new URL(req.url).pathname.replace(/\/+$/, '').endsWith('/learned')) {   // for the owner: sites the server learned by itself
     const k = new URL(req.url).searchParams.get('key');
