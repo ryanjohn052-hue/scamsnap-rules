@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-08T05:25",
+ "version": "2026-12-08T06:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1175,21 +1175,6 @@
  "recent": [
   {
    "d": "2026-12-04",
-   "c": "ch",
-   "t": "Thurgau cantonal police (Switzerland): new wave of calls, often showing a spoofed Swiss 071 number, from fake police saying burglars are active near your home, or fake bank staff reporting unusual transfers; they aim to collect money or valuables"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "at",
-   "t": "Carinthia police (Wolfsberg, Austria): fake police officers call saying burglars were arrested nearby with a list naming you and three more are at large, and ask you to pack your valuables for 'police' to collect for safekeeping"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "de",
-   "t": "Jena police (Eisenberg, Saale-Holzland): caller posing as a lottery company says an uncancelled lottery subscription renewed for a year and offers to end it if you pay three monthly instalments of 89 euros, asking for your bank details"
-  },
-  {
-   "d": "2026-12-04",
    "c": "us",
    "t": "Crawford County Sheriff's Office (Wisconsin): calls and voicemails from a fake 'Crawford County Process Service Division' say a legal complaint is being filed against you or your property and tell you to call a toll-free number with a case number, to get personal or financial details"
   },
@@ -1922,6 +1907,21 @@
    "d": "2026-12-08",
    "c": "ph",
    "t": "Philippine Police Regional Office 6 (Western Visayas): scammers use AI-cloned voices and faked videos of family members, officials or police to fake an emergency and demand urgent money; verify via the person's usual number"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "us",
+   "t": "Maryland Heights Police (Missouri): callers posing as 'Captain Wagner' of the department claim an 'urgent legal matter' (warrant, missed jury duty, unpaid fine), keep you on the line, tell you not to contact anyone and ask for personal details; hang up and call police directly"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "us",
+   "t": "Sugar Land (Texas, ABC13): call spoofing American Express hands you to fake NYPD, FBI and CIA agents who say you are implicated in money laundering, order you to open a separate bank account, withdraw half your 401(k) and transfer it to the 'Federal Reserve', and tell no one, not even your spouse"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "us",
+   "t": "Grand Junction Police (Colorado): fake FBI, FDIC or bank staff say your account is compromised and money must be moved to a 'secured location', then have you withdraw large sums to wire, mail, or leave cash in a box on your porch for pickup; they never ask you to hand over cash for safekeeping"
   }
  ],
  "safePhrases": [
