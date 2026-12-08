@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-08T16:30",
+ "version": "2026-12-08T17:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1184,16 +1184,6 @@
  "recent": [
   {
    "d": "2026-12-05",
-   "c": "co",
-   "t": "SIMIT / Fedemunicipios (Colombia): SMS from short codes (e.g. 893181, 85980, 87295, 890911) impersonate SIMIT or a city mobility office about unpaid traffic fines, with links to fake payment pages that steal personal data and card payments"
-  },
-  {
-   "d": "2026-12-05",
-   "c": "jp",
-   "t": "Hokkaido police (NHK): calls from a fake Japan Post customer center hand victims to fake police who say they are under investigation, a run of six cases in a week aimed at getting money or assets transferred"
-  },
-  {
-   "d": "2026-12-05",
    "c": "ph",
    "t": "CICC / Scam Watch Pilipinas: Christmas warning on fake shopping sites and sellers, fake delivery notices, love, investment, charity, job, loan and travel scams and impersonators; report to the 1326 anti-scam hotline"
   },
@@ -1931,6 +1921,16 @@
    "d": "2026-12-08",
    "c": "us",
    "t": "Cedar Park Police (Texas): callers posing as ICE agents say you have an arrest warrant, spoofing the police non-emergency number on caller ID, and push for money, personal or financial details; police and ICE never demand payment by phone"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "de",
+   "t": "Gifhorn police (Lower Saxony, Germany): hacked email account of a club chairman writes to members urgently asking them to buy gift cards and send photos of the codes, insisting on email-only contact 'because of a meeting'; verify via a separate known channel"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "in",
+   "t": "Maharashtra Cyber (India): 'Sponsored' search-engine ads promise up to 50% off phones and other products and lead to fake look-alike shopping sites that steal card and bank details, followed by unauthorised debits; report on 1930"
   }
  ],
  "safePhrases": [
