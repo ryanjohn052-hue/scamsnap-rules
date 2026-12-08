@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-08T13:35",
+ "version": "2026-12-08T14:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1091,7 +1091,8 @@
   "fuiste seleccionado para recibir un regalo",
   "damit wir ihr bargeld sichern",
   "konfirmoni të dhënat e kartës",
-  "wedding_invite.apk"
+  "wedding_invite.apk",
+  "looking for 121 new staff members"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1150,7 +1151,8 @@
   "school-battles.com",
   "minidancer.biz.id",
   "aldirewardclub.com",
-  "alibonusbox.com"
+  "alibonusbox.com",
+  "legitjobs.xyz"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1180,16 +1182,6 @@
   "34638632498"
  ],
  "recent": [
-  {
-   "d": "2026-12-04",
-   "c": "ru",
-   "t": "Chelyabinsk police (GU MVD): fake messages styled as from schools and kindergartens ask parents to confirm their child's attendance at a New Year party via an online form link that steals personal and payment details"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "us",
-   "t": "Oklahoma City Police: grandparent scam where a caller says a loved one was in a car wreck, a fake attorney demands money (e.g. $12,500), the victim withdraws cash for a courier (sometimes an unwitting rideshare driver), then follow-up calls ask for more"
-  },
   {
    "d": "2026-12-04",
    "c": "us",
@@ -1929,6 +1921,16 @@
    "d": "2026-12-08",
    "c": "es",
    "t": "Policia Nacional (Aragon, Spain): fake job offers on social media promise high pay, remote work and instant hiring, sometimes in a known company's name, then move you to WhatsApp/Telegram where fake HR asks for a photo of your ID, Social Security number, bank details or upfront fees for training/equipment"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "za",
+   "t": "Gautrain (South Africa) via Africa Check: fake Facebook job ads with the Gautrain logo claim it is 'looking for 121 new staff members' (bus drivers, cleaners, security, tellers) and send you to a third-party site and WhatsApp number to phish ID and bank details; Gautrain recruits only via LinkedIn and its e-recruitment portal"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "au",
+   "t": "Woolworths (Australia): after a breach of ~14M customer records (names, addresses, emails, phones, dates of birth, Everyday Rewards card numbers) and a site/app shutdown on 8 Dec, expect convincing emails, texts and calls posing as Woolworths or Everyday Rewards (refunds, cancelled orders, account checks); never give passwords or bank details"
   }
  ],
  "safePhrases": [
