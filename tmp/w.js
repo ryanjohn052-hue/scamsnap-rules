@@ -804,14 +804,14 @@ export async function pageCheck(url, env, deps = {}, now = Date.now()) {
       const reg = MGD.registrable(host), day = new Date(now).toISOString().slice(0, 10);
       const seenKey = 'fakeseen:' + reg, seen = (await readJson(env, seenKey)) || { first: now, n: 0, url };
       if (seen.n === 0 || now - seen.last >= 2 * 3600 * 1000) { seen.n++; seen.last = now; }
-      await env.MG_KV.put(seenKey, JSON.stringify(seen), { expirationTtl: 14 * 864e5 });
+      await env.MG_KV.put(seenKey, JSON.stringify(seen), { expirationTtl: 14 * 86400 });
       const pend = JSON.parse((await env.MG_KV.get('fake:pending')) || '{}');
       if (seen.n >= 2 && !seen.ai) {
         // AI check + the AI checking itself (owner's rule 7.12): a first AI says whether the page is a fake login page,
         // a second, independent AI looks for any reason it could be real. Both must agree, or nothing is added.
         const ai = await (deps.aiConfirm || aiConfirm)(env, { host, url, ...r }, deps);
         seen.ai = ai.ok ? 'yes' : 'no'; seen.why = ai.why || '';
-        await env.MG_KV.put(seenKey, JSON.stringify(seen), { expirationTtl: 14 * 864e5 });
+        await env.MG_KV.put(seenKey, JSON.stringify(seen), { expirationTtl: 14 * 86400 });
       }
       if (seen.n >= 2 && seen.ai === 'no') { if (pend[reg]) { delete pend[reg]; await env.MG_KV.put('fake:pending', JSON.stringify(pend)); } }
       else if (seen.n >= 2) {
@@ -912,7 +912,7 @@ export async function benchRun(env, deps = {}, now = Date.now()) {
       }
     } catch (e) {}
     src = { day, urls };
-    await env.MG_KV.put('bench:src', JSON.stringify(src), { expirationTtl: 3 * 864e5 });
+    await env.MG_KV.put('bench:src', JSON.stringify(src), { expirationTtl: 3 * 86400 });
   }
   const top = [...(await topSet(env, now))];
   const feeds = await feedSet(env, now);
@@ -934,7 +934,7 @@ export async function benchRun(env, deps = {}, now = Date.now()) {
     b.legit.n++; if ((res.flags || []).length) { b.legit.flagged++; if (b.legit.wrong.length < 30) b.legit.wrong.push(h); }
   }
   b.done = b.done.slice(-400);
-  await env.MG_KV.put(key, JSON.stringify(b), { expirationTtl: 40 * 864e5 });
+  await env.MG_KV.put(key, JSON.stringify(b), { expirationTtl: 40 * 86400 });
   if (b.legit.flagged) await alertOwner(env, 'bench-legit', 'בבדיקה היומית אתר אמיתי סומן כהונאה: ' + b.legit.wrong.join(', '), deps, now);
   return b;
 }
@@ -1008,7 +1008,7 @@ export async function netcraftWeekly(env, deps = {}, now = Date.now()) {
   const still = [];
   for (const [h, v] of todo) { await env.MG_KV.delete('page:' + h); const r = await (deps.pageCheck || pageCheck)(v.url, env, { ...deps, noLearn: true }, now); if (r && r.fake) still.push([h, v]); }
   todo = still;
-  await env.MG_KV.put(sent, '1', { expirationTtl: 3 * 864e5 });
+  await env.MG_KV.put(sent, '1', { expirationTtl: 3 * 86400 });
   if (!todo.length) return { reported: 0 };
   const email = env.REPORT_EMAIL || 'scamsnap26@gmail.com';
   let ok = false, status = 0;
@@ -1023,14 +1023,14 @@ export async function netcraftWeekly(env, deps = {}, now = Date.now()) {
   if (ok || (sh && (sh.sent || sh.dup))) todo.forEach(([h]) => { fk[h].rep = true; });
   const keep = Object.entries(fk).filter(([, v]) => now - Date.parse(v.d) < 90 * 864e5);
   await env.MG_KV.put('fake:list', JSON.stringify(Object.fromEntries(keep)));
-  await env.MG_KV.put('netcraft:last', JSON.stringify({ at: new Date(now).toISOString(), n: todo.length, ok, status, spamhaus: sh }), { expirationTtl: 120 * 864e5 });
+  await env.MG_KV.put('netcraft:last', JSON.stringify({ at: new Date(now).toISOString(), n: todo.length, ok, status, spamhaus: sh }), { expirationTtl: 120 * 86400 });
   // running count for the Sunday e-mail
   const wk = 'rep:week:' + weekKey(now);
   const c = JSON.parse((await env.MG_KV.get(wk)) || '{"netcraft":0,"spamhaus":0,"sites":[]}');
   if (ok) c.netcraft += todo.length;
   if (sh) c.spamhaus += (sh.sent || 0);
   c.sites = c.sites.concat(todo.map(([h]) => h)).slice(-100);
-  await env.MG_KV.put(wk, JSON.stringify(c), { expirationTtl: 30 * 864e5 });
+  await env.MG_KV.put(wk, JSON.stringify(c), { expirationTtl: 30 * 86400 });
   if (!ok) await alertOwner(env, 'netcraft', 'הדיווח היומי ל-Netcraft לא הצליח (קוד ' + status + '). השרת ינסה שוב מחר.', deps, now);
   if (sh && sh.failed) await alertOwner(env, 'spamhaus', 'הדיווח היומי ל-Spamhaus לא הצליח (' + sh.failed + '). השרת ינסה שוב מחר.', deps, now);
   return { reported: ok ? todo.length : 0, status, spamhaus: sh };
@@ -1984,7 +1984,7 @@ export async function weeklyRun(env, deps = {}, now = Date.now()) {
   if (p.weekday !== 'Sun' || +p.hour < 9) return { skipped: 'not-time' };
   const prevWeek = weekKey(now - 7 * 864e5), sent = 'weekly:' + weekKey(now);
   if (await env.MG_KV.get(sent)) return { skipped: 'sent' };
-  await env.MG_KV.put(sent, '1', { expirationTtl: 20 * 864e5 });
+  await env.MG_KV.put(sent, '1', { expirationTtl: 20 * 86400 });
   await flushStats(env, now, true);
   const w = (await readJson(env, 'stats:w:' + prevWeek)) || {};
   const q = (await readJson(env, 'qa:result')) || {};
