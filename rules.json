@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-08T15:30",
+ "version": "2026-12-08T16:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1183,21 +1183,6 @@
  ],
  "recent": [
   {
-   "d": "2026-12-04",
-   "c": "us",
-   "t": "Macon County Sheriff's Office (Illinois): spoofed calls from fake lieutenants 'Barrows' and 'Flannery' say you must post a bond and demand bail payment over the phone"
-  },
-  {
-   "d": "2026-12-05",
-   "c": "au",
-   "t": "ACCC/Scamwatch (Australia): fake parents post last-minute babysitting jobs on Facebook, move to WhatsApp and ask the sitter to buy nappies and gaming gift cards (e.g. Razer) on the way and send photos of the codes, promising repayment; nobody is home"
-  },
-  {
-   "d": "2026-12-05",
-   "c": "de",
-   "t": "Lower Bavaria police (Niederbayern): wave of shock calls from people posing as police officers since Friday morning, pressuring residents to hand over cash or valuables; more calls expected, hang up if pressured"
-  },
-  {
    "d": "2026-12-05",
    "c": "co",
    "t": "SIMIT / Fedemunicipios (Colombia): SMS from short codes (e.g. 893181, 85980, 87295, 890911) impersonate SIMIT or a city mobility office about unpaid traffic fines, with links to fake payment pages that steal personal data and card payments"
@@ -1931,6 +1916,21 @@
    "d": "2026-12-08",
    "c": "ru",
    "t": "Russian MVD cybercrime unit: hijacked Telegram accounts create a group with the owner's contacts and post a request to 'vote' for a contest entrant or professional rating; the link is phishing to steal Telegram logins, with bots faking reactions and 'successful vote' screenshots"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "de",
+   "t": "Trier police (Rhineland-Palatinate, Germany): fake bank staff, sometimes with fake police accomplices and spoofed bank caller ID, claim suspicious debits or failed transfers, ask you to approve orders in your banking app, hand over cards with PIN or set cash aside 'for safekeeping', then send a 'colleague' to collect it"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "za",
+   "t": "SAPS Phoenix (KwaZulu-Natal, South Africa): strangers at shopping centres offer pensioners free grocery vouchers, cash or gifts to sign up for funeral policies whose premiums are then deducted from SASSA grants, and ask for ID documents, bank cards, PINs or OTPs"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "us",
+   "t": "Cedar Park Police (Texas): callers posing as ICE agents say you have an arrest warrant, spoofing the police non-emergency number on caller ID, and push for money, personal or financial details; police and ICE never demand payment by phone"
   }
  ],
  "safePhrases": [
