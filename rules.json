@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-08T02:45",
+ "version": "2026-12-08T03:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1175,21 +1175,6 @@
  "recent": [
   {
    "d": "2026-12-04",
-   "c": "cr",
-   "t": "OIJ (Costa Rica): callers with a foreign accent posing as a courier company or reporting an urgent family matter keep shop staff or domestic workers on the landline and their cell, sometimes with a fake owner/relative, and pressure them to hand cash, jewelry or safes to a 'messenger'"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "us",
-   "t": "St. Louis County Sheriff (Minnesota): AI-cloned voice of a son says he was in a bad crash, then a fake bail bondsman says it was a drunk-driving crash and demands bail via gift cards or wire; hang up and verify"
-  },
-  {
-   "d": "2026-12-04",
-   "c": "za",
-   "t": "SAPS (Safer Festive Season): fake holiday accommodation listings on social media, classifieds and WhatsApp use stolen photos of real properties or copy letting agencies' branding, offer below-market rates and push an upfront deposit by bank transfer to a personal account; on arrival the place does not exist or is occupied"
-  },
-  {
-   "d": "2026-12-04",
    "c": "es",
    "t": "Ourense (Spain, La Region): fake couriers ring at a neighbour's door saying they have a parcel for an absent resident and ask you to pay 50 euros in cash to collect it for them; the neighbour ordered nothing"
   },
@@ -1922,6 +1907,21 @@
    "d": "2026-12-07",
    "c": "mx",
    "t": "SSC-CDMX (Mexico City): seemingly harmless images and WhatsApp stickers sent in private chats, groups or from unknown accounts may exploit phone/app flaws to steal photos, contacts, passwords and bank data, then impersonate you to ask contacts for money"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "de",
+   "t": "Koblenz police (Simmern/Hahn, Germany): live wave of calls from fake police officers; real police never ask you for money - end the call and phone your local station yourself"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "us",
+   "t": "Pearl River County Sheriff (Mississippi): callers posing as law enforcement or government agencies target relatives of recently arrested people and registry members, threaten arrest and demand immediate payment, your SSN or bank account details; police never call to demand payment"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "de",
+   "t": "Suedhessen police (Darmstadt-Eberstadt, Germany): fake bank staff phone seniors, then an accomplice comes to the door, takes EC cards and cash and obtains the PIN under a pretext; real banks never collect cards at home or ask for PIN/TAN"
   }
  ],
  "safePhrases": [
