@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-08T18:30",
+ "version": "2026-12-08T19:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1185,11 +1185,6 @@
  "recent": [
   {
    "d": "2026-12-05",
-   "c": "gb",
-   "t": "Sussex Police: callers spoofing genuine police numbers (sometimes naming a different police unit) claim to be Sussex Police officers and ask for personal and sensitive information; police never ask for passwords, bank details or PINs by phone"
-  },
-  {
-   "d": "2026-12-05",
    "c": "us",
    "t": "Casper Police (Wyoming): 'virtual kidnapping' calls claim a family member is being held and demand ransom, often by money order (one resident sent over $10,000); check on the loved one directly and do not pay"
   },
@@ -1932,6 +1927,11 @@
    "d": "2026-12-08",
    "c": "gy",
    "t": "Guyana Police Force: people operating as 'Air Bus Transportation Services' rent private vehicles from owners, then sell the cars to others without consent; verify any business before signing a rental agreement or handing over a vehicle"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "cy",
+   "t": "Cyprus Police: SMS posing as postal delivery companies say your parcel cannot be delivered because details are missing and link to a fake form that steals bank card details and money; check deliveries only on the courier's official site"
   }
  ],
  "safePhrases": [
