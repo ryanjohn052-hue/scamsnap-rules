@@ -1144,8 +1144,8 @@ export async function analyze(body, env, deps = {}) {
     a = r && validAnalysis(r.data);
     if (!a) console.log(JSON.stringify({ event: 'ai-invalid', attempt, why: !r ? 'no-reply' : !r.data ? 'not-json' : 'shape' }));
   }
-  if (!a) { if (!deps.noStats) bumpStats(env, 'fails'); return { status: 502, body: { error: 'ai-failed' } }; }
-  if (!deps.noStats) bumpStats(env, a.verdict === 'scam' || lm.scam ? 'scams' : 'checks');
+  if (!a) { if (!deps.noStats) await bumpStats(env, 'fails'); return { status: 502, body: { error: 'ai-failed' } }; }
+  if (!deps.noStats) await bumpStats(env, a.verdict === 'scam' || lm.scam ? 'scams' : 'checks');
   if (lm.scam) { a.verdict = 'scam'; a.reported = true; }   // reported in the last days: always a scam
   else if (a.verdict === 'scam' && deps.uid && !a.injection) { try { await learnFrom(text, deps.uid, env); } catch (e) { /* learning never breaks a check */ } }
   return { status: 200, body: { checkedAt: new Date().toISOString(), source: 'Claude (Anthropic)', model: env.AI_MODEL || 'claude-opus-5-5', ...a } };
@@ -1902,7 +1902,9 @@ export function guardList(data, prevN) {
 }
 // Counters for the weekly summary: kept in memory and written to KV at most every 10 minutes (few KV writes).
 let STATS = { checks: 0, scams: 0, fails: 0 }, STATS_AT = 0;
-function bumpStats(env, k) { STATS[k]++; if (k === 'scams') STATS.checks++; if (k === 'fails') STATS.checks++; flushStats(env).catch(() => {}); }
+// 8.12: written to KV on every check (awaited). Before, counts waited in memory for 10 minutes and were mostly lost
+// when Cloudflare closed the worker, so the weekly numbers came out far too low.
+function bumpStats(env, k) { STATS[k]++; if (k === 'scams') STATS.checks++; if (k === 'fails') STATS.checks++; return flushStats(env, Date.now(), true).catch(() => {}); }
 const ilParts = now => Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Jerusalem', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23', weekday: 'short' }).formatToParts(new Date(now)).map(p => [p.type, p.value]));
 export function weekKey(now = Date.now()) {   // the Sunday (Israel time) that starts this week
   const p = ilParts(now), d = new Date(Date.UTC(+p.year, +p.month - 1, +p.day));
