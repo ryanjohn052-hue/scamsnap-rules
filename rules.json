@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-09T13:33",
+ "version": "2026-12-09T14:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1194,21 +1194,6 @@
  "recent": [
   {
    "d": "2026-12-06",
-   "c": "br",
-   "t": "Correios (Brazil): year-end return of 'package held' SMS, email and WhatsApp notices saying a parcel will be released only after paying a fee by Pix; Correios never sends direct payment links - check only on correios.com.br"
-  },
-  {
-   "d": "2026-12-06",
-   "c": "ru",
-   "t": "Murmansk operational HQ (Russia): links to fake Gosuslugi pages (incl. a fake 'My health' section) show a video of your SMS codes 'leaking' and urge you to call a fake support number, then fake tech support, bank or police staff push you to transfer money or hand cash to a courier"
-  },
-  {
-   "d": "2026-12-06",
-   "c": "ph",
-   "t": "Comelec (Philippines): people falsely claiming to represent Comelec Chairman George Garcia solicit money or Christmas donations to be sent to a private bank account; the chairman's office authorized no solicitations - ignore and do not click links"
-  },
-  {
-   "d": "2026-12-06",
    "c": "ru",
    "t": "Federation Council (Sen. Sheikin): after New Year shows are cancelled, messages naming the real show and date offer a ticket 'refund' via a link that asks for card details and an SMS code, which actually confirms a payment or transfer; check refunds only on the theatre's official site or where you bought"
   },
@@ -1941,6 +1926,21 @@
    "d": "2026-12-09",
    "c": "de",
    "t": "Maerkischer Kreis police (Menden, Germany): a WhatsApp message seemingly from a friend asks for money by instant transfer; the account was hijacked via a fake voting link ('Ghost Pairing' links the scammer's computer) or cloned under the friend's profile name - call the friend before paying"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "de",
+   "t": "Steinfurt police (Rheine, Germany): a caller using the real first name of a granddaughter says she is in hospital with severe Corona and urgently needs a lung machine, asks if you can help; a man then comes to the door to collect cash and jewellery"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "de",
+   "t": "Schifferstadt police (Neuhofen, Rhineland-Palatinate): rising calls claiming there have been burglaries in your neighbourhood, pressuring seniors to transfer large sums or hand over money and valuables for safekeeping"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "us",
+   "t": "Macon County EMA / Sheriff (Alabama) after an EF2 tornado: people offering storm repair or debris cleanup demand cash up front without documentation or a licence; verify the contractor is licensed before paying"
   }
  ],
  "safePhrases": [
