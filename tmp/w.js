@@ -2141,7 +2141,10 @@ export function parseEmail(raw) {
   const hrefs = [...html.matchAll(/href=["']?(https?:\/\/[^"'\s>]+)/gi)].map(m => m[1].replace(/&amp;/g, '&'));
   let text = texts.join('\n').trim();
   if (!text && html) text = html.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ').replace(/<br\s*\/?>|<\/p>|<\/div>/gi, '\n').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n').trim();
-  const links = [...new Set(hrefs.concat(text.match(/https?:\/\/[^\s"'<>)\]]+/gi) || []))].slice(0, 20);
+  // 9.12: mail programs wrap links (google.com/url?q=…, Outlook safelinks, l.facebook.com/l.php?u=…) — check the real address.
+  const unwrap = (u) => { try { const x = new URL(u); const inner = x.searchParams.get('q') || x.searchParams.get('url') || x.searchParams.get('u') || x.searchParams.get('target');
+    if (inner && /^https?:\/\//i.test(inner) && /(^|\.)(google\.[a-z.]+|safelinks\.protection\.outlook\.com|facebook\.com|instagram\.com|linkedin\.com|t\.co)$/i.test(x.hostname)) return inner; } catch (e) {} return u; };
+  const links = [...new Set((text.match(/https?:\/\/[^\s"'<>)\]]+/gi) || []).concat(hrefs).map(unwrap))].slice(0, 20);
   return { subject: decodeWords(top.h.subject || ''), from: top.h.from || '', autoSubmitted: /auto-/i.test(top.h['auto-submitted'] || '') || /bulk|list|junk/i.test(top.h.precedence || ''), text, links };
 }
 export function guessLang(t) {
