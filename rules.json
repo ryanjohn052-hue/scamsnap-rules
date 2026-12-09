@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-09T23:26",
+ "version": "2026-12-10T00:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1196,16 +1196,6 @@
  "recent": [
   {
    "d": "2026-12-07",
-   "c": "jp",
-   "t": "Shizuoka Prefectural Police license center (Japan): emails claim a driver's licence design renewal or format revision and link to a suspicious site to 'apply'; no licence design change is planned - do not open the links"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "vn",
-   "t": "Dong Thap police (Vietnam): calls from unknown numbers posing as local police tell parents to update ID numbers for children's electronic student records, then urgently demand fees, ID photos, bank details or OTP codes, or ask them to install an app or scan a QR code"
-  },
-  {
-   "d": "2026-12-07",
    "c": "ru",
    "t": "Financial University expert via NEWS.ru (Russia): fake marketplace notices say your order cannot be delivered due to warehouse overload or a sale-time glitch and offer a refund via a link that asks for bank card details; check cancellations only in the official app or site"
   },
@@ -1943,6 +1933,16 @@
    "d": "2026-12-09",
    "c": "at",
    "t": "Watchlist Internet (Austria): fake headhunters offer a top executive job at a real company, say you need special application documents, and refer you via a tinyurl link to a fake 'Executive Resume Specialist' ('Isabella') on an AI-builder preview page who demands 245-565 dollars upfront"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "us",
+   "t": "Illinois Department of Revenue: holiday-season emails and texts impersonating IDOR, banks, charities or family members (some AI-generated) ask for Social Security or bank account numbers; IDOR never requests sensitive information by unsolicited email or text"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "us",
+   "t": "City of Birmingham (Alabama) after weekend storms: people offering storm cleanup or repairs ask to be paid in advance and lack the required permits or licences; check the contractor before paying"
   }
  ],
  "safePhrases": [
