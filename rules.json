@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-09T05:30",
+ "version": "2026-12-09T06:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1194,26 +1194,6 @@
  "recent": [
   {
    "d": "2026-12-05",
-   "c": "es",
-   "t": "Policía Nacional (Spain): callers or messages impersonating a public utility/state company say you have an outstanding debt and must transfer money right away to avoid service cuts or penalties; verify through the company's official channels"
-  },
-  {
-   "d": "2026-12-05",
-   "c": "gb",
-   "t": "Royal Mail: fake 'Something for you' missed-delivery cards pushed through letterboxes ask you to scan a QR code and pay a small (e.g. £3) redelivery or customs fee on a copy of the Royal Mail site that steals bank details; genuine cards never ask for payment to rearrange delivery"
-  },
-  {
-   "d": "2026-12-05",
-   "c": "us",
-   "t": "Chippewa County Sheriff and Bloomer Police (Wisconsin): calls from a fake 'Sergeant Walker' demand fines for missed jury duty or warrants by phone, and fake Xcel Energy / Bloomer Electric staff threaten shut-off unless a past-due bill is paid by gift card"
-  },
-  {
-   "d": "2026-12-05",
-   "c": "world",
-   "t": "Apple: fake 'your Apple Account is compromised' security alerts by email, text or iPhone browser pop-up lead to fake sign-in pages or ask for your password or verification code; check only by signing in at account.apple.com"
-  },
-  {
-   "d": "2026-12-05",
    "c": "world",
    "t": "Superb (Danish restaurant booking platform) breach, ~30,000 diners in 20 European countries (Denmark, Norway, Italy): WhatsApp, SMS and email messages using your real name and booking demand up to EUR 200 within 24 hours to 'confirm' a reservation, linking to fake payment pages that take card details; call the restaurant yourself"
   },
@@ -1941,6 +1921,26 @@
    "d": "2026-12-09",
    "c": "gb",
    "t": "North Yorkshire Police (UK): dozens of calls in 72 hours spoofing real police numbers; fake detectives give crime reference numbers, say an arrested suspect's devices hold your data and push you to share bank, PIN or crypto details or transfer money"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "de",
+   "t": "Verbraucherzentrale NRW: phishing emails posing as Hanseatic Bank say you must update your mobile payment confirmation under European online-payment security rules or account functions stop working, and link to a fake login page"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "us",
+   "t": "Winneshiek County Sheriff's Office (Iowa): callers posing as Sheriff Dan Marx or his deputies talk about 'bond money', create urgency and ask for personal and financial information"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "us",
+   "t": "St. Louis County (Minnesota): AI-cloned voice of a son says he crashed while drunk and hurt people, then a fake bail bondsman demands bail money (about $8,400); hang up and call your relative directly"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "us",
+   "t": "Washington County Sheriff (Ohio): callers posing as AEP say your power will be shut off within the hour unless you pay immediately; hang up and call the number on your bill"
   }
  ],
  "safePhrases": [
