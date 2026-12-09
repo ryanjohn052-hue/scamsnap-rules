@@ -770,6 +770,56 @@ export function pageSigns(html, host) {
   if (!brand || MGD.brandOfficial(brand, host)) return null;
   return { brand, cred: true };
 }
+// ---------- 9.12: visual check (owner's choice) ----------
+// A new site with a password/card field whose NAME doesn't give the company away is photographed (Cloudflare Browser
+// Run, binding BROWSER — free up to 10 browser hours a month on Workers Paid) and a small, cheap AI (Haiku) says which
+// well-known company's login page the picture imitates. Only a clear logo/brand counts; "Sign in with Google" buttons don't.
+// At most VIS_MAX pictures a day. The answer is never shown to anyone by itself: the page then goes through the same
+// two-AI review (aiConfirm) before a user is warned, and through the double sighting before it joins the list.
+const VIS_MAX = 40, VIS_MODEL = 'claude-haiku-5-5';
+const b64 = (buf) => { const u = new Uint8Array(buf); let s = ''; for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000)); return btoa(s); };
+export async function screenshot(env, url, deps = {}) {
+  if (deps.screenshot) return deps.screenshot(url);
+  const opts = { url, viewport: { width: 390, height: 844 }, gotoOptions: { waitUntil: 'networkidle2', timeout: 15000 }, screenshotOptions: { type: 'jpeg', quality: 55 } };
+  try {
+    let r = null;
+    if (env.BROWSER && env.BROWSER.quickAction) r = await env.BROWSER.quickAction('screenshot', opts);
+    else if (env.BR_TOKEN) r = await fetch('https://api.cloudflare.com/client/v4/accounts/' + (env.CF_ACCOUNT_ID || '1dacbbc3f911866b03a82967b2826e4d') + '/browser-run/screenshot',
+      { method: 'POST', headers: { Authorization: 'Bearer ' + env.BR_TOKEN, 'Content-Type': 'application/json' }, body: JSON.stringify(opts) });
+    else return null;
+    if (!r) return null;
+    if (r instanceof ArrayBuffer) return b64(r);
+    if (ArrayBuffer.isView(r)) return b64(r.buffer);
+    if (typeof r.arrayBuffer === 'function') { if (r.ok === false) return null; const ct = (r.headers && r.headers.get && r.headers.get('content-type')) || ''; if (/json/.test(ct)) return null; return b64(await r.arrayBuffer()); }
+    return null;
+  } catch (e) { console.log(JSON.stringify({ event: 'screenshot-error' })); return null; }
+}
+export async function visualBrand(env, url, host, deps = {}, now = Date.now()) {
+  if (!env.MG_KV || (!env.ANTHROPIC_KEY && !deps.claudeVision)) return null;
+  if (!deps.screenshot && !(env.BROWSER && env.BROWSER.quickAction) && !env.BR_TOKEN) return null;
+  const dk = 'vis:' + new Date(now).toISOString().slice(0, 10), n = +((await env.MG_KV.get(dk)) || 0);
+  if (n >= VIS_MAX) return null;
+  await env.MG_KV.put(dk, String(n + 1), { expirationTtl: 2 * 86400 });
+  const img = await screenshot(env, url, deps); if (!img) return null;
+  const names = BRAND_NAMES();
+  const sys = 'You look at a screenshot of a web page for a scam-protection service. Say which ONE well-known company this page presents itself as (its main logo or header), e.g. a bank, courier, shop, mail or social login page. Ignore "Sign in with Google/Apple/Microsoft/Facebook" buttons, ads, cookie banners and small partner logos. If no company logo or name clearly dominates the page, answer none. Reply only JSON: {"brand":"<company name in lowercase, or none>","login":true|false}';
+  let a = null;
+  if (deps.claudeVision) a = await deps.claudeVision(img);
+  else {
+    try {
+      const r = await fetch('https://api.anthropic.com/v1/messages', { method: 'POST', headers: { 'x-api-key': env.ANTHROPIC_KEY, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
+        body: JSON.stringify({ model: VIS_MODEL, max_tokens: 60, system: sys, messages: [{ role: 'user', content: [{ type: 'image', source: { type: 'base64', media_type: 'image/jpeg', data: img } }, { type: 'text', text: 'Which company does this page present itself as?' }] }] }) });
+      if (r.ok) { const d = await r.json(); const t = (d.content || []).map(c => c.text || '').join(''); const m = t.match(/\{[\s\S]*\}/); a = JSON.parse(m ? m[0] : t);
+        const u = d.usage || {}; console.log(JSON.stringify({ event: 'ai-usage', model: VIS_MODEL, in: u.input_tokens || 0, out: u.output_tokens || 0, usd: +(((u.input_tokens || 0) * 0.1 + (u.output_tokens || 0) * 0.5) / 1e6).toFixed(5) })); }
+    } catch (e) { a = null; }
+  }
+  if (!a || !a.login || !a.brand || a.brand === 'none') return null;
+  const said = String(a.brand).toLowerCase().replace(/[^a-z0-9]/g, '');
+  const brand = names.find(b => b.replace(/[^a-z0-9]/g, '') === said);
+  if (!brand || MGD.brandOfficial(brand, host)) return null;
+  return { brand, via: 'visual' };
+}
+
 export async function pageCheck(url, env, deps = {}, now = Date.now()) {
   const host = hostOfUrl(url); if (!host) return null;
   if (MGD.isGov(host) || MGD.isKnownOfficial(host) || MGD.isPopular(host)) return null;
@@ -787,6 +837,7 @@ export async function pageCheck(url, env, deps = {}, now = Date.now()) {
     let sg = pageSigns(html, host);
     if (!sg && env.MG_KV && /<input[^>]+type=["']?password|autocomplete=["']?cc-|name=["']?(card_?number|cardnumber|cvv|cvc)/i.test(html)) {
       const why = await kitOrNeighbour(env, host, html, deps); if (why) sg = { brand: '', via: why };
+      if (!sg) sg = await visualBrand(env, url, host, deps, now);
     }
     if (sg) {
       const age = await (deps.domainAge || domainAge)(MGD.registrable(host), deps);
@@ -797,6 +848,10 @@ export async function pageCheck(url, env, deps = {}, now = Date.now()) {
         fields: (html.match(/<input[^>]*>/gi) || []).slice(0, 12).map(x => ((x.match(/(type|name|placeholder|autocomplete)=["']?[^"'\s>]+/gi) || []).join(' '))).join(' | ').slice(0, 600) };
     }
   } catch (e) { r = null; }
+  // 9.12: a page caught only by its picture warns nobody until both AIs (aiConfirm) agree it is fake.
+  if (r && r.via === 'visual') {
+    try { const ai = await (deps.aiConfirm || aiConfirm)(env, { host, url, ...r }, deps); if (!ai.ok) r = null; else r.aiOk = true; } catch (e) { r = null; }
+  }
   // A positive result is kept only 2 hours, so the page is looked at again later (double check); a clean one a day.
   if (env.MG_KV) await env.MG_KV.put(key, JSON.stringify({ at: now, r: r ? { fake: r.fake, brand: r.brand } : null }), { expirationTtl: r && r.fake ? 7200 : PAGE_TTL });
   if (r && r.fake && env.MG_KV && !deps.noLearn) {
@@ -808,6 +863,7 @@ export async function pageCheck(url, env, deps = {}, now = Date.now()) {
       if (seen.n === 0 || now - seen.last >= 2 * 3600 * 1000) { seen.n++; seen.last = now; }
       await env.MG_KV.put(seenKey, JSON.stringify(seen), { expirationTtl: 14 * 86400 });
       const pend = JSON.parse((await env.MG_KV.get('fake:pending')) || '{}');
+      if (seen.n >= 2 && !seen.ai && r.aiOk) { seen.ai = 'yes'; seen.why = 'visual'; }
       if (seen.n >= 2 && !seen.ai) {
         // AI check + the AI checking itself (owner's rule 7.12): a first AI says whether the page is a fake login page,
         // a second, independent AI looks for any reason it could be real. Both must agree, or nothing is added.
@@ -865,6 +921,7 @@ export async function dailyStatus(env, now = Date.now()) {
     week: (await readJson(env, 'stats:w:' + weekKey(now))) || {},
     reportsThisWeek: (await readJson(env, 'rep:week:' + weekKey(now))) || {},
     lastReport: await readJson(env, 'netcraft:last'),
+    visualToday: +((await env.MG_KV.get('vis:' + new Date(now).toISOString().slice(0, 10))) || 0), visualOn: !!(env.BROWSER || env.BR_TOKEN),
     ruleWatch: rw
   });
 }
@@ -883,6 +940,7 @@ export async function statusHebrew(env, now = Date.now()) {
     row('נשלחו ל-Spamhaus השבוע', (r.spamhaus || 0) + ' אתרים מזויפים'),
     row('בדיקת מעבדה – אתרי פישינג שנתפסו', b ? b.phish.caught + ' מתוך ' + b.phish.n + ' (' + pct(b.phish.caught, b.phish.n) + ')' : 'עוד לא רצה היום'),
     row('בדיקת מעבדה – אתרים אמיתיים שסומנו בטעות', b ? b.legit.flagged + ' מתוך ' + b.legit.n : '—'),
+    row('בדיקה חזותית (צילום אתרים) היום', j.visualOn ? (j.visualToday || 0) + ' אתרים צולמו' : 'עוד לא מחוברת'),
     row('בדיקת AI על הודעות', q.total ? q.correct + ' מתוך ' + q.total + ' (' + (q.pct != null ? q.pct + '%' : '—') + ')' : '—')
   ].join('');
   const when = new Intl.DateTimeFormat('he-IL', { timeZone: 'Asia/Jerusalem', dateStyle: 'short', timeStyle: 'short' }).format(new Date(now));
@@ -1116,7 +1174,7 @@ export async function recheckPending(env, deps = {}, now = Date.now()) {
 
 export async function aiConfirm(env, p, deps = {}) {
   if (!env.ANTHROPIC_KEY && !deps.claude) return { ok: false, why: 'no-ai' };
-  const facts = 'Address: ' + p.host + '\nPage title: ' + (p.title || '') + '\nCompany named in the title: ' + (p.brand || '') +
+  const facts = 'Address: ' + p.host + '\nPage title: ' + (p.title || '') + (p.via === 'visual' ? '\nCompany the page shows itself as (logo in a screenshot): ' : '\nCompany named in the title: ') + (p.brand || '') +
     '\nThe company\'s real sites: ' + ((MGD.BRANDS[p.brand] || []).filter(d => d !== '*').slice(0, 8).join(', ') || 'unknown') +
     '\nSite registered: ' + (p.created || 'unknown') + '\nForm fields: ' + (p.fields || '') + '\nVisible text (start): ' + (p.text || '');
   const a = await claude(env, 'You check web pages for a scam-protection service. Decide if this page is a FAKE login or payment page pretending to be the named company (phishing). Real pages of the company, its partners, resellers, a login page of a different real service, a news or fan page: NOT fake. If you are not sure, say unsure. Reply only JSON: {"verdict":"fake"|"not-fake"|"unsure","reason":"short"}', facts, 200, deps);
