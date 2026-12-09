@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-09T16:40",
+ "version": "2026-12-09T18:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1195,26 +1195,6 @@
  "recent": [
   {
    "d": "2026-12-06",
-   "c": "de",
-   "t": "Rottenburg police (Lower Bavaria): hijacked WhatsApp/messenger accounts message the owner's contacts asking for money to pay supposedly open invoices; accounts are taken over via links or fake websites - call the person before paying"
-  },
-  {
-   "d": "2026-12-06",
-   "c": "ca",
-   "t": "Check Point / Air Canada (Canada): fake airline customer-service phone numbers (Air Canada, Air Transat, WestJet) planted on trusted university, charity and association websites; callers are charged fees or give payment and personal details to impersonators - use only numbers from the airline's official site or app"
-  },
-  {
-   "d": "2026-12-06",
-   "c": "us",
-   "t": "Cedar Park Police (Texas): callers claiming to be from ICE (Immigration and Customs Enforcement), sometimes spoofing the police non-emergency number, say you have an arrest warrant and demand money; hang up and never call back a number the caller gives"
-  },
-  {
-   "d": "2026-12-06",
-   "c": "ve",
-   "t": "CICPC (Venezuela): calls from international numbers ask for a service, then claim a relative is being held and demand money immediately (virtual kidnapping); refuse international calls, ask callers for a national number and contact your relative directly"
-  },
-  {
-   "d": "2026-12-06",
    "c": "tw",
    "t": "Taiwan CIB: texts posing as Ho-Hsin bus line, cosmetics chain 小三美日 or Apple claim a ticket/purchase charge or card misuse and send you to fake LINE customer service, which has you open online banking, enter an 'order number' as a transfer account, or share your screen via LINE video 'party mode'"
   },
@@ -1942,6 +1922,26 @@
    "d": "2026-12-09",
    "c": "at",
    "t": "Carinthia police (Klagenfurt, Austria): messenger texts from an unknown number posing as a German police officer say you are involved in a fraud case and must pay (e.g. 1,500 euros) in gift-card codes to avoid arrest, followed by repeated new demands"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "us",
+   "t": "Eugene Police (Oregon): callers posing as FBI agents say a warrant can be cleared by paying, or as bank fraud investigators say a bank employee is a criminal and ask you to help; you are told to withdraw large cash sums that an unwitting Uber/rideshare 'courier' picks up"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "us",
+   "t": "Cortland Police (New York): callers posing as officers phone businesses asking for a named employee, claim missed jury duty, a warrant or a registration issue, and demand immediate payment in cash via a store barcode/QR code to avoid arrest; may use real officers' names and spoofed police caller ID"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "us",
+   "t": "Boardman Police (Ohio): callers using the department's name say you have an arrest warrant and offer a way to avoid arrest by paying; the department never calls about arrest warrants"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "de",
+   "t": "Nordhausen police (Unstrut-Hainich-Kreis, Thuringia): shock call says your daughter caused a fatal traffic accident and is in custody but can be released on bail (Kaution); an accomplice then collects a high four-figure cash sum at the door"
   }
  ],
  "safePhrases": [
