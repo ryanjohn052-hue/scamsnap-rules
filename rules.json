@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-09T01:30",
+ "version": "2026-12-09T03:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1156,7 +1156,13 @@
   "bankaeshqiperise.app",
   "finoragroups.org",
   "finoragroups.net",
-  "trade.auto-finora.com"
+  "trade.auto-finora.com",
+  "caymanairways.cam",
+  "cadbury-premium.com",
+  "elbmarkt.com",
+  "damado24.de",
+  "jcl-technologies.de",
+  "jcs-technologies24.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1186,26 +1192,6 @@
   "34638632498"
  ],
  "recent": [
-  {
-   "d": "2026-12-05",
-   "c": "ar",
-   "t": "San Juan (Argentina): a contact 'Maica' joins local business WhatsApp groups offering 'safe and legitimate' crypto investments that turn a small deposit into a huge payout within minutes, with fake client screenshots and videos and pressure to pay today."
-  },
-  {
-   "d": "2026-12-05",
-   "c": "us",
-   "t": "New York State Police: 'swoop and squat' staged crashes on highways (e.g. NYS Thruway, Yonkers) - a driver cuts in front of you and brakes hard to cause a rear-end collision, then files fraudulent insurance and injury claims; use a dashcam and call police"
-  },
-  {
-   "d": "2026-12-05",
-   "c": "lv",
-   "t": "Latvian State Police: year-end wave of calls from fake couriers (lost parcel) and utility providers (connection contract problem), fake Datamed screening sites promoted by paid search ads, fake 'positive cancer test' lab links and SMS saying your 2nd pension pillar is frozen - all ask you to log in via internet bank"
-  },
-  {
-   "d": "2026-12-05",
-   "c": "us",
-   "t": "Lumpkin County Sheriff's Office (Georgia): callers tell families of people who were arrested that they must pay a bond or buy an ankle monitor for the inmate; the sheriff never calls asking for money, payment or personal information"
-  },
   {
    "d": "2026-12-05",
    "c": "world",
@@ -1935,6 +1921,26 @@
    "d": "2026-12-08",
    "c": "de",
    "t": "Upper Franconia police (Coburg, Germany): callers posing as bank staff claim a stranger is trying to take out a loan in your name and, to 'check and secure' your savings, ask you to hand cash to men who come to collect it"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "ky",
+   "t": "Cayman Airways: texts impersonating its Sir Turtle Rewards programme say your points expire on 10 December and link to a fake site (caymanairways[.]cam) that steals passwords, personal and card details; log in only at caymanairways.com"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "gb",
+   "t": "Humberside Police / FraudWatch: fake Cadbury Christmas gift box giveaway on Facebook Messenger and WhatsApp - answer questions, pick a box, share with five groups or 20 friends, then give your address and personal details on cadbury-premium[.]com"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "il",
+   "t": "Judea and Samaria District Police: a buyer answering an online ad for a luxury car sets a meeting in a remote village and drives off with it during a 'test drive'; also staged collisions where a thief takes valuables from the victim's car while they inspect the damage"
+  },
+  {
+   "d": "2026-11-30",
+   "c": "at",
+   "t": "Watchlist Internet (Austria): fake shop elbmarkt[.]com with 16,000+ products 15-20% below market (incl. scarce PS5s), promoted by Google ads, demands advance bank transfer to an Italian account and never delivers; related fakes damado24[.]de, jcl-technologies[.]de, jcs-technologies24[.]com"
   }
  ],
  "safePhrases": [
