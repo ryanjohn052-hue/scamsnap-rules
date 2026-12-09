@@ -424,7 +424,7 @@ async function listCheck(name, fn, targets) {
 // Public phishing feeds (refreshed every 6 hours by the cron) + the live ScamSnap list. People only see "scam site",
 // never which list it came from (all flags are shown as ScamSnap).
 export const FEEDS = [
-  { name: 'openphish', url: 'https://openphish.com/feed.txt' },
+  // 9.12: OpenPhish removed — its terms forbid any commercial use ("customer protection", "detection"). phishunt.io (CC0) below replaces it.
   { name: 'phishing-database', url: 'https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-NEW-today.txt' },
   // 9.12: live phishing sites, hourly, CC0 (commercial use OK). Real/top/hosting sites are still skipped below.
   { name: 'phishunt', url: 'https://phishunt.io/feed.txt' }
