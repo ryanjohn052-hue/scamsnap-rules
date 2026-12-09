@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-09T15:30",
+ "version": "2026-12-09T16:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1162,7 +1162,8 @@
   "elbmarkt.com",
   "damado24.de",
   "jcl-technologies.de",
-  "jcs-technologies24.com"
+  "jcs-technologies24.com",
+  "fines-go.eu.cc"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1192,31 +1193,6 @@
   "34638632498"
  ],
  "recent": [
-  {
-   "d": "2026-12-06",
-   "c": "world",
-   "t": "Trezor (crypto wallet) shipping-partner breach (~27,000 orders): scam calls, texts, emails or letters quote real order details; Trezor never cold-calls or asks for your wallet backup/recovery seed - contact support only via its website"
-  },
-  {
-   "d": "2026-12-06",
-   "c": "ru",
-   "t": "Russian MVD: messages in messengers (incl. MAX) from fake 'support service' warn your personal data is about to leak and urge you to 'disable the code' and confirm details by forwarding the SMS/push code, which hands over your account; real support never asks for codes"
-  },
-  {
-   "d": "2026-12-06",
-   "c": "de",
-   "t": "Dresden and Zwickau police (Saxony): shock calls where a 'crying daughter' and a fake doctor say she has cancer and needs an expensive Swiss medicine, then a courier collects cash and valuables; plus fake bank staff who get remote-access software installed to empty online banking"
-  },
-  {
-   "d": "2026-12-06",
-   "c": "gb",
-   "t": "Middlesbrough Trading Standards / Which?: WhatsApp messages that seem to come from a contact offer a free M&S Christmas food hamper or Cadbury treats; the link leads to a fake survey site that collects your personal details and asks you to forward it to your contacts"
-  },
-  {
-   "d": "2026-12-06",
-   "c": "ua",
-   "t": "National Bank of Ukraine: spoofed calls or texts showing a real bank number (sometimes a robot voice asking you to contact a 'bank specialist') claim suspicious operations on your account and ask for SMS codes, CVV2/CVC2 or online-banking login; hang up and call the bank yourself"
-  },
   {
    "d": "2026-12-06",
    "c": "de",
@@ -1941,6 +1917,31 @@
    "d": "2026-12-09",
    "c": "us",
    "t": "Massachusetts RMV: renewed texts and voicemails claim you owe money for outstanding violations, framed as a 'final notice' threatening license or registration suspension; the RMV does not demand payment by text - use mass.gov/RMV"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "ke",
+   "t": "NTSA (Kenya): SMS claiming an instant traffic or violation fine link to a fake NTSA site (fines-go.eu.cc/ke) to take payment and details; real NTSA alerts come only from sender NTSA / 22847_NTSA and ntsa.go.ke"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "de",
+   "t": "Trier police (Cochem-Zell, Germany): fake police first call about burglaries in the neighbourhood, next day claim a criminal Sparkasse employee makes your safe-deposit box unsafe, tell you to empty it so 'police' can check the valuables for authenticity, then a man collects them at the door"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "de",
+   "t": "Hagen police (Germany): late-night fake police call about a planned break-in at your home tells you to switch off your mobile because the burglars are listening, passes you to fake criminal police and prosecutors, and sends a man to 'protect' you; threatens arrest if you refuse"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "de",
+   "t": "Landau police (Rhineland-Palatinate, Germany): a caller posing as a doctor at a Landau clinic says your daughter is seriously ill and needs an expensive medicine; a collector then takes gold jewellery worth several thousand euros at the door"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "at",
+   "t": "Carinthia police (Klagenfurt, Austria): messenger texts from an unknown number posing as a German police officer say you are involved in a fraud case and must pay (e.g. 1,500 euros) in gift-card codes to avoid arrest, followed by repeated new demands"
   }
  ],
  "safePhrases": [
