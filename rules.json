@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-09T06:35",
+ "version": "2026-12-09T07:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1194,11 +1194,6 @@
  "recent": [
   {
    "d": "2026-12-05",
-   "c": "world",
-   "t": "Superb (Danish restaurant booking platform) breach, ~30,000 diners in 20 European countries (Denmark, Norway, Italy): WhatsApp, SMS and email messages using your real name and booking demand up to EUR 200 within 24 hours to 'confirm' a reservation, linking to fake payment pages that take card details; call the restaurant yourself"
-  },
-  {
-   "d": "2026-12-05",
    "c": "us",
    "t": "Juneau County Sheriff's Office (Wisconsin): spoofed calls from fake 'Deputy Meyer' / 'Deputy Monroe' demand electronic (ankle) monitoring fees by credit card or Venmo; the office has no electronic monitoring program and never calls for such fees"
   },
@@ -1941,6 +1936,11 @@
    "d": "2026-12-08",
    "c": "us",
    "t": "Washington County Sheriff (Ohio): callers posing as AEP say your power will be shut off within the hour unless you pay immediately; hang up and call the number on your bill"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "za",
+   "t": "Free State SAPS (South Africa): a man posing as a police officer ('Captain Tshabalala' / 'Colonel Ledwaba') phones people with open drunk-driving or theft cases and demands payment to make the case docket 'disappear'; police never take money to drop cases"
   }
  ],
  "safePhrases": [
