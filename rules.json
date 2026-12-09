@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-09T22:33",
+ "version": "2026-12-09T23:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1196,11 +1196,6 @@
  "recent": [
   {
    "d": "2026-12-07",
-   "c": "in",
-   "t": "Jammu & Kashmir Police (India): WhatsApp messages send APK files disguised as wedding invitations; installing the file lets criminals take over the phone and its data - never install APKs from chats, report on cybercrime.gov.in or 1930"
-  },
-  {
-   "d": "2026-12-07",
    "c": "jp",
    "t": "Shizuoka Prefectural Police license center (Japan): emails claim a driver's licence design renewal or format revision and link to a suspicious site to 'apply'; no licence design change is planned - do not open the links"
   },
@@ -1943,6 +1938,11 @@
    "d": "2026-12-09",
    "c": "de",
    "t": "Neustadt/Weinstrasse police (Kreis Bad Duerkheim, Germany): rising calls from people posing as public prosecutors (Staatsanwaelte) or police officers pressuring seniors to transfer very large sums or hand over money and valuables in person; taxi drivers and bank staff asked to alert 110"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "at",
+   "t": "Watchlist Internet (Austria): fake headhunters offer a top executive job at a real company, say you need special application documents, and refer you via a tinyurl link to a fake 'Executive Resume Specialist' ('Isabella') on an AI-builder preview page who demands 245-565 dollars upfront"
   }
  ],
  "safePhrases": [
