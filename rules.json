@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-09T20:27",
+ "version": "2026-12-09T21:33",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1163,7 +1163,8 @@
   "damado24.de",
   "jcl-technologies.de",
   "jcs-technologies24.com",
-  "fines-go.eu.cc"
+  "fines-go.eu.cc",
+  "zeilenwerk.online"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1193,26 +1194,6 @@
   "34638632498"
  ],
  "recent": [
-  {
-   "d": "2026-12-07",
-   "c": "ru",
-   "t": "Russian MVD: messages say you have won a prize, but to receive it you must first pay 'taxes', customs duties or delivery costs to an e-wallet; afterwards they vanish or demand more money to 'process' the win"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "ru",
-   "t": "FSB (Sverdlovsk region, Russia): messages from unknown or hijacked contacts send a file with a harmless-looking hook such as 'Do you remember?' or 'Isn't that you in the photo?'; opening it installs malware that steals data and accounts - do not open unexpected files"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "ar",
-   "t": "Corrientes (Argentina): a WhatsApp number using a well-known local journalist's name and profile photo contacts people to build trust before asking for money or data; verify messages from new numbers by asking for a voice note or calling the person's known number"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "jp",
-   "t": "Yamato Transport (Japan): SMS posing as Yamato says a parcel addressed to the phone number ending in your last four digits could not be delivered and links to 'check delivery status' on a fake site; Yamato does not send such SMS - delete without clicking"
-  },
   {
    "d": "2026-12-07",
    "c": "jp",
@@ -1942,6 +1923,26 @@
    "d": "2026-12-09",
    "c": "de",
    "t": "Paderborn police (Germany): a caller posing as a bank employee claims unauthorised debits were made from your account and tells you to open your online banking app and follow instructions to reverse them, which instead approves a transfer (mid four-figure loss)"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "ca",
+   "t": "NWT RCMP (Canada): scam calls spoof real RCMP non-emergency numbers and caller IDs, then ask for personal information, immediate payments or banking details; verify by calling your local detachment on a number from the official website"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "de",
+   "t": "Verbraucherzentrale NRW (Germany): WhatsApp/messenger messages quoting your real hotel or holiday-rental booking details (leaked via accommodation service providers) demand you confirm the booking via a link within 24 hours or lose the room, to steal card data; senders seen as 'MyMoneyMantra' or 'Pedidos.com' from foreign numbers"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "de",
+   "t": "CORRECTIV / BaFin (Germany): fake Spiegel article claims Richard David Precht promoted a trading platform on ARD 'Maischberger' and Bundesbank chief Nagel walked out; it pushes the unlicensed platform 'Kelunavi' and a form collecting personal data (fake article on zeilenwerk.online)"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "de",
+   "t": "Augsburg area / Verbraucherzentrale NRW (Germany): fake ELSTER/Finanzamt emails demand a tax back-payment of 689.00 euros by a short deadline via a button to a fake site, followed by phone calls; the real tax office never demands payments by email"
   }
  ],
  "safePhrases": [
