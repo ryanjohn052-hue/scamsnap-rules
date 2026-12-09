@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-09T09:40",
+ "version": "2026-12-09T10:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1195,16 +1195,6 @@
   {
    "d": "2026-12-06",
    "c": "us",
-   "t": "BBB (Canton, Ohio): text or email that looks like it comes from a friend, relative or pastor who is 'busy or traveling' asks you to quickly buy gift cards (e.g. eBay cards 'for cancer patients') and send photos of the codes/PIN, promising repayment; call the person on a known number first"
-  },
-  {
-   "d": "2026-12-06",
-   "c": "es",
-   "t": "Guardia Civil (Tenerife, Spain): WhatsApp messages from a known contact's (possibly hijacked) account share a live location and urge you to go there quickly; do not go, call the person directly on another channel first"
-  },
-  {
-   "d": "2026-12-06",
-   "c": "us",
    "t": "Buchanan County Sheriff's Office (Virginia): callers aimed only at medical professionals pose as deputies (using names of real injured deputies) and say you have an outstanding warrant for failing to appear in court, demanding money so you won't go to jail"
   },
   {
@@ -1901,6 +1891,16 @@
    "d": "2026-12-08",
    "c": "gb",
    "t": "Lincolnshire Police (UK): callers claiming to be from Stamford Police Station say you are a victim of cyber fraud and push you to move money, hand cash/cards to a courier, give bank details or PIN, or buy gift cards"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "de",
+   "t": "Heilbronn-area police (Untereisesheim, Creglingen, Germany): 'false doctor' shock call says your daughter has cancer and needs an expensive experimental medicine from abroad (up to 100,000 euros); a collector then comes to take cash and valuables"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "it",
+   "t": "Sportello dei Diritti (Italy): certified-email (PEC) messages posing as the Polizia Postale or the public prosecutor send fake document-production orders to hotels, guesthouses and shops, citing criminal proceedings and demanding guest data, ID copies and payment details urgently"
   },
   {
    "d": "2026-12-09",
