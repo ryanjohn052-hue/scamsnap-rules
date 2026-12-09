@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-09T08:30",
+ "version": "2026-12-09T09:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1194,26 +1194,6 @@
  "recent": [
   {
    "d": "2026-12-06",
-   "c": "in",
-   "t": "Dehradun (India): caller posing as a MakeMyTrip agent sells a cheap Lakshadweep holiday package for late December, takes payment in several UPI/net-banking instalments, then switches off his phone; book only through the official app or site"
-  },
-  {
-   "d": "2026-12-06",
-   "c": "us",
-   "t": "Estherville police (Iowa): callers claiming to be from the 'Mexican Mafia' tell parents their child is being held and will be killed unless money is wired right away (virtual kidnapping); hang up and contact your child directly"
-  },
-  {
-   "d": "2026-12-06",
-   "c": "at",
-   "t": "Salzburg police (Austria): WhatsApp message from a friend's hijacked account asks you to vote for a young dancer in an online contest; the fake voting page asks for your phone number and an 8-digit pairing code/QR that links your WhatsApp to the scammers, who then ask your contacts for urgent transfers (e.g. dental bill)"
-  },
-  {
-   "d": "2026-12-06",
-   "c": "kr",
-   "t": "Korea Prosecution Service: after a leak of 13,927 prosecution employees' names, units and ranks, expect calls or texts from fake prosecutors or staff using real names who demand money transfers or send you to a website; prosecutors never ask for money by phone or text"
-  },
-  {
-   "d": "2026-12-06",
    "c": "us",
    "t": "BBB (Canton, Ohio): text or email that looks like it comes from a friend, relative or pastor who is 'busy or traveling' asks you to quickly buy gift cards (e.g. eBay cards 'for cancer patients') and send photos of the codes/PIN, promising repayment; call the person on a known number first"
   },
@@ -1913,6 +1893,16 @@
    "t": "Chippewa County Sheriff's Office (Wisconsin): a caller calling himself 'Sergeant Walker' of the sheriff's office claims missed jury duty, a fine or a warrant and demands fees paid over the phone; the office never calls to collect payment"
   },
   {
+   "d": "2026-12-08",
+   "c": "ph",
+   "t": "RACU-6 police (Western Visayas, Philippines): strangers tell villagers they need an e-wallet to receive government aid, collect their valid IDs and personal details to open accounts, then take over the accounts for further fraud"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "gb",
+   "t": "Lincolnshire Police (UK): callers claiming to be from Stamford Police Station say you are a victim of cyber fraud and push you to move money, hand cash/cards to a courier, give bank details or PIN, or buy gift cards"
+  },
+  {
    "d": "2026-12-09",
    "c": "ph",
    "t": "Microsoft Philippines: ahead of 13th-month pay, scammers pose as employees, managers or HR with routine-looking work messages (payroll update, HR form, 'Are you at your desk?') and ask payroll to change the employee's salary bank account to divert wages"
@@ -1941,6 +1931,16 @@
    "d": "2026-12-09",
    "c": "be",
    "t": "Eifel and Weser-Goehl police (German-speaking East Belgium): shock call from fake hospital emergency staff says your daughter fell and has serious back/neck injuries and needs an urgent helicopter transfer to a specialist hospital, demanding a 75,000-euro transfer; hang up and call your relative"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "us",
+   "t": "Manchester Police (New Hampshire): a caller using a real officer's name says he must serve you a subpoena, asks for personal information and threatens arrest if you don't comply; police never call threatening arrest for information or money"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "gr",
+   "t": "Hellenic Police: SMS from sender 'ELAS.gr' claims a parking/traffic violation, demands a 10-euro fine now or 150 euros tomorrow, and links to a fake police site stealing card, bank and personal details; police never send fine payment links by SMS or email"
   }
  ],
  "safePhrases": [
