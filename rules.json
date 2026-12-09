@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-09T14:25",
+ "version": "2026-12-09T15:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1194,21 +1194,6 @@
  "recent": [
   {
    "d": "2026-12-06",
-   "c": "ru",
-   "t": "Federation Council (Sen. Sheikin): after New Year shows are cancelled, messages naming the real show and date offer a ticket 'refund' via a link that asks for card details and an SMS code, which actually confirms a payment or transfer; check refunds only on the theatre's official site or where you bought"
-  },
-  {
-   "d": "2026-12-06",
-   "c": "de",
-   "t": "Nordhausen police (Thuringia): TikTok profile posing as a famous Hollywood actor promises a parcel with EUR 150,000 cash, then demands prepaid gift-card codes for 'delivery fees'; celebrities never send cash parcels"
-  },
-  {
-   "d": "2026-12-06",
-   "c": "us",
-   "t": "FTC: home-warranty mailers marked 'final notice' / 'immediate response required' pose as notices from your mortgage servicer or electric utility to push an optional warranty contract; call your lender or utility on the number from your statement"
-  },
-  {
-   "d": "2026-12-06",
    "c": "world",
    "t": "Trezor (crypto wallet) shipping-partner breach (~27,000 orders): scam calls, texts, emails or letters quote real order details; Trezor never cold-calls or asks for your wallet backup/recovery seed - contact support only via its website"
   },
@@ -1941,6 +1926,21 @@
    "d": "2026-12-09",
    "c": "us",
    "t": "Macon County EMA / Sheriff (Alabama) after an EF2 tornado: people offering storm repair or debris cleanup demand cash up front without documentation or a licence; verify the contractor is licensed before paying"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "de",
+   "t": "Schwaben Nord police (Oettingen, Bavaria): shock call says your daughter caused a fatal traffic accident and bail (Kaution) must be paid to avoid prison, with a crying 'daughter' in the background; a man then collects cash and valuables at your home"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "fr",
+   "t": "Orne gendarmerie (France): before the holidays, fake delivery SMS/emails ask for fees or card details, and fake gendarmes call saying your bank card was hacked, then send a 'courier' to collect the card and PIN; never hand over cards or codes, call 17"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "us",
+   "t": "Massachusetts RMV: renewed texts and voicemails claim you owe money for outstanding violations, framed as a 'final notice' threatening license or registration suspension; the RMV does not demand payment by text - use mass.gov/RMV"
   }
  ],
  "safePhrases": [
