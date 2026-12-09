@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-09T07:26",
+ "version": "2026-12-09T08:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1193,21 +1193,6 @@
  ],
  "recent": [
   {
-   "d": "2026-12-05",
-   "c": "us",
-   "t": "Juneau County Sheriff's Office (Wisconsin): spoofed calls from fake 'Deputy Meyer' / 'Deputy Monroe' demand electronic (ankle) monitoring fees by credit card or Venmo; the office has no electronic monitoring program and never calls for such fees"
-  },
-  {
-   "d": "2026-12-05",
-   "c": "kw",
-   "t": "Central Bank of Kuwait: official-sounding texts or calls threaten unpaid fines, a travel ban or legal action and demand immediate payment via a link or a phone number; ignore them and check fines only through official government apps"
-  },
-  {
-   "d": "2026-12-05",
-   "c": "us",
-   "t": "Las Vegas hotels (Golden Nugget, Circa, The D) after a third-party booking-data breach: texts and WhatsApp messages quoting your real reservation ask you to 'validate' it via a link, pay a temporary card authorization within 24 hours or give card details/codes, or the room is cancelled; hotels never confirm bookings this way"
-  },
-  {
    "d": "2026-12-06",
    "c": "in",
    "t": "Dehradun (India): caller posing as a MakeMyTrip agent sells a cheap Lakshadweep holiday package for late December, takes payment in several UPI/net-banking instalments, then switches off his phone; book only through the official app or site"
@@ -1908,21 +1893,6 @@
    "t": "Detroit Police / Chase Bank (Michigan): a convincing phone call leads to the victim losing access to their WhatsApp account, which scammers then use to ask friends and family for money; police also warn of unsolicited calls asking for holiday charity donations"
   },
   {
-   "d": "2026-12-09",
-   "c": "ph",
-   "t": "Microsoft Philippines: ahead of 13th-month pay, scammers pose as employees, managers or HR with routine-looking work messages (payroll update, HR form, 'Are you at your desk?') and ask payroll to change the employee's salary bank account to divert wages"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "gb",
-   "t": "North Yorkshire Police (UK): dozens of calls in 72 hours spoofing real police numbers; fake detectives give crime reference numbers, say an arrested suspect's devices hold your data and push you to share bank, PIN or crypto details or transfer money"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "de",
-   "t": "Verbraucherzentrale NRW: phishing emails posing as Hanseatic Bank say you must update your mobile payment confirmation under European online-payment security rules or account functions stop working, and link to a fake login page"
-  },
-  {
    "d": "2026-12-08",
    "c": "us",
    "t": "Winneshiek County Sheriff's Office (Iowa): callers posing as Sheriff Dan Marx or his deputies talk about 'bond money', create urgency and ask for personal and financial information"
@@ -1938,9 +1908,39 @@
    "t": "Washington County Sheriff (Ohio): callers posing as AEP say your power will be shut off within the hour unless you pay immediately; hang up and call the number on your bill"
   },
   {
+   "d": "2026-12-08",
+   "c": "us",
+   "t": "Chippewa County Sheriff's Office (Wisconsin): a caller calling himself 'Sergeant Walker' of the sheriff's office claims missed jury duty, a fine or a warrant and demands fees paid over the phone; the office never calls to collect payment"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "ph",
+   "t": "Microsoft Philippines: ahead of 13th-month pay, scammers pose as employees, managers or HR with routine-looking work messages (payroll update, HR form, 'Are you at your desk?') and ask payroll to change the employee's salary bank account to divert wages"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "gb",
+   "t": "North Yorkshire Police (UK): dozens of calls in 72 hours spoofing real police numbers; fake detectives give crime reference numbers, say an arrested suspect's devices hold your data and push you to share bank, PIN or crypto details or transfer money"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "de",
+   "t": "Verbraucherzentrale NRW: phishing emails posing as Hanseatic Bank say you must update your mobile payment confirmation under European online-payment security rules or account functions stop working, and link to a fake login page"
+  },
+  {
    "d": "2026-12-09",
    "c": "za",
    "t": "Free State SAPS (South Africa): a man posing as a police officer ('Captain Tshabalala' / 'Colonel Ledwaba') phones people with open drunk-driving or theft cases and demands payment to make the case docket 'disappear'; police never take money to drop cases"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "us",
+   "t": "Berrien County Sheriff's Office (Michigan): callers spoofing the sheriff's non-emergency number pose as deputies, claim you have a warrant for failing to appear in court or contempt of court, and demand 'bond' paid by withdrawing cash into Bitcoin ATMs; may send official-looking documents and an out-of-state callback number"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "be",
+   "t": "Eifel and Weser-Goehl police (German-speaking East Belgium): shock call from fake hospital emergency staff says your daughter fell and has serious back/neck injuries and needs an urgent helicopter transfer to a specialist hospital, demanding a 75,000-euro transfer; hang up and call your relative"
   }
  ],
  "safePhrases": [
