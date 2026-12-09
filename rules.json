@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-09T19:30",
+ "version": "2026-12-09T20:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1194,16 +1194,6 @@
  ],
  "recent": [
   {
-   "d": "2026-12-06",
-   "c": "il",
-   "t": "ReasonLabs/Mozo via Israel Hayom: Black Friday 'you won' SMS/emails (supplements, gummies, bracelet, hair-removal raffle, $1,000 Costco gift card, 'reply Yes') and Facebook ads cloning a real Tel Aviv liquor store ('Black Friday for whisky lovers', 5 bottles for 753 NIS) take card payments; goods never arrive"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "do",
-   "t": "ESET via Ensegundos (Dominican Republic): WhatsApp video calls from fake bank staff, tech support, WhatsApp reps or relatives in trouble claim a suspicious charge or blocked account and ask you to share your screen or install AnyDesk/TeamViewer, then read your codes to take over WhatsApp and bank accounts"
-  },
-  {
    "d": "2026-12-07",
    "c": "ru",
    "t": "Russian MVD: messages say you have won a prize, but to receive it you must first pay 'taxes', customs duties or delivery costs to an e-wallet; afterwards they vanish or demand more money to 'process' the win"
@@ -1942,6 +1932,16 @@
    "d": "2026-12-09",
    "c": "de",
    "t": "Konstanz police (VS-Schwenningen, Germany): letters posing as ELSTER (tax portal) ask you to update your master data (Stammdaten) via a QR code leading to a near-perfect fake ELSTER site that steals login and personal data"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "de",
+   "t": "Erfurt police (Soemmerda, Thuringia): a caller posing as a police commissioner from Hannover police says your son caused a fatal traffic accident and demands 62,000 euros bail (Kaution) to avoid his imprisonment; hang up and call your relative on a known number"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "de",
+   "t": "Paderborn police (Germany): a caller posing as a bank employee claims unauthorised debits were made from your account and tells you to open your online banking app and follow instructions to reverse them, which instead approves a transfer (mid four-figure loss)"
   }
  ],
  "safePhrases": [
