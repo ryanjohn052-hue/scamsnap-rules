@@ -425,7 +425,9 @@ async function listCheck(name, fn, targets) {
 // never which list it came from (all flags are shown as ScamSnap).
 export const FEEDS = [
   { name: 'openphish', url: 'https://openphish.com/feed.txt' },
-  { name: 'phishing-database', url: 'https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-NEW-today.txt' }
+  { name: 'phishing-database', url: 'https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-NEW-today.txt' },
+  // 9.12: live phishing sites, hourly, CC0 (commercial use OK). Real/top/hosting sites are still skipped below.
+  { name: 'phishunt', url: 'https://phishunt.io/feed.txt' }
 ];
 const FEED_MAX = 60000, FEED_DAYS = 7;
 export function feedHosts(text) {
@@ -865,6 +867,29 @@ export async function dailyStatus(env, now = Date.now()) {
     lastReport: await readJson(env, 'netcraft:last'),
     ruleWatch: rw
   });
+}
+
+// 9.12: the same numbers as /status/daily, as a simple Hebrew page the owner can read on his phone: GET /status/he
+export async function statusHebrew(env, now = Date.now()) {
+  const j = await (await dailyStatus(env, now)).json();
+  const b = (j.bench || [])[0], q = j.qa || {}, r = j.reportsThisWeek || {}, w = j.week || {}, t = j.today || {};
+  const pct = (a, n) => n ? Math.round(100 * a / n) + '%' : '—';
+  const row = (k, v) => '<tr><td>' + k + '</td><td><b>' + v + '</b></td></tr>';
+  const rows = [
+    row('השרת', j.health && j.health.length ? '⚠️ יש משהו לבדוק' : '✅ תקין'),
+    row('הונאות שנתפסו היום', (t.scams || 0) + ' מתוך ' + (t.checks || 0) + ' בדיקות'),
+    row('הונאות שנתפסו השבוע', (w.scams || 0) + ' מתוך ' + (w.checks || 0) + ' בדיקות'),
+    row('נשלחו ל-Netcraft השבוע', (r.netcraft || 0) + ' אתרים מזויפים'),
+    row('נשלחו ל-Spamhaus השבוע', (r.spamhaus || 0) + ' אתרים מזויפים'),
+    row('בדיקת מעבדה – אתרי פישינג שנתפסו', b ? b.phish.caught + ' מתוך ' + b.phish.n + ' (' + pct(b.phish.caught, b.phish.n) + ')' : 'עוד לא רצה היום'),
+    row('בדיקת מעבדה – אתרים אמיתיים שסומנו בטעות', b ? b.legit.flagged + ' מתוך ' + b.legit.n : '—'),
+    row('בדיקת AI על הודעות', q.total ? q.correct + ' מתוך ' + q.total + ' (' + (q.pct != null ? q.pct + '%' : '—') + ')' : '—')
+  ].join('');
+  const when = new Intl.DateTimeFormat('he-IL', { timeZone: 'Asia/Jerusalem', dateStyle: 'short', timeStyle: 'short' }).format(new Date(now));
+  const html = '<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>בודק הונאות – מצב השרת</title>' +
+    '<style>body{font-family:system-ui,Arial;background:#f6f7f9;color:#111;margin:0;padding:16px}h1{font-size:20px;margin:0 0 4px}p{color:#666;margin:0 0 14px;font-size:13px}table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}td{padding:12px;border-bottom:1px solid #eee;font-size:15px}td:last-child{text-align:left;white-space:nowrap}@media(prefers-color-scheme:dark){body{background:#111;color:#eee}table{background:#1c1c1e}td{border-color:#333}p{color:#aaa}}</style></head>' +
+    '<body><h1>בודק הונאות – מצב השרת</h1><p>עודכן ' + when + '</p><table>' + rows + '</table></body></html>';
+  return new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } });
 }
 
 // ---------- 1.9.12: new-site watch (certificate logs) ----------
@@ -2030,6 +2055,7 @@ export async function handle(req, env, deps = {}) {
   if (req.method === 'GET' && new URL(req.url).pathname.replace(/\/+$/, '').endsWith('/bench/result')) return new Response(JSON.stringify(await benchResult(env)), { headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' } });
   if (req.method === 'GET' && new URL(req.url).pathname.replace(/\/+$/, '').endsWith('/rulewatch')) return ruleWatchPage(env, new URL(req.url).searchParams.get('key'));
   if (req.method === 'GET' && new URL(req.url).pathname.replace(/\/+$/, '').endsWith('/status/daily')) return dailyStatus(env);
+  if (req.method === 'GET' && new URL(req.url).pathname.replace(/\/+$/, '').endsWith('/status/he')) return statusHebrew(env);
   if (req.method === 'GET' && new URL(req.url).pathname.replace(/\/+$/, '').endsWith('/report/preview')) return reportPreview(env, new URL(req.url).searchParams.get('key'));
   if (req.method === 'GET' && new URL(req.url).pathname.replace(/\/+$/, '').endsWith('/learned')) {   // for the owner: sites the server learned by itself
     const k = new URL(req.url).searchParams.get('key');
