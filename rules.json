@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-09T03:26",
+ "version": "2026-12-09T04:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1194,16 +1194,6 @@
  "recent": [
   {
    "d": "2026-12-05",
-   "c": "world",
-   "t": "CTM360 'FameBait': sponsored social ads with AI images of MrBeast, Jake Paul or Post Malone claim the star 'just launched' an online casino with a $450 welcome bonus, linking to fake Google Play / App Store pages that install a web app and push 'jackpot' alerts to unlicensed casinos that block withdrawals until you deposit more"
-  },
-  {
-   "d": "2026-12-05",
-   "c": "us",
-   "t": "Brunswick County Sheriff (North Carolina): residents receive fabricated 'federal arrest warrant' documents with government seals, signatures and case numbers, threatening immediate arrest unless a large payment is made, often via Bitcoin/crypto kiosks, with orders to stay on the line and tell no one"
-  },
-  {
-   "d": "2026-12-05",
    "c": "es",
    "t": "Policía Nacional (Spain): callers or messages impersonating a public utility/state company say you have an outstanding debt and must transfer money right away to avoid service cuts or penalties; verify through the company's official channels"
   },
@@ -1941,6 +1931,16 @@
    "d": "2026-11-30",
    "c": "at",
    "t": "Watchlist Internet (Austria): fake shop elbmarkt[.]com with 16,000+ products 15-20% below market (incl. scarce PS5s), promoted by Google ads, demands advance bank transfer to an Italian account and never delivers; related fakes damado24[.]de, jcl-technologies[.]de, jcs-technologies24[.]com"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "ph",
+   "t": "Microsoft Philippines: ahead of 13th-month pay, scammers pose as employees, managers or HR with routine-looking work messages (payroll update, HR form, 'Are you at your desk?') and ask payroll to change the employee's salary bank account to divert wages"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "gb",
+   "t": "North Yorkshire Police (UK): dozens of calls in 72 hours spoofing real police numbers; fake detectives give crime reference numbers, say an arrested suspect's devices hold your data and push you to share bank, PIN or crypto details or transfer money"
   }
  ],
  "safePhrases": [
