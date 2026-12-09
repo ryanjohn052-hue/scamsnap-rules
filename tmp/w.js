@@ -576,7 +576,7 @@ async function checkToken(c, env) {
 
 // ---------- AI ----------
 const LANG_NAMES = { he: 'Hebrew', en: 'English', ru: 'Russian', ar: 'Arabic', fr: 'French', es: 'Spanish', de: 'German', pt: 'Portuguese', it: 'Italian', uk: 'Ukrainian', am: 'Amharic', fa: 'Persian', th: 'Thai', tl: 'Filipino', zh: 'Simplified Chinese', hi: 'Hindi' };
-const SOURCES = { text: 'text the user pasted or shared', image: 'text read automatically (OCR) from a screenshot or photo — it may be incomplete or contain reading mistakes', qr: 'the content of a QR code', voice: 'words spoken in a voice message (e.g. WhatsApp), written down automatically by speech recognition — it may have small mistakes. A familiar voice proves nothing: voices can be cloned with AI. Pressure to send money, codes or details by a "relative", boss, bank or official in a voice message is a scam sign' };
+const SOURCES = { email: 'an e-mail the user forwarded to ScamSnap to be checked (the forwarding wrapper and the user\'s own signature are not part of the suspicious message)', text: 'text the user pasted or shared', image: 'text read automatically (OCR) from a screenshot or photo — it may be incomplete or contain reading mistakes', qr: 'the content of a QR code', voice: 'words spoken in a voice message (e.g. WhatsApp), written down automatically by speech recognition — it may have small mistakes. A familiar voice proves nothing: voices can be cloned with AI. Pressure to send money, codes or details by a "relative", boss, bank or official in a voice message is a scam sign' };
 
 // ---------- 1.9.7 voice messages ----------
 // The app sends a short voice message (base64, max ~3 MB ≈ 3 minutes); Cloudflare Workers AI (Whisper) writes down
@@ -2096,6 +2096,114 @@ export async function weeklyRun(env, deps = {}, now = Date.now()) {
   return { line, mailed };
 }
 
+// ---------- 9.12: check by e-mail (owner's choice) ----------
+// People forward a suspicious e-mail to check@scamsnap.org (Cloudflare Email Routing → this worker). The server reads
+// it, checks its links (same link checks as the app) and the text (same AI check), and answers the sender by e-mail.
+// Nothing of the e-mail is stored. Limits: MAIL_PER_SENDER a day per address, MAIL_PER_DAY in total (AI cost).
+const MAIL_PER_SENDER = 5, MAIL_PER_DAY = 100;
+function qpDecode(s) { return s.replace(/=\r?\n/g, '').replace(/=([0-9A-F]{2})/gi, (_, h) => String.fromCharCode(parseInt(h, 16))); }
+function bytesToText(bin, charset) {
+  const u = new Uint8Array([...bin].map(c => c.charCodeAt(0) & 255));
+  try { return new TextDecoder(/^(utf-?8|us-ascii|)$/i.test(charset || '') ? 'utf-8' : charset).decode(u); } catch (e) { return new TextDecoder('utf-8').decode(u); }
+}
+function decodeWords(h) {   // =?utf-8?B?...?= / =?utf-8?Q?...?=
+  return String(h || '').replace(/=\?([^?]+)\?([BbQq])\?([^?]*)\?=/g, (_, cs, enc, txt) => {
+    try { const bin = /b/i.test(enc) ? atob(txt) : qpDecode(txt.replace(/_/g, ' ')); return bytesToText(bin, cs); } catch (e) { return txt; }
+  });
+}
+function splitPart(raw) {
+  const i = raw.search(/\r?\n\r?\n/); const head = i < 0 ? raw : raw.slice(0, i), body = i < 0 ? '' : raw.slice(i).replace(/^\r?\n\r?\n/, '');
+  const h = {}; head.replace(/\r?\n[ \t]+/g, ' ').split(/\r?\n/).forEach(l => { const m = l.match(/^([\w-]+):\s*(.*)$/); if (m) h[m[1].toLowerCase()] = m[2]; });
+  return { h, body };
+}
+export function parseEmail(raw) {
+  raw = String(raw || '').slice(0, 400000);
+  const top = splitPart(raw);
+  const texts = [], htmls = [];
+  const walk = (part, depth) => {
+    if (depth > 5) return;
+    const ct = part.h['content-type'] || 'text/plain', bm = ct.match(/boundary="?([^";]+)"?/i);
+    if (/multipart\//i.test(ct) && bm) {
+      part.body.split('--' + bm[1]).slice(1).forEach(chunk => { if (!/^--/.test(chunk)) walk(splitPart(chunk.replace(/^\r?\n/, '')), depth + 1); });
+      return;
+    }
+    if (/message\/rfc822/i.test(ct)) { walk(splitPart(part.body), depth + 1); return; }
+    if (!/text\/(plain|html)/i.test(ct) || /attachment/i.test(part.h['content-disposition'] || '')) return;
+    const cs = (ct.match(/charset="?([^";\s]+)/i) || [])[1] || 'utf-8', enc = (part.h['content-transfer-encoding'] || '').toLowerCase();
+    let bin = part.body;
+    if (enc === 'base64') { try { bin = atob(bin.replace(/\s+/g, '')); } catch (e) { return; } }
+    else if (enc === 'quoted-printable') bin = qpDecode(bin);
+    const text = enc === 'base64' || enc === 'quoted-printable' || /8bit|binary/.test(enc) ? bytesToText(bin, cs) : bin;
+    (/html/i.test(ct) ? htmls : texts).push(text);
+  };
+  walk(top, 0);
+  const html = htmls.join('\n');
+  const hrefs = [...html.matchAll(/href=["']?(https?:\/\/[^"'\s>]+)/gi)].map(m => m[1].replace(/&amp;/g, '&'));
+  let text = texts.join('\n').trim();
+  if (!text && html) text = html.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ').replace(/<br\s*\/?>|<\/p>|<\/div>/gi, '\n').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n').trim();
+  const links = [...new Set(hrefs.concat(text.match(/https?:\/\/[^\s"'<>)\]]+/gi) || []))].slice(0, 20);
+  return { subject: decodeWords(top.h.subject || ''), from: top.h.from || '', autoSubmitted: /auto-/i.test(top.h['auto-submitted'] || '') || /bulk|list|junk/i.test(top.h.precedence || ''), text, links };
+}
+export function guessLang(t) {
+  const s = String(t || '');
+  if (/[֐-׿]/.test(s)) return 'he';
+  if (/[؀-ۿ]/.test(s)) return 'ar';
+  if (/[Ѐ-ӿ]/.test(s)) return 'ru';
+  if (/[äöüß]|\b(und|nicht|bitte|ihre?|konto)\b/i.test(s)) return 'de';
+  if (/\b(le|la|vous|votre|merci|compte)\b/i.test(s)) return 'fr';
+  if (/\b(usted|su cuenta|gracias|por favor)\b/i.test(s)) return 'es';
+  return 'en';
+}
+const MAIL_TXT = {
+  he: { subj: 'תוצאת הבדיקה של בודק הונאות', scam: '🔴 זו הונאה', unclear: '🟡 חשוד – אל תלחצו ואל תשלמו', no_signs: '🟢 לא נמצאו סימני הונאה', why: 'למה:', what: 'מה לעשות:', links: 'קישורים שנבדקו:', bad: 'ברשימות אתרים מסוכנים', ok: 'לא נמצא ברשימות', note: 'זו בדיקה אוטומטית, לא הבטחה. כשיש ספק – פנו ישירות לגוף הרשמי, לא דרך הקישורים במייל.', limit: 'הגעתם למספר הבדיקות במייל להיום. אפשר לבדוק עוד באפליקציה ScamSnap.', fail: 'לא הצלחנו לבדוק את המייל הפעם. אפשר לנסות שוב מאוחר יותר או לבדוק באפליקציה.', empty: 'לא מצאנו תוכן לבדוק במייל. העבירו (Forward) את המייל החשוד עצמו לכתובת הזו.' },
+  en: { subj: 'Your ScamSnap check result', scam: '🔴 This is a scam', unclear: '🟡 Suspicious – don\'t click or pay', no_signs: '🟢 No scam signs found', why: 'Why:', what: 'What to do:', links: 'Links checked:', bad: 'on lists of dangerous sites', ok: 'not on the lists', note: 'This is an automatic check, not a guarantee. When in doubt, contact the official company directly — not through links in the e-mail.', limit: 'You\'ve reached today\'s e-mail checks. You can check more in the ScamSnap app.', fail: 'We couldn\'t check this e-mail this time. Please try again later or use the app.', empty: 'We found nothing to check. Please forward the suspicious e-mail itself to this address.' },
+  ru: { subj: 'Результат проверки ScamSnap', scam: '🔴 Это мошенничество', unclear: '🟡 Подозрительно – не нажимайте и не платите', no_signs: '🟢 Признаков мошенничества не найдено', why: 'Почему:', what: 'Что делать:', links: 'Проверенные ссылки:', bad: 'в списках опасных сайтов', ok: 'нет в списках', note: 'Это автоматическая проверка, а не гарантия. Если сомневаетесь, обратитесь в организацию напрямую, не по ссылкам из письма.', limit: 'Лимит проверок по почте на сегодня исчерпан. Больше проверок – в приложении ScamSnap.', fail: 'Не удалось проверить письмо. Попробуйте позже или в приложении.', empty: 'Нечего проверять. Перешлите само подозрительное письмо на этот адрес.' },
+  ar: { subj: 'نتيجة فحص ScamSnap', scam: '🔴 هذا احتيال', unclear: '🟡 مشبوه – لا تضغط ولا تدفع', no_signs: '🟢 لم نجد علامات احتيال', why: 'السبب:', what: 'ماذا تفعل:', links: 'الروابط التي فُحصت:', bad: 'في قوائم المواقع الخطرة', ok: 'ليس في القوائم', note: 'هذا فحص تلقائي وليس ضمانًا. عند الشك تواصل مع الجهة الرسمية مباشرة وليس عبر روابط الرسالة.', limit: 'وصلت إلى حد الفحوصات عبر البريد اليوم. يمكنك الفحص أكثر في تطبيق ScamSnap.', fail: 'لم نتمكن من فحص الرسالة هذه المرة. حاول لاحقًا أو استخدم التطبيق.', empty: 'لم نجد ما نفحصه. أعد توجيه الرسالة المشبوهة نفسها إلى هذا العنوان.' },
+  de: { subj: 'Ihr ScamSnap-Prüfergebnis', scam: '🔴 Das ist Betrug', unclear: '🟡 Verdächtig – nicht klicken, nicht zahlen', no_signs: '🟢 Keine Betrugsanzeichen gefunden', why: 'Warum:', what: 'Was tun:', links: 'Geprüfte Links:', bad: 'auf Listen gefährlicher Seiten', ok: 'nicht auf den Listen', note: 'Dies ist eine automatische Prüfung, keine Garantie. Im Zweifel wenden Sie sich direkt an das Unternehmen – nicht über Links in der E-Mail.', limit: 'Sie haben die heutigen E-Mail-Prüfungen erreicht. Weitere Prüfungen in der ScamSnap-App.', fail: 'Diese E-Mail konnte nicht geprüft werden. Bitte später erneut oder in der App versuchen.', empty: 'Nichts zu prüfen gefunden. Bitte leiten Sie die verdächtige E-Mail selbst an diese Adresse weiter.' }
+};
+export function mailReply(lang, r, linkRes) {
+  const T = MAIL_TXT[lang] || MAIL_TXT.en;
+  const lines = [T[r.verdict] || T.unclear, ''];
+  if (r.main_reason) lines.push(T.why + ' ' + r.main_reason);
+  if (r.action) lines.push(T.what + ' ' + r.action);
+  if (linkRes && linkRes.length) { lines.push('', T.links); linkRes.forEach(l => lines.push('• ' + l.host + ' – ' + (l.bad ? T.bad : T.ok))); }
+  lines.push('', T.note, '', 'ScamSnap – scamsnap.pages.dev');
+  return { subject: T.subj, text: lines.join('\n') };
+}
+export async function handleEmail(message, env, deps = {}, now = Date.now()) {
+  const from = String(message.from || '').toLowerCase().trim();
+  if (!from || /scamsnap|mailer-daemon|no-?reply|postmaster/.test(from)) return { skipped: 'from' };
+  const raw = deps.raw != null ? deps.raw : await new Response(message.raw).text();
+  const em = parseEmail(raw);
+  if (em.autoSubmitted) return { skipped: 'auto' };
+  const lang = guessLang(em.subject + ' ' + em.text.slice(0, 2000));
+  const T = MAIL_TXT[lang] || MAIL_TXT.en;
+  const send = (subject, text) => (deps.sendMail || sendMail)(env, from, subject, text, deps);
+  const day = new Date(now).toISOString().slice(0, 10);
+  if (env.MG_KV) {
+    const me = 'mail:' + day + ':' + (await sha256(from)).slice(0, 16), all = 'mail:' + day;
+    const n1 = +((await env.MG_KV.get(me)) || 0), n2 = +((await env.MG_KV.get(all)) || 0);
+    if (n1 >= MAIL_PER_SENDER || n2 >= MAIL_PER_DAY) { if (n1 === MAIL_PER_SENDER) { await env.MG_KV.put(me, String(n1 + 1), { expirationTtl: 2 * 86400 }); await send(T.subj, T.limit); } return { skipped: 'limit' }; }
+    await env.MG_KV.put(me, String(n1 + 1), { expirationTtl: 2 * 86400 }); await env.MG_KV.put(all, String(n2 + 1), { expirationTtl: 2 * 86400 });
+  }
+  const body = (em.subject ? 'Subject: ' + em.subject + '\n' : '') + em.text;
+  if (body.replace(/\s+/g, '').length < 15) { await send(T.subj, T.empty); return { replied: 'empty' }; }
+  let linkRes = [], facts = [];
+  if (em.links.length) {
+    try {
+      const cu = await (deps.checkUrls || checkUrls)(em.links.slice(0, 6), env, deps);
+      linkRes = (cu.results || []).filter(x => !x.reason).map(x => { const host = hostOfUrl(x.url) || x.url; const bad = (x.flags || []).length > 0; facts.push('Link ' + host + ': ' + (bad ? 'FOUND on a list of dangerous sites (' + x.flags.map(f => f.source).join(', ') + ')' : 'not found on the threat lists checked')); return { host, bad }; });
+    } catch (e) { facts.push('Link check failed'); }
+  }
+  const r = await (deps.analyze || analyze)({ text: body.slice(0, 4000), lang, source: 'email', facts }, env, deps);
+  if (!r || r.status !== 200) { await send(T.subj, T.fail); return { replied: 'fail' }; }
+  const a = r.body;
+  if (linkRes.some(l => l.bad)) a.verdict = 'scam';
+  const out = mailReply(lang, a, linkRes);
+  await send(out.subject, out.text);
+  return { replied: a.verdict, lang };
+}
+
 // ---------- router ----------
 export async function handle(req, env, deps = {}) {
   if (req.method === 'OPTIONS') return new Response(null, { headers: CORS });
@@ -2287,5 +2395,6 @@ export async function qaRun(env, deps = {}, now = Date.now()) {
 
 export default {
   fetch: (req, env) => handle(req, env),
+  email: (message, env, ctx) => ctx.waitUntil(handleEmail(message, env).catch(e => console.log(JSON.stringify({ event: 'email-error', m: String(e && e.message || e).slice(0, 120) })))),
   scheduled: (event, env, ctx) => ctx.waitUntil(event && event.cron === '0 9 1 * *' ? keepAlive(env) : topRefresh(env).then(() => Promise.all([refreshFeeds(env), qaRun(env), healthRun(env), weeklyRun(env), ctWatch(env), benchRun(env), typoWatch(env), recheckPending(env), netcraftWeekly(env)])))
 };
