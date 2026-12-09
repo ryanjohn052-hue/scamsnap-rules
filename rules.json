@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-09T21:33",
+ "version": "2026-12-09T22:33",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1196,21 +1196,6 @@
  "recent": [
   {
    "d": "2026-12-07",
-   "c": "jp",
-   "t": "Japan National Police Agency: emails, SMS and social ads push you to install apps from outside the official store (fake National Tax Agency e-Tax app, fake 'NPA-recommended' app, adult-content 'TikTok', point-earning apps) and grant permissions; criminals then remote-control the phone for unauthorized transfers and cashless payments"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "jp",
-   "t": "Ippodo Tea, Marukyu Koyamaen and Chateraise (Japan): fake online shops copy the brand's name, logo, address, phone and product pages exactly and take orders and card payments; goods never arrive and card data is misused - check the URL is the official site before buying"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "ru",
-   "t": "Federation Council (Sen. Sheikin, Russia): fake New Year fair organizers tell craftsmen their application is approved and demand a prepayment, 'booking fee' or 'refundable deposit' to hold a stall 'only until evening'; confirm with the organizer via contacts from the official announcement"
-  },
-  {
-   "d": "2026-12-07",
    "c": "in",
    "t": "Jammu & Kashmir Police (India): WhatsApp messages send APK files disguised as wedding invitations; installing the file lets criminals take over the phone and its data - never install APKs from chats, report on cybercrime.gov.in or 1930"
   },
@@ -1943,6 +1928,21 @@
    "d": "2026-12-09",
    "c": "de",
    "t": "Augsburg area / Verbraucherzentrale NRW (Germany): fake ELSTER/Finanzamt emails demand a tax back-payment of 689.00 euros by a short deadline via a button to a fake site, followed by phone calls; the real tax office never demands payments by email"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "de",
+   "t": "Waldeck-Frankenberg police (Edertal, North Hesse): late-evening fake police call says an arrested burglary gang had a list naming your address and you must hand your valuables to 'police' for protection; a collector comes to the door (four suspects arrested)"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "de",
+   "t": "Essen / Muelheim an der Ruhr police (Germany): surge of calls from fake police saying your assets are unsafe and must be handed over for safekeeping, shock calls about a relative's serious traffic accident needing money to avoid prison, and fake bank staff citing suspicious activity to get cards, data or cash"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "de",
+   "t": "Neustadt/Weinstrasse police (Kreis Bad Duerkheim, Germany): rising calls from people posing as public prosecutors (Staatsanwaelte) or police officers pressuring seniors to transfer very large sums or hand over money and valuables in person; taxi drivers and bank staff asked to alert 110"
   }
  ],
  "safePhrases": [
