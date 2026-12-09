@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-09T18:35",
+ "version": "2026-12-09T19:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1195,16 +1195,6 @@
  "recent": [
   {
    "d": "2026-12-06",
-   "c": "tw",
-   "t": "Taiwan CIB: texts posing as Ho-Hsin bus line, cosmetics chain 小三美日 or Apple claim a ticket/purchase charge or card misuse and send you to fake LINE customer service, which has you open online banking, enter an 'order number' as a transfer account, or share your screen via LINE video 'party mode'"
-  },
-  {
-   "d": "2026-12-06",
-   "c": "us",
-   "t": "Saudi Consulate in Houston: calls that spoof the consulate's official number demand urgent money transfers, personal data or bank details under various pretexts; contact the consulate only via its official channels"
-  },
-  {
-   "d": "2026-12-06",
    "c": "il",
    "t": "ReasonLabs/Mozo via Israel Hayom: Black Friday 'you won' SMS/emails (supplements, gummies, bracelet, hair-removal raffle, $1,000 Costco gift card, 'reply Yes') and Facebook ads cloning a real Tel Aviv liquor store ('Black Friday for whisky lovers', 5 bottles for 753 NIS) take card payments; goods never arrive"
   },
@@ -1942,6 +1932,16 @@
    "d": "2026-12-09",
    "c": "de",
    "t": "Nordhausen police (Unstrut-Hainich-Kreis, Thuringia): shock call says your daughter caused a fatal traffic accident and is in custody but can be released on bail (Kaution); an accomplice then collects a high four-figure cash sum at the door"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "de",
+   "t": "Ostholstein police (Heiligenhafen, Germany): 'quishing' letters and messages posing as your house bank ask you to scan a QR code to update your SecureGo app data or to release an 'unauthorised' transaction; the fake page steals online-banking logins (one business lost 25,000 euros)"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "de",
+   "t": "Konstanz police (VS-Schwenningen, Germany): letters posing as ELSTER (tax portal) ask you to update your master data (Stammdaten) via a QR code leading to a near-perfect fake ELSTER site that steals login and personal data"
   }
  ],
  "safePhrases": [
