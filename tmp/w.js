@@ -2172,7 +2172,7 @@ export function mailReply(lang, r, linkRes) {
 }
 export async function handleEmail(message, env, deps = {}, now = Date.now()) {
   const from = String(message.from || '').toLowerCase().trim();
-  if (!from || /scamsnap|mailer-daemon|no-?reply|postmaster/.test(from)) return { skipped: 'from' };
+  if (!from || /@scamsnap\.org$|mailer-daemon|no-?reply|postmaster/.test(from)) return { skipped: 'from' };
   const raw = deps.raw != null ? deps.raw : await new Response(message.raw).text();
   const em = parseEmail(raw);
   if (em.autoSubmitted) return { skipped: 'auto' };
