@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-10T03:27",
+ "version": "2026-12-10T04:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1196,16 +1196,6 @@
  "recent": [
   {
    "d": "2026-12-07",
-   "c": "in",
-   "t": "India: searching online for a hospital's phone number leads to fake 'hospital staff' who say booking needs an app sent via WhatsApp (e.g. 'hospital service.apk'); the app takes SMS/accessibility permissions, steals OTPs and empties bank accounts; report on 1930 or cybercrime.gov.in"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "il",
-   "t": "Israel National Cyber Directorate: SMS demanding payment of a traffic-fine debt (e.g. 250 NIS) with threats of extra fines and restrictions arrives inside the existing 'GOV IL' message thread and links to a site imitating gov.il; a familiar thread is no proof - pay only via gov.il, check links with the 119 hotline"
-  },
-  {
-   "d": "2026-12-07",
    "c": "cn",
    "t": "Hangzhou police (China): a long-lost 'friend' on a chat app draws elderly people into online health lectures, then a fake 'AI computing power' wealth platform (AI智富通) shows huge task returns and asks for the payment-app account and password to 'withdraw' them"
   },
@@ -1943,6 +1933,16 @@
    "d": "2026-12-09",
    "c": "us",
    "t": "Macon County Sheriff's Office (Illinois): professional-sounding callers posing as sheriff's lieutenants (using real officers' names, spoofed caller ID) demand payment to post bond to avoid arrest; deputies never demand bond payment by phone"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "us",
+   "t": "York County police (Pennsylvania): ads aimed at seniors sell a '50 State' license-to-carry firearm certificate for 100-600 dollars claiming it allows concealed carry in every state; no such licence exists"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "ca",
+   "t": "Coquitlam RCMP (BC, Canada): spike in calls spoofing the detachment's real non-emergency number asking for personal details later used to open credit cards; hang up and call the detachment on a number you look up yourself"
   }
  ],
  "safePhrases": [
