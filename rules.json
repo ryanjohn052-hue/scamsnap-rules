@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-10T19:30",
+ "version": "2026-12-10T20:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1197,21 +1197,6 @@
  ],
  "recent": [
   {
-   "d": "2026-12-07",
-   "c": "de",
-   "t": "Koblenz police (Simmern/Hahn, Germany): live wave of calls from fake police officers; real police never ask you for money - end the call and phone your local station yourself"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "mx",
-   "t": "SSPC Sonora Cyber Unit (Mexico): WhatsApp messages impersonating a relative or friend, sometimes inside an existing chat after a hijacked/linked device, urgently ask for money; call the person on their known number before paying"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "us",
-   "t": "Pearl River County Sheriff (Mississippi): callers posing as law enforcement or government agencies target relatives of recently arrested people and registry members, threaten arrest and demand immediate payment, your SSN or bank account details; police never call to demand payment"
-  },
-  {
    "d": "2026-12-08",
    "c": "de",
    "t": "Suedhessen police (Darmstadt-Eberstadt, Germany): fake bank staff phone seniors, then an accomplice comes to the door, takes EC cards and cash and obtains the PIN under a pretext; real banks never collect cards at home or ask for PIN/TAN"
@@ -1945,6 +1930,21 @@
    "d": "2026-12-10",
    "c": "de",
    "t": "Aachen police (Germany): shock call says your daughter caused a fatal traffic accident and is badly injured, and only a six-figure bail in cash or valuables can avoid pre-trial detention; collectors take the jewellery at the door"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Cologne police (nationwide in Germany): doctors and medical staff get forged letters posing as apoBank (Deutsche Apotheker- und Aerztebank) with QR codes to fake banking sites, plus calls spoofing the bank's real service number claiming security problems and asking for TANs or approval of transfers (about 600,000 euros lost in Cologne)"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Rhein-Pfalz police (Ludwigshafen area, Germany): caller posing as bank security staff says a large unauthorised debit was detected and you must create and share a transaction code 'for verification' to cancel it; the code actually approves a five-figure debit"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Trier police (Germany): criminals intercept postal or emailed invoices (via phished email accounts, sometimes AI-polished) and swap in their own bank details, so you pay the scammers and still owe the real biller; confirm changed bank details with the biller by phone"
   }
  ],
  "safePhrases": [
