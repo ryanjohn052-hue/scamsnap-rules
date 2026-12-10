@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-10T21:30",
+ "version": "2026-12-10T22:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1198,11 +1198,6 @@
  "recent": [
   {
    "d": "2026-12-08",
-   "c": "ph",
-   "t": "Philippine Police Regional Office 6 (Western Visayas): scammers use AI-cloned voices and faked videos of family members, officials or police to fake an emergency and demand urgent money; verify via the person's usual number"
-  },
-  {
-   "d": "2026-12-08",
    "c": "us",
    "t": "Maryland Heights Police (Missouri): callers posing as 'Captain Wagner' of the department claim an 'urgent legal matter' (warrant, missed jury duty, unpaid fine), keep you on the line, tell you not to contact anyone and ask for personal details; hang up and call police directly"
   },
@@ -1945,6 +1940,11 @@
    "d": "2026-12-10",
    "c": "de",
    "t": "Cham police (Vilzing, Bavaria, Germany): shock call over an hour with a fake doctor, police officers, a prosecutor and a crying 'daughter' who supposedly caused a fatal traffic accident; to avoid prison valuables are handed to a courier at the door"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Lueneburg/Uelzen police (Lower Saxony, Germany): new wave of shock calls to seniors from fake police officers, doctors or officials saying a relative caused an accident; one caller demanded over 50,000 euros"
   }
  ],
  "safePhrases": [
