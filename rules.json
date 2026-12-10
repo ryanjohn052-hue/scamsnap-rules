@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-10T16:26",
+ "version": "2026-12-10T17:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1198,16 +1198,6 @@
  "recent": [
   {
    "d": "2026-12-07",
-   "c": "fr",
-   "t": "Maizieres-les-Metz gendarmerie (France): fake bank advisers call from mobile or spoofed branch numbers about a suspicious 'foreign withdrawal', push you to give logins or validate operations in your banking app, then send a fake bank agent home to collect your card or cash; hang up and call your branch yourself"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "ca",
-   "t": "Nanaimo RCMP (BC, Canada): romance scammers on dating apps and Facebook use fake names and photos, quickly declare love, avoid meeting or video calls, then claim an emergency and ask for money, gift cards, crypto or bank access"
-  },
-  {
-   "d": "2026-12-07",
    "c": "us",
    "t": "Arlington County Fire Department (Virginia): fake fire chiefs, fire marshals or inspectors call businesses and residents about an urgent inspection, equipment delivery or permit renewal, ask for photos, ID numbers or equipment details, and invent fire-safety emergencies to demand cash, transfers or crypto; real fire marshals never take payment via personal accounts or crypto"
   },
@@ -1945,6 +1935,16 @@
    "d": "2026-12-10",
    "c": "de",
    "t": "Borken police (Ahaus, Germany): a hijacked WhatsApp account of a friend tells at least six contacts that the friend cannot make a payment right now and asks them to transfer 800 euros to an account that is not the friend's; check by calling the person"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Bad Segeberg police (Elmshorn, Germany): new trend of shock calls in Russian targeting Russian-speaking residents - a fake Russian-speaking police officer says your daughter caused a traffic accident and is in prison, and demands bail handed to a collector at the door"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Niederbayern police (Pilsting, Straubing, Passau, Rottal-Inn, Germany): ongoing wave of shock calls since noon claiming a close relative is in an emergency and demanding high bail; police never ask about your money or valuables by phone"
   }
  ],
  "safePhrases": [
