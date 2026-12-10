@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-10T00:31",
+ "version": "2026-12-10T02:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1197,16 +1197,6 @@
   {
    "d": "2026-12-07",
    "c": "ru",
-   "t": "Financial University expert via NEWS.ru (Russia): fake marketplace notices say your order cannot be delivered due to warehouse overload or a sale-time glitch and offer a refund via a link that asks for bank card details; check cancellations only in the official app or site"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "ru",
-   "t": "'Voyna s feykami' via Vremya Voronezha (Russia): social-media and messenger offers of cheap ice-rink tickets with 'limited spots' link to fake sites imitating official ticket services, taking payment or installing malware; buy only from official sellers or the rink itself"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "ru",
    "t": "Russian MVD (UBK): fake messenger accounts of company executives tell employees about an unscheduled inspection, internal investigation or confidential task, say the boss is busy and that a 'security service', 'curator' or police officer will call; call your manager on a known number"
   },
   {
@@ -1943,6 +1933,16 @@
    "d": "2026-12-09",
    "c": "us",
    "t": "City of Birmingham (Alabama) after weekend storms: people offering storm cleanup or repairs ask to be paid in advance and lack the required permits or licences; check the contractor before paying"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "es",
+   "t": "Policia Nacional (Spain) before the 22 December Christmas Lottery: calls, SMS, emails and social posts posing as official bodies announce a prize you never won and ask for an upfront fee or bank details; also fake lottery-seller websites and strangers selling a 'winning' ticket they cannot cash (tocomocho)"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "ca",
+   "t": "Signatures Shows (Canadian craft-show organiser, with RCMP / CAFC): fraudulent emails impersonating the organiser and its events (e.g. Originals Christmas Craft Sale, Signatures Handmade Market) ask artisans for vendor application fees or security deposits; confirm via the organiser's official website before paying"
   }
  ],
  "safePhrases": [
