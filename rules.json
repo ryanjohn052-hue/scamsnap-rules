@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-10T23:30",
+ "version": "2026-12-11T00:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1199,11 +1199,6 @@
   {
    "d": "2026-12-08",
    "c": "us",
-   "t": "Grand Junction Police (Colorado): fake FBI, FDIC or bank staff say your account is compromised and money must be moved to a 'secured location', then have you withdraw large sums to wire, mail, or leave cash in a box on your porch for pickup; they never ask you to hand over cash for safekeeping"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "us",
    "t": "Scottsdale Police (Arizona): holiday surge of fake FedEx 'package could not be delivered' texts with links that may install malware, and calls from fake police or court staff saying you have a warrant and demanding gift cards, wire or crypto-ATM payment; courts never take warrant payments that way"
   },
   {
@@ -1945,6 +1940,11 @@
    "d": "2026-12-10",
    "c": "de",
    "t": "Borken police (Gronau-Epe and Borken, Germany): strangers in supermarket car parks collect 'donations for deaf people', take a small card payment with PIN on a mobile card reader, and nearly 2,000 euros is debited instead"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Saalfeld police (Saale-Orla-Kreis: Schleiz, Neustadt an der Orla, Thuringia, Germany): wave of shock calls to seniors aged 72-93 from fake police officers who play recordings of crying 'relatives' and say a close family member caused a serious traffic accident, followed by fake prosecutors demanding bail"
   }
  ],
  "safePhrases": [
