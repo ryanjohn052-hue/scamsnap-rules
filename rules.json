@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-10T05:40",
+ "version": "2026-12-10T06:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1165,7 +1165,8 @@
   "jcl-technologies.de",
   "jcs-technologies24.com",
   "fines-go.eu.cc",
-  "zeilenwerk.online"
+  "zeilenwerk.online",
+  "herzogfinanz.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1195,31 +1196,6 @@
   "34638632498"
  ],
  "recent": [
-  {
-   "d": "2026-12-07",
-   "c": "cn",
-   "t": "China National Data Group: fake apps and websites using the group's name claim to handle 'data business transfers' or offer points-for-gifts, with forged notices and seals; the group never authorized such platforms - do not download or pay"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "ch",
-   "t": "FINMA (Swiss financial regulator): fake emails (posing as senior officials or an 'international FINMA') and spoofed calls showing FINMA's real number ask for personal details or promise compensation for losses; FINMA does not contact private individuals, has no offices abroad and pays no compensation - real emails end in @finma.ch"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "au",
-   "t": "DFAT / National Anti-Scam Centre (Australia): holiday travel scams - fake hotel listings asking for extra payments to 'confirm' or upgrade bookings, fake visa sites overcharging for UK ETA or US ESTA, and fake airline staff after cancellations asking for payment to rebook; use only official sites"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "co",
-   "t": "Coordinadora (Colombia): SMS from short codes using the courier's name say your address was not found and the package is about to expire, with a link (numeric address) to verify data or pay to avoid return; Coordinadora never asks for payments or bank details by SMS"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "mx",
-   "t": "Yucatan SSP (Mexico): web pages and messages using Gobierno de Mexico logos fake collection of fees, taxes and traffic/photo fines; photo-fines carry no charge until 28 Feb 2027 - pay only on official platforms, report to 089"
-  },
   {
    "d": "2026-12-07",
    "c": "us",
@@ -1691,6 +1667,11 @@
    "t": "Sportello dei Diritti (Italy): certified-email (PEC) messages posing as the Polizia Postale or the public prosecutor send fake document-production orders to hotels, guesthouses and shops, citing criminal proceedings and demanding guest data, ID copies and payment details urgently"
   },
   {
+   "d": "2026-12-08",
+   "c": "us",
+   "t": "FTC: look-alike copies of the FTC website, found via search results, texts or emails, pose as fraud-reporting forms and ask for driver's licence, passport and Social Security numbers; the real site is reportfraud.ftc.gov (.gov only)"
+  },
+  {
    "d": "2026-12-09",
    "c": "ph",
    "t": "Microsoft Philippines: ahead of 13th-month pay, scammers pose as employees, managers or HR with routine-looking work messages (payroll update, HR form, 'Are you at your desk?') and ask payroll to change the employee's salary bank account to divert wages"
@@ -1939,6 +1920,26 @@
    "d": "2026-12-09",
    "c": "de",
    "t": "BALM (German Federal Office for Logistics and Mobility): emails from people posing as BALM staff send false requests for invoice review and payment processing to companies; do not use the contact details in the email - use only official BALM channels"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "de",
+   "t": "BaFin (Germany): website herzogfinanz.com falsely claims a link to Klaus Herzog GmbH & Co. KG (Bruchsal) and offers financial, securities and crypto services without a licence (identity misuse)"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "de",
+   "t": "Trier police (Germany): fake police first call about a burglary series nearby, then call again saying your bank safe-deposit box is unsafe because of a criminal bank employee and you must empty it at once; a collector picks up the valuables at your door"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "us",
+   "t": "Wood County Sheriff's Office (Texas): callers posing as the sheriff's office say you missed jury duty and will be arrested unless you pay; the office never calls about missed jury duty"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "us",
+   "t": "Marin County Sheriff (California): criminals link stolen credit card numbers to PayPal accounts and drain the card's rewards points into another app to cash out (400+ victims in 10+ states); watch your rewards balance"
   },
   {
    "d": "2026-12-10",
