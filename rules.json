@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-11T00:30",
+ "version": "2026-12-11T01:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1166,7 +1166,8 @@
   "jcs-technologies24.com",
   "fines-go.eu.cc",
   "zeilenwerk.online",
-  "herzogfinanz.com"
+  "herzogfinanz.com",
+  "dmvptk.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1196,16 +1197,6 @@
   "34638632498"
  ],
  "recent": [
-  {
-   "d": "2026-12-08",
-   "c": "us",
-   "t": "Scottsdale Police (Arizona): holiday surge of fake FedEx 'package could not be delivered' texts with links that may install malware, and calls from fake police or court staff saying you have a warrant and demanding gift cards, wire or crypto-ATM payment; courts never take warrant payments that way"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "us",
-   "t": "Luxemburg Police / BBB (Wisconsin): texts posing as a local pastor ('This is Pastor ... Could you do me a favor?') urgently ask church members to buy Apple gift cards the same night and send the codes; call your pastor on a known number"
-  },
   {
    "d": "2026-12-08",
    "c": "us",
@@ -1945,6 +1936,16 @@
    "d": "2026-12-10",
    "c": "de",
    "t": "Saalfeld police (Saale-Orla-Kreis: Schleiz, Neustadt an der Orla, Thuringia, Germany): wave of shock calls to seniors aged 72-93 from fake police officers who play recordings of crying 'relatives' and say a close family member caused a serious traffic accident, followed by fake prosecutors demanding bail"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "us",
+   "t": "Maryland Judiciary: robocalls say 'your traffic citation requires prompt attention' and threaten late fees and licence suspension unless you pay by a deadline at a fake site (dmvptk.com); Maryland courts never seek payment by phone, text or email"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "us",
+   "t": "Glasgow Police (Kentucky): caller posing as 'Sgt. Hunter' of a non-existent 'Glasgow Sheriff's Office' demands payment to clear a summons or warrant; police never take such payments by phone"
   }
  ],
  "safePhrases": [
