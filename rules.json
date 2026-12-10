@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-10T13:30",
+ "version": "2026-12-10T14:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1198,16 +1198,6 @@
  "recent": [
   {
    "d": "2026-12-07",
-   "c": "gg",
-   "t": "Guernsey Financial Services Commission: phone and WhatsApp callers posing as financial regulators say a new law requires islanders to confirm personal and bank account details, threatening accounts and cards will be blocked for five years; the GFSC never asks for bank details, passwords or PINs"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "us",
-   "t": "Brunswick County Sheriff (North Carolina): fake law-enforcement and federal court officials send official-looking federal arrest warrants (seals, signatures, case numbers), threaten immediate arrest, demand you stay on the line, tell no one and pay via Bitcoin/crypto kiosk; the sheriff never demands payment by phone or kiosk"
-  },
-  {
-   "d": "2026-12-07",
    "c": "kr",
    "t": "South Korea: social-media posts offering free investment tips lead to a NAVER Band 'securities strategy sharing' group where fakes pose as a well-known brokerage's CEO and staff, promise guaranteed or 600% returns, then have you install a fake trading app and wire money to a 'designated account'; withdrawals are blocked for a 'system upgrade'"
   },
@@ -1945,6 +1935,16 @@
    "d": "2026-12-10",
    "c": "de",
    "t": "Steinfurt police (Emsdetten, Germany): emails posing as the ELSTER tax portal promise a tax refund if you update your personal data via a link; victims lose money after entering their details"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Osnabrueck police (Germany): current wave of calls from a supposed bank 'security officer' claiming a company made an unauthorised debit that can only be stopped with your bank card; accomplices then come to the door to collect the cards and PINs"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Neubrandenburg police (Mecklenburg-Vorpommern): fake police (e.g. 'Polizei Wolgast') say arrested burglars had a list naming you and a colleague will collect cash, jewellery and bank cards for safekeeping; fake bank staff cite account irregularities, ask for card and PIN or to approve 'cancellation' transfers in the banking app (nearly 100,000 euros lost)"
   }
  ],
  "safePhrases": [
