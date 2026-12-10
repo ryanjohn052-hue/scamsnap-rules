@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-10T14:30",
+ "version": "2026-12-10T15:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1198,21 +1198,6 @@
  "recent": [
   {
    "d": "2026-12-07",
-   "c": "kr",
-   "t": "South Korea: social-media posts offering free investment tips lead to a NAVER Band 'securities strategy sharing' group where fakes pose as a well-known brokerage's CEO and staff, promise guaranteed or 600% returns, then have you install a fake trading app and wire money to a 'designated account'; withdrawals are blocked for a 'system upgrade'"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "cr",
-   "t": "Costa Rica (San Jose): callers with foreign accents posing as a well-known courier company, a relative or the business owner on a three-way call ring the landline, move you to your mobile to isolate you, and urge you to gather cash, jewelry or even safes to hand to a 'messenger'"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "us",
-   "t": "Sedgwick County DA's Office (Kansas): callers posing as DA's office staff tell relatives a jailed loved one could qualify for a six-month ankle-monitoring program and demand an upfront 'refundable' payment (e.g. $960); the DA never calls to demand payment"
-  },
-  {
-   "d": "2026-12-07",
    "c": "us",
    "t": "Boston Police: holiday grandparent scams - calls, texts or emails from a 'grandchild in trouble' or their 'lawyer' demand urgent payment by gift cards, wire, crypto or even gold and tell you not to tell anyone; call family directly to verify"
   },
@@ -1945,6 +1930,21 @@
    "d": "2026-12-10",
    "c": "de",
    "t": "Neubrandenburg police (Mecklenburg-Vorpommern): fake police (e.g. 'Polizei Wolgast') say arrested burglars had a list naming you and a colleague will collect cash, jewellery and bank cards for safekeeping; fake bank staff cite account irregularities, ask for card and PIN or to approve 'cancellation' transfers in the banking app (nearly 100,000 euros lost)"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Recklinghausen police (Haltern am See / Bottrop, Germany): strangers in car parks and pedestrian zones ask for a small donation for a supposed charity, refuse cash and hold out a contactless card reader, then charge a much higher (often four-figure) amount while distracting you or covering the display"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "at",
+   "t": "Vienna police (Austria): rising calls from fake police officers targeting seniors with invented burglary series or threats to their savings, pressuring them to hand cash and valuables to plainclothes 'officers' for safekeeping or as bail; police never do this - hang up and dial 133 yourself"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "gb",
+   "t": "Avon and Somerset Police (Burnham-On-Sea / Highbridge, UK): convincing calls spoofing real police numbers say your data is compromised or an arrested suspect had your details, give a case reference number and push you to move money to a 'safe account' or share banking details; check via 101"
   }
  ],
  "safePhrases": [
