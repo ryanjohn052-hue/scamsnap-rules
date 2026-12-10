@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-10T09:30",
+ "version": "2026-12-10T10:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1198,11 +1198,6 @@
  "recent": [
   {
    "d": "2026-12-07",
-   "c": "us",
-   "t": "Idaho (Ada County jail area): scammers take names from the jail roster and call relatives of recently arrested people posing as bail bondsmen, police or probation officers, demanding an extra release fee or upfront GPS ankle-monitor payment via Venmo, Cash App, Zelle, gift cards or crypto"
-  },
-  {
-   "d": "2026-12-07",
    "c": "cn",
    "t": "China: fake vehicle-recall texts/iMessages posing as 20+ carmakers (BYD, Tesla, Volvo, BMW, Mercedes, Xiaomi, Li Auto etc.) use your real name and plate, claim a safety defect with a short deadline and a cloned site asking for ID and bank card, then screen-sharing and transfers for 'compensation'"
   },
@@ -1945,6 +1940,11 @@
    "d": "2026-12-10",
    "c": "de",
    "t": "Westpfalz police (Kaiserslautern, Germany): hijacked WhatsApp accounts message the owner's contacts claiming an emergency needing 900 euros urgently, or a broken phone and a loan for a new one; call the person on a known number before paying"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Euskirchen police (Germany): hijacked WhatsApp accounts message the owner's saved contacts posing as friends or family and urgently ask for money, e.g. to pay supposed bills; call back on a known number and check WhatsApp linked devices"
   }
  ],
  "safePhrases": [
