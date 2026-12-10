@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-10T15:25",
+ "version": "2026-12-10T16:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1198,21 +1198,6 @@
  "recent": [
   {
    "d": "2026-12-07",
-   "c": "us",
-   "t": "Boston Police: holiday grandparent scams - calls, texts or emails from a 'grandchild in trouble' or their 'lawyer' demand urgent payment by gift cards, wire, crypto or even gold and tell you not to tell anyone; call family directly to verify"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "us",
-   "t": "Samaritan Health (New York): phishing emails with Samaritan branding impersonate CEO Tom Carman and are sent to staff and outside recipients; do not click links, open attachments or share personal information"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "mx",
-   "t": "SSC-CDMX Cyber Police (Mexico City): messages from people posing as property administrators or landlords tell tenants about non-existent fines or rent debts and demand immediate payment or threaten sanctions; confirm directly with your landlord before paying"
-  },
-  {
-   "d": "2026-12-07",
    "c": "fr",
    "t": "Maizieres-les-Metz gendarmerie (France): fake bank advisers call from mobile or spoofed branch numbers about a suspicious 'foreign withdrawal', push you to give logins or validate operations in your banking app, then send a fake bank agent home to collect your card or cash; hang up and call your branch yourself"
   },
@@ -1945,6 +1930,21 @@
    "d": "2026-12-10",
    "c": "gb",
    "t": "Avon and Somerset Police (Burnham-On-Sea / Highbridge, UK): convincing calls spoofing real police numbers say your data is compromised or an arrested suspect had your details, give a case reference number and push you to move money to a 'safe account' or share banking details; check via 101"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Recklinghausen police (Gladbeck, Germany): fake police officers (a woman and a man) call saying an arrested burglary gang had your personal data and your valuables must be checked; the senior empties her bank safe-deposit box and a 'police' collector takes the gold, watches and jewellery at her door"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Mainz and Wiesbaden police (Germany): 'Ghost Pairing' - a message from a known contact (or in an Instagram story) asks you to vote for someone via a link; the fake page asks for your phone number or a QR code 'for verification', which links the scammers' device to your messenger account and they then ask your contacts for money"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Borken police (Ahaus, Germany): a hijacked WhatsApp account of a friend tells at least six contacts that the friend cannot make a payment right now and asks them to transfer 800 euros to an account that is not the friend's; check by calling the person"
   }
  ],
  "safePhrases": [
