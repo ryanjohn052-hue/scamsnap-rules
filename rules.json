@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-10T12:25",
+ "version": "2026-12-10T13:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1198,11 +1198,6 @@
  "recent": [
   {
    "d": "2026-12-07",
-   "c": "ca",
-   "t": "West Shore RCMP (BC, Canada): callers tell businesses a delivery is pending until shipping fees are paid and urge staff to deposit money into a Bitcoin account or buy Apple gift cards and send the card details; verify with the supplier on a known number"
-  },
-  {
-   "d": "2026-12-07",
    "c": "gg",
    "t": "Guernsey Financial Services Commission: phone and WhatsApp callers posing as financial regulators say a new law requires islanders to confirm personal and bank account details, threatening accounts and cards will be blocked for five years; the GFSC never asks for bank details, passwords or PINs"
   },
@@ -1940,6 +1935,16 @@
    "d": "2026-12-10",
    "c": "de",
    "t": "Hamm police (Germany): fake police officer asks about suspicious noises or movements the previous evening, then says cash and jewellery would be kept safe by the police; the senior leaves her savings in an envelope outside the door for collection"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Mannheim police (Germany): shock calls from a supposed doctor saying your son is seriously ill and needs an expensive medication, or a caller saying your daughter can only be freed on bail; couriers then collect gold, jewellery and cash at the door"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Steinfurt police (Emsdetten, Germany): emails posing as the ELSTER tax portal promise a tax refund if you update your personal data via a link; victims lose money after entering their details"
   }
  ],
  "safePhrases": [
