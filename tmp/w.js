@@ -825,13 +825,13 @@ export async function pageCheck(url, env, deps = {}, now = Date.now()) {
   if (MGD.isGov(host) || MGD.isKnownOfficial(host) || MGD.isPopular(host)) return null;
   const top = await topSet(env, now); if (isTopSite(host, top)) return null;
   const key = 'page:' + MGD.registrable(host);
-  if (env.MG_KV) { const c = await readJson(env, key); if (c && now - c.at < PAGE_TTL * 1000) return c.r; }
+  if (env.MG_KV && !deps.noCache) { const c = await readJson(env, key); if (c && now - c.at < PAGE_TTL * 1000) return c.r; }
   let r = null;
   try {
     const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 6000);
     let html = '';
     try {
-      const res = await (deps.fetch || fetch)(url, { headers: { 'User-Agent': 'Mozilla/5.0 (Linux; Android 14) ScamSnap-check', Accept: 'text/html' }, redirect: 'follow', signal: ctl.signal });
+      const res = await (deps.fetch || fetch)(url, { headers: { 'User-Agent': 'Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36', Accept: 'text/html,application/xhtml+xml', 'Accept-Language': 'en-US,en;q=0.9,he;q=0.8' }, redirect: 'follow', signal: ctl.signal });
       if (res.ok && /html/i.test(res.headers && res.headers.get ? res.headers.get('content-type') || 'text/html' : 'text/html')) html = (await res.text()).slice(0, 300000);
     } finally { clearTimeout(tm); }
     let sg = pageSigns(html, host);
@@ -853,7 +853,7 @@ export async function pageCheck(url, env, deps = {}, now = Date.now()) {
     try { const ai = await (deps.aiConfirm || aiConfirm)(env, { host, url, ...r }, deps); if (!ai.ok) r = null; else r.aiOk = true; } catch (e) { r = null; }
   }
   // A positive result is kept only 2 hours, so the page is looked at again later (double check); a clean one a day.
-  if (env.MG_KV) await env.MG_KV.put(key, JSON.stringify({ at: now, r: r ? { fake: r.fake, brand: r.brand } : null }), { expirationTtl: r && r.fake ? 7200 : PAGE_TTL });
+  if (env.MG_KV && !deps.noCache) await env.MG_KV.put(key, JSON.stringify({ at: now, r: r ? { fake: r.fake, brand: r.brand } : null }), { expirationTtl: r && r.fake ? 7200 : PAGE_TTL });
   if (r && r.fake && env.MG_KV && !deps.noLearn) {
     // Double check (owner's rule 7.12): a site joins the scam list and the Netcraft report only after the page was seen
     // as fake TWICE, at least 2 hours apart. Until then it only warns the person who opened the link.
@@ -938,7 +938,8 @@ export async function statusHebrew(env, now = Date.now()) {
     row('הונאות שנתפסו השבוע', (w.scams || 0) + ' מתוך ' + (w.checks || 0) + ' בדיקות'),
     row('נשלחו ל-Netcraft השבוע', (r.netcraft || 0) + ' אתרים מזויפים'),
     row('נשלחו ל-Spamhaus השבוע', (r.spamhaus || 0) + ' אתרים מזויפים'),
-    row('בדיקת מעבדה – אתרי פישינג שנתפסו', b ? b.phish.caught + ' מתוך ' + b.phish.n + ' (' + pct(b.phish.caught, b.phish.n) + ')' : 'עוד לא רצה היום'),
+    row('בדיקת מעבדה – אתרי פישינג שנתפסו (עם הרשימות)', b ? b.phish.caught + ' מתוך ' + b.phish.n + ' (' + pct(b.phish.caught, b.phish.n) + ')' : 'עוד לא רצה היום'),
+    row('בדיקת מעבדה – נתפסו בלי הרשימות (זיהוי עצמי)', b ? b.phish.caughtNoLists + ' מתוך ' + b.phish.n + ' (' + pct(b.phish.caughtNoLists, b.phish.n) + ')' : '—'),
     row('בדיקת מעבדה – אתרים אמיתיים שסומנו בטעות', b ? b.legit.flagged + ' מתוך ' + b.legit.n : '—'),
     row('בדיקה חזותית (צילום אתרים) היום', j.visualOn ? (j.visualToday || 0) + ' אתרים צולמו' : 'עוד לא מחוברת'),
     row('בדיקת AI על הודעות', q.total ? q.correct + ' מתוך ' + q.total + ' (' + (q.pct != null ? q.pct + '%' : '—') + ')' : '—')
@@ -1008,7 +1009,12 @@ export async function benchRun(env, deps = {}, now = Date.now()) {
     const h = hostOfUrl(u);
     const listed = inSet(h, feeds);
     const flagged = (res.flags || []).length > 0;
-    const noLists = (res.webRisk && res.webRisk.threats && res.webRisk.threats.length) || (!listed && flagged);
+    // 10.12: our OWN detection is measured on every phishing page, also those a list already caught (before, the page
+    // check never ran on listed pages, so own detection was unknown and the picture check never got a page). Measurement
+    // only: nothing is cached, learned or reported from here, and the picture's company is not sent to the big AIs.
+    let own = false;
+    try { const pg = await (deps.pageCheck || pageCheck)(u, env, { ...deps, noLearn: true, noCache: true, aiConfirm: async () => ({ ok: true }) }, now); own = !!(pg && pg.fake); if (own && pg.via === 'visual') b.phish.visual = (b.phish.visual || 0) + 1; } catch (e) {}
+    const noLists = (res.webRisk && res.webRisk.threats && res.webRisk.threats.length) || own || (!listed && flagged);
     b.phish.n++; if (flagged) b.phish.caught++; if (noLists) b.phish.caughtNoLists++;
   }
   for (const h of pickLegit) {
