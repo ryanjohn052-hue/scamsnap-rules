@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-10T20:30",
+ "version": "2026-12-10T21:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1198,26 +1198,6 @@
  "recent": [
   {
    "d": "2026-12-08",
-   "c": "de",
-   "t": "Suedhessen police (Darmstadt-Eberstadt, Germany): fake bank staff phone seniors, then an accomplice comes to the door, takes EC cards and cash and obtains the PIN under a pretext; real banks never collect cards at home or ask for PIN/TAN"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "us",
-   "t": "FBI ('face-stealer', North Korean hackers): a video call with what looks like a friend or colleague seems to glitch, then they send a link to a 'quick fix' or update; it installs malware that steals contacts and crypto wallets - never install updates sent during a meeting"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "co",
-   "t": "Colombian Police Cyber Center: TikTok/Facebook ads for 'exclusive' WhatsApp stickers with sound add you to unknown groups or offer modified APKs; fake admins or 'WhatsApp support' then ask for your six-digit verification code to take over the account - never share that code"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "ar",
-   "t": "Santa Cruz Police cybercrime division (Argentina): WhatsApp messages posing as a La Anonima supermarket Christmas promotion promise gifts and prizes via a suspicious link; it is not official and is phishing for your data"
-  },
-  {
-   "d": "2026-12-08",
    "c": "ph",
    "t": "Philippine Police Regional Office 6 (Western Visayas): scammers use AI-cloned voices and faked videos of family members, officials or police to fake an emergency and demand urgent money; verify via the person's usual number"
   },
@@ -1945,6 +1925,26 @@
    "d": "2026-12-10",
    "c": "de",
    "t": "Trier police (Germany): criminals intercept postal or emailed invoices (via phished email accounts, sometimes AI-polished) and swap in their own bank details, so you pay the scammers and still owe the real biller; confirm changed bank details with the biller by phone"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "us",
+   "t": "Ashtabula County Sheriff's Office (Ohio): callers on hidden numbers claim to work with the courts and contact relatives of jail inmates offering to lower the inmate's bond in exchange for a payment; never pay unsolicited callers"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "us",
+   "t": "Knox County Sheriff (Indiana): callers posing as the College Board (SAT/PSAT/AP) already know the child's name, school and address, offer test-prep materials and ask for a 'refundable' deposit of several hundred dollars by credit card"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "us",
+   "t": "Brown County Sheriff (Horton, Kansas): calls to seniors posing as the FTC and an 'American Dream Corporation' say you won 3.2 million dollars paid 8,000 a month, but must first pay 900 dollars in taxes"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Cham police (Vilzing, Bavaria, Germany): shock call over an hour with a fake doctor, police officers, a prosecutor and a crying 'daughter' who supposedly caused a fatal traffic accident; to avoid prison valuables are handed to a courier at the door"
   }
  ],
  "safePhrases": [
