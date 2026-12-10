@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-10T09:18",
+ "version": "2026-12-10T09:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1199,16 +1199,6 @@
   {
    "d": "2026-12-07",
    "c": "us",
-   "t": "Monroe Police (New York): fake TikTok rental listings copy real home listings and repost them as cheap rentals far below market rent, then pressure you to pay a deposit or rent upfront by gift card, crypto, wire or payment app; see the home and verify the owner before paying"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "us",
-   "t": "Tazewell County Sheriff's Office (Virginia): callers posing as deputies, probation/parole or pre-trial officers or bail bondsmen say you have outstanding warrants and will be arrested unless you pay now, or use recent arrest details to demand money from relatives, via gift cards or payment; the office never calls to demand money"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "us",
    "t": "Idaho (Ada County jail area): scammers take names from the jail roster and call relatives of recently arrested people posing as bail bondsmen, police or probation officers, demanding an extra release fee or upfront GPS ankle-monitor payment via Venmo, Cash App, Zelle, gift cards or crypto"
   },
   {
@@ -1945,6 +1935,16 @@
    "d": "2026-12-10",
    "c": "us",
    "t": "Kentucky State Police / AAA Bluegrass: holiday texts and emails claiming a package 'cannot be delivered' send shoppers to a fake website to pay a fee or enter card and personal details; check tracking only via the retailer or carrier's own site"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "gg",
+   "t": "Guernsey Planning Service (States of Guernsey): sophisticated scam emails impersonating the Planning Service, not sent from a gov.gg address; do not act on them and verify via the official Planning Service"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Westpfalz police (Kaiserslautern, Germany): hijacked WhatsApp accounts message the owner's contacts claiming an emergency needing 900 euros urgently, or a broken phone and a loan for a new one; call the person on a known number before paying"
   }
  ],
  "safePhrases": [
