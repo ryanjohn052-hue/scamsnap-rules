@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-10T22:30",
+ "version": "2026-12-10T23:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1199,16 +1199,6 @@
   {
    "d": "2026-12-08",
    "c": "us",
-   "t": "Maryland Heights Police (Missouri): callers posing as 'Captain Wagner' of the department claim an 'urgent legal matter' (warrant, missed jury duty, unpaid fine), keep you on the line, tell you not to contact anyone and ask for personal details; hang up and call police directly"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "us",
-   "t": "Sugar Land (Texas, ABC13): call spoofing American Express hands you to fake NYPD, FBI and CIA agents who say you are implicated in money laundering, order you to open a separate bank account, withdraw half your 401(k) and transfer it to the 'Federal Reserve', and tell no one, not even your spouse"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "us",
    "t": "Grand Junction Police (Colorado): fake FBI, FDIC or bank staff say your account is compromised and money must be moved to a 'secured location', then have you withdraw large sums to wire, mail, or leave cash in a box on your porch for pickup; they never ask you to hand over cash for safekeeping"
   },
   {
@@ -1945,6 +1935,16 @@
    "d": "2026-12-10",
    "c": "de",
    "t": "Lueneburg/Uelzen police (Lower Saxony, Germany): new wave of shock calls to seniors from fake police officers, doctors or officials saying a relative caused an accident; one caller demanded over 50,000 euros"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "us",
+   "t": "Marion County Sheriff (Illinois): callers spoofing official-looking caller ID contact families of jail inmates offering to help post bond for their release and ask for payment via Cash App or gift card numbers; Illinois no longer uses cash bond"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Borken police (Gronau-Epe and Borken, Germany): strangers in supermarket car parks collect 'donations for deaf people', take a small card payment with PIN on a mobile card reader, and nearly 2,000 euros is debited instead"
   }
  ],
  "safePhrases": [
