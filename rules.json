@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-10T11:30",
+ "version": "2026-12-10T12:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1198,31 +1198,6 @@
  "recent": [
   {
    "d": "2026-12-07",
-   "c": "de",
-   "t": "Maerkischer Kreis police (Germany): hijacked WhatsApp accounts send contacts a link to 'vote in a poll' that asks for WhatsApp login data ('ghost pairing'); the attackers link their own device, read chats and ask friends for instant transfers to a Dutch account - check Linked Devices and enable two-step verification"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "de",
-   "t": "Bochum police (Germany): a woman calls older people saying their bank (EC) cards have security problems and must be replaced, gets account details, then a man comes to the door to 'collect the cards for blocking' and disappears; banks never collect cards at home"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "us",
-   "t": "Lexington Police (Kentucky): holiday fake delivery texts/emails with links to steal personal data, and callers posing as police over missed jury duty or citations demanding gift cards or crypto; police never call to demand payment - contact the entity directly"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "ru",
-   "t": "Bank of Russia expert (Pskov): emails and SMS posing as the Federal Tax Service (FNS) demand you 'pay taxes', plus fake paper tax receipts and declaration reminders linking to forms or malware that steal bank-app logins and intercept notifications"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "ch",
-   "t": "Basel-Landschaft police (Switzerland): fake police or bank staff call and now appear on FaceTime/Zoom video calls in fake uniforms, check if you are alone, show fake police letters to justify large cash withdrawals, then send a courier to collect cash, bank cards with PIN or valuables; police never collect valuables"
-  },
-  {
-   "d": "2026-12-07",
    "c": "ca",
    "t": "West Shore RCMP (BC, Canada): callers tell businesses a delivery is pending until shipping fees are paid and urge staff to deposit money into a Bitcoin account or buy Apple gift cards and send the card details; verify with the supplier on a known number"
   },
@@ -1945,6 +1920,26 @@
    "d": "2026-12-10",
    "c": "us",
    "t": "City of Rochester (Minnesota): emails impersonating city officials target local builders and contractors and ask for payments by wire transfer or bank/card details; the city never requests wire transfers and only emails from @rochestermn.gov"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Landsberg am Lech police (Bavaria, Germany): shock call from a supposed family member says a relative urgently needs an operation in hospital and money is needed at once; the older victim is pushed to withdraw cash and collectors come to the home"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Kiel police (Germany): wave of shock calls since this morning from people posing as police officers, doctors, bank staff or relatives, sometimes knowing children's names, inventing emergencies (e.g. a relative facing prison) to get money or valuables handed over"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Fuerstenfeldbruck criminal police (Olching, Bavaria): fake police officer says there were break-ins in the neighbourhood and asks you to hand over your valuables and cash for safekeeping; a courier collects it (one arrested); police never call from 110"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Hamm police (Germany): fake police officer asks about suspicious noises or movements the previous evening, then says cash and jewellery would be kept safe by the police; the senior leaves her savings in an envelope outside the door for collection"
   }
  ],
  "safePhrases": [
