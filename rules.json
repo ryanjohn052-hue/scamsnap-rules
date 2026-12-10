@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-10T04:26",
+ "version": "2026-12-10T05:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1092,7 +1092,8 @@
   "damit wir ihr bargeld sichern",
   "konfirmoni të dhënat e kartës",
   "wedding_invite.apk",
-  "looking for 121 new staff members"
+  "looking for 121 new staff members",
+  "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1194,26 +1195,6 @@
   "34638632498"
  ],
  "recent": [
-  {
-   "d": "2026-12-07",
-   "c": "cn",
-   "t": "Hangzhou police (China): a long-lost 'friend' on a chat app draws elderly people into online health lectures, then a fake 'AI computing power' wealth platform (AI智富通) shows huge task returns and asks for the payment-app account and password to 'withdraw' them"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "es",
-   "t": "Policia Nacional (Spain): fake job ads on social media and apps, sometimes posing as well-known companies, offer high pay with few requirements, move you to WhatsApp/Telegram with a fake HR manager and ask for ID photos, Social Security number, bank details or upfront 'training', 'materials' or 'admin' fees"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "ru",
-   "t": "Lawyer on Channel One (Russia): messenger/SMS messages with your bank's logo and its real INN/registration numbers in the profile offer 5,000 rubles, higher cashback or partner discounts for joining a 'promotion'; the link installs remote-access software that steals bank, Gosuslugi and marketplace logins - call the bank's hotline"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "gh",
-   "t": "DVLA Ghana: fake TraffiTech-GH traffic-offence texts offer a 'discount for early payment' of a fine, ask you to enter your car number via a link and pay into a personal Mobile Money account; real fines go only to the official NIB account and DVLA sends no such texts"
-  },
   {
    "d": "2026-12-07",
    "c": "cn",
@@ -1943,6 +1924,26 @@
    "d": "2026-12-09",
    "c": "ca",
    "t": "Coquitlam RCMP (BC, Canada): spike in calls spoofing the detachment's real non-emergency number asking for personal details later used to open credit cards; hang up and call the detachment on a number you look up yourself"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "us",
+   "t": "Michigan Attorney General (holiday Scampaign): family-emergency calls from someone posing as a loved one in trouble demand money right away and urge secrecy; plus fake hotel booking sites taking holiday travel payments - verify with the family member on a known number"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "de",
+   "t": "Verbraucherzentrale Phishing-Radar (Germany): emails posing as N26 with subject 'Handlungsbedarf: Aktualisieren Sie Ihre N26 Daten bis zum 10. Dezember' cite new EU rules and threaten account access restrictions unless you update personal data via a link"
+  },
+  {
+   "d": "2026-12-09",
+   "c": "de",
+   "t": "BALM (German Federal Office for Logistics and Mobility): emails from people posing as BALM staff send false requests for invoice review and payment processing to companies; do not use the contact details in the email - use only official BALM channels"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "us",
+   "t": "Kentucky State Police / AAA Bluegrass: holiday texts and emails claiming a package 'cannot be delivered' send shoppers to a fake website to pay a fee or enter card and personal details; check tracking only via the retailer or carrier's own site"
   }
  ],
  "safePhrases": [
