@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-10T10:30",
+ "version": "2026-12-10T11:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1198,16 +1198,6 @@
  "recent": [
   {
    "d": "2026-12-07",
-   "c": "cn",
-   "t": "China: fake vehicle-recall texts/iMessages posing as 20+ carmakers (BYD, Tesla, Volvo, BMW, Mercedes, Xiaomi, Li Auto etc.) use your real name and plate, claim a safety defect with a short deadline and a cloned site asking for ID and bank card, then screen-sharing and transfers for 'compensation'"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "br",
-   "t": "Policia Civil de Alagoas (Brazil): sponsored search ads lead to fake BRK (water utility) pages offering a 'segunda via' of your water bill; paying the generated boleto/payment code sends money to criminals while the bill stays unpaid - use only BRK's official channels and check the payee"
-  },
-  {
-   "d": "2026-12-07",
    "c": "de",
    "t": "Maerkischer Kreis police (Germany): hijacked WhatsApp accounts send contacts a link to 'vote in a poll' that asks for WhatsApp login data ('ghost pairing'); the attackers link their own device, read chats and ask friends for instant transfers to a Dutch account - check Linked Devices and enable two-step verification"
   },
@@ -1945,6 +1935,16 @@
    "d": "2026-12-10",
    "c": "de",
    "t": "Euskirchen police (Germany): hijacked WhatsApp accounts message the owner's saved contacts posing as friends or family and urgently ask for money, e.g. to pay supposed bills; call back on a known number and check WhatsApp linked devices"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "ae",
+   "t": "Fujairah Police (UAE): fake online job ads offer federal government jobs with a Dh18,000 monthly salary and 'interviews in Abu Dhabi on 17 December' to lure applicants; verify job offers only via MOHRE official channels"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "us",
+   "t": "City of Rochester (Minnesota): emails impersonating city officials target local builders and contractors and ask for payments by wire transfer or bank/card details; the city never requests wire transfers and only emails from @rochestermn.gov"
   }
  ],
  "safePhrases": [
