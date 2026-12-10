@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-10T17:30",
+ "version": "2026-12-10T18:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1199,16 +1199,6 @@
   {
    "d": "2026-12-07",
    "c": "us",
-   "t": "Arlington County Fire Department (Virginia): fake fire chiefs, fire marshals or inspectors call businesses and residents about an urgent inspection, equipment delivery or permit renewal, ask for photos, ID numbers or equipment details, and invent fire-safety emergencies to demand cash, transfers or crypto; real fire marshals never take payment via personal accounts or crypto"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "us",
-   "t": "Fishers Police (Indiana): callers posing as police or officials use jail booking data to phone spouses and relatives of people just arrested, demanding immediate payment for bail/bond, early release, electronic monitoring or alternative sentencing via Zelle, Venmo, Cash App, gift cards or crypto"
-  },
-  {
-   "d": "2026-12-07",
-   "c": "us",
    "t": "Ludington Police (Michigan): voicemails say you have an unpaid parking ticket and link to a fake site resembling the Michigan Department of State asking for a $7 payment; do not click or enter card details - delete and block"
   },
   {
@@ -1945,6 +1935,16 @@
    "d": "2026-12-10",
    "c": "de",
    "t": "Niederbayern police (Pilsting, Straubing, Passau, Rottal-Inn, Germany): ongoing wave of shock calls since noon claiming a close relative is in an emergency and demanding high bail; police never ask about your money or valuables by phone"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Cologne police (Germany): late-evening call from a fake police officer says your address was found on a list held by suspected burglars and you must hand over your valuables for safekeeping; couriers come to the door to collect them (two arrested)"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "de",
+   "t": "Ludwigshafen police (Waldsee, Rhein-Pfalz-Kreis, Germany): current calls from fake police claiming burglaries nearby, shock calls about a relative's serious traffic accident needing bail, fake prize wins and fake prosecutors demanding large sums or valuables handed to a courier 'for safekeeping'"
   }
  ],
  "safePhrases": [
