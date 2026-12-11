@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-11T19:26",
+ "version": "2026-12-11T20:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1210,16 +1210,6 @@
  "recent": [
   {
    "d": "2026-12-08",
-   "c": "de",
-   "t": "Karlsruhe police (Germany): shock call from a man posing as a doctor says your son is seriously ill and urgently needs an expensive medicine from Switzerland; a courier then comes to your home to collect cash or valuables (here a safe worth several thousand euros)"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "de",
-   "t": "Upper Franconia police (Coburg, Germany): callers posing as bank staff claim a stranger is trying to take out a loan in your name and, to 'check and secure' your savings, ask you to hand cash to men who come to collect it"
-  },
-  {
-   "d": "2026-12-08",
    "c": "ky",
    "t": "Cayman Airways: texts impersonating its Sir Turtle Rewards programme say your points expire on 10 December and link to a fake site (caymanairways[.]cam) that steals passwords, personal and card details; log in only at caymanairways.com"
   },
@@ -1957,6 +1947,16 @@
    "d": "2026-12-11",
    "c": "us",
    "t": "Jackson Police (Mississippi): callers posing as U.S. Treasury representatives, spoofing the police department's phone number, tell you to withdraw cash from your bank and hand it over, and ask for photos of the cash and a copy of your driver's license"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "us",
+   "t": "Bergen County (New Jersey): caller posing as an FDIC representative says your bank accounts are compromised and your money must be moved for safekeeping, then sends Uber/rideshare couriers to collect cash ($80,000 lost); the FDIC never asks for money or personal information by phone"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "us",
+   "t": "Wilbraham Police (Massachusetts): rise in SIM-swap fraud - criminals get your carrier to move your number to their SIM, intercept text codes and take over email (mainly Gmail/Google on Android), social media, bank and investment accounts; lock your SIM with your carrier and use strong MFA"
   }
  ],
  "safePhrases": [
