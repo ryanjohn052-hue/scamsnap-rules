@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-11T02:30",
+ "version": "2026-12-11T03:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1199,16 +1199,6 @@
  "recent": [
   {
    "d": "2026-12-08",
-   "c": "kz",
-   "t": "National Bank of Kazakhstan: people posing as National Bank staff offer loans, send fake documents on NBK letterhead with leaders' names and forged seals, then ask for an arrangement fee plus personal and bank details; the National Bank never issues loans to citizens"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "ru",
-   "t": "Russian MVD: fake event-ticket sites take payment by QR code via the Fast Payment System (SBP) but send no ticket; fake 'support' says the money is frozen and you must 'confirm your card' by paying the ticket price again as a check"
-  },
-  {
-   "d": "2026-12-08",
    "c": "de",
    "t": "Verden/Osterholz police (Lower Saxony, Germany): hijacked WhatsApp accounts send contacts a link to 'vote in a poll'; the fake page asks for your phone number and pairing code to link the scammers' device ('ghost pairing'), who then ask contacts (e.g. an employer) to transfer money with an invented story"
   },
@@ -1946,6 +1936,16 @@
    "d": "2026-12-10",
    "c": "us",
    "t": "Clark County Sheriff's Office (Ohio): callers using the names of the sheriff and other staff say the sheriff's office is looking for you to pay money or that you missed jury duty; do not call back or give any information"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "us",
+   "t": "HSI Nashville (Tennessee): criminals tamper with store gift cards or record their numbers and PINs (sometimes sticking a fake barcode over the real one) so loaded money goes to them; also unexpected callers demanding payment in gift card numbers or codes - no agency or real business asks for that"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "gb",
+   "t": "North Wales Police (UK): festive shopping scams - fake seller profiles on social media and marketplaces offering popular products cheaply then vanishing after bank-transfer payment, cloned shop websites, and bogus delivery texts asking for a fee to rearrange a parcel"
   }
  ],
  "safePhrases": [
