@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-11T04:26",
+ "version": "2026-12-11T05:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1199,11 +1199,6 @@
  "recent": [
   {
    "d": "2026-12-08",
-   "c": "de",
-   "t": "Westpfalz police (Kaiserslautern, Germany): caller claims you took out a six-month subscription that must now be paid, offers to shorten the term, then asks for your bank account number; never give bank details to unknown callers"
-  },
-  {
-   "d": "2026-12-08",
    "c": "ph",
    "t": "Police Regional Office 6 / RACU-6 (Western Visayas, Philippines): people approach villagers saying an e-wallet account is needed to receive government aid, have them open accounts and hand over valid IDs and personal details, then take control of the accounts for further fraud"
   },
@@ -1946,6 +1941,11 @@
    "d": "2026-12-10",
    "c": "us",
    "t": "Rochester Police (Minnesota): after you post a lost-pet notice online, strangers message claiming to have found your pet (sometimes with AI-generated photos) and demand immediate payment via apps, gift cards, crypto or wire transfer for its return"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "us",
+   "t": "Miami County Sheriff's Office (Ohio): callers posing as sheriff's deputies, sometimes calling victims at work, say you missed jury duty and must pay a fine or a warrant will be issued for your arrest; law enforcement never solicits money"
   }
  ],
  "safePhrases": [
