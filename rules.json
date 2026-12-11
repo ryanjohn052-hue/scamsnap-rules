@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-11T03:26",
+ "version": "2026-12-11T04:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1200,11 +1200,6 @@
   {
    "d": "2026-12-08",
    "c": "de",
-   "t": "Verden/Osterholz police (Lower Saxony, Germany): hijacked WhatsApp accounts send contacts a link to 'vote in a poll'; the fake page asks for your phone number and pairing code to link the scammers' device ('ghost pairing'), who then ask contacts (e.g. an employer) to transfer money with an invented story"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "de",
    "t": "Westpfalz police (Kaiserslautern, Germany): caller claims you took out a six-month subscription that must now be paid, offers to shorten the term, then asks for your bank account number; never give bank details to unknown callers"
   },
   {
@@ -1946,6 +1941,11 @@
    "d": "2026-12-10",
    "c": "gb",
    "t": "North Wales Police (UK): festive shopping scams - fake seller profiles on social media and marketplaces offering popular products cheaply then vanishing after bank-transfer payment, cloned shop websites, and bogus delivery texts asking for a fee to rearrange a parcel"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "us",
+   "t": "Rochester Police (Minnesota): after you post a lost-pet notice online, strangers message claiming to have found your pet (sometimes with AI-generated photos) and demand immediate payment via apps, gift cards, crypto or wire transfer for its return"
   }
  ],
  "safePhrases": [
