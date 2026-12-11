@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-11T12:25",
+ "version": "2026-12-11T13:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1209,36 +1209,6 @@
  "recent": [
   {
    "d": "2026-12-08",
-   "c": "ru",
-   "t": "Russian MVD cybercrime unit: hijacked Telegram accounts create a group with the owner's contacts and post a request to 'vote' for a contest entrant or professional rating; the link is phishing to steal Telegram logins, with bots faking reactions and 'successful vote' screenshots"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "de",
-   "t": "Trier police (Rhineland-Palatinate, Germany): fake bank staff, sometimes with fake police accomplices and spoofed bank caller ID, claim suspicious debits or failed transfers, ask you to approve orders in your banking app, hand over cards with PIN or set cash aside 'for safekeeping', then send a 'colleague' to collect it"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "za",
-   "t": "SAPS Phoenix (KwaZulu-Natal, South Africa): strangers at shopping centres offer pensioners free grocery vouchers, cash or gifts to sign up for funeral policies whose premiums are then deducted from SASSA grants, and ask for ID documents, bank cards, PINs or OTPs"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "us",
-   "t": "Cedar Park Police (Texas): callers posing as ICE agents say you have an arrest warrant, spoofing the police non-emergency number on caller ID, and push for money, personal or financial details; police and ICE never demand payment by phone"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "de",
-   "t": "Gifhorn police (Lower Saxony, Germany): hacked email account of a club chairman writes to members urgently asking them to buy gift cards and send photos of the codes, insisting on email-only contact 'because of a meeting'; verify via a separate known channel"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "in",
-   "t": "Maharashtra Cyber (India): 'Sponsored' search-engine ads promise up to 50% off phones and other products and lead to fake look-alike shopping sites that steal card and bank details, followed by unauthorised debits; report on 1930"
-  },
-  {
-   "d": "2026-12-08",
    "c": "al",
    "t": "Albania National Cybersecurity Authority: SMS using the Bank of Albania name and logo says your bank account has been suspended and links to a fake site (bankaeshqiperise[.]app) that steals banking data"
   },
@@ -1956,6 +1926,36 @@
    "d": "2026-12-11",
    "c": "de",
    "t": "Nienburg/Schaumburg police (Obernkirchen, Germany): callers speaking Russian pose as police and bank staff, then a fake Bundeskriminalamt officer, say your bank deposits are no longer safe, swear you to secrecy and have you withdraw cash and hand it to a stranger (here in a supermarket car park); police and banks never collect money"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "de",
+   "t": "Oberbergischer Kreis police (Gummersbach/Wiehl, Germany): fake property buyers offer a lucrative price for your house (e.g. 100,000 euros) but first demand an advance payment (16,000 euros); others call offering a free house valuation - never pay money up front for a purchase offer"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "de",
+   "t": "Bochum police (Germany): a woman posing as a bank employee calls saying your bank card is 'not in order' and must be picked up urgently; a young man then collects the card at the door - banks never collect cards at your home"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "de",
+   "t": "Suhl police (Schmalkalden, Thuringia, Germany): fake bank employee who already knows your personal data says an unauthorised transfer abroad was made from your account and gets you to grant remote access; 44,000 euros nearly lost"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "de",
+   "t": "Gotha police (Eisenach area, Germany): forged letters looking like mail from a bank for doctors and pharmacists, sent mainly to doctors and psychotherapists, carry a QR code to 'verify' online banking that leads to a page stealing your login details"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "at",
+   "t": "Carinthia police (Voelkermarkt district, Austria): caller posing as a bank employee says fraudulent transactions happened on your accounts that must be 'cancelled together', then talks you through making transfers at a bank branch (low five-figure loss)"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "sg",
+   "t": "CPF Board and Singapore Police: callers posing as CPF officers say a CPF withdrawal was made and ask you to 'verify' it, then transfer you to a fake police officer; also fake Chinese officials telling you to renounce citizenship/PR, withdraw CPF savings and send it via crypto"
   }
  ],
  "safePhrases": [
