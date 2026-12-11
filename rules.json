@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-11T10:35",
+ "version": "2026-12-11T11:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1209,16 +1209,6 @@
  "recent": [
   {
    "d": "2026-12-08",
-   "c": "za",
-   "t": "Gautrain (South Africa) via Africa Check: fake Facebook job ads with the Gautrain logo claim it is 'looking for 121 new staff members' (bus drivers, cleaners, security, tellers) and send you to a third-party site and WhatsApp number to phish ID and bank details; Gautrain recruits only via LinkedIn and its e-recruitment portal"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "au",
-   "t": "Woolworths (Australia): after a breach of ~14M customer records (names, addresses, emails, phones, dates of birth, Everyday Rewards card numbers) and a site/app shutdown on 8 Dec, expect convincing emails, texts and calls posing as Woolworths or Everyday Rewards (refunds, cancelled orders, account checks); never give passwords or bank details"
-  },
-  {
-   "d": "2026-12-08",
    "c": "ke",
    "t": "HELB (Kenya Higher Education Loans Board): fraudsters ask students for Ksh500 to speed up loan processing/disbursement, plus fake agents, fake HELB social pages and calls asking for PINs/passwords; HELB charges no application or acceleration fees"
   },
@@ -1956,6 +1946,16 @@
    "d": "2026-12-11",
    "c": "de",
    "t": "BaFin (Germany): fake investment offers misusing the name of the licensed Frankfurt firm Taunus Capital Management AG via look-alike sites taunuscapital.org, taunuscap.com and taunus-capital.ltd; do not send money, ID documents or 'recovery' fees"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "de",
+   "t": "Soest police (Geseke, Germany): phishing email posing as ELSTER (tax office) collects your data and phone number; next day a call spoofing your bank's real number reports 'irregularities' and has you install remote-access software, then makes transfers (about 12,000 euros lost)"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "de",
+   "t": "Ratzeburg police (Geesthacht, Germany): caller posing as a bank employee says your account was hacked and 'security measures' are needed; a stranger collects your bank card and PIN at the door, and a second call says your cash is also at risk and must be handed over too"
   }
  ],
  "safePhrases": [
