@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-11T18:30",
+ "version": "2026-12-11T19:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1210,11 +1210,6 @@
  "recent": [
   {
    "d": "2026-12-08",
-   "c": "us",
-   "t": "Grand Haven Department of Public Safety (Michigan): texts posing as state DMV offices claim unpaid traffic or parking tickets and threaten to suspend your license, registration or driving privileges unless you pay immediately via a link and give personal/financial details"
-  },
-  {
-   "d": "2026-12-08",
    "c": "de",
    "t": "Karlsruhe police (Germany): shock call from a man posing as a doctor says your son is seriously ill and urgently needs an expensive medicine from Switzerland; a courier then comes to your home to collect cash or valuables (here a safe worth several thousand euros)"
   },
@@ -1957,6 +1952,11 @@
    "d": "2026-12-11",
    "c": "us",
    "t": "Winnebago County Sheriff's Office (Wisconsin): caller calling himself 'Sergeant Walker' says you missed a jury duty summons and demands payment, apparently in gift cards; no such sergeant exists and police never call demanding payment to resolve a warrant"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "us",
+   "t": "Jackson Police (Mississippi): callers posing as U.S. Treasury representatives, spoofing the police department's phone number, tell you to withdraw cash from your bank and hand it over, and ask for photos of the cash and a copy of your driver's license"
   }
  ],
  "safePhrases": [
