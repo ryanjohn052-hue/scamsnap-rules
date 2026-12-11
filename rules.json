@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-11T07:28",
+ "version": "2026-12-11T08:33",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1199,16 +1199,6 @@
  "recent": [
   {
    "d": "2026-12-08",
-   "c": "de",
-   "t": "Warendorf police (Telgte, Germany): websites promise commissions for writing hotel reviews, but the earnings are only 'paid out' after you first pay a fee; criminals aimed for several thousand euros"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "au",
-   "t": "Australia Post data breach (names, addresses, emails of ~5M customers): expect phishing posing as Australia Post (redelivery fees, 'verify your postcode', reply 'Y'); Australia Post never calls, texts or emails asking for payment - track only in the AusPost app"
-  },
-  {
-   "d": "2026-12-08",
    "c": "es",
    "t": "Policia Nacional (Aragon, Spain): fake job offers on social media promise high pay, remote work and instant hiring, sometimes in a known company's name, then move you to WhatsApp/Telegram where fake HR asks for a photo of your ID, Social Security number, bank details or upfront fees for training/equipment"
   },
@@ -1946,6 +1936,16 @@
    "d": "2026-12-11",
    "c": "us",
    "t": "Shasta County Sheriff's Office (California): callers posing as deputies use public information to contact families of jail inmates, offering to get the relative released for a payment or claiming a warrant for missed jury duty; deputies never ask for money by phone"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "at",
+   "t": "Amstetten police (Lower Austria): callers posing as police or detectives, sometimes spoofing a police number or 133 on the display, say burglars are nearby so cash or jewellery must be handed over for safekeeping, or that a relative caused a serious accident and needs bail; real police never take valuables"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "pa",
+   "t": "Panama National Police (DIJ): a view-once photo/video/file from an unknown or foreign number; once opened, the sender says it was sent by mistake, accuses you of accessing confidential material and demands money transfers, threatening complaints or exposure to your family and contacts"
   }
  ],
  "safePhrases": [
