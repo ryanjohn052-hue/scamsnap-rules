@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-11T20:26",
+ "version": "2026-12-11T21:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1178,7 +1178,8 @@
   "dmvptk.com",
   "taunuscapital.org",
   "taunuscap.com",
-  "taunus-capital.ltd"
+  "taunus-capital.ltd",
+  "dmvkft.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1208,46 +1209,6 @@
   "34638632498"
  ],
  "recent": [
-  {
-   "d": "2026-12-08",
-   "c": "ky",
-   "t": "Cayman Airways: texts impersonating its Sir Turtle Rewards programme say your points expire on 10 December and link to a fake site (caymanairways[.]cam) that steals passwords, personal and card details; log in only at caymanairways.com"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "gb",
-   "t": "Humberside Police / FraudWatch: fake Cadbury Christmas gift box giveaway on Facebook Messenger and WhatsApp - answer questions, pick a box, share with five groups or 20 friends, then give your address and personal details on cadbury-premium[.]com"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "il",
-   "t": "Judea and Samaria District Police: a buyer answering an online ad for a luxury car sets a meeting in a remote village and drives off with it during a 'test drive'; also staged collisions where a thief takes valuables from the victim's car while they inspect the damage"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "us",
-   "t": "Detroit Police / Chase Bank (Michigan): a convincing phone call leads to the victim losing access to their WhatsApp account, which scammers then use to ask friends and family for money; police also warn of unsolicited calls asking for holiday charity donations"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "us",
-   "t": "Winneshiek County Sheriff's Office (Iowa): callers posing as Sheriff Dan Marx or his deputies talk about 'bond money', create urgency and ask for personal and financial information"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "us",
-   "t": "St. Louis County (Minnesota): AI-cloned voice of a son says he crashed while drunk and hurt people, then a fake bail bondsman demands bail money (about $8,400); hang up and call your relative directly"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "us",
-   "t": "Washington County Sheriff (Ohio): callers posing as AEP say your power will be shut off within the hour unless you pay immediately; hang up and call the number on your bill"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "us",
-   "t": "Chippewa County Sheriff's Office (Wisconsin): a caller calling himself 'Sergeant Walker' of the sheriff's office claims missed jury duty, a fine or a warrant and demands fees paid over the phone; the office never calls to collect payment"
-  },
   {
    "d": "2026-12-08",
    "c": "ph",
@@ -1957,6 +1918,46 @@
    "d": "2026-12-11",
    "c": "us",
    "t": "Wilbraham Police (Massachusetts): rise in SIM-swap fraud - criminals get your carrier to move your number to their SIM, intercept text codes and take over email (mainly Gmail/Google on Android), social media, bank and investment accounts; lock your SIM with your carrier and use strong MFA"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "us",
+   "t": "Sheridan Police (Arkansas): callers posing as detention officers ask families of inmates to send money 'to secure an inmate's release' via Red Dot, Cash App or Venmo; the jail never calls asking for bond payments"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "us",
+   "t": "Virginia State Police: after-hours callers spoofing the State Police main number pose as a detective (e.g. 'Detective Brown') investigating cryptocurrency; State Police have no such detectives - hang up"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "us",
+   "t": "Cedar Park Police (Texas): callers posing as ICE / federal immigration agents, spoofing the police non-emergency number, say there is a warrant for your arrest and push for money or personal and financial details"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "ca",
+   "t": "OPP (Ontario, Canada): callers posing as bank employees say your bank account has been compromised and pressure you to act; hang up and call the number on the back of your card"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "us",
+   "t": "Flint Downtown Development Authority (Michigan): texts and voicemails about 'overdue parking tickets' link to a fake copy of the Secretary of State website to take payment"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "us",
+   "t": "Fake DMV texts: 'Traffic citation notice. Your traffic citation requires prompt attention' send you to look-alike sites such as dmvkft.com to pay by a deadline"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "gb",
+   "t": "Ofcom (UK): Christmas wave of fake missed-delivery texts asking for a redelivery fee, fake giveaways, fake Amazon/PayPal account alerts, and 'Mum, I've broken my phone' texts from a supposed child on a new number"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "de",
+   "t": "Leutkirch police (Ravensburg area, Germany): shock call says a close relative is in hospital and urgently needs money for further treatment; a collector picked up several thousand euros in cash from a senior"
   }
  ],
  "safePhrases": [
