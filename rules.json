@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-11T05:25",
+ "version": "2026-12-11T06:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1199,16 +1199,6 @@
  "recent": [
   {
    "d": "2026-12-08",
-   "c": "ph",
-   "t": "Police Regional Office 6 / RACU-6 (Western Visayas, Philippines): people approach villagers saying an e-wallet account is needed to receive government aid, have them open accounts and hand over valid IDs and personal details, then take control of the accounts for further fraud"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "in",
-   "t": "Ludhiana Police (Punjab, India): fake digital wedding invitations on WhatsApp arrive as an app file (e.g. 'Wedding_invite.apk'); installing it lets attackers take over WhatsApp and drain bank accounts - never open .apk files from chats, report on 1930"
-  },
-  {
-   "d": "2026-12-08",
    "c": "de",
    "t": "Steinfurt police (Rheine, Germany): a woman posing as an officer from the local police station calls seniors' landlines saying their daughter caused a fatal accident and bail is needed; accomplices call the mobile with fake case numbers, then a courier collects cash and coins at home"
   },
@@ -1946,6 +1936,16 @@
    "d": "2026-12-10",
    "c": "us",
    "t": "Miami County Sheriff's Office (Ohio): callers posing as sheriff's deputies, sometimes calling victims at work, say you missed jury duty and must pay a fine or a warrant will be issued for your arrest; law enforcement never solicits money"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "de",
+   "t": "Regensburg criminal police (Donaustauf, Bavaria, Germany): call-centre fraudsters posing as doctors say a grandchild needs emergency surgery and demand money; a man then collects cash, jewellery and coins at the door (mid five-figure loss). A doctor never demands cash or valuables by phone"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "us",
+   "t": "Henry County Sheriff (Iowa): callers posing as agents of an 'Internet Crime Affairs' office claim your phone account was used to view illegal child abuse material and will be disconnected unless you file a 'police report' in Washington, D.C."
   }
  ],
  "safePhrases": [
