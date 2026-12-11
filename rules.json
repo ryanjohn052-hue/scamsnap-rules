@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-11T16:35",
+ "version": "2026-12-11T17:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1210,26 +1210,6 @@
  "recent": [
   {
    "d": "2026-12-08",
-   "c": "us",
-   "t": "Pittsburgh Police (Pennsylvania): spoofed calls showing 'Pittsburgh Police' use real officers' names, zone addresses and your past addresses, threaten immediate arrest over fake warrants, missed court dates or jury duty, and demand fines (sometimes over $5,000) or personal/financial details; police never call about warrants"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "us",
-   "t": "City of Des Moines (Iowa): fake email invoices posing as the Planning and Zoning Commission urge permit applicants to pay quickly by wire transfer to bank accounts the city does not use; the city never asks for wire transfers and bills only via its Customer Self Service Portal"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "ch",
-   "t": "Geneva cantonal police (Switzerland): before the holidays businesses, tradespeople and freelancers get fake contract cancellations (e.g. for an advertising contract never signed), invoices for unordered services, directory listings or subscription renewals asking them to sign or pay; don't pay when unsure"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "de",
-   "t": "Osthessen and Pforzheim police (Germany): callers posing as Sparkasse/bank staff claim a suspicious debit or that your bank card must be replaced, ask for your PIN by phone, then send a 'courier' to your door within minutes to collect the card; one 84-year-old lost 4,200 euros"
-  },
-  {
-   "d": "2026-12-08",
    "c": "de",
    "t": "Miesbach police (Bavaria, Germany): a caller posing as an officer of the local police station says there were break-ins in the neighbourhood and police must take 'measurements', tells the senior to put gold jewellery and cash in a pot outside the door for an 'officer' and stay in the living room; one woman lost about 100,000 euros"
   },
@@ -1957,6 +1937,26 @@
    "d": "2026-12-11",
    "c": "de",
    "t": "Landau police (Woerth am Rhein, Germany): phone message says you will be gifted 35,000 euros for a good cause but must first pay fees with Apple gift cards; an 85-year-old was stopped by her bank while withdrawing more cash"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "de",
+   "t": "Wesermarsch police (Elsfleth and Brake, Germany): people posing as collectors for the needy ask passers-by for a donation by bank card, then charge 900-1,000 euros or trigger contactless payments unnoticed; never hand over your card, check the amount"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "de",
+   "t": "Aurich/Wittmund police (Germany): 'Ghost Pairing' - fake photo or voting links ask for your phone number and the 8-digit WhatsApp code, linking the scammer's device; they then message your contacts with an emergency or online-banking problem asking for a quick transfer"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "de",
+   "t": "Karlsruhe police (Bruchsal, Germany): fake police officer says documents from a nearby burglary name your home as a target and your valuables must be photographed and documented, then sends a courier to collect them (an 18-year-old courier was arrested)"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "us",
+   "t": "Carmel Police (Putnam County, New York): 65 fraud reports - callers posing as your bank, the FBI or government agents say 'your money isn't safe', plus grandparent bail calls, fake tech support, gift-card demands and fake TikTok rental listings"
   }
  ],
  "safePhrases": [
