@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-11T09:18",
+ "version": "2026-12-11T10:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1174,7 +1174,10 @@
   "jcs-technologies24.com",
   "zeilenwerk.online",
   "herzogfinanz.com",
-  "dmvptk.com"
+  "dmvptk.com",
+  "taunuscapital.org",
+  "taunuscap.com",
+  "taunus-capital.ltd"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1204,11 +1207,6 @@
   "34638632498"
  ],
  "recent": [
-  {
-   "d": "2026-12-08",
-   "c": "es",
-   "t": "Policia Nacional (Aragon, Spain): fake job offers on social media promise high pay, remote work and instant hiring, sometimes in a known company's name, then move you to WhatsApp/Telegram where fake HR asks for a photo of your ID, Social Security number, bank details or upfront fees for training/equipment"
-  },
   {
    "d": "2026-12-08",
    "c": "za",
@@ -1930,14 +1928,19 @@
    "t": "Miami County Sheriff's Office (Ohio): callers posing as sheriff's deputies, sometimes calling victims at work, say you missed jury duty and must pay a fine or a warrant will be issued for your arrest; law enforcement never solicits money"
   },
   {
-   "d": "2026-12-11",
-   "c": "de",
-   "t": "Regensburg criminal police (Donaustauf, Bavaria, Germany): call-centre fraudsters posing as doctors say a grandchild needs emergency surgery and demand money; a man then collects cash, jewellery and coins at the door (mid five-figure loss). A doctor never demands cash or valuables by phone"
-  },
-  {
    "d": "2026-12-10",
    "c": "us",
    "t": "Henry County Sheriff (Iowa): callers posing as agents of an 'Internet Crime Affairs' office claim your phone account was used to view illegal child abuse material and will be disconnected unless you file a 'police report' in Washington, D.C."
+  },
+  {
+   "d": "2026-12-10",
+   "c": "pa",
+   "t": "Panama National Police (DIJ): a view-once photo/video/file from an unknown or foreign number; once opened, the sender says it was sent by mistake, accuses you of accessing confidential material and demands money transfers, threatening complaints or exposure to your family and contacts"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "de",
+   "t": "Regensburg criminal police (Donaustauf, Bavaria, Germany): call-centre fraudsters posing as doctors say a grandchild needs emergency surgery and demand money; a man then collects cash, jewellery and coins at the door (mid five-figure loss). A doctor never demands cash or valuables by phone"
   },
   {
    "d": "2026-12-11",
@@ -1950,9 +1953,9 @@
    "t": "Amstetten police (Lower Austria): callers posing as police or detectives, sometimes spoofing a police number or 133 on the display, say burglars are nearby so cash or jewellery must be handed over for safekeeping, or that a relative caused a serious accident and needs bail; real police never take valuables"
   },
   {
-   "d": "2026-12-10",
-   "c": "pa",
-   "t": "Panama National Police (DIJ): a view-once photo/video/file from an unknown or foreign number; once opened, the sender says it was sent by mistake, accuses you of accessing confidential material and demands money transfers, threatening complaints or exposure to your family and contacts"
+   "d": "2026-12-11",
+   "c": "de",
+   "t": "BaFin (Germany): fake investment offers misusing the name of the licensed Frankfurt firm Taunus Capital Management AG via look-alike sites taunuscapital.org, taunuscap.com and taunus-capital.ltd; do not send money, ID documents or 'recovery' fees"
   }
  ],
  "safePhrases": [
