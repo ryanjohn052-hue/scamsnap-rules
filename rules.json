@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-11T17:30",
+ "version": "2026-12-11T18:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1210,16 +1210,6 @@
  "recent": [
   {
    "d": "2026-12-08",
-   "c": "de",
-   "t": "Miesbach police (Bavaria, Germany): a caller posing as an officer of the local police station says there were break-ins in the neighbourhood and police must take 'measurements', tells the senior to put gold jewellery and cash in a pot outside the door for an 'officer' and stay in the living room; one woman lost about 100,000 euros"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "gb",
-   "t": "Avon and Somerset Police (UK): callers posing as its officers say your data is compromised, your bank account is at risk or your details are linked to crime (sometimes citing an arrested suspect and a case reference) and push you to move money to a 'safe account', withdraw cash, buy gift cards or hand over bank cards"
-  },
-  {
-   "d": "2026-12-08",
    "c": "us",
    "t": "Grand Haven Department of Public Safety (Michigan): texts posing as state DMV offices claim unpaid traffic or parking tickets and threaten to suspend your license, registration or driving privileges unless you pay immediately via a link and give personal/financial details"
   },
@@ -1957,6 +1947,16 @@
    "d": "2026-12-11",
    "c": "us",
    "t": "Carmel Police (Putnam County, New York): 65 fraud reports - callers posing as your bank, the FBI or government agents say 'your money isn't safe', plus grandparent bail calls, fake tech support, gift-card demands and fake TikTok rental listings"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "ch",
+   "t": "Geneva police (Switzerland): recruiters, often abroad, approach teenagers and young adults on social media and messaging apps with 'quick money' job offers or favours that are really collecting bank cards, cash or jewellery from victims of fake-police and fake-bank-adviser fraud; over 100 couriers arrested this year"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "us",
+   "t": "Winnebago County Sheriff's Office (Wisconsin): caller calling himself 'Sergeant Walker' says you missed a jury duty summons and demands payment, apparently in gift cards; no such sergeant exists and police never call demanding payment to resolve a warrant"
   }
  ],
  "safePhrases": [
