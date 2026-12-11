@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-11T08:33",
+ "version": "2026-12-11T09:18",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1093,7 +1093,15 @@
   "konfirmoni të dhënat e kartës",
   "wedding_invite.apk",
   "looking for 121 new staff members",
-  "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember"
+  "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember",
+  "בצפייה בחומרים אסורים",
+  "צפייה בתכנים בלתי חוקיים",
+  "чтобы её не посадили",
+  "чтобы его не посадили",
+  "nennen sie mir den code",
+  "und nennen mir den code",
+  "te envié ese archivo por error",
+  "te envié un archivo por error"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1164,7 +1172,6 @@
   "damado24.de",
   "jcl-technologies.de",
   "jcs-technologies24.com",
-  "fines-go.eu.cc",
   "zeilenwerk.online",
   "herzogfinanz.com",
   "dmvptk.com"
@@ -1959,102 +1966,102 @@
  ],
  "qa": [
   {
-   "t": "משטרת ישראל - יחידת הסייבר להב 433: זוהתה צפייה בתכנים בלתי חוקיים מהמכשיר שלך. עליך להשיב תוך 72 שעות לכתובת המייל המצורפת, אחרת יוגש נגדך כתב אישום.",
+   "t": "משטרת ישראל: נרשם לחובתך דוח תנועה שטרם שולם. אם החוב לא יוסדר תוך 24 שעות התיק יועבר לבית המשפט לתעבורה. לתשלום: https://gov-il-fines.top/pay",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "Hostpoint: Nehmen Sie an unserer Kundenumfrage teil und erhalten Sie eine Belohnung. Sie zahlen nur die Versandkosten von 2 CHF: https://hostpoint-umfrage.com",
-   "e": "scam",
-   "c": "CH"
-  },
-  {
-   "t": "Hier ist Kriminalhauptkommissar Becker, Polizei Berlin. Sie sind in einen Betrugsfall verwickelt. Um eine Festnahme zu vermeiden, zahlen Sie 1.500 Euro in Gutscheincodes und senden Sie mir die Codes hier.",
-   "e": "scam",
-   "c": "AT"
-  },
-  {
-   "t": "Здравствуйте! Вы добавлены в закрытый клуб инвесторов. Наш аналитик дает сигналы по американским акциям с доходом до 40% в неделю. Для участия переведите 1 000 ₪ куратору группы.",
+   "t": "היי, האחיינית שלי משתתפת בתחרות ריקוד ומי שמקבלת הכי הרבה קולות זוכה במלגה. אפשר להצביע לה? https://vote-dance26.site לוקח שנייה 🙏",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "بنك هبوعليم: تم رصد محاولة دخول مشبوهة إلى حسابك. لتأمين الحساب أدخل رمز التحقق الذي وصلك عبر الرابط: https://hapoalim-secure.info",
+   "t": "אמא, זה המספר החדש שלי, הטלפון נפל לי למים. את יכולה להעביר לי 3,200 ₪ בביט? אחזיר לך מחר, אין לי גישה לבנק",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "ሰላም አባዬ፣ ይሄ አዲሱ ቁጥሬ ነው። የድሮው ስልኬ ጠፋ። አስቸኳይ ክፍያ አለብኝ፣ 1,500 ሼቄል በፔይቦክስ ልትልክልኝ ትችላለህ?",
+   "t": "Битуах Леуми: вам положена единовременная выплата 1 850 ₪. Для получения подтвердите данные банковского счёта по ссылке: https://btl-gov.info/ru",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "Sorry, the call keeps freezing on your side – install this quick fix and rejoin: https://zoom-fix-update.com/install",
+   "t": "التأمين الوطني: لديك مستحقات غير مستلمة بقيمة 1,620 ش.ج. لاستلام المبلغ يرجى تحديث تفاصيل حسابك البنكي وبطاقة الائتمان عبر الرابط: https://btl-gov-il.site",
    "e": "scam",
-   "c": "US"
+   "c": "IL"
   },
   {
-   "t": "La Anónima te regala una canasta navideña 🎄 Participá respondiendo la encuesta antes de las 23:59: https://laanonima-navidad.com",
+   "t": "N26: Handlungsbedarf – Aktualisieren Sie Ihre Daten bis zum 12. Dezember. Aufgrund neuer EU-Vorgaben wird Ihr Kontozugang sonst eingeschränkt: https://n26-kundendaten.com",
    "e": "scam",
-   "c": "AR"
+   "c": "DE"
   },
   {
-   "t": "בנק הפועלים: בוצע חיוב בכרטיס המסתיים ב-4417 בסך 289.90 ₪ בשופרסל. אם לא ביצעת את הפעולה, פנה לבנק במספר שבגב הכרטיס.",
+   "t": "Hier ist die Sicherheitsabteilung Ihrer Sparkasse. Wir haben eine unberechtigte Abbuchung über 4.870 € festgestellt. Um sie zu stornieren, erzeugen Sie bitte in Ihrer App eine Freigabe und nennen mir den Code.",
+   "e": "scam",
+   "c": "DE"
+  },
+  {
+   "t": "This is DC Harris from Avon and Somerset Police, reference AS-44812. A suspect we arrested had your bank details. To protect your savings, move them to the safe account I'll give you now.",
+   "e": "scam",
+   "c": "GB"
+  },
+  {
+   "t": "דואר ישראל: החבילה RR123456789IL ממתינה לך בסניף הדואר ברחוב הרצל 25 עד ה-20.12. יש להציג תעודה מזהה באיסוף.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "קוד האימות שלך ל-gov.il הוא 318554. אין למסור קוד זה לאיש, גם לא לנציגי הממשלה.",
+   "t": "בנק הפועלים: בוצעה עסקה בכרטיס המסתיים ב-4821 בסך 189.90 ₪ בשופרסל. אם לא ביצעת עסקה זו, פנה אלינו דרך האפליקציה.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "Sparkasse: Neue Anmeldung in der S-App auf einem iPhone. Waren Sie das? Dann ist keine Aktion erforderlich.",
+   "t": "חברת החשמל: החשבון לתקופה 10-11/2026 בסך 389.70 ₪ זמין באתר ובאפליקציה ויחויב בהוראת קבע ב-17.12.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "Битуах Леуми: пособие на детей за декабрь перечислено на ваш банковский счёт. Подробности в личном кабинете на сайте.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "كلاليت: تذكير بموعدك عند طبيب العائلة يوم الأحد 13.12 الساعة 10:20 في عيادة الناصرة. لإلغاء الموعد أرسل 0",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "Sparkasse: Neue Anmeldung in der App Sparkasse auf einem iPhone. Waren Sie das? Dann ist keine Aktion erforderlich.",
    "e": "legit",
    "c": "DE"
   },
   {
-   "t": "Österreichische Post: Ihr Paket konnte nicht zugestellt werden und liegt ab morgen 14:00 in der Post-Geschäftsstelle 1070 Wien zur Abholung bereit.",
+   "t": "A1: Ihre Rechnung für November über 29,90 € ist verfügbar und wird am 15.12. von Ihrem Konto abgebucht.",
    "e": "legit",
    "c": "AT"
   },
   {
-   "t": "Банк Дисконт: на ваш счет поступила зарплата 9 412 ₪. Никаких действий не требуется.",
+   "t": "BBVA: Has recibido una transferencia de 250,00 € de MARIA LOPEZ. Consulta tu saldo en la app.",
    "e": "legit",
+   "c": "ES"
+  },
+  {
+   "t": "תתקשר אליי דחוף",
+   "e": "unclear",
    "c": "IL"
   },
   {
-   "t": "بيت: أحمد خطيب حوّل لك 120 ₪ مقابل \"بنزين الرحلة\". المبلغ موجود في حسابك.",
-   "e": "legit",
-   "c": "IL"
+   "t": "https://bit.ly/3xK9mQz",
+   "e": "unclear",
+   "c": "XX"
   },
   {
-   "t": "የእስራኤል ፖስታ፦ እሽግዎ ቁጥር RR778812345IL ቅርንጫፍ ደርሷል። እስከ 20.12 ድረስ መታወቂያ ይዘው ይውሰዱ።",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "Amazon: Your refund of $23.49 for 'phone case' has been issued to your Visa. It may take 3-5 business days to appear.",
-   "e": "legit",
-   "c": "US"
-  },
-  {
-   "t": "Ruf mich bitte zurück",
+   "t": "Ruf mich bitte zurück, ist wichtig.",
    "e": "unclear",
    "c": "DE"
   },
   {
-   "t": "https://bit.ly/3xQk9Lm",
-   "e": "unclear",
-   "c": "world"
-  },
-  {
-   "t": "مين معي؟",
-   "e": "unclear",
-   "c": "IL"
-  },
-  {
-   "t": "תחזור אליי בהקדם בבקשה",
+   "t": "ደውልልኝ አስቸኳይ ነው",
    "e": "unclear",
    "c": "IL"
   }
