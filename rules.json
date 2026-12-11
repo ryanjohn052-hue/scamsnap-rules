@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-11T01:30",
+ "version": "2026-12-11T02:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1199,11 +1199,6 @@
  "recent": [
   {
    "d": "2026-12-08",
-   "c": "us",
-   "t": "Laurel County Sheriff (Kentucky): a man posing as a courier for a local bank comes to the victim's home 'on behalf of the bank' to collect cash (attempted $22,000) after a fake bank-fraud call; banks never send couriers to collect money"
-  },
-  {
-   "d": "2026-12-08",
    "c": "kz",
    "t": "National Bank of Kazakhstan: people posing as National Bank staff offer loans, send fake documents on NBK letterhead with leaders' names and forged seals, then ask for an arrangement fee plus personal and bank details; the National Bank never issues loans to citizens"
   },
@@ -1946,6 +1941,11 @@
    "d": "2026-12-10",
    "c": "us",
    "t": "Glasgow Police (Kentucky): caller posing as 'Sgt. Hunter' of a non-existent 'Glasgow Sheriff's Office' demands payment to clear a summons or warrant; police never take such payments by phone"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "us",
+   "t": "Clark County Sheriff's Office (Ohio): callers using the names of the sheriff and other staff say the sheriff's office is looking for you to pay money or that you missed jury duty; do not call back or give any information"
   }
  ],
  "safePhrases": [
