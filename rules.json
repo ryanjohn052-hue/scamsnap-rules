@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-11T14:35",
+ "version": "2026-12-11T15:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1101,7 +1101,8 @@
   "nennen sie mir den code",
   "und nennen mir den code",
   "te envié ese archivo por error",
-  "te envié un archivo por error"
+  "te envié un archivo por error",
+  "easybank mobilfunknummer noch nicht bestätigt"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1207,26 +1208,6 @@
   "34638632498"
  ],
  "recent": [
-  {
-   "d": "2026-12-08",
-   "c": "za",
-   "t": "Cape Town CBD (South Africa): well-dressed men posing as officials tell tourists an entrance fee, tourism tax or free 'permit' is needed (street closed for filming/VIP visit), take their bank card on a card-machine-like device and steal PINs; one couple lost about R200,000"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "ca",
-   "t": "Thunder Bay Police (Ontario): phone calls ask residents to donate to a fake teddy bear fundraiser; give no payment details, hang up and report"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "us",
-   "t": "Xcel Energy / La Crosse-area police (Wisconsin): callers posing as Xcel staff demand immediate payment of a past-due bill by prepaid debit card or service will be disconnected, and may ask for personal or financial details; Xcel never requires prepaid cards"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "pt",
-   "t": "PSP police (Portugal): fake-accident scam - someone claims you hit their car (often while reversing in shopping-centre car parks) or broke their phone/glasses, and pressures you to pay cash or by a portable card terminal on the spot without police or insurance"
-  },
   {
    "d": "2026-12-08",
    "c": "de",
@@ -1956,6 +1937,26 @@
    "d": "2026-12-11",
    "c": "de",
    "t": "Rhein-Sieg police (Hennef, Germany): Russian-speaking caller posing as police persuades a senior to hand over 20,000 euros in cash; real police never collect money or valuables"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "at",
+   "t": "Verbraucherzentrale phishing radar: emails posing as easybank say your registered mobile number is not yet confirmed and access may be restricted from 15 December, pushing you to 'confirm' it via a link to a fake banking page"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "de",
+   "t": "Aalen criminal police (Ostalbkreis, Lorch, Germany): newspaper ads offer to buy gold at 25% above the daily price; sellers get little or no cash on the spot, the promised bank transfer for the rest never arrives and the shop is then closed (over 140,000 euros lost)"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "de",
+   "t": "Nienburg/Schaumburg police (Germany): WhatsApp messages from an unknown number address you by your real first name, pose as your child with a new number because the old phone is broken, and then ask for a bank transfer"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "us",
+   "t": "Indiana State Police (Goshen, Nappanee, Crawfordsville): callers, texts or emails posing as the FDIC or other agencies say your money is needed for a 'sting operation', a fraud investigation or a relative's medical issue, and have you withdraw 10,000-50,000 dollars in cash for a courier"
   }
  ],
  "safePhrases": [
