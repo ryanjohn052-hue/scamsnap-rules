@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-11T21:40",
+ "version": "2026-12-11T22:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1211,16 +1211,6 @@
  "recent": [
   {
    "d": "2026-12-08",
-   "c": "ph",
-   "t": "RACU-6 police (Western Visayas, Philippines): strangers tell villagers they need an e-wallet to receive government aid, collect their valid IDs and personal details to open accounts, then take over the accounts for further fraud"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "gb",
-   "t": "Lincolnshire Police (UK): callers claiming to be from Stamford Police Station say you are a victim of cyber fraud and push you to move money, hand cash/cards to a courier, give bank details or PIN, or buy gift cards"
-  },
-  {
-   "d": "2026-12-08",
    "c": "de",
    "t": "Heilbronn-area police (Untereisesheim, Creglingen, Germany): 'false doctor' shock call says your daughter has cancer and needs an expensive experimental medicine from abroad (up to 100,000 euros); a collector then comes to take cash and valuables"
   },
@@ -1958,6 +1948,16 @@
    "d": "2026-12-11",
    "c": "de",
    "t": "Leutkirch police (Ravensburg area, Germany): shock call says a close relative is in hospital and urgently needs money for further treatment; a collector picked up several thousand euros in cash from a senior"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "de",
+   "t": "Borken police (Germany): fraudsters posing as carpet dealers use convincing, emotional pretexts to get into homes, and thefts follow; let no one in"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "us",
+   "t": "North Palm Beach Police (Florida): callers posing as police say an outstanding warrant needs immediate cash to avoid arrest and have you drop the cash in a 'no-contact deposit box' ($6,900 lost); police never demand cash to clear a warrant"
   }
  ],
  "safePhrases": [
