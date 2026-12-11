@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-11T15:30",
+ "version": "2026-12-11T16:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1210,21 +1210,6 @@
  "recent": [
   {
    "d": "2026-12-08",
-   "c": "de",
-   "t": "Rhein-Neckar-Kreis police (Bruehl, Germany): a stranger outside a supermarket shows a baby photo, says he has no money for baby milk powder and asks you to buy it; he then returns the goods to the store for cash - don't hand over money or goods to emotional stories"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "gr",
-   "t": "AADE (Greek tax authority): after a cyberattack on government systems, fake emails and SMS ask you to follow a link and change your Taxisnet password, stealing logins; use only myaade.gov.gr / aade.gr"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "us",
-   "t": "Indiana State Police (Bremen post): callers impersonating government officials convince victims to withdraw large amounts of cash and hand it to a courier who comes to collect it; no agency collects cash by courier"
-  },
-  {
-   "d": "2026-12-08",
    "c": "us",
    "t": "Pittsburgh Police (Pennsylvania): spoofed calls showing 'Pittsburgh Police' use real officers' names, zone addresses and your past addresses, threaten immediate arrest over fake warrants, missed court dates or jury duty, and demand fines (sometimes over $5,000) or personal/financial details; police never call about warrants"
   },
@@ -1957,6 +1942,21 @@
    "d": "2026-12-11",
    "c": "us",
    "t": "Indiana State Police (Goshen, Nappanee, Crawfordsville): callers, texts or emails posing as the FDIC or other agencies say your money is needed for a 'sting operation', a fraud investigation or a relative's medical issue, and have you withdraw 10,000-50,000 dollars in cash for a courier"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "de",
+   "t": "North Hesse police (Witzenhausen and Frankenberg, Germany): caller posing as a bank employee says your bank card and PIN must be exchanged and a courier will collect them; a man comes to the door, takes the card and money is withdrawn - banks never collect cards or PINs at home"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "de",
+   "t": "Oberbergischer Kreis police (Engelskirchen, Germany): criminals take over WhatsApp/messenger accounts (reportedly even via a zero-click flaw) and message the owner's partner and contacts in their name asking for a money transfer for an emergency - call the person on a known number first"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "de",
+   "t": "Landau police (Woerth am Rhein, Germany): phone message says you will be gifted 35,000 euros for a good cause but must first pay fees with Apple gift cards; an 85-year-old was stopped by her bank while withdrawing more cash"
   }
  ],
  "safePhrases": [
