@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-11T06:30",
+ "version": "2026-12-11T07:28",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1200,11 +1200,6 @@
   {
    "d": "2026-12-08",
    "c": "de",
-   "t": "Steinfurt police (Rheine, Germany): a woman posing as an officer from the local police station calls seniors' landlines saying their daughter caused a fatal accident and bail is needed; accomplices call the mobile with fake case numbers, then a courier collects cash and coins at home"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "de",
    "t": "Warendorf police (Telgte, Germany): websites promise commissions for writing hotel reviews, but the earnings are only 'paid out' after you first pay a fee; criminals aimed for several thousand euros"
   },
   {
@@ -1946,6 +1941,11 @@
    "d": "2026-12-10",
    "c": "us",
    "t": "Henry County Sheriff (Iowa): callers posing as agents of an 'Internet Crime Affairs' office claim your phone account was used to view illegal child abuse material and will be disconnected unless you file a 'police report' in Washington, D.C."
+  },
+  {
+   "d": "2026-12-11",
+   "c": "us",
+   "t": "Shasta County Sheriff's Office (California): callers posing as deputies use public information to contact families of jail inmates, offering to get the relative released for a payment or claiming a warrant for missed jury duty; deputies never ask for money by phone"
   }
  ],
  "safePhrases": [
