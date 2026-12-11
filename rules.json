@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-11T11:27",
+ "version": "2026-12-11T12:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1209,11 +1209,6 @@
  "recent": [
   {
    "d": "2026-12-08",
-   "c": "ke",
-   "t": "HELB (Kenya Higher Education Loans Board): fraudsters ask students for Ksh500 to speed up loan processing/disbursement, plus fake agents, fake HELB social pages and calls asking for PINs/passwords; HELB charges no application or acceleration fees"
-  },
-  {
-   "d": "2026-12-08",
    "c": "ru",
    "t": "Russian MVD cybercrime unit: hijacked Telegram accounts create a group with the owner's contacts and post a request to 'vote' for a contest entrant or professional rating; the link is phishing to steal Telegram logins, with bots faking reactions and 'successful vote' screenshots"
   },
@@ -1956,6 +1951,11 @@
    "d": "2026-12-11",
    "c": "de",
    "t": "Ratzeburg police (Geesthacht, Germany): caller posing as a bank employee says your account was hacked and 'security measures' are needed; a stranger collects your bank card and PIN at the door, and a second call says your cash is also at risk and must be handed over too"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "de",
+   "t": "Nienburg/Schaumburg police (Obernkirchen, Germany): callers speaking Russian pose as police and bank staff, then a fake Bundeskriminalamt officer, say your bank deposits are no longer safe, swear you to secrecy and have you withdraw cash and hand it to a stranger (here in a supermarket car park); police and banks never collect money"
   }
  ],
  "safePhrases": [
