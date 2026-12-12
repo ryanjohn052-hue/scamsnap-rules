@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-12T17:35",
+ "version": "2026-12-12T18:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1217,11 +1217,6 @@
  "recent": [
   {
    "d": "2026-12-09",
-   "c": "at",
-   "t": "Carinthia police (Klagenfurt, Austria): messenger texts from an unknown number posing as a German police officer say you are involved in a fraud case and must pay (e.g. 1,500 euros) in gift-card codes to avoid arrest, followed by repeated new demands"
-  },
-  {
-   "d": "2026-12-09",
    "c": "us",
    "t": "Eugene Police (Oregon): callers posing as FBI agents say a warrant can be cleared by paying, or as bank fraud investigators say a bank employee is a criminal and ask you to help; you are told to withdraw large cash sums that an unwitting Uber/rideshare 'courier' picks up"
   },
@@ -1964,6 +1959,11 @@
    "d": "2026-12-12",
    "c": "us",
    "t": "Knox County (Indiana): callers posing as the Knox County Chamber of Commerce demand immediate payment for advertising, pushing gift cards or cryptocurrency - hang up and call the Chamber's known number"
+  },
+  {
+   "d": "2026-12-12",
+   "c": "de",
+   "t": "Munich police (Milbertshofen, Bavaria, Germany): caller posing as a police officer says there were burglaries in your neighbourhood and an arrested gang carried a note with your name, so your valuables must be 'secured'; a 74-year-old handed gold worth a low six-figure sum to a collector - police never ask for money or valuables"
   }
  ],
  "safePhrases": [
