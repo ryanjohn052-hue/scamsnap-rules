@@ -320,8 +320,20 @@ async function isReviewAccount(uid, env) {
 }
 async function statusOf(uid, env, fresh, now) {
   const acct = env.MG_KV ? await accountOf(env, uid) : null;
-  return { account: acct ? { id: uid, email: acct.email || null, device: !!acct.device } : null, ...(await access(uid, env, fresh, now)) };
+  const a = await access(uid, env, fresh, now);
+  const out = { account: acct ? { id: uid, email: acct.email || null, device: !!acct.device } : null, ...a };
+  // 1.9.13 free + Pro: after the trial, checking by hand stays free; deep AI checks are limited per day.
+  if (!a.access && env.MG_KV) out.free = { aiDay: FREE_AI_DAY, aiLeft: Math.max(0, FREE_AI_DAY - await freeAiUsed(env, uid, now)) };
+  return out;
 }
+
+// ---------- 1.9.13 free tier ----------
+// Without a trial or subscription: link / domain / token checks stay open (lists, cheap); the AI check runs
+// up to FREE_AI_DAY times a day per account. Automatic protection, family plan and voice stay Pro.
+export const FREE_AI_DAY = 3;
+const FREE_PATHS = ['/check', '/reported', '/domain', '/token'];
+const freeAiKey = (uid, now) => 'fai:' + uid + ':' + new Date(now).toISOString().slice(0, 10);
+async function freeAiUsed(env, uid, now) { return parseInt(await env.MG_KV.get(freeAiKey(uid, now)) || '0', 10) || 0; }
 
 // ---------- safe link following: no internal addresses, no odd ports or schemes, max 5 hops ----------
 const RESERVED_TLD = /\.(invalid|test|example|localhost|local|internal|lan|home|corp|intranet|onion|arpa)$/i;
@@ -2311,10 +2323,26 @@ export async function handle(req, env, deps = {}) {
 
   // Everything below runs paid services: the account must have an active trial or subscription.
   const a = await access(uid, env, false, now);
-  if (!a.access) return json({ error: 'locked', trial: a.trial, sub: { active: false, why: a.sub.why } }, 402);
+  let freeAi = null;
+  if (!a.access) {
+    const locked = (extra) => json({ error: 'locked', trial: a.trial, sub: { active: false, why: a.sub.why }, ...extra }, 402);
+    if (legacy || !env.MG_KV) return locked();
+    if (path.endsWith('/analyze')) {
+      const used = await freeAiUsed(env, uid, now);
+      if (used >= FREE_AI_DAY) return locked({ free: { aiDay: FREE_AI_DAY, aiLeft: 0 } });
+      freeAi = used + 1;
+    } else if (!FREE_PATHS.some(x => path.endsWith(x))) return locked();
+  }
   if (!await underLimits(uid, ip)) return json({ error: 'busy' }, 429);
 
-  if (path.endsWith('/analyze')) { const r = await analyze(body, env, { ...deps, uid }); return json(r.body, r.status); }
+  if (path.endsWith('/analyze')) {
+    const r = await analyze(body, env, { ...deps, uid });
+    if (freeAi !== null && r.status === 200) {          // count only checks that ran
+      await env.MG_KV.put(freeAiKey(uid, now), String(freeAi), { expirationTtl: 2 * 86400 });
+      r.body = { ...r.body, free: { aiDay: FREE_AI_DAY, aiLeft: Math.max(0, FREE_AI_DAY - freeAi) } };
+    }
+    return json(r.body, r.status);
+  }
   if (path.endsWith('/voice')) { const r = await transcribe(body, env, deps); return json(r.body, r.status); }
   if (path.endsWith('/ask')) { const r = await ask(body, env, deps); return json(r.body, r.status); }
   if (path.endsWith('/ai')) {                                    // app builds up to 1.1
