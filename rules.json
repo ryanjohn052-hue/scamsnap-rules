@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-12T18:25",
+ "version": "2026-12-12T21:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1218,11 +1218,6 @@
   {
    "d": "2026-12-09",
    "c": "us",
-   "t": "Eugene Police (Oregon): callers posing as FBI agents say a warrant can be cleared by paying, or as bank fraud investigators say a bank employee is a criminal and ask you to help; you are told to withdraw large cash sums that an unwitting Uber/rideshare 'courier' picks up"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "us",
    "t": "Cortland Police (New York): callers posing as officers phone businesses asking for a named employee, claim missed jury duty, a warrant or a registration issue, and demand immediate payment in cash via a store barcode/QR code to avoid arrest; may use real officers' names and spoofed police caller ID"
   },
   {
@@ -1964,6 +1959,11 @@
    "d": "2026-12-12",
    "c": "de",
    "t": "Munich police (Milbertshofen, Bavaria, Germany): caller posing as a police officer says there were burglaries in your neighbourhood and an arrested gang carried a note with your name, so your valuables must be 'secured'; a 74-year-old handed gold worth a low six-figure sum to a collector - police never ask for money or valuables"
+  },
+  {
+   "d": "2026-12-12",
+   "c": "us",
+   "t": "St. Lucie County Sheriff (Florida): after recent flooding, callers claiming to be with the State Emergency Response Team offer help getting disaster assistance, then ask for personal or financial details and upfront fees; government disaster relief never charges fees"
   }
  ],
  "safePhrases": [
