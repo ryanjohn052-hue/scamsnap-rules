@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-12T10:50",
+ "version": "2026-12-12T11:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1217,21 +1217,6 @@
   {
    "d": "2026-12-09",
    "c": "us",
-   "t": "Macon County EMA / Sheriff (Alabama) after an EF2 tornado: people offering storm repair or debris cleanup demand cash up front without documentation or a licence; verify the contractor is licensed before paying"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "de",
-   "t": "Schwaben Nord police (Oettingen, Bavaria): shock call says your daughter caused a fatal traffic accident and bail (Kaution) must be paid to avoid prison, with a crying 'daughter' in the background; a man then collects cash and valuables at your home"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "fr",
-   "t": "Orne gendarmerie (France): before the holidays, fake delivery SMS/emails ask for fees or card details, and fake gendarmes call saying your bank card was hacked, then send a 'courier' to collect the card and PIN; never hand over cards or codes, call 17"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "us",
    "t": "Massachusetts RMV: renewed texts and voicemails claim you owe money for outstanding violations, framed as a 'final notice' threatening license or registration suspension; the RMV does not demand payment by text - use mass.gov/RMV"
   },
   {
@@ -1925,6 +1910,11 @@
    "t": "Hertfordshire Police (UK): calls and emails made to look genuine, from fake Herts officers who know your name, claim to investigate stolen identity or cryptocurrency scams and ask for bank details, PIN or for your bank cards to be sent by courier or taxi"
   },
   {
+   "d": "2026-12-11",
+   "c": "de",
+   "t": "Rheingau-Taunus police (Kiedrich, Hesse, Germany): caller posing as a police officer tells a senior her son hit a child with his car and must pay several thousand euros; police never collect money or valuables - hang up"
+  },
+  {
    "d": "2026-12-12",
    "c": "us",
    "t": "Clark County Sheriff's Office (Indiana): callers posing as your bank ask about 'suspicious transactions' in other states, then a fake FBI agent tells you to withdraw cash and pack it in a box as 'evidence' for a driver to pick up, and gives you a login to a fake website showing your 'funds'"
@@ -1950,11 +1940,6 @@
    "t": "Taylor County Sheriff's Office (Texas): callers posing as the sheriff's office demand payment for an ankle monitor or threaten arrest over missed jury duty or a warrant, asking for payment by phone or bitcoin; scam calls tied to 325-525-2554"
   },
   {
-   "d": "2026-12-11",
-   "c": "de",
-   "t": "Rheingau-Taunus police (Kiedrich, Hesse, Germany): caller posing as a police officer tells a senior her son hit a child with his car and must pay several thousand euros; police never collect money or valuables - hang up"
-  },
-  {
    "d": "2026-12-12",
    "c": "au",
    "t": "Australia: after December data breaches at Woolworths, Australia Post, Bunnings and others, expect texts, emails and calls posing as these firms or your bank offering refunds, bonus reward points or discounts, or 'checking a suspicious transaction', using your real details to get card or login data; the firms never ask for passwords or bank details"
@@ -1963,6 +1948,21 @@
    "d": "2026-12-12",
    "c": "nl",
    "t": "Dutch police (Achterhoek, Schiedam, spreading nationally): fake charity collectors outside supermarkets, posing for a foundation for disabled, deaf or blind children, ask older shoppers for a small donation by QR code, but the payment takes far more (1,000-2,000 euros)"
+  },
+  {
+   "d": "2026-12-12",
+   "c": "us",
+   "t": "Burleson County Sheriff (Texas): callers tell families of jail inmates the jail is full and the relative will be fitted with an ankle monitor and released at once if they send $400 via Cash App, Chime, Venmo or gift cards; the jail never calls to collect money"
+  },
+  {
+   "d": "2026-12-12",
+   "c": "de",
+   "t": "Saalfeld police (Thuringia, Germany): a man in orange clothing posing as a German Red Cross (DRK) membership canvasser, with a fake ID and a donation box, collects cash donations door to door; real DRK canvassers accept no cash or goods"
+  },
+  {
+   "d": "2026-12-12",
+   "c": "de",
+   "t": "Gera police (Berga-Wuenschendorf, Thuringia, Germany): shock call says your son caused a traffic accident and will go to prison unless you hand over valuables; a pensioner gave gold and silver coins worth about 40,000 euros to a young courier calling himself 'Herr Kowalski'"
   }
  ],
  "safePhrases": [
