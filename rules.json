@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-12T05:35",
+ "version": "2026-12-12T06:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1213,16 +1213,6 @@
   {
    "d": "2026-12-09",
    "c": "de",
-   "t": "Maerkischer Kreis police (Menden, Germany): a WhatsApp message seemingly from a friend asks for money by instant transfer; the account was hijacked via a fake voting link ('Ghost Pairing' links the scammer's computer) or cloned under the friend's profile name - call the friend before paying"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "de",
-   "t": "Steinfurt police (Rheine, Germany): a caller using the real first name of a granddaughter says she is in hospital with severe Corona and urgently needs a lung machine, asks if you can help; a man then comes to the door to collect cash and jewellery"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "de",
    "t": "Schifferstadt police (Neuhofen, Rhineland-Palatinate): rising calls claiming there have been burglaries in your neighbourhood, pressuring seniors to transfer large sums or hand over money and valuables for safekeeping"
   },
   {
@@ -1959,6 +1949,16 @@
    "d": "2026-12-12",
    "c": "us",
    "t": "Taylor County Sheriff's Office (Texas): callers posing as the sheriff's office demand payment for an ankle monitor or threaten arrest over missed jury duty or a warrant, asking for payment by phone or bitcoin; scam calls tied to 325-525-2554"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "de",
+   "t": "Rheingau-Taunus police (Kiedrich, Hesse, Germany): caller posing as a police officer tells a senior her son hit a child with his car and must pay several thousand euros; police never collect money or valuables - hang up"
+  },
+  {
+   "d": "2026-12-12",
+   "c": "au",
+   "t": "Australia: after December data breaches at Woolworths, Australia Post, Bunnings and others, expect texts, emails and calls posing as these firms or your bank offering refunds, bonus reward points or discounts, or 'checking a suspicious transaction', using your real details to get card or login data; the firms never ask for passwords or bank details"
   }
  ],
  "safePhrases": [
