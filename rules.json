@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-12T09:23",
+ "version": "2026-12-12T09:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1216,11 +1216,6 @@
  "recent": [
   {
    "d": "2026-12-09",
-   "c": "de",
-   "t": "Schifferstadt police (Neuhofen, Rhineland-Palatinate): rising calls claiming there have been burglaries in your neighbourhood, pressuring seniors to transfer large sums or hand over money and valuables for safekeeping"
-  },
-  {
-   "d": "2026-12-09",
    "c": "us",
    "t": "Macon County EMA / Sheriff (Alabama) after an EF2 tornado: people offering storm repair or debris cleanup demand cash up front without documentation or a licence; verify the contractor is licensed before paying"
   },
@@ -1963,6 +1958,11 @@
    "d": "2026-12-12",
    "c": "au",
    "t": "Australia: after December data breaches at Woolworths, Australia Post, Bunnings and others, expect texts, emails and calls posing as these firms or your bank offering refunds, bonus reward points or discounts, or 'checking a suspicious transaction', using your real details to get card or login data; the firms never ask for passwords or bank details"
+  },
+  {
+   "d": "2026-12-12",
+   "c": "nl",
+   "t": "Dutch police (Achterhoek, Schiedam, spreading nationally): fake charity collectors outside supermarkets, posing for a foundation for disabled, deaf or blind children, ask older shoppers for a small donation by QR code, but the payment takes far more (1,000-2,000 euros)"
   }
  ],
  "safePhrases": [
