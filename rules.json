@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-12T02:30",
+ "version": "2026-12-12T04:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1206,14 +1206,10 @@
   "5492644080521",
   "542644080553",
   "5492644080553",
-  "34638632498"
+  "34638632498",
+  "13255252554"
  ],
  "recent": [
-  {
-   "d": "2026-12-09",
-   "c": "de",
-   "t": "Leipzig police (Stoetteritz, Machern, Germany): shock calls from a fake chief physician / Klinikum Wurzen doctor say your daughter or son has cancer and needs very expensive medication or treatment; a stranger then collects cash, gold bars and jewellery at home (two seniors lost over 10,000 euros each)"
-  },
   {
    "d": "2026-12-09",
    "c": "in",
@@ -1958,6 +1954,11 @@
    "d": "2026-12-12",
    "c": "us",
    "t": "Anderson County Sheriff's Office (South Carolina): callers posing as named deputies say you have an active warrant, missed jury duty or civil papers filed against you, and demand a fine paid to 'resolve' it"
+  },
+  {
+   "d": "2026-12-12",
+   "c": "us",
+   "t": "Taylor County Sheriff's Office (Texas): callers posing as the sheriff's office demand payment for an ankle monitor or threaten arrest over missed jury duty or a warrant, asking for payment by phone or bitcoin; scam calls tied to 325-525-2554"
   }
  ],
  "safePhrases": [
