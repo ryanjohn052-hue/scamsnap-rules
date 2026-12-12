@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-12T21:31",
+ "version": "2026-12-12T22:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1217,16 +1217,6 @@
  "recent": [
   {
    "d": "2026-12-09",
-   "c": "us",
-   "t": "Cortland Police (New York): callers posing as officers phone businesses asking for a named employee, claim missed jury duty, a warrant or a registration issue, and demand immediate payment in cash via a store barcode/QR code to avoid arrest; may use real officers' names and spoofed police caller ID"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "us",
-   "t": "Boardman Police (Ohio): callers using the department's name say you have an arrest warrant and offer a way to avoid arrest by paying; the department never calls about arrest warrants"
-  },
-  {
-   "d": "2026-12-09",
    "c": "de",
    "t": "Nordhausen police (Unstrut-Hainich-Kreis, Thuringia): shock call says your daughter caused a fatal traffic accident and is in custody but can be released on bail (Kaution); an accomplice then collects a high four-figure cash sum at the door"
   },
@@ -1964,6 +1954,16 @@
    "d": "2026-12-12",
    "c": "us",
    "t": "St. Lucie County Sheriff (Florida): after recent flooding, callers claiming to be with the State Emergency Response Team offer help getting disaster assistance, then ask for personal or financial details and upfront fees; government disaster relief never charges fees"
+  },
+  {
+   "d": "2026-12-12",
+   "c": "my",
+   "t": "Taiping police (Malaysia): WeChat call from a supposed app 'manager' passes you to a fake Chinese police officer who accuses you of money laundering and threatens arrest and removal to China, then over Zoom tells you to withdraw cash for 'verification of financial sources' and hand it to couriers at home (RM860,000 lost)"
+  },
+  {
+   "d": "2026-12-07",
+   "c": "ch",
+   "t": "Basel-Landschaft police (Switzerland): fake police or bank staff make video calls (FaceTime/Zoom) in fake police uniforms with forged documents to get bank cards with PINs, cash or valuables handed to a courier, and use the video to check whether you are alone and look around your home"
   }
  ],
  "safePhrases": [
