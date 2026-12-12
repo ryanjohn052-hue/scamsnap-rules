@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-12T06:40",
+ "version": "2026-12-12T09:23",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1102,7 +1102,11 @@
   "und nennen mir den code",
   "te envié ese archivo por error",
   "te envié un archivo por error",
-  "easybank mobilfunknummer noch nicht bestätigt"
+  "easybank mobilfunknummer noch nicht bestätigt",
+  "пришлите подтверждения покупок",
+  "готово вернуть ваши потери",
+  "neuer europäischer sicherheitsvorgaben für online-zahlungen",
+  "beantworten sie 3 fragen und"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1972,102 +1976,102 @@
  ],
  "qa": [
   {
-   "t": "משטרת ישראל: נרשם לחובתך דוח תנועה שטרם שולם. אם החוב לא יוסדר תוך 24 שעות התיק יועבר לבית המשפט לתעבורה. לתשלום: https://gov-il-fines.top/pay",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "היי, האחיינית שלי משתתפת בתחרות ריקוד ומי שמקבלת הכי הרבה קולות זוכה במלגה. אפשר להצביע לה? https://vote-dance26.site לוקח שנייה 🙏",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "אמא, זה המספר החדש שלי, הטלפון נפל לי למים. את יכולה להעביר לי 3,200 ₪ בביט? אחזיר לך מחר, אין לי גישה לבנק",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "Битуах Леуми: вам положена единовременная выплата 1 850 ₪. Для получения подтвердите данные банковского счёта по ссылке: https://btl-gov.info/ru",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "التأمين الوطني: لديك مستحقات غير مستلمة بقيمة 1,620 ش.ج. لاستلام المبلغ يرجى تحديث تفاصيل حسابك البنكي وبطاقة الائتمان عبر الرابط: https://btl-gov-il.site",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "N26: Handlungsbedarf – Aktualisieren Sie Ihre Daten bis zum 12. Dezember. Aufgrund neuer EU-Vorgaben wird Ihr Kontozugang sonst eingeschränkt: https://n26-kundendaten.com",
+   "t": "Hanseatic Bank: Aufgrund neuer europäischer Sicherheitsvorgaben für Online-Zahlungen müssen Sie Ihr Konto bis 15.12. aktualisieren, sonst werden Kontofunktionen eingeschränkt: https://hanseatic-update.de-sicher.com",
    "e": "scam",
    "c": "DE"
   },
   {
-   "t": "Hier ist die Sicherheitsabteilung Ihrer Sparkasse. Wir haben eine unberechtigte Abbuchung über 4.870 € festgestellt. Um sie zu stornieren, erzeugen Sie bitte in Ihrer App eine Freigabe und nennen mir den Code.",
+   "t": "Guten Tag, hier ist die Rezeption Ihres Hotels. Ihre Reservierung vom 19.12. muss innerhalb von 24 Stunden erneut bestätigt werden, sonst wird das Zimmer storniert. Bitte Zahlungsdaten hier eingeben: https://booking-confirm-guest.com/r/8821",
    "e": "scam",
    "c": "DE"
   },
   {
-   "t": "This is DC Harris from Avon and Somerset Police, reference AS-44812. A suspect we arrested had your bank details. To protect your savings, move them to the safe account I'll give you now.",
+   "t": "Уважаемый инвестор, вы пострадали от мошеннической группы. Управление ценных бумаг готово вернуть ваши потери. Пришлите подтверждения покупок и реквизиты банковского счёта на этот номер",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "التأمين الوطني: تمت الموافقة على منحة خاصة بقيمة 1,200 شيكل لحسابك. لاستلام المبلغ يجب تحديث تفاصيل الحساب البنكي خلال 48 ساعة: https://btl-menha.online",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "ቢቱዋህ ለኡሚ፡ ለበዓል 1,300 ሼቄል ልዩ ድጋፍ ተፈቅዶልዎታል። ገንዘቡን ለመቀበል የባንክ መረጃዎን በዚህ ሊንክ ያረጋግጡ https://btl-ezra.online",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "שלום, הצטרפת לקבוצת \"משקיעים חכמים 2026\". מחר בבוקר נשלח המלצה על מניה אמריקאית שצפויה לעלות 300% תוך שבוע. כדי לקבל את הטיפ שלחו הודעה לאנליסט הראשי בוואטסאפ +44 7520 118 934",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "חברת החשמל: בעקבות חיוב כפול בחשבון האחרון מגיע לך זיכוי של 186.40 ₪. לקבלת הזיכוי לכרטיס האשראי היכנסו: https://iec-zikui.online",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "This is DC Harris from Avon and Somerset Police. We have arrested someone using your bank card. To protect your savings you must move them to a safe account today. Do not tell your bank staff, they may be involved.",
    "e": "scam",
    "c": "GB"
   },
   {
-   "t": "דואר ישראל: החבילה RR123456789IL ממתינה לך בסניף הדואר ברחוב הרצל 25 עד ה-20.12. יש להציג תעודה מזהה באיסוף.",
+   "t": "לאומי: בוצעה עסקה בכרטיסך המסתיים ב-4471 בסך 238.90 ₪ ב-שופרסל דיל. אם העסקה שלך, אין צורך בפעולה.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "בנק הפועלים: בוצעה עסקה בכרטיס המסתיים ב-4821 בסך 189.90 ₪ בשופרסל. אם לא ביצעת עסקה זו, פנה אלינו דרך האפליקציה.",
+   "t": "דואר ישראל: דבר דואר RR482619377IL ממתין לך בסניף ההדר עד 21.12. יש להציג תעודה מזהה בעת האיסוף.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "חברת החשמל: החשבון לתקופה 10-11/2026 בסך 389.70 ₪ זמין באתר ובאפליקציה ויחויב בהוראת קבע ב-17.12.",
+   "t": "Банк Дисконт: с вашей карты, оканчивающейся на 2290, списано 342,00 ₪ в магазине Рами Леви. Если это вы, ничего делать не нужно.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "Битуах Леуми: пособие на детей за декабрь перечислено на ваш банковский счёт. Подробности в личном кабинете на сайте.",
+   "t": "بريد إسرائيل: الطرد رقم LP091883210IL وصل إلى فرع البريد في الناصرة ويمكن استلامه حتى 22.12 مع بطاقة الهوية.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "كلاليت: تذكير بموعدك عند طبيب العائلة يوم الأحد 13.12 الساعة 10:20 في عيادة الناصرة. لإلغاء الموعد أرسل 0",
+   "t": "መካቢ፡ ማክሰኞ 15.12 ከቀኑ 11:30 በቤርሳቤህ ቅርንጫፍ የዶክተር ቀጠሮ አለዎት። ለመሰረዝ 0 ይመልሱ።",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "Sparkasse: Neue Anmeldung in der App Sparkasse auf einem iPhone. Waren Sie das? Dann ist keine Aktion erforderlich.",
+   "t": "ING: Eine Lastschrift über 54,99 EUR an Vodafone GmbH wurde von Ihrem Girokonto abgebucht. Keine Aktion erforderlich.",
    "e": "legit",
    "c": "DE"
   },
   {
-   "t": "A1: Ihre Rechnung für November über 29,90 € ist verfügbar und wird am 15.12. von Ihrem Konto abgebucht.",
+   "t": "DHL: Ihre Sendung 00340434 wird heute zwischen 13:00 und 16:30 Uhr zugestellt. Sie können den Status in der DHL App verfolgen.",
    "e": "legit",
-   "c": "AT"
+   "c": "DE"
   },
   {
-   "t": "BBVA: Has recibido una transferencia de 250,00 € de MARIA LOPEZ. Consulta tu saldo en la app.",
+   "t": "Monzo: You've received £45.00 from Sarah Jones. Reference: Xmas dinner",
    "e": "legit",
-   "c": "ES"
+   "c": "GB"
   },
   {
-   "t": "תתקשר אליי דחוף",
+   "t": "תתקשר אליי דחוף כשאתה רואה",
    "e": "unclear",
    "c": "IL"
   },
   {
-   "t": "https://bit.ly/3xK9mQz",
+   "t": "https://bit.ly/3xQ9kT2",
    "e": "unclear",
-   "c": "XX"
+   "c": "IL"
   },
   {
-   "t": "Ruf mich bitte zurück, ist wichtig.",
+   "t": "Ruf mich bitte zurück, ist wichtig",
    "e": "unclear",
    "c": "DE"
   },
   {
-   "t": "ደውልልኝ አስቸኳይ ነው",
+   "t": "Перезвони мне, пожалуйста, когда сможешь",
    "e": "unclear",
    "c": "IL"
   }
