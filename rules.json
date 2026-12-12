@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-12T09:40",
+ "version": "2026-12-12T10:50",
  "words": {
   "ORGS": [
    "abn amro",
@@ -2097,6 +2097,29 @@
    "detail": {
     "he": "משטרה ובתי משפט לא דורשים כסף בהודעה או בטלפון כדי לבטל צו מעצר או קנס על אי-הופעה לחבר מושבעים. נתקו ובדקו מול המספר הרשמי.",
     "en": "Police and courts never demand money by text or phone to cancel an arrest warrant or a missed jury-duty fine. Hang up and check with the official number."
+   }
+  },
+  {
+   "id": "x-inmate-bail",
+   "mode": "watch",
+   "points": 3,
+   "words": [
+    "secure an inmate's release",
+    "to secure the inmate's release",
+    "lower the inmate's bond",
+    "help post bond for",
+    "pay for an ankle monitor",
+    "payment for the ankle monitor"
+   ],
+   "label": {
+    "he": "התחזות לשריף או לבית מעצר: תשלום ערבות לשחרור עציר",
+    "en": "Fake jail or sheriff: pay bail to release an inmate",
+    "ru": "Фальшивая тюрьма или шериф: залог за освобождение заключённого",
+    "ar": "انتحال صفة السجن أو الشريف: دفع كفالة للإفراج عن سجين"
+   },
+   "detail": {
+    "he": "בתי מעצר ושריפים לא מתקשרים או שולחים הודעה כדי לגבות ערבות או תשלום על אזיק אלקטרוני דרך Cash App, Venmo או כרטיסי מתנה. בדקו מול המספר הרשמי של בית המעצר.",
+    "en": "Jails and sheriff's offices never call or text to collect bail or ankle-monitor fees through Cash App, Venmo or gift cards. Check with the jail's official number."
    }
   }
  ]
