@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-12T22:26",
+ "version": "2026-12-13T00:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1218,21 +1218,6 @@
   {
    "d": "2026-12-09",
    "c": "de",
-   "t": "Nordhausen police (Unstrut-Hainich-Kreis, Thuringia): shock call says your daughter caused a fatal traffic accident and is in custody but can be released on bail (Kaution); an accomplice then collects a high four-figure cash sum at the door"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "de",
-   "t": "Ostholstein police (Heiligenhafen, Germany): 'quishing' letters and messages posing as your house bank ask you to scan a QR code to update your SecureGo app data or to release an 'unauthorised' transaction; the fake page steals online-banking logins (one business lost 25,000 euros)"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "de",
-   "t": "Konstanz police (VS-Schwenningen, Germany): letters posing as ELSTER (tax portal) ask you to update your master data (Stammdaten) via a QR code leading to a near-perfect fake ELSTER site that steals login and personal data"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "de",
    "t": "Erfurt police (Soemmerda, Thuringia): a caller posing as a police commissioner from Hannover police says your son caused a fatal traffic accident and demands 62,000 euros bail (Kaution) to avoid his imprisonment; hang up and call your relative on a known number"
   },
   {
@@ -1961,9 +1946,24 @@
    "t": "Taiping police (Malaysia): WeChat call from a supposed app 'manager' passes you to a fake Chinese police officer who accuses you of money laundering and threatens arrest and removal to China, then over Zoom tells you to withdraw cash for 'verification of financial sources' and hand it to couriers at home (RM860,000 lost)"
   },
   {
-   "d": "2026-12-07",
-   "c": "ch",
-   "t": "Basel-Landschaft police (Switzerland): fake police or bank staff make video calls (FaceTime/Zoom) in fake police uniforms with forged documents to get bank cards with PINs, cash or valuables handed to a courier, and use the video to check whether you are alone and look around your home"
+   "d": "2026-12-12",
+   "c": "us",
+   "t": "Stillwater Police (Oklahoma): callers posing as the City of Stillwater tell businesses their utilities will be disconnected immediately unless they pay over the phone, sometimes asking them to call an 888 number to pay; the city never demands immediate phone payment"
+  },
+  {
+   "d": "2026-12-12",
+   "c": "us",
+   "t": "Navajo Nation Police (Arizona/New Mexico): fake TikTok accounts and a spoofed number made to look like the police and the Navajo Nation President's office message chapter officials offering financial help and a new chapter house"
+  },
+  {
+   "d": "2026-12-12",
+   "c": "us",
+   "t": "Patterson Police (St. Mary Parish, Louisiana): scammers posing as employees of the St. Mary Parish Sheriff's Office Process and Release Center send official-looking documents and ask for money to release a loved one from jail"
+  },
+  {
+   "d": "2026-12-12",
+   "c": "de",
+   "t": "Dresden police (Saxony, Germany): shock call from a woman claiming your son caused a fatal accident and can stay free only if you pay a high bail (Kaution); a 92-year-old hung up and called police"
   }
  ],
  "safePhrases": [
