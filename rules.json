@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-12T16:30",
+ "version": "2026-12-12T17:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1217,16 +1217,6 @@
  "recent": [
   {
    "d": "2026-12-09",
-   "c": "de",
-   "t": "Hagen police (Germany): late-night fake police call about a planned break-in at your home tells you to switch off your mobile because the burglars are listening, passes you to fake criminal police and prosecutors, and sends a man to 'protect' you; threatens arrest if you refuse"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "de",
-   "t": "Landau police (Rhineland-Palatinate, Germany): a caller posing as a doctor at a Landau clinic says your daughter is seriously ill and needs an expensive medicine; a collector then takes gold jewellery worth several thousand euros at the door"
-  },
-  {
-   "d": "2026-12-09",
    "c": "at",
    "t": "Carinthia police (Klagenfurt, Austria): messenger texts from an unknown number posing as a German police officer say you are involved in a fraud case and must pay (e.g. 1,500 euros) in gift-card codes to avoid arrest, followed by repeated new demands"
   },
@@ -1964,6 +1954,16 @@
    "d": "2026-12-12",
    "c": "de",
    "t": "Verbraucherzentrale (Germany): phishing emails posing as the Deutsche Rentenversicherung announce a recalculated pension notice ('Neuberechnung abgeschlossen', 2,847.36 euros) with a 'Rentenbescheid öffnen' button leading to a fake customer portal to steal personal and bank data"
+  },
+  {
+   "d": "2026-12-12",
+   "c": "us",
+   "t": "St. Charles County Police (Missouri): caller posing as your bank reports fraud on your account, an 'FDIC agent' joins and says the account is on hold until you pay the 'Federal Government', then emails drop-off times and places to hand cash to a courier ($25,000 lost at pharmacies); banks never ask you to give cash to a stranger"
+  },
+  {
+   "d": "2026-12-12",
+   "c": "us",
+   "t": "Knox County (Indiana): callers posing as the Knox County Chamber of Commerce demand immediate payment for advertising, pushing gift cards or cryptocurrency - hang up and call the Chamber's known number"
   }
  ],
  "safePhrases": [
