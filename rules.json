@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-12T12:28",
+ "version": "2026-12-12T14:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1216,11 +1216,6 @@
  "recent": [
   {
    "d": "2026-12-09",
-   "c": "ke",
-   "t": "NTSA (Kenya): SMS claiming an instant traffic or violation fine link to a fake NTSA site (fines-go.eu.cc/ke) to take payment and details; real NTSA alerts come only from sender NTSA / 22847_NTSA and ntsa.go.ke"
-  },
-  {
-   "d": "2026-12-09",
    "c": "de",
    "t": "Trier police (Cochem-Zell, Germany): fake police first call about burglaries in the neighbourhood, next day claim a criminal Sparkasse employee makes your safe-deposit box unsafe, tell you to empty it so 'police' can check the valuables for authenticity, then a man collects them at the door"
   },
@@ -1963,6 +1958,11 @@
    "d": "2026-12-12",
    "c": "de",
    "t": "Zwickau police (Vogtlandkreis, Saxony, Germany): caller posing as a bank employee claims an unauthorized transaction from Turkey and has you confirm two approvals in your bank's security app to 'cancel' it - this actually releases debits (25,000 euros lost); never approve app requests on a caller's instructions"
+  },
+  {
+   "d": "2026-12-12",
+   "c": "ca",
+   "t": "Ottawa Police (Canada): holiday wave of online marketplace sales where paid-for goods never arrive, and emails/texts posing as mail delivery services saying a package could not be delivered with a link to click; never pay or respond immediately"
   }
  ],
  "safePhrases": [
