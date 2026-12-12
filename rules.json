@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-12T04:30",
+ "version": "2026-12-12T05:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1212,21 +1212,6 @@
  "recent": [
   {
    "d": "2026-12-09",
-   "c": "in",
-   "t": "Hisar police (Haryana, India): SMS and WhatsApp messages in the name of traffic police and government departments demand immediate payment of unpaid traffic fines (e-challan) via links to fake government portals that ask for vehicle, bank and card details, CVV and OTP"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "us",
-   "t": "Newton Police (New Jersey): callers claim you missed a grand jury appearance and demand payment by money transfer or cryptocurrency, keeping you on the phone until the transfers are done; government agencies never ask for payment this way"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "il",
-   "t": "Israel Police: fake emails and texts posing as the cyber unit of Lahav 433 claim you were seen viewing illegal explicit material involving minors and tell you to reply to an attached email address; police never send such notices - do not reply, click or download"
-  },
-  {
-   "d": "2026-12-09",
    "c": "de",
    "t": "Maerkischer Kreis police (Menden, Germany): a WhatsApp message seemingly from a friend asks for money by instant transfer; the account was hijacked via a fake voting link ('Ghost Pairing' links the scammer's computer) or cloned under the friend's profile name - call the friend before paying"
   },
@@ -1676,6 +1661,11 @@
    "t": "Panama National Police (DIJ): a view-once photo/video/file from an unknown or foreign number; once opened, the sender says it was sent by mistake, accuses you of accessing confidential material and demands money transfers, threatening complaints or exposure to your family and contacts"
   },
   {
+   "d": "2026-12-10",
+   "c": "at",
+   "t": "Vienna police (Austria): rise in calls from fake police officers to elderly people, pushing them to hand over cash and valuables 'for safekeeping' or as bail; real police never ask for this"
+  },
+  {
    "d": "2026-12-11",
    "c": "de",
    "t": "Regensburg criminal police (Donaustauf, Bavaria, Germany): call-centre fraudsters posing as doctors say a grandchild needs emergency surgery and demand money; a man then collects cash, jewellery and coins at the door (mid five-figure loss). A doctor never demands cash or valuables by phone"
@@ -1934,6 +1924,16 @@
    "d": "2026-12-11",
    "c": "us",
    "t": "Skagit County (Washington): spoofed emails appearing to come from county offices demand payment of alleged permit fees or other overdue county fees"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "ca",
+   "t": "Sûreté du Québec / Gatineau police (Canada): callers using real officers' names and badge numbers say counterfeit-money fraud is linked to your bank, then tell you to leave your debit/credit cards and PINs in an envelope at home for an 'officer' to collect"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "gb",
+   "t": "Hertfordshire Police (UK): calls and emails made to look genuine, from fake Herts officers who know your name, claim to investigate stolen identity or cryptocurrency scams and ask for bank details, PIN or for your bank cards to be sent by courier or taxi"
   },
   {
    "d": "2026-12-12",
