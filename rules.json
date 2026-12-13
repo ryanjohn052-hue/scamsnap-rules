@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-13T11:05",
+ "version": "2026-12-13T11:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1116,7 +1116,9 @@
   "wegen geldwäsche eingeleitet. drücken sie",
   "hanseatic bank: sicherheitsupdate steht noch aus",
   "mobilfunknummer noch nicht bestätigt – handeln sie jetzt",
-  "operazione ricevuta: bonifico in attesa di conferma"
+  "operazione ricevuta: bonifico in attesa di conferma",
+  "mit dem aktuellen app-update wurden bestehende gerätebindungen aus sicherheitsgründen zurückgesetzt",
+  "ohne gültiges freigabegerät lassen sich zahlungsaufträge in meinebtv nicht mehr bestätigen"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1225,26 +1227,6 @@
   "13255252554"
  ],
  "recent": [
-  {
-   "d": "2026-12-09",
-   "c": "de",
-   "t": "Neustadt/Weinstrasse police (Kreis Bad Duerkheim, Germany): rising calls from people posing as public prosecutors (Staatsanwaelte) or police officers pressuring seniors to transfer very large sums or hand over money and valuables in person; taxi drivers and bank staff asked to alert 110"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "at",
-   "t": "Watchlist Internet (Austria): fake headhunters offer a top executive job at a real company, say you need special application documents, and refer you via a tinyurl link to a fake 'Executive Resume Specialist' ('Isabella') on an AI-builder preview page who demands 245-565 dollars upfront"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "us",
-   "t": "Illinois Department of Revenue: holiday-season emails and texts impersonating IDOR, banks, charities or family members (some AI-generated) ask for Social Security or bank account numbers; IDOR never requests sensitive information by unsolicited email or text"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "us",
-   "t": "City of Birmingham (Alabama) after weekend storms: people offering storm cleanup or repairs ask to be paid in advance and lack the required permits or licences; check the contractor before paying"
-  },
   {
    "d": "2026-12-09",
    "c": "es",
@@ -1826,6 +1808,11 @@
    "t": "Rheingau-Taunus police (Kiedrich, Hesse, Germany): caller posing as a police officer tells a senior her son hit a child with his car and must pay several thousand euros; police never collect money or valuables - hang up"
   },
   {
+   "d": "2026-12-11",
+   "c": "at",
+   "t": "Watchlist Internet (Austria): phishing posing as BTV bank says an app update reset device bindings so payments can no longer be approved, and asks you to 'set up the approval method now' with your activation code - giving criminals control of your banking app"
+  },
+  {
    "d": "2026-12-12",
    "c": "us",
    "t": "Clark County Sheriff's Office (Indiana): callers posing as your bank ask about 'suspicious transactions' in other states, then a fake FBI agent tells you to withdraw cash and pack it in a box as 'evidence' for a driver to pick up, and gives you a login to a fake website showing your 'funds'"
@@ -1974,6 +1961,21 @@
    "d": "2026-12-13",
    "c": "sg",
    "t": "Singapore Police and CPF Board: callers posing as CPF officers or Chinese government officials accuse you of money laundering and threaten arrest, then tell you to renounce Singapore citizenship or PR status so you can withdraw your CPF retirement savings and hand the money over (S$410,000 lost)"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "de",
+   "t": "Buchloe police (Ostallgaeu, Bavaria, Germany): caller posing as a bank employee talks you into handing over your bank card (EC card) and PIN, which an accomplice then collects in person; never give your PIN or card to anyone"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "gb",
+   "t": "North Wales Police (UK): courier fraud calls from fake police officers or bank officials claim a problem with your account or ask you to help an investigation, then ask for your PIN, cash withdrawals, expensive purchases or valuables handed to a 'courier', or a transfer to a 'safe account'"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "ch",
+   "t": "Aargau cantonal police (Aarburg, Switzerland): caller posing as a police officer says there were burglaries nearby and your valuables are not safe, has you gather jewellery in a safe, then a woman comes to take it for 'safekeeping' (sichere Aufbewahrung); police never collect valuables"
   }
  ],
  "safePhrases": [
