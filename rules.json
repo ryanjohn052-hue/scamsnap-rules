@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-13T16:35",
+ "version": "2026-12-13T17:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1232,11 +1232,6 @@
  "recent": [
   {
    "d": "2026-12-10",
-   "c": "ae",
-   "t": "Fujairah Police (UAE): fake online job ads offer federal government jobs with a Dh18,000 monthly salary and 'interviews in Abu Dhabi on 17 December' to lure applicants; verify job offers only via MOHRE official channels"
-  },
-  {
-   "d": "2026-12-10",
    "c": "us",
    "t": "City of Rochester (Minnesota): emails impersonating city officials target local builders and contractors and ask for payments by wire transfer or bank/card details; the city never requests wire transfers and only emails from @rochestermn.gov"
   },
@@ -1979,6 +1974,11 @@
    "d": "2026-12-13",
    "c": "us",
    "t": "Wisconsin DATCP: holiday 'secret sister'/gift-exchange invitations by email, Facebook groups or Telegram (sometimes via friends) ask you to send a gift to a stranger and recruit others, promising many gifts back - a chain-letter pyramid scheme that also harvests your name and address"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "us",
+   "t": "Platteville Police (Wisconsin): callers posing as 'Officer Brown' or 'Sergeant Brown' say you must pay now to satisfy a warrant or court judgment against you and claim you have no time to hang up; police never collect warrant payments by phone - hang up and call the local department"
   }
  ],
  "safePhrases": [
