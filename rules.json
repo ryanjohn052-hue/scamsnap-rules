@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-13T04:30",
+ "version": "2026-12-13T05:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1218,16 +1218,6 @@
   {
    "d": "2026-12-09",
    "c": "de",
-   "t": "Verbraucherzentrale NRW (Germany): WhatsApp/messenger messages quoting your real hotel or holiday-rental booking details (leaked via accommodation service providers) demand you confirm the booking via a link within 24 hours or lose the room, to steal card data; senders seen as 'MyMoneyMantra' or 'Pedidos.com' from foreign numbers"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "de",
-   "t": "CORRECTIV / BaFin (Germany): fake Spiegel article claims Richard David Precht promoted a trading platform on ARD 'Maischberger' and Bundesbank chief Nagel walked out; it pushes the unlicensed platform 'Kelunavi' and a form collecting personal data (fake article on zeilenwerk.online)"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "de",
    "t": "Augsburg area / Verbraucherzentrale NRW (Germany): fake ELSTER/Finanzamt emails demand a tax back-payment of 689.00 euros by a short deadline via a button to a fake site, followed by phone calls; the real tax office never demands payments by email"
   },
   {
@@ -1964,6 +1954,16 @@
    "d": "2026-12-13",
    "c": "us",
    "t": "Calcasieu Parish Sheriff (Louisiana): callers posing as law enforcement or bonding companies tell families a jailed loved one can be released early with an ankle monitor or a special program if they pay an upfront fee by gift card, cryptocurrency or barcode payment; jails never collect release fees this way"
+  },
+  {
+   "d": "2026-12-12",
+   "c": "kr",
+   "t": "Korean National Police Agency and Interior Ministry: Telegram group messages say the chat room 'is being moved' and post a mini-app invite link; the fake verification page asks for your phone number and the 5-digit Telegram login code, hijacking your account to spread the same message"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "ru",
+   "t": "Russia (Solar security experts via RIA): messages personalised with leaked real names and details claim your spouse is cheating, offering fabricated 'evidence' for a fee or a link to view it, to get payment or a click on a malicious link"
   }
  ],
  "safePhrases": [
