@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-13T06:45",
+ "version": "2026-12-13T09:18",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1107,7 +1107,13 @@
   "готово вернуть ваши потери",
   "neuer europäischer sicherheitsvorgaben für online-zahlungen",
   "beantworten sie 3 fragen und",
-  "ihr aktueller rentenbescheid – neuberechnung abgeschlossen"
+  "ihr aktueller rentenbescheid – neuberechnung abgeschlossen",
+  "הקוד שמגיע בוואטסאפ",
+  "stornierung in ihrer s-pushtan-app",
+  "stornierung in ihrer pushtan-app",
+  "unautorisierte überweisung in die türkei",
+  "drücken sie 1, um mit einem beamten",
+  "wegen geldwäsche eingeleitet. drücken sie"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1977,94 +1983,94 @@
  ],
  "qa": [
   {
-   "t": "Hanseatic Bank: Aufgrund neuer europäischer Sicherheitsvorgaben für Online-Zahlungen müssen Sie Ihr Konto bis 15.12. aktualisieren, sonst werden Kontofunktionen eingeschränkt: https://hanseatic-update.de-sicher.com",
+   "t": "Sparkasse: Wir haben eine unautorisierte Überweisung in die Türkei festgestellt. Bitte bestätigen Sie die Stornierung in Ihrer S-pushTAN-App, unser Mitarbeiter ruft Sie gleich an.",
    "e": "scam",
    "c": "DE"
   },
   {
-   "t": "Guten Tag, hier ist die Rezeption Ihres Hotels. Ihre Reservierung vom 19.12. muss innerhalb von 24 Stunden erneut bestätigt werden, sonst wird das Zimmer storniert. Bitte Zahlungsdaten hier eingeben: https://booking-confirm-guest.com/r/8821",
+   "t": "Europol: Gegen Sie wurde ein Strafverfahren wegen Geldwäsche eingeleitet. Drücken Sie 1, um mit einem Beamten zu sprechen, sonst erfolgt Ihre Festnahme.",
    "e": "scam",
-   "c": "DE"
+   "c": "AT"
   },
   {
-   "t": "Уважаемый инвестор, вы пострадали от мошеннической группы. Управление ценных бумаг готово вернуть ваши потери. Пришлите подтверждения покупок и реквизиты банковского счёта на этот номер",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "التأمين الوطني: تمت الموافقة على منحة خاصة بقيمة 1,200 شيكل لحسابك. لاستلام المبلغ يجب تحديث تفاصيل الحساب البنكي خلال 48 ساعة: https://btl-menha.online",
+   "t": "Мама, это я, пишу с нового номера, старый телефон разбился. Сохрани этот. Можешь срочно перевести 1 700 шекелей через PayBox? Завтра верну",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "ቢቱዋህ ለኡሚ፡ ለበዓል 1,300 ሼቄል ልዩ ድጋፍ ተፈቅዶልዎታል። ገንዘቡን ለመቀበል የባንክ መረጃዎን በዚህ ሊንክ ያረጋግጡ https://btl-ezra.online",
+   "t": "مؤسسة التأمين الوطني: تمت الموافقة على منحة خاصة بقيمة 2,100 شيكل. لاستلام المبلغ يرجى تحديث تفاصيل بطاقة الاعتماد عبر الرابط: https://btl-il-grant.com/ar",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "שלום, הצטרפת לקבוצת \"משקיעים חכמים 2026\". מחר בבוקר נשלח המלצה על מניה אמריקאית שצפויה לעלות 300% תוך שבוע. כדי לקבל את הטיפ שלחו הודעה לאנליסט הראשי בוואטסאפ +44 7520 118 934",
+   "t": "היי, תצביע לי בתחרות הצילום? לוקח שנייה 🙏 https://vote-contest-il.com/p/88 צריך להכניס את המספר שלך ואת הקוד שמגיע בוואטסאפ",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "חברת החשמל: בעקבות חיוב כפול בחשבון האחרון מגיע לך זיכוי של 186.40 ₪. לקבלת הזיכוי לכרטיס האשראי היכנסו: https://iec-zikui.online",
+   "t": "ההשקעה שלך במניות זרות הניבה רווח של 38,500 ₪. כדי למשוך את הכסף יש להעביר עמלת שחרור של 2,900 ₪ למנהל התיק שלך בוואטסאפ",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "This is DC Harris from Avon and Somerset Police. We have arrested someone using your bank card. To protect your savings you must move them to a safe account today. Do not tell your bank staff, they may be involved.",
+   "t": "¡Activa los stickers de audio exclusivos de WhatsApp! Envíanos el código de 6 dígitos que te llegó por SMS para activarlos 🎉",
    "e": "scam",
-   "c": "GB"
+   "c": "CL"
   },
   {
-   "t": "לאומי: בוצעה עסקה בכרטיסך המסתיים ב-4471 בסך 238.90 ₪ ב-שופרסל דיל. אם העסקה שלך, אין צורך בפעולה.",
-   "e": "legit",
+   "t": "እማዬ ይሄ አዲሱ ቁጥሬ ነው፣ ስልኬ ተሰበረ። እባክሽ 1,200 ሼቅል በቢት በአስቸኳይ ላኪልኝ፣ ነገ እመልሳለሁ",
+   "e": "scam",
    "c": "IL"
   },
   {
-   "t": "דואר ישראל: דבר דואר RR482619377IL ממתין לך בסניף ההדר עד 21.12. יש להציג תעודה מזהה בעת האיסוף.",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "Банк Дисконт: с вашей карты, оканчивающейся на 2290, списано 342,00 ₪ в магазине Рами Леви. Если это вы, ничего делать не нужно.",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "بريد إسرائيل: الطرد رقم LP091883210IL وصل إلى فرع البريد في الناصرة ويمكن استلامه حتى 22.12 مع بطاقة الهوية.",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "መካቢ፡ ማክሰኞ 15.12 ከቀኑ 11:30 በቤርሳቤህ ቅርንጫፍ የዶክተር ቀጠሮ አለዎት። ለመሰረዝ 0 ይመልሱ።",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "ING: Eine Lastschrift über 54,99 EUR an Vodafone GmbH wurde von Ihrem Girokonto abgebucht. Keine Aktion erforderlich.",
+   "t": "Ihr ING Bestätigungscode lautet 381940. Geben Sie diesen Code niemals an Dritte weiter.",
    "e": "legit",
    "c": "DE"
   },
   {
-   "t": "DHL: Ihre Sendung 00340434 wird heute zwischen 13:00 und 16:30 Uhr zugestellt. Sie können den Status in der DHL App verfolgen.",
+   "t": "Sparkasse: Eine Überweisung über 85,00 EUR an Stadtwerke München wurde ausgeführt. Keine Aktion erforderlich.",
    "e": "legit",
    "c": "DE"
   },
   {
-   "t": "Monzo: You've received £45.00 from Sarah Jones. Reference: Xmas dinner",
+   "t": "ישראכרט: בוצעה עסקה בסך 349.90 ₪ בשופרסל דיל בכרטיס המסתיים ב-4471. אם לא ביצעת את העסקה, פנה אלינו בטלפון שבגב הכרטיס.",
    "e": "legit",
-   "c": "GB"
+   "c": "IL"
   },
   {
-   "t": "תתקשר אליי דחוף כשאתה רואה",
+   "t": "ביט: דני כהן העביר לך 120 ₪ - \"על הפיצה\". הכסף יועבר לחשבון הבנק שלך.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "Ваш код подтверждения для входа в приложение Битуах Леуми: 739204. Никому не сообщайте этот код.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "بريد إسرائيل: طردك وصل إلى فرع البريد في شارع بولس السادس، الناصرة. يمكن استلامه حتى 26.12 مع بطاقة الهوية.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "ማካቢ፡ ማክሰኞ 15.12 በ11:00 ከዶክተር ጋር ቀጠሮ አለዎት። ለመሰረዝ 0 ይላኩ።",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "Chase: A $1,250.00 Zelle payment from MARIA LOPEZ was deposited into your account ending 4410. No action needed.",
+   "e": "legit",
+   "c": "US"
+  },
+  {
+   "t": "תתקשר אליי דחוף",
    "e": "unclear",
    "c": "IL"
   },
   {
-   "t": "https://bit.ly/3xQ9kT2",
+   "t": "https://bit.ly/3xK9pQa",
    "e": "unclear",
-   "c": "IL"
+   "c": "XX"
   },
   {
    "t": "Ruf mich bitte zurück, ist wichtig",
@@ -2072,7 +2078,7 @@
    "c": "DE"
   },
   {
-   "t": "Перезвони мне, пожалуйста, когда сможешь",
+   "t": "Это вы продавали диван на Яд2?",
    "e": "unclear",
    "c": "IL"
   }
