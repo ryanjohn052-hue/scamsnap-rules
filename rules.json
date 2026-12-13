@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-13T00:25",
+ "version": "2026-12-13T02:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1217,16 +1217,6 @@
  "recent": [
   {
    "d": "2026-12-09",
-   "c": "de",
-   "t": "Erfurt police (Soemmerda, Thuringia): a caller posing as a police commissioner from Hannover police says your son caused a fatal traffic accident and demands 62,000 euros bail (Kaution) to avoid his imprisonment; hang up and call your relative on a known number"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "de",
-   "t": "Paderborn police (Germany): a caller posing as a bank employee claims unauthorised debits were made from your account and tells you to open your online banking app and follow instructions to reverse them, which instead approves a transfer (mid four-figure loss)"
-  },
-  {
-   "d": "2026-12-09",
    "c": "ca",
    "t": "NWT RCMP (Canada): scam calls spoof real RCMP non-emergency numbers and caller IDs, then ask for personal information, immediate payments or banking details; verify by calling your local detachment on a number from the official website"
   },
@@ -1964,6 +1954,16 @@
    "d": "2026-12-12",
    "c": "de",
    "t": "Dresden police (Saxony, Germany): shock call from a woman claiming your son caused a fatal accident and can stay free only if you pay a high bail (Kaution); a 92-year-old hung up and called police"
+  },
+  {
+   "d": "2026-12-12",
+   "c": "gb",
+   "t": "DWP (UK): after its cyber incident took Universal Credit and other online services offline, scammers pose as the DWP by text, email and phone claiming benefit or pension payments are suspended and asking you to 'verify your details' or bank information; DWP never asks for personal or financial details by text or email"
+  },
+  {
+   "d": "2026-12-12",
+   "c": "world",
+   "t": "WhatsApp (Chile/Argentina reports): fake 'exclusive' audio-sticker packs promoted on TikTok and Facebook ask for the six-digit WhatsApp verification code sent by SMS to 'activate' them, or push an APK from outside the app store, to hijack your account"
   }
  ],
  "safePhrases": [
