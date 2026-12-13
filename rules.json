@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-13T23:30",
+ "version": "2026-12-14T01:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1233,36 +1233,6 @@
   {
    "d": "2026-12-10",
    "c": "de",
-   "t": "Borken police (Ahaus, Germany): a hijacked WhatsApp account of a friend tells at least six contacts that the friend cannot make a payment right now and asks them to transfer 800 euros to an account that is not the friend's; check by calling the person"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "de",
-   "t": "Bad Segeberg police (Elmshorn, Germany): new trend of shock calls in Russian targeting Russian-speaking residents - a fake Russian-speaking police officer says your daughter caused a traffic accident and is in prison, and demands bail handed to a collector at the door"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "de",
-   "t": "Niederbayern police (Pilsting, Straubing, Passau, Rottal-Inn, Germany): ongoing wave of shock calls since noon claiming a close relative is in an emergency and demanding high bail; police never ask about your money or valuables by phone"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "de",
-   "t": "Cologne police (Germany): late-evening call from a fake police officer says your address was found on a list held by suspected burglars and you must hand over your valuables for safekeeping; couriers come to the door to collect them (two arrested)"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "de",
-   "t": "Ludwigshafen police (Waldsee, Rhein-Pfalz-Kreis, Germany): current calls from fake police claiming burglaries nearby, shock calls about a relative's serious traffic accident needing bail, fake prize wins and fake prosecutors demanding large sums or valuables handed to a courier 'for safekeeping'"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "de",
-   "t": "Sigmaringen / Bad Saulgau police (Germany): series of shock calls (about a dozen in one day) from callers posing as doctors who say a relative is in a medical emergency and demand money or valuables for urgent, expensive treatment"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "de",
    "t": "Gotha police (Eisenach, Thuringia, Germany): paper letters made to look like they come from a well-known bank for doctors and pharmacists ask doctors and psychotherapists to scan a QR code to 'verify' their online banking login; mid five-figure losses"
   },
   {
@@ -1979,6 +1949,36 @@
    "d": "2026-12-13",
    "c": "us",
    "t": "City of Malibu (California): scam emails and texts posing as city staff send unexpected invoices asking for payment by wire transfer or for personal information; the city never asks for wire transfers and its staff emails end in @malibucity.org"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "il",
+   "t": "Israel bank-OTP takeover (warning by presenter Haim Etgar, ice.co.il): caller spoofs the bank's number, poses as a bank representative, already has your login details from leaks, says someone is breaking into your account, then triggers a real one-time code and asks you to read it out - never give any code; hang up and call the bank yourself"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "it",
+   "t": "Carabinieri South Tyrol (Suedtirol, Italy): online fraud, phone scams and doorstep tricksters target older people with invented family emergencies, artificial time pressure and fake identities as police officers, lawyers or technicians"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "us",
+   "t": "Kingsbury County Sheriff's Office (South Dakota): scam calls from people pretending to be sheriff's staff, e.g. about an active warrant; the office is very unlikely to call about a warrant - hang up and call the sheriff's office directly"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "us",
+   "t": "Washington County Sheriff (Ohio): recorded calls say a family member is in jail and needs bond money; callers posing as AEP power company threaten shutoff within an hour unless you pay; fake TikTok rental listings ask online deposits for homes the poster does not own"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "ca",
+   "t": "RCMP (Cowichan Valley, British Columbia): romance scams via fake dating profiles or Facebook friendships using fake names and old photos; the contact keeps avoiding meeting in person, then claims an emergency and asks for money"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "co",
+   "t": "Barranquilla Metropolitan Police (Colombia) Christmas warning: fake shopping pages, suspicious links and identity impersonation with too-cheap promotions ask for bank passwords and security codes"
   }
  ],
  "safePhrases": [
