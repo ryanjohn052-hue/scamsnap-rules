@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-13T15:26",
+ "version": "2026-12-13T16:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1120,7 +1120,8 @@
   "mit dem aktuellen app-update wurden bestehende gerätebindungen aus sicherheitsgründen zurückgesetzt",
   "ohne gültiges freigabegerät lassen sich zahlungsaufträge in meinebtv nicht mehr bestätigen",
   "requires confirmation. if this wasn't you, contact customer service",
-  "ваш сын в больнице, срочно нужны деньги на операцию"
+  "ваш сын в больнице, срочно нужны деньги на операцию",
+  "i've broken my phone at the work christmas party!!"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1229,21 +1230,6 @@
   "13255252554"
  ],
  "recent": [
-  {
-   "d": "2026-12-10",
-   "c": "gg",
-   "t": "Guernsey Planning Service (States of Guernsey): sophisticated scam emails impersonating the Planning Service, not sent from a gov.gg address; do not act on them and verify via the official Planning Service"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "de",
-   "t": "Westpfalz police (Kaiserslautern, Germany): hijacked WhatsApp accounts message the owner's contacts claiming an emergency needing 900 euros urgently, or a broken phone and a loan for a new one; call the person on a known number before paying"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "de",
-   "t": "Euskirchen police (Germany): hijacked WhatsApp accounts message the owner's saved contacts posing as friends or family and urgently ask for money, e.g. to pay supposed bills; call back on a known number and check WhatsApp linked devices"
-  },
   {
    "d": "2026-12-10",
    "c": "ae",
@@ -1978,6 +1964,21 @@
    "d": "2026-12-13",
    "c": "world",
    "t": "Hollywood casting scams (US reports via Rossiyskaya Gazeta): fake emails in the names of real casting directors or celebrities invite actors and authors to roles, film adaptations or interviews, then ask for fees for insurance, membership, registration or 'taxes'"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "gb",
+   "t": "Ofcom (UK) Christmas warning: texts and WhatsApp messages like 'I've broken my phone at the work Christmas party!!' or 'Hi Mum/Dad' asking money for a bill or new handset, plus fake parcel-delivery texts, bogus festive giveaways, fake Christmas jobs asking upfront fees or ID copies, and fake Amazon/PayPal suspicious-purchase alerts"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "de",
+   "t": "Weimar police (Thuringia, Germany): wave of shock calls claiming your child has serious cancer and urgently needs money for treatment, or caused a fatal traffic accident and needs several thousand euros bail (Kaution) to avoid custody - hang up and call 110"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "us",
+   "t": "Wisconsin DATCP: holiday 'secret sister'/gift-exchange invitations by email, Facebook groups or Telegram (sometimes via friends) ask you to send a gift to a stranger and recruit others, promising many gifts back - a chain-letter pyramid scheme that also harvests your name and address"
   }
  ],
  "safePhrases": [
