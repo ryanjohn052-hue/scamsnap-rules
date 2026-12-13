@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-13T14:30",
+ "version": "2026-12-13T15:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1119,7 +1119,8 @@
   "operazione ricevuta: bonifico in attesa di conferma",
   "mit dem aktuellen app-update wurden bestehende gerätebindungen aus sicherheitsgründen zurückgesetzt",
   "ohne gültiges freigabegerät lassen sich zahlungsaufträge in meinebtv nicht mehr bestätigen",
-  "requires confirmation. if this wasn't you, contact customer service"
+  "requires confirmation. if this wasn't you, contact customer service",
+  "ваш сын в больнице, срочно нужны деньги на операцию"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1228,36 +1229,6 @@
   "13255252554"
  ],
  "recent": [
-  {
-   "d": "2026-12-09",
-   "c": "de",
-   "t": "BALM (German Federal Office for Logistics and Mobility): emails from people posing as BALM staff send false requests for invoice review and payment processing to companies; do not use the contact details in the email - use only official BALM channels"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "de",
-   "t": "BaFin (Germany): website herzogfinanz.com falsely claims a link to Klaus Herzog GmbH & Co. KG (Bruchsal) and offers financial, securities and crypto services without a licence (identity misuse)"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "de",
-   "t": "Trier police (Germany): fake police first call about a burglary series nearby, then call again saying your bank safe-deposit box is unsafe because of a criminal bank employee and you must empty it at once; a collector picks up the valuables at your door"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "us",
-   "t": "Wood County Sheriff's Office (Texas): callers posing as the sheriff's office say you missed jury duty and will be arrested unless you pay; the office never calls about missed jury duty"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "us",
-   "t": "Marin County Sheriff (California): criminals link stolen credit card numbers to PayPal accounts and drain the card's rewards points into another app to cash out (400+ victims in 10+ states); watch your rewards balance"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "us",
-   "t": "Kentucky State Police / AAA Bluegrass: holiday texts and emails claiming a package 'cannot be delivered' send shoppers to a fake website to pay a fee or enter card and personal details; check tracking only via the retailer or carrier's own site"
-  },
   {
    "d": "2026-12-10",
    "c": "gg",
@@ -1977,6 +1948,36 @@
    "d": "2026-12-13",
    "c": "fr",
    "t": "Puy-de-Dome gendarmerie (Issoire, France): caller posing as a gendarme warns of a fraud targeting precious metals, then visits and takes your gold, silver and ID documents for 'safekeeping' (over 450,000 euros lost); gendarmes never collect valuables"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "de",
+   "t": "Diepholz police (Lower Saxony, Germany): caller posing as a police officer kept an 83-year-old on the phone for about three hours and talked her into leaving cash and her bank card with the PIN in her mailbox, where a man collected them; police never collect money or cards"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "de",
+   "t": "East Frisia police (Ostfriesland, Germany): criminals take over WhatsApp accounts and write to the owner's friends as 'a friend in need' asking for urgent money; call the friend on a known number before paying"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "ru",
+   "t": "Russian Interior Ministry (MVD): callers say 'your son/daughter is in trouble, had an accident, was detained by police' or 'is in hospital and urgently needs money for an operation', threaten criminal liability, and ask children 'Where are your parents? Are you home alone?' - hang up"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "ru",
+   "t": "Astrakhan police (Russia): fake 'especially profitable' New Year deals on goods, tours and tickets spread via messages and social media lead to fake shops; buy only in official marketplace apps and known tour operators, and distrust prices that look too low"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "gr",
+   "t": "Crete police (Chania, Greece): caller posing as an accountant says you are entitled to a state 'pass' (benefit) and asks for your online banking credentials, then empties the account; also fake online listings (a tractor) taking deposits"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "world",
+   "t": "Hollywood casting scams (US reports via Rossiyskaya Gazeta): fake emails in the names of real casting directors or celebrities invite actors and authors to roles, film adaptations or interviews, then ask for fees for insurance, membership, registration or 'taxes'"
   }
  ],
  "safePhrases": [
