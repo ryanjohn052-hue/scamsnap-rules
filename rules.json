@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-13T05:26",
+ "version": "2026-12-13T06:45",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1218,16 +1218,6 @@
   {
    "d": "2026-12-09",
    "c": "de",
-   "t": "Augsburg area / Verbraucherzentrale NRW (Germany): fake ELSTER/Finanzamt emails demand a tax back-payment of 689.00 euros by a short deadline via a button to a fake site, followed by phone calls; the real tax office never demands payments by email"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "de",
-   "t": "Waldeck-Frankenberg police (Edertal, North Hesse): late-evening fake police call says an arrested burglary gang had a list naming your address and you must hand your valuables to 'police' for protection; a collector comes to the door (four suspects arrested)"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "de",
    "t": "Essen / Muelheim an der Ruhr police (Germany): surge of calls from fake police saying your assets are unsafe and must be handed over for safekeeping, shock calls about a relative's serious traffic accident needing money to avoid prison, and fake bank staff citing suspicious activity to get cards, data or cash"
   },
   {
@@ -1964,6 +1954,16 @@
    "d": "2026-12-13",
    "c": "ru",
    "t": "Russia (Solar security experts via RIA): messages personalised with leaked real names and details claim your spouse is cheating, offering fabricated 'evidence' for a fee or a link to view it, to get payment or a click on a malicious link"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "my",
+   "t": "Tangkak police (Johor, Malaysia): callers posing as bank and police officers accuse you of money laundering and demand payment for a supposed Bank Negara Malaysia 'audit', by bank transfer and cash left at a drop point (RM698,000 lost)"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "ru",
+   "t": "Russia (RIA): scammers send malicious audio/voice files in messengers; playing them installs malware with the messenger's permissions, reading chats and files and hijacking the account - don't play voice messages from unknown senders or suspicious group chats"
   }
  ],
  "safePhrases": [
