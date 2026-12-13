@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-13T09:26",
+ "version": "2026-12-13T10:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1113,7 +1113,10 @@
   "stornierung in ihrer pushtan-app",
   "unautorisierte überweisung in die türkei",
   "drücken sie 1, um mit einem beamten",
-  "wegen geldwäsche eingeleitet. drücken sie"
+  "wegen geldwäsche eingeleitet. drücken sie",
+  "hanseatic bank: sicherheitsupdate steht noch aus",
+  "mobilfunknummer noch nicht bestätigt – handeln sie jetzt",
+  "operazione ricevuta: bonifico in attesa di conferma"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1190,7 +1193,8 @@
   "taunuscapital.org",
   "taunuscap.com",
   "taunus-capital.ltd",
-  "dmvkft.com"
+  "dmvkft.com",
+  "hkmonetaryauthority.co"
  ],
  "shorteners": [],
  "badPhones": [
