@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-13T20:30",
+ "version": "2026-12-13T21:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1232,16 +1232,6 @@
  "recent": [
   {
    "d": "2026-12-10",
-   "c": "de",
-   "t": "Neubrandenburg police (Mecklenburg-Vorpommern): fake police (e.g. 'Polizei Wolgast') say arrested burglars had a list naming you and a colleague will collect cash, jewellery and bank cards for safekeeping; fake bank staff cite account irregularities, ask for card and PIN or to approve 'cancellation' transfers in the banking app (nearly 100,000 euros lost)"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "de",
-   "t": "Recklinghausen police (Haltern am See / Bottrop, Germany): strangers in car parks and pedestrian zones ask for a small donation for a supposed charity, refuse cash and hold out a contactless card reader, then charge a much higher (often four-figure) amount while distracting you or covering the display"
-  },
-  {
-   "d": "2026-12-10",
    "c": "at",
    "t": "Vienna police (Austria): rising calls from fake police officers targeting seniors with invented burglary series or threats to their savings, pressuring them to hand cash and valuables to plainclothes 'officers' for safekeeping or as bail; police never do this - hang up and dial 133 yourself"
   },
@@ -1979,6 +1969,16 @@
    "d": "2026-12-13",
    "c": "ca",
    "t": "Ontario Provincial Police (Collingwood/The Blue Mountains): callers posing as bank fraud investigators say your account is compromised, send you to a fake online-banking page for your login or ask you to install an app 'to assist with the investigation', then have you withdraw cash for a crypto ATM or buy gift cards"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "us",
+   "t": "Cape Coral Police (Florida): caller posing as American Express says an account in your name bought guns, then a fake FBI agent claims a money-laundering arrest warrant and has you buy gold bars and crypto for 'safekeeping'; a fake CIA agent may even come to your home with 'arrest paperwork' - police never ask for gold or crypto"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "my",
+   "t": "Tangkak police (Johor, Malaysia): callers posing as bank officers and police say you are involved in fraud and money laundering and demand payments 'for an audit by Bank Negara Malaysia', with cash left at a drop-off spot (a tree near a school) and transfers to mule accounts (RM698,000 lost)"
   }
  ],
  "safePhrases": [
