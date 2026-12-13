@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-13T18:35",
+ "version": "2026-12-13T19:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1233,21 +1233,6 @@
   {
    "d": "2026-12-10",
    "c": "de",
-   "t": "Hamm police (Germany): fake police officer asks about suspicious noises or movements the previous evening, then says cash and jewellery would be kept safe by the police; the senior leaves her savings in an envelope outside the door for collection"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "de",
-   "t": "Mannheim police (Germany): shock calls from a supposed doctor saying your son is seriously ill and needs an expensive medication, or a caller saying your daughter can only be freed on bail; couriers then collect gold, jewellery and cash at the door"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "de",
-   "t": "Steinfurt police (Emsdetten, Germany): emails posing as the ELSTER tax portal promise a tax refund if you update your personal data via a link; victims lose money after entering their details"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "de",
    "t": "Osnabrueck police (Germany): current wave of calls from a supposed bank 'security officer' claiming a company made an unauthorised debit that can only be stopped with your bank card; accomplices then come to the door to collect the cards and PINs"
   },
   {
@@ -1979,6 +1964,21 @@
    "d": "2026-12-13",
    "c": "ru",
    "t": "Russian Interior Ministry (MVD): scammers posing as class teachers or school principals ask parents and pupils to 'update data' in the electronic diary or school messenger to steal Gosuslugi access and SMS codes, and fake parent chats collect money for New Year teacher gifts or excursions"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "us",
+   "t": "Marquette County Sheriff's Office (Michigan): calls or texts say you missed a court hearing or jury duty and must pay a fine immediately to avoid an arrest warrant, by phone, QR code, gift cards or payment apps; caller ID may look real and they may know your address"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "de",
+   "t": "Munich police (Schwabing, Germany): caller posing as a police officer, with 110 spoofed on the display, says burglars arrested on your street had a list with your name and tells you to leave your valuables in a bag at the garden fence for officers to collect (over-90 woman lost a six-figure sum)"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "at",
+   "t": "Graz court case (Austria, nationwide series): callers from a call centre posing as police say there was a break-in in the neighbourhood and you are next on the burglars' list, so you should put cash or gold outside your front door for an 'undercover officer' to collect (one man lost 350,000 euros in gold)"
   }
  ],
  "safePhrases": [
