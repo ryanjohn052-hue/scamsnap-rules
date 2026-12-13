@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-13T09:18",
+ "version": "2026-12-13T09:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1224,11 +1224,6 @@
   {
    "d": "2026-12-09",
    "c": "de",
-   "t": "Essen / Muelheim an der Ruhr police (Germany): surge of calls from fake police saying your assets are unsafe and must be handed over for safekeeping, shock calls about a relative's serious traffic accident needing money to avoid prison, and fake bank staff citing suspicious activity to get cards, data or cash"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "de",
    "t": "Neustadt/Weinstrasse police (Kreis Bad Duerkheim, Germany): rising calls from people posing as public prosecutors (Staatsanwaelte) or police officers pressuring seniors to transfer very large sums or hand over money and valuables in person; taxi drivers and bank staff asked to alert 110"
   },
   {
@@ -1947,14 +1942,14 @@
    "t": "WhatsApp (Chile/Argentina reports): fake 'exclusive' audio-sticker packs promoted on TikTok and Facebook ask for the six-digit WhatsApp verification code sent by SMS to 'activate' them, or push an APK from outside the app store, to hijack your account"
   },
   {
-   "d": "2026-12-13",
-   "c": "us",
-   "t": "Calcasieu Parish Sheriff (Louisiana): callers posing as law enforcement or bonding companies tell families a jailed loved one can be released early with an ankle monitor or a special program if they pay an upfront fee by gift card, cryptocurrency or barcode payment; jails never collect release fees this way"
-  },
-  {
    "d": "2026-12-12",
    "c": "kr",
    "t": "Korean National Police Agency and Interior Ministry: Telegram group messages say the chat room 'is being moved' and post a mini-app invite link; the fake verification page asks for your phone number and the 5-digit Telegram login code, hijacking your account to spread the same message"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "us",
+   "t": "Calcasieu Parish Sheriff (Louisiana): callers posing as law enforcement or bonding companies tell families a jailed loved one can be released early with an ankle monitor or a special program if they pay an upfront fee by gift card, cryptocurrency or barcode payment; jails never collect release fees this way"
   },
   {
    "d": "2026-12-13",
@@ -1970,6 +1965,11 @@
    "d": "2026-12-13",
    "c": "ru",
    "t": "Russia (RIA): scammers send malicious audio/voice files in messengers; playing them installs malware with the messenger's permissions, reading chats and files and hijacking the account - don't play voice messages from unknown senders or suspicious group chats"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "sg",
+   "t": "Singapore Police and CPF Board: callers posing as CPF officers or Chinese government officials accuse you of money laundering and threaten arrest, then tell you to renounce Singapore citizenship or PR status so you can withdraw your CPF retirement savings and hand the money over (S$410,000 lost)"
   }
  ],
  "safePhrases": [
