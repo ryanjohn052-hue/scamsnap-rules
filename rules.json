@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-13T11:35",
+ "version": "2026-12-13T12:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1229,16 +1229,6 @@
  "recent": [
   {
    "d": "2026-12-09",
-   "c": "es",
-   "t": "Policia Nacional (Spain) before the 22 December Christmas Lottery: calls, SMS, emails and social posts posing as official bodies announce a prize you never won and ask for an upfront fee or bank details; also fake lottery-seller websites and strangers selling a 'winning' ticket they cannot cash (tocomocho)"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "ca",
-   "t": "Signatures Shows (Canadian craft-show organiser, with RCMP / CAFC): fraudulent emails impersonating the organiser and its events (e.g. Originals Christmas Craft Sale, Signatures Handmade Market) ask artisans for vendor application fees or security deposits; confirm via the organiser's official website before paying"
-  },
-  {
-   "d": "2026-12-09",
    "c": "us",
    "t": "Macon County Sheriff's Office (Illinois): professional-sounding callers posing as sheriff's lieutenants (using real officers' names, spoofed caller ID) demand payment to post bond to avoid arrest; deputies never demand bond payment by phone"
   },
@@ -1976,6 +1966,16 @@
    "d": "2026-12-13",
    "c": "ch",
    "t": "Aargau cantonal police (Aarburg, Switzerland): caller posing as a police officer says there were burglaries nearby and your valuables are not safe, has you gather jewellery in a safe, then a woman comes to take it for 'safekeeping' (sichere Aufbewahrung); police never collect valuables"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "at",
+   "t": "Salzburg seniors association with the Interior Ministry (Austria): fake helpers at ATMs (posing as passersby or bank staff) spy on your PIN and swap your card; also 'Hallo Mama/Oma' new-number messages asking for money, fake bank texts to 'unlock' online banking, small parcel fees to steal card data, and fake police collecting savings for safekeeping"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "ru",
+   "t": "Russian Interior Ministry (MVD): copies of bank, marketplace and delivery websites steal card and personal data - check the address bar; callers posing as bank, police or tech support ask you to move money to a 'safe account' or 'guarantee deposit' or to 'save a relative'"
   }
  ],
  "safePhrases": [
