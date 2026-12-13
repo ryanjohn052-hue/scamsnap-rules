@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-13T02:26",
+ "version": "2026-12-13T04:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1217,11 +1217,6 @@
  "recent": [
   {
    "d": "2026-12-09",
-   "c": "ca",
-   "t": "NWT RCMP (Canada): scam calls spoof real RCMP non-emergency numbers and caller IDs, then ask for personal information, immediate payments or banking details; verify by calling your local detachment on a number from the official website"
-  },
-  {
-   "d": "2026-12-09",
    "c": "de",
    "t": "Verbraucherzentrale NRW (Germany): WhatsApp/messenger messages quoting your real hotel or holiday-rental booking details (leaked via accommodation service providers) demand you confirm the booking via a link within 24 hours or lose the room, to steal card data; senders seen as 'MyMoneyMantra' or 'Pedidos.com' from foreign numbers"
   },
@@ -1964,6 +1959,11 @@
    "d": "2026-12-12",
    "c": "world",
    "t": "WhatsApp (Chile/Argentina reports): fake 'exclusive' audio-sticker packs promoted on TikTok and Facebook ask for the six-digit WhatsApp verification code sent by SMS to 'activate' them, or push an APK from outside the app store, to hijack your account"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "us",
+   "t": "Calcasieu Parish Sheriff (Louisiana): callers posing as law enforcement or bonding companies tell families a jailed loved one can be released early with an ankle monitor or a special program if they pay an upfront fee by gift card, cryptocurrency or barcode payment; jails never collect release fees this way"
   }
  ],
  "safePhrases": [
