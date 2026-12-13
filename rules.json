@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-13T22:45",
+ "version": "2026-12-13T23:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1233,11 +1233,6 @@
   {
    "d": "2026-12-10",
    "c": "de",
-   "t": "Mainz and Wiesbaden police (Germany): 'Ghost Pairing' - a message from a known contact (or in an Instagram story) asks you to vote for someone via a link; the fake page asks for your phone number or a QR code 'for verification', which links the scammers' device to your messenger account and they then ask your contacts for money"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "de",
    "t": "Borken police (Ahaus, Germany): a hijacked WhatsApp account of a friend tells at least six contacts that the friend cannot make a payment right now and asks them to transfer 800 euros to an account that is not the friend's; check by calling the person"
   },
   {
@@ -1979,6 +1974,11 @@
    "d": "2026-12-13",
    "c": "us",
    "t": "New Bedford Police (Massachusetts): holiday grandparent scams - callers, texts or emails posing as a grandchild or relative in trouble urgently ask seniors to send money; hang up and check with the family member directly"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "us",
+   "t": "City of Malibu (California): scam emails and texts posing as city staff send unexpected invoices asking for payment by wire transfer or for personal information; the city never asks for wire transfers and its staff emails end in @malibucity.org"
   }
  ],
  "safePhrases": [
