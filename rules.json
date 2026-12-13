@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-13T12:26",
+ "version": "2026-12-13T13:33",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1118,7 +1118,8 @@
   "mobilfunknummer noch nicht bestätigt – handeln sie jetzt",
   "operazione ricevuta: bonifico in attesa di conferma",
   "mit dem aktuellen app-update wurden bestehende gerätebindungen aus sicherheitsgründen zurückgesetzt",
-  "ohne gültiges freigabegerät lassen sich zahlungsaufträge in meinebtv nicht mehr bestätigen"
+  "ohne gültiges freigabegerät lassen sich zahlungsaufträge in meinebtv nicht mehr bestätigen",
+  "requires confirmation. if this wasn't you, contact customer service"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1227,16 +1228,6 @@
   "13255252554"
  ],
  "recent": [
-  {
-   "d": "2026-12-09",
-   "c": "us",
-   "t": "Macon County Sheriff's Office (Illinois): professional-sounding callers posing as sheriff's lieutenants (using real officers' names, spoofed caller ID) demand payment to post bond to avoid arrest; deputies never demand bond payment by phone"
-  },
-  {
-   "d": "2026-12-09",
-   "c": "us",
-   "t": "York County police (Pennsylvania): ads aimed at seniors sell a '50 State' license-to-carry firearm certificate for 100-600 dollars claiming it allows concealed carry in every state; no such licence exists"
-  },
   {
    "d": "2026-12-09",
    "c": "ca",
@@ -1976,6 +1967,16 @@
    "d": "2026-12-13",
    "c": "ru",
    "t": "Russian Interior Ministry (MVD): copies of bank, marketplace and delivery websites steal card and personal data - check the address bar; callers posing as bank, police or tech support ask you to move money to a 'safe account' or 'guarantee deposit' or to 'save a relative'"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "kr",
+   "t": "Financial Supervisory Service (Korea): smishing texts posing as couriers ('delivery cannot be processed', 'information update required') asking a small redelivery fee (4,000 won) or as traffic-fine notices (15,000 won), with links that install malware or steal card data; official notices never contain links"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "gb",
+   "t": "Norfolk Trading Standards (UK): texts posing as Nationwide say 'Transaction for £944.82 requires confirmation. If this wasn't you, contact customer service' and give a fake customer-service number, where callers try to take your bank details or money"
   }
  ],
  "safePhrases": [
