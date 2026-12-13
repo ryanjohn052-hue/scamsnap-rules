@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-13T10:30",
+ "version": "2026-12-13T11:05",
  "words": {
   "ORGS": [
    "abn amro",
@@ -2131,6 +2131,28 @@
    "detail": {
     "he": "בתי מעצר ושריפים לא מתקשרים או שולחים הודעה כדי לגבות ערבות או תשלום על אזיק אלקטרוני דרך Cash App, Venmo או כרטיסי מתנה. בדקו מול המספר הרשמי של בית המעצר.",
     "en": "Jails and sheriff's offices never call or text to collect bail or ankle-monitor fees through Cash App, Venmo or gift cards. Check with the jail's official number."
+   }
+  },
+  {
+   "id": "x-cash-courier",
+   "mode": "watch",
+   "points": 3,
+   "words": [
+    "a courier will pick up the cash",
+    "hand the cash to the courier",
+    "fdic agent will",
+    "ihr geld ist auf der bank nicht mehr sicher",
+    "ein kollege holt das geld ab"
+   ],
+   "label": {
+    "he": "התחזות לבנק, למשטרה או ל-FDIC: מסירת מזומן לשליח",
+    "en": "Fake bank, police or FDIC: hand cash to a courier",
+    "ru": "Фальшивый банк, полиция или FDIC: передать наличные курьеру",
+    "ar": "انتحال صفة البنك أو الشرطة أو FDIC: تسليم النقود لمندوب"
+   },
+   "detail": {
+    "he": "בנק, משטרה או גוף ממשלתי לעולם לא יבקשו למשוך מזומן ולמסור אותו לשליח, או להעביר כסף ל'חשבון בטוח'. נתקו והתקשרו לבנק במספר הרשמי.",
+    "en": "Banks, police and government agencies never ask you to withdraw cash for a courier or move money to a 'safe account'. Hang up and call your bank's official number."
    }
   }
  ]
