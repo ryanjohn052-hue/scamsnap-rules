@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-13T21:30",
+ "version": "2026-12-13T22:45",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1232,21 +1232,6 @@
  "recent": [
   {
    "d": "2026-12-10",
-   "c": "at",
-   "t": "Vienna police (Austria): rising calls from fake police officers targeting seniors with invented burglary series or threats to their savings, pressuring them to hand cash and valuables to plainclothes 'officers' for safekeeping or as bail; police never do this - hang up and dial 133 yourself"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "gb",
-   "t": "Avon and Somerset Police (Burnham-On-Sea / Highbridge, UK): convincing calls spoofing real police numbers say your data is compromised or an arrested suspect had your details, give a case reference number and push you to move money to a 'safe account' or share banking details; check via 101"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "de",
-   "t": "Recklinghausen police (Gladbeck, Germany): fake police officers (a woman and a man) call saying an arrested burglary gang had your personal data and your valuables must be checked; the senior empties her bank safe-deposit box and a 'police' collector takes the gold, watches and jewellery at her door"
-  },
-  {
-   "d": "2026-12-10",
    "c": "de",
    "t": "Mainz and Wiesbaden police (Germany): 'Ghost Pairing' - a message from a known contact (or in an Instagram story) asks you to vote for someone via a link; the fake page asks for your phone number or a QR code 'for verification', which links the scammers' device to your messenger account and they then ask your contacts for money"
   },
@@ -1979,6 +1964,21 @@
    "d": "2026-12-13",
    "c": "my",
    "t": "Tangkak police (Johor, Malaysia): callers posing as bank officers and police say you are involved in fraud and money laundering and demand payments 'for an audit by Bank Negara Malaysia', with cash left at a drop-off spot (a tree near a school) and transfers to mule accounts (RM698,000 lost)"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "gb",
+   "t": "Which? (UK): fake red Royal Mail missed-delivery cards posted through letterboxes carry a QR code to a fake site asking a small fee to rearrange delivery and your card details; real cards are grey ('Fee to pay'/'Something for you') with a nine-digit reference - Royal Mail never charges to rearrange"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "mx",
+   "t": "Baja California Sur security officials (Los Cabos, Mexico): holiday scams aimed at tourists - fake travel packages and too-cheap bookings, delivery texts and emails asking a small fee, and social-media sales demanding advance transfers to personal bank accounts or banking passwords, PINs and one-time codes"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "us",
+   "t": "New Bedford Police (Massachusetts): holiday grandparent scams - callers, texts or emails posing as a grandchild or relative in trouble urgently ask seniors to send money; hang up and check with the family member directly"
   }
  ],
  "safePhrases": [
