@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-13T19:25",
+ "version": "2026-12-13T20:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1233,11 +1233,6 @@
   {
    "d": "2026-12-10",
    "c": "de",
-   "t": "Osnabrueck police (Germany): current wave of calls from a supposed bank 'security officer' claiming a company made an unauthorised debit that can only be stopped with your bank card; accomplices then come to the door to collect the cards and PINs"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "de",
    "t": "Neubrandenburg police (Mecklenburg-Vorpommern): fake police (e.g. 'Polizei Wolgast') say arrested burglars had a list naming you and a colleague will collect cash, jewellery and bank cards for safekeeping; fake bank staff cite account irregularities, ask for card and PIN or to approve 'cancellation' transfers in the banking app (nearly 100,000 euros lost)"
   },
   {
@@ -1979,6 +1974,11 @@
    "d": "2026-12-13",
    "c": "at",
    "t": "Graz court case (Austria, nationwide series): callers from a call centre posing as police say there was a break-in in the neighbourhood and you are next on the burglars' list, so you should put cash or gold outside your front door for an 'undercover officer' to collect (one man lost 350,000 euros in gold)"
+  },
+  {
+   "d": "2026-12-13",
+   "c": "ca",
+   "t": "Ontario Provincial Police (Collingwood/The Blue Mountains): callers posing as bank fraud investigators say your account is compromised, send you to a fake online-banking page for your login or ask you to install an app 'to assist with the investigation', then have you withdraw cash for a crypto ATM or buy gift cards"
   }
  ],
  "safePhrases": [
