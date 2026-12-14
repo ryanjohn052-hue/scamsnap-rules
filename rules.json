@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-14T15:35",
+ "version": "2026-12-14T16:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1234,11 +1234,6 @@
   {
    "d": "2026-12-10",
    "c": "us",
-   "t": "Glasgow Police (Kentucky): caller posing as 'Sgt. Hunter' of a non-existent 'Glasgow Sheriff's Office' demands payment to clear a summons or warrant; police never take such payments by phone"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "us",
    "t": "Clark County Sheriff's Office (Ohio): callers using the names of the sheriff and other staff say the sheriff's office is looking for you to pay money or that you missed jury duty; do not call back or give any information"
   },
   {
@@ -1980,6 +1975,11 @@
    "d": "2026-12-14",
    "c": "de",
    "t": "Lower Bavaria police (Niederbayern, Germany): several callers posing as police officers and prosecutors pressure seniors to hand over cash and valuables to a collector (recent handovers in Straubing and Passau) - police never ask about your money or valuables by phone"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "gb",
+   "t": "Nottinghamshire Police (UK) '12 scams of Christmas': fake bank/police/government callers ask you to move money to a 'safe account' or share PINs; fake HMRC/retailer/tech-support refunds want AnyDesk or TeamViewer installed; 'new number' family texts ask urgent transfers; missed-delivery texts with malware links; fake Christmas e-cards, charities and seasonal jobs asking upfront fees"
   }
  ],
  "safePhrases": [
