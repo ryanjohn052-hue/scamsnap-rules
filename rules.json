@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-14T19:40",
+ "version": "2026-12-14T20:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1123,7 +1123,11 @@
   "ваш сын в больнице, срочно нужны деньги на операцию",
   "i've broken my phone at the work christmas party!!",
   "בקבוצת הווטסאפ שלנו המשתתפים הרוויחו",
-  "nationwide: transaction for £944.82 requires confirmation"
+  "nationwide: transaction for £944.82 requires confirmation",
+  "im rahmen der jährlichen aktualisierung 2026 bitten wir sie, ihre kontaktdaten bei der btv",
+  "datenaktualisierung 2026 für ihr btv-konto",
+  "es liegt ein zugunsten ihres kontos ausstehender betrag vor",
+  "bescheid über ihre steuerrerstattung für das jahr 2025"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1201,7 +1205,10 @@
   "taunuscap.com",
   "taunus-capital.ltd",
   "dmvkft.com",
-  "hkmonetaryauthority.co"
+  "hkmonetaryauthority.co",
+  "losungen-at24.com",
+  "chemionix.com",
+  "wunay.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1232,6 +1239,31 @@
   "13255252554"
  ],
  "recent": [
+  {
+   "d": "2026-12-14",
+   "c": "at",
+   "t": "Mimikama/Watchlist (Austria): phishing mail posing as BTV Vier Laender Bank, subject 'Datenaktualisierung 2026 fuer Ihr BTV-Konto', asks you to confirm contact details via a 'Daten jetzt bestaetigen' button leading to a fake meinebtv page that steals banking logins"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "de",
+   "t": "Mimikama (Germany): fake ELSTER/Finanzamt mail 'Bescheid ueber Ihre Steuererstattung fuer das Jahr 2025' promises a 325-euro refund with an 'Erstattung anfordern' button to a fake ELSTER site that harvests personal and bank data"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "de",
+   "t": "Limburg-Weilburg police (Germany): a teenager's WhatsApp account was taken over and the scammers messaged all contacts asking for money - verify by calling the person on a known number before paying"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "ru",
+   "t": "Yekaterinburg city hall (Russia): callers posing as the city social-policy department offer pensioners a pre-New Year cash payment, ask for passport details and tell them to come collect cash at an address - the city makes no such calls"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "ru",
+   "t": "F6 (Russia): emails posing as Russian Post or bailiffs (FSSP) - 'GosPochta', court summons, 'information for [name]' - carry PDFs whose hidden links lead to a fake 145,000-ruble enforcement debt, fake CAPTCHA and hack notice, then SMS about a loan and a fake 'MFC hotline' to call"
+  },
   {
    "d": "2026-12-11",
    "c": "de",
@@ -1956,31 +1988,6 @@
    "d": "2026-12-14",
    "c": "de",
    "t": "Osthessen police (Vogelsbergkreis, Germany): callers posing as bank staff or BaFin employees claim security problems or unauthorized debits, then send a collector to take your bank cards and PIN - neither banks nor BaFin ever ask for your card or PIN"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Maerkischer Kreis police (Balve, Germany): fake online post has Defence Minister Boris Pistorius recommending an investment; a small first deposit 'grows' to 15,000 euros, then scammers open loans, credit cards and online-banking devices in the victims' names (high five-figure loss)"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "gb",
-   "t": "Norfolk Trading Standards (UK): texts posing as Nationwide say a transaction of about 944 pounds needs confirmation and give a fake customer-service number to call - do not reply, click or call numbers in unexpected texts"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "us",
-   "t": "Craven County Sheriff (North Carolina): caller says a 'civil process' was issued and demands a fee to avoid arrest for failing to appear; the callback number plays a recording claiming to be the 'County Sheriff's Office' and you are told to buy gift cards and read out the numbers; also grandparent scams asking bail, legal or hospital money"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Berlin police (Moabit, Germany): manipulated gift cards with tampered, covered-over codes are placed back on store display stands; when you pay and activate one at the checkout the balance goes to the criminals' accounts - check packaging for glue residue or a resealed tab and keep the receipt"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "us",
-   "t": "Oregon Division of Financial Regulation: holiday fraudsters buy paid search ads that appear above real shops to take payment or bank details for goods never delivered, and contact you by phone, text, email, social media or dating apps posing as government, tech support or a relative - hang up and call the person directly"
   }
  ],
  "safePhrases": [
