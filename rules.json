@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-14T09:18",
+ "version": "2026-12-14T11:05",
  "words": {
   "ORGS": [
    "abn amro",
@@ -2159,6 +2159,29 @@
    "detail": {
     "he": "בנק, משטרה או גוף ממשלתי לעולם לא יבקשו למשוך מזומן ולמסור אותו לשליח, או להעביר כסף ל'חשבון בטוח'. נתקו והתקשרו לבנק במספר הרשמי.",
     "en": "Banks, police and government agencies never ask you to withdraw cash for a courier or move money to a 'safe account'. Hang up and call your bank's official number."
+   }
+  },
+  {
+   "id": "x-fake-police-burglary",
+   "mode": "watch",
+   "points": 3,
+   "words": [
+    "burglars had a list with your address",
+    "your address was on a list found",
+    "your valuables are no longer safe",
+    "zettel mit ihrer adresse",
+    "liste mit ihrer adresse",
+    "ihre wertsachen sind nicht mehr sicher"
+   ],
+   "label": {
+    "he": "התחזות לשוטר: 'פורצים שנעצרו החזיקו את הכתובת שלך' ובקשה למסור כסף או תכשיטים",
+    "en": "Fake police: 'arrested burglars had your address' and a request to hand over cash or jewellery",
+    "ru": "Фальшивая полиция: «у задержанных грабителей ваш адрес» и просьба отдать деньги или украшения",
+    "ar": "انتحال صفة الشرطة: «لصوص مقبوض عليهم معهم عنوانك» وطلب تسليم النقود أو المجوهرات"
+   },
+   "detail": {
+    "he": "שוטרים אמיתיים לעולם לא מבקשים לשמור אצלם כסף, זהב או תכשיטים, ולא שולחים שליח לאסוף אותם. נתקו והתקשרו בעצמכם ל-100.",
+    "en": "Real police never ask to keep your cash, gold or jewellery for safekeeping, and never send someone to collect it. Hang up and call the police yourself."
    }
   }
  ]
