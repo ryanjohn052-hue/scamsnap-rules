@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-14T20:30",
+ "version": "2026-12-14T21:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1240,61 +1240,6 @@
  ],
  "recent": [
   {
-   "d": "2026-12-14",
-   "c": "at",
-   "t": "Mimikama/Watchlist (Austria): phishing mail posing as BTV Vier Laender Bank, subject 'Datenaktualisierung 2026 fuer Ihr BTV-Konto', asks you to confirm contact details via a 'Daten jetzt bestaetigen' button leading to a fake meinebtv page that steals banking logins"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Mimikama (Germany): fake ELSTER/Finanzamt mail 'Bescheid ueber Ihre Steuererstattung fuer das Jahr 2025' promises a 325-euro refund with an 'Erstattung anfordern' button to a fake ELSTER site that harvests personal and bank data"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Limburg-Weilburg police (Germany): a teenager's WhatsApp account was taken over and the scammers messaged all contacts asking for money - verify by calling the person on a known number before paying"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "ru",
-   "t": "Yekaterinburg city hall (Russia): callers posing as the city social-policy department offer pensioners a pre-New Year cash payment, ask for passport details and tell them to come collect cash at an address - the city makes no such calls"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "ru",
-   "t": "F6 (Russia): emails posing as Russian Post or bailiffs (FSSP) - 'GosPochta', court summons, 'information for [name]' - carry PDFs whose hidden links lead to a fake 145,000-ruble enforcement debt, fake CAPTCHA and hack notice, then SMS about a loan and a fake 'MFC hotline' to call"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "de",
-   "t": "BaFin (Germany): fake investment offers misusing the name of the licensed Frankfurt firm Taunus Capital Management AG via look-alike sites taunuscapital.org, taunuscap.com and taunus-capital.ltd; do not send money, ID documents or 'recovery' fees"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "de",
-   "t": "Soest police (Geseke, Germany): phishing email posing as ELSTER (tax office) collects your data and phone number; next day a call spoofing your bank's real number reports 'irregularities' and has you install remote-access software, then makes transfers (about 12,000 euros lost)"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "de",
-   "t": "Ratzeburg police (Geesthacht, Germany): caller posing as a bank employee says your account was hacked and 'security measures' are needed; a stranger collects your bank card and PIN at the door, and a second call says your cash is also at risk and must be handed over too"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "de",
-   "t": "Nienburg/Schaumburg police (Obernkirchen, Germany): callers speaking Russian pose as police and bank staff, then a fake Bundeskriminalamt officer, say your bank deposits are no longer safe, swear you to secrecy and have you withdraw cash and hand it to a stranger (here in a supermarket car park); police and banks never collect money"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "de",
-   "t": "Oberbergischer Kreis police (Gummersbach/Wiehl, Germany): fake property buyers offer a lucrative price for your house (e.g. 100,000 euros) but first demand an advance payment (16,000 euros); others call offering a free house valuation - never pay money up front for a purchase offer"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "de",
-   "t": "Bochum police (Germany): a woman posing as a bank employee calls saying your bank card is 'not in order' and must be picked up urgently; a young man then collects the card at the door - banks never collect cards at your home"
-  },
-  {
    "d": "2026-12-11",
    "c": "de",
    "t": "Suhl police (Schmalkalden, Thuringia, Germany): fake bank employee who already knows your personal data says an unauthorised transfer abroad was made from your account and gets you to grant remote access; 44,000 euros nearly lost"
@@ -1886,6 +1831,31 @@
   },
   {
    "d": "2026-12-14",
+   "c": "at",
+   "t": "Mimikama/Watchlist (Austria): phishing mail posing as BTV Vier Laender Bank, subject 'Datenaktualisierung 2026 fuer Ihr BTV-Konto', asks you to confirm contact details via a 'Daten jetzt bestaetigen' button leading to a fake meinebtv page that steals banking logins"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "de",
+   "t": "Mimikama (Germany): fake ELSTER/Finanzamt mail 'Bescheid ueber Ihre Steuererstattung fuer das Jahr 2025' promises a 325-euro refund with an 'Erstattung anfordern' button to a fake ELSTER site that harvests personal and bank data"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "de",
+   "t": "Limburg-Weilburg police (Germany): a teenager's WhatsApp account was taken over and the scammers messaged all contacts asking for money - verify by calling the person on a known number before paying"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "ru",
+   "t": "Yekaterinburg city hall (Russia): callers posing as the city social-policy department offer pensioners a pre-New Year cash payment, ask for passport details and tell them to come collect cash at an address - the city makes no such calls"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "ru",
+   "t": "F6 (Russia): emails posing as Russian Post or bailiffs (FSSP) - 'GosPochta', court summons, 'information for [name]' - carry PDFs whose hidden links lead to a fake 145,000-ruble enforcement debt, fake CAPTCHA and hack notice, then SMS about a loan and a fake 'MFC hotline' to call"
+  },
+  {
+   "d": "2026-12-14",
    "c": "us",
    "t": "Sheridan Police (Wyoming): virtual-kidnapping calls claim a family member was taken, sometimes by a 'Mexican Drug Cartel', play a voice imitating the relative and demand ransom paid with money orders bought at local stores - hang up and call the relative directly"
   },
@@ -1988,6 +1958,36 @@
    "d": "2026-12-14",
    "c": "de",
    "t": "Osthessen police (Vogelsbergkreis, Germany): callers posing as bank staff or BaFin employees claim security problems or unauthorized debits, then send a collector to take your bank cards and PIN - neither banks nor BaFin ever ask for your card or PIN"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "de",
+   "t": "Nordhessen police (Bad Arolsen, Germany): caller posing as a bank employee reports unauthorized withdrawals and says your bank card must be collected and checked; a man comes to the door during the call, takes the card and you are asked for the PIN - banks never collect cards or ask for PINs"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "de",
+   "t": "Kassel police (Kassel/Hofgeismar, Germany): shock calls in Russian to Russian-speaking seniors say their son or daughter caused a traffic accident that seriously injured a child and only a large cash bail (Kaution) can prevent arrest; a fake police officer collects the cash at the door"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "de",
+   "t": "Augsburg police (Germany): callers say a police officer must check the cash you keep at home, then a fake officer comes and insists on taking all the cash; police never inspect or take your money"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "de",
+   "t": "Berlin police (Germany): manipulated gift cards placed on shop display racks - the voucher codes were already copied, so when you buy and activate the card the balance goes straight to the scammers; check packaging for tampering and keep the receipt"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "us",
+   "t": "Ocean County Sheriff (New Jersey): callers use real officers' names to say you missed jury duty and face an arrest warrant, send you to a county building for fake 'signature verification' while staying on the phone, then demand 'bail' via cash withdrawals and crypto kiosks; others pose as jail staff asking release fees"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "ie",
+   "t": "Garda (Ireland): fake emails claiming to be from the Garda Fixed Charge Processing Office ask you to pay a speeding fine via an online link that steals card and personal details; fake social media ads from a 'Garda National Cyber Crime Bureau' offer to recover crypto losses for a fee"
   }
  ],
  "safePhrases": [
