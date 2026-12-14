@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-14T17:30",
+ "version": "2026-12-14T18:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1122,7 +1122,8 @@
   "requires confirmation. if this wasn't you, contact customer service",
   "ваш сын в больнице, срочно нужны деньги на операцию",
   "i've broken my phone at the work christmas party!!",
-  "בקבוצת הווטסאפ שלנו המשתתפים הרוויחו"
+  "בקבוצת הווטסאפ שלנו המשתתפים הרוויחו",
+  "nationwide: transaction for £944.82 requires confirmation"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1231,26 +1232,6 @@
   "13255252554"
  ],
  "recent": [
-  {
-   "d": "2026-12-10",
-   "c": "us",
-   "t": "Miami County Sheriff's Office (Ohio): callers posing as sheriff's deputies, sometimes calling victims at work, say you missed jury duty and must pay a fine or a warrant will be issued for your arrest; law enforcement never solicits money"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "us",
-   "t": "Henry County Sheriff (Iowa): callers posing as agents of an 'Internet Crime Affairs' office claim your phone account was used to view illegal child abuse material and will be disconnected unless you file a 'police report' in Washington, D.C."
-  },
-  {
-   "d": "2026-12-10",
-   "c": "pa",
-   "t": "Panama National Police (DIJ): a view-once photo/video/file from an unknown or foreign number; once opened, the sender says it was sent by mistake, accuses you of accessing confidential material and demands money transfers, threatening complaints or exposure to your family and contacts"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "at",
-   "t": "Vienna police (Austria): rise in calls from fake police officers to elderly people, pushing them to hand over cash and valuables 'for safekeeping' or as bail; real police never ask for this"
-  },
   {
    "d": "2026-12-11",
    "c": "de",
@@ -1980,6 +1961,26 @@
    "d": "2026-12-14",
    "c": "gb",
    "t": "North Wales Police: courier fraud - unexpected callers posing as police or bank staff claim an account problem or ask you to help an investigation, then push you to give your PIN, withdraw or transfer money, buy expensive items or hand cards/belongings to a courier - police and banks never ask you to withdraw money"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "de",
+   "t": "Rostock police (Germany): street 'donation collector' for disabled people refuses cash and takes a card payment on a SumUp card reader, keying in about 1,000 euros instead of 5 - check the amount on the terminal before confirming"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "de",
+   "t": "Osthessen police (Vogelsbergkreis, Germany): callers posing as bank staff or BaFin employees claim security problems or unauthorized debits, then send a collector to take your bank cards and PIN - neither banks nor BaFin ever ask for your card or PIN"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "de",
+   "t": "Maerkischer Kreis police (Balve, Germany): fake online post has Defence Minister Boris Pistorius recommending an investment; a small first deposit 'grows' to 15,000 euros, then scammers open loans, credit cards and online-banking devices in the victims' names (high five-figure loss)"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "gb",
+   "t": "Norfolk Trading Standards (UK): texts posing as Nationwide say a transaction of about 944 pounds needs confirmation and give a fake customer-service number to call - do not reply, click or call numbers in unexpected texts"
   }
  ],
  "safePhrases": [
