@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-14T04:45",
+ "version": "2026-12-14T09:18",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1121,7 +1121,8 @@
   "ohne gültiges freigabegerät lassen sich zahlungsaufträge in meinebtv nicht mehr bestätigen",
   "requires confirmation. if this wasn't you, contact customer service",
   "ваш сын в больнице, срочно нужны деньги на операцию",
-  "i've broken my phone at the work christmas party!!"
+  "i've broken my phone at the work christmas party!!",
+  "בקבוצת הווטסאפ שלנו המשתתפים הרוויחו"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1992,104 +1993,104 @@
  ],
  "qa": [
   {
-   "t": "Sparkasse: Wir haben eine unautorisierte Überweisung in die Türkei festgestellt. Bitte bestätigen Sie die Stornierung in Ihrer S-pushTAN-App, unser Mitarbeiter ruft Sie gleich an.",
+   "t": "GOV IL: נרשם לחובתך דוח תנועה על סך 250 ₪ שטרם שולם. להסדרת התשלום ולמניעת תוספת פיגורים עד 16.12 היכנס: https://gov-il-tashlumim.com/p",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "שלום, אני יועצת השקעות מקבוצת \"פסגות פלוס\". בקבוצת הווטסאפ שלנו המשתתפים הרוויחו 18% השבוע. שלח לי הודעה ואצרף אותך בחינם",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "Здравствуйте! Вам положена бесплатная сиделка от Битуах Леуми и доплата к пенсии 900 шекелей. Продиктуйте номер теудат зеута и код из SMS, чтобы оформить",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "ماما هاد رقمي الجديد، تلفوني انكسر. بدي تحوليلي 1,800 شيكل بالبيت، ضروري اليوم وبرجعهم بكرا",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "ቢቱዋህ ለኡሚ፡ የ1,300 ሼቄል ክፍያ ተፈቅዶልዎታል። ገንዘቡን ለመቀበል የባንክ መረጃዎን በዚህ ሊንክ ያረጋግጡ፡ https://btl-am-pay.com",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "Deutsche Rentenversicherung: Ihr aktueller Rentenbescheid – Neuberechnung abgeschlossen (2 847,36 €). Klicken Sie auf \"Rentenbescheid öffnen\", um die Nachzahlung zu erhalten: https://drv-bescheid-online.de",
    "e": "scam",
    "c": "DE"
   },
   {
-   "t": "Europol: Gegen Sie wurde ein Strafverfahren wegen Geldwäsche eingeleitet. Drücken Sie 1, um mit einem Beamten zu sprechen, sonst erfolgt Ihre Festnahme.",
+   "t": "Post: Ihr Paket wartet auf Zustellung. Bitte begleichen Sie die offene Zollgebühr von 1,99 € innerhalb von 24 Std.: https://post-at-zoll.com/p",
    "e": "scam",
    "c": "AT"
   },
   {
-   "t": "Мама, это я, пишу с нового номера, старый телефон разбился. Сохрани этот. Можешь срочно перевести 1 700 шекелей через PayBox? Завтра верну",
+   "t": "Hi Mum, I dropped my phone and this is my new number. I can't get into my banking app – could you pay a bill for me today? I'll pay you back tomorrow x",
    "e": "scam",
+   "c": "GB"
+  },
+  {
+   "t": "כאל: בוצעה עסקה בכרטיסך המסתיים ב-4471 בסך 189.90 ₪ בשופרסל דיל. אם לא ביצעת עסקה זו, פנה למוקד בטלפון שבגב הכרטיס.",
+   "e": "legit",
    "c": "IL"
   },
   {
-   "t": "مؤسسة التأمين الوطني: تمت الموافقة على منحة خاصة بقيمة 2,100 شيكل. لاستلام المبلغ يرجى تحديث تفاصيل بطاقة الاعتماد عبر الرابط: https://btl-il-grant.com/ar",
-   "e": "scam",
+   "t": "דואר ישראל: החבילה RR123456789IL הגיעה לסניף דיזנגוף סנטר וממתינה לאיסוף עד 24.12. יש להציג תעודה מזהה.",
+   "e": "legit",
    "c": "IL"
   },
   {
-   "t": "היי, תצביע לי בתחרות הצילום? לוקח שנייה 🙏 https://vote-contest-il.com/p/88 צריך להכניס את המספר שלך ואת הקוד שמגיע בוואטסאפ",
-   "e": "scam",
+   "t": "Маккаби: напоминаем о записи к врачу 17.12 в 09:15, филиал Ашдод. Для отмены ответьте 0.",
+   "e": "legit",
    "c": "IL"
   },
   {
-   "t": "ההשקעה שלך במניות זרות הניבה רווח של 38,500 ₪. כדי למשוך את הכסף יש להעביר עמלת שחרור של 2,900 ₪ למנהל התיק שלך בוואטסאפ",
-   "e": "scam",
+   "t": "رمز التحقق الخاص بك لتطبيق بنك ليئومي هو 402918. لا تشارك هذا الرمز مع أي شخص.",
+   "e": "legit",
    "c": "IL"
   },
   {
-   "t": "¡Activa los stickers de audio exclusivos de WhatsApp! Envíanos el código de 6 dígitos que te llegó por SMS para activarlos 🎉",
-   "e": "scam",
-   "c": "CL"
-  },
-  {
-   "t": "እማዬ ይሄ አዲሱ ቁጥሬ ነው፣ ስልኬ ተሰበረ። እባክሽ 1,200 ሼቅል በቢት በአስቸኳይ ላኪልኝ፣ ነገ እመልሳለሁ",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "Ihr ING Bestätigungscode lautet 381940. Geben Sie diesen Code niemals an Dritte weiter.",
+   "t": "Sparkasse: Ihre neue Sparkassen-Card wurde versandt und kommt in den nächsten Tagen bei Ihnen an. Es ist keine Aktion erforderlich.",
    "e": "legit",
    "c": "DE"
   },
   {
-   "t": "Sparkasse: Eine Überweisung über 85,00 EUR an Stadtwerke München wurde ausgeführt. Keine Aktion erforderlich.",
+   "t": "Ihr SBB Mobile Bestätigungscode lautet 482917. Er ist 10 Minuten gültig.",
    "e": "legit",
-   "c": "DE"
+   "c": "CH"
   },
   {
-   "t": "ישראכרט: בוצעה עסקה בסך 349.90 ₪ בשופרסל דיל בכרטיס המסתיים ב-4471. אם לא ביצעת את העסקה, פנה אלינו בטלפון שבגב הכרטיס.",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "ביט: דני כהן העביר לך 120 ₪ - \"על הפיצה\". הכסף יועבר לחשבון הבנק שלך.",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "Ваш код подтверждения для входа в приложение Битуах Леуми: 739204. Никому не сообщайте этот код.",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "بريد إسرائيل: طردك وصل إلى فرع البريد في شارع بولس السادس، الناصرة. يمكن استلامه حتى 26.12 مع بطاقة الهوية.",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "ማካቢ፡ ማክሰኞ 15.12 በ11:00 ከዶክተር ጋር ቀጠሮ አለዎት። ለመሰረዝ 0 ይላኩ።",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "Chase: A $1,250.00 Zelle payment from MARIA LOPEZ was deposited into your account ending 4410. No action needed.",
+   "t": "Chase: You received a Zelle payment of $45.00 from JOHN SMITH. No action needed.",
    "e": "legit",
    "c": "US"
   },
   {
-   "t": "תתקשר אליי דחוף",
+   "t": "ማካቢ፡ ከዶ/ር ኮሄን ጋር ያለዎት ቀጠሮ ሐሙስ 17.12 በ11:00 ነው። ለመሰረዝ 0 ይመልሱ",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "שלום, קיבלתי את המספר שלך מחבר, אפשר לדבר רגע?",
    "e": "unclear",
    "c": "IL"
   },
   {
-   "t": "https://bit.ly/3xK9pQa",
-   "e": "unclear",
-   "c": "XX"
-  },
-  {
-   "t": "Ruf mich bitte zurück, ist wichtig",
+   "t": "Ruf mich bitte zurück, ist wichtig.",
    "e": "unclear",
    "c": "DE"
   },
   {
-   "t": "Это вы продавали диван на Яд2?",
+   "t": "https://bit.ly/3xK9pQa",
    "e": "unclear",
-   "c": "IL"
+   "c": "US"
+  },
+  {
+   "t": "Hey! Long time no see 😊",
+   "e": "unclear",
+   "c": "US"
   }
  ],
  "extraRules": [
