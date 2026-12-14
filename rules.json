@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-14T14:25",
+ "version": "2026-12-14T15:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1233,16 +1233,6 @@
  "recent": [
   {
    "d": "2026-12-10",
-   "c": "de",
-   "t": "Saalfeld police (Saale-Orla-Kreis: Schleiz, Neustadt an der Orla, Thuringia, Germany): wave of shock calls to seniors aged 72-93 from fake police officers who play recordings of crying 'relatives' and say a close family member caused a serious traffic accident, followed by fake prosecutors demanding bail"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "us",
-   "t": "Maryland Judiciary: robocalls say 'your traffic citation requires prompt attention' and threaten late fees and licence suspension unless you pay by a deadline at a fake site (dmvptk.com); Maryland courts never seek payment by phone, text or email"
-  },
-  {
-   "d": "2026-12-10",
    "c": "us",
    "t": "Glasgow Police (Kentucky): caller posing as 'Sgt. Hunter' of a non-existent 'Glasgow Sheriff's Office' demands payment to clear a summons or warrant; police never take such payments by phone"
   },
@@ -1980,6 +1970,16 @@
    "d": "2026-12-14",
    "c": "ch",
    "t": "Schaffhausen police (Switzerland): caller posing as a bank employee says your account is blocked and has you log into e-banking during the call, while the scammers take the money (about CHF 56,000 lost) - banks never ask you to log in on their call"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "de",
+   "t": "Rhein-Erft police (Bruehl, Germany): phishing email posing as the Finanzamt (tax office) gets you to click a link and enter your bank account details, then money is taken; such mails often carry a fake tax assessment or invoice attachment, links or QR codes to fake sites"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "de",
+   "t": "Lower Bavaria police (Niederbayern, Germany): several callers posing as police officers and prosecutors pressure seniors to hand over cash and valuables to a collector (recent handovers in Straubing and Passau) - police never ask about your money or valuables by phone"
   }
  ],
  "safePhrases": [
