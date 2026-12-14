@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-14T21:26",
+ "version": "2026-12-14T22:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1241,26 +1241,6 @@
  "recent": [
   {
    "d": "2026-12-11",
-   "c": "de",
-   "t": "Suhl police (Schmalkalden, Thuringia, Germany): fake bank employee who already knows your personal data says an unauthorised transfer abroad was made from your account and gets you to grant remote access; 44,000 euros nearly lost"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "de",
-   "t": "Gotha police (Eisenach area, Germany): forged letters looking like mail from a bank for doctors and pharmacists, sent mainly to doctors and psychotherapists, carry a QR code to 'verify' online banking that leads to a page stealing your login details"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "at",
-   "t": "Carinthia police (Voelkermarkt district, Austria): caller posing as a bank employee says fraudulent transactions happened on your accounts that must be 'cancelled together', then talks you through making transfers at a bank branch (low five-figure loss)"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "sg",
-   "t": "CPF Board and Singapore Police: callers posing as CPF officers say a CPF withdrawal was made and ask you to 'verify' it, then transfer you to a fake police officer; also fake Chinese officials telling you to renounce citizenship/PR, withdraw CPF savings and send it via crypto"
-  },
-  {
-   "d": "2026-12-11",
    "c": "gb",
    "t": "South Yorkshire Police (UK): callers spoofing a real police phone number pose as a detective constable investigating financial fraud and ask for your cryptocurrency account details; police never ask you to move money, hand over valuables or share crypto details - hang up and call 101"
   },
@@ -1988,6 +1968,26 @@
    "d": "2026-12-14",
    "c": "ie",
    "t": "Garda (Ireland): fake emails claiming to be from the Garda Fixed Charge Processing Office ask you to pay a speeding fine via an online link that steals card and personal details; fake social media ads from a 'Garda National Cyber Crime Bureau' offer to recover crypto losses for a fee"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "de",
+   "t": "Maerkischer Kreis police (Balve, Germany): online posts falsely claim Defence Minister Boris Pistorius (or even the Chancellor) recommends an investment; after a small first deposit (252 euros) 'financial experts' and an 'account manager' show fake growth to 15,000 euros, get personal data, then open credit lines, cards and online-banking devices in your name"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "de",
+   "t": "Rheingau-Taunus police (Idstein, Germany): callers posing as police officers keep a senior on the landline for about 30 minutes, urging her to 'secure' her valuables - police never collect or safeguard your money or valuables"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "us",
+   "t": "Rawlins Police / Carbon County Sheriff (Wyoming): virtual-kidnapping calls, possibly from spoofed numbers or callers posing as police or bank staff, claim your child was taken 'into custody' after a 'bad situation' and play a crying voice to pressure parents into paying or giving personal information"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "us",
+   "t": "Craven County Sheriff (North Carolina): callers say a civil process was issued and you must pay a fee to avoid arrest for failing to appear (callback recording claims to be the 'County Sheriff's Office'), demanding gift-card numbers; also grandparent scams asking bail or hospital money"
   }
  ],
  "safePhrases": [
