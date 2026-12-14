@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-14T12:35",
+ "version": "2026-12-14T13:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1234,21 +1234,6 @@
   {
    "d": "2026-12-10",
    "c": "de",
-   "t": "Cham police (Vilzing, Bavaria, Germany): shock call over an hour with a fake doctor, police officers, a prosecutor and a crying 'daughter' who supposedly caused a fatal traffic accident; to avoid prison valuables are handed to a courier at the door"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "de",
-   "t": "Lueneburg/Uelzen police (Lower Saxony, Germany): new wave of shock calls to seniors from fake police officers, doctors or officials saying a relative caused an accident; one caller demanded over 50,000 euros"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "us",
-   "t": "Marion County Sheriff (Illinois): callers spoofing official-looking caller ID contact families of jail inmates offering to help post bond for their release and ask for payment via Cash App or gift card numbers; Illinois no longer uses cash bond"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "de",
    "t": "Borken police (Gronau-Epe and Borken, Germany): strangers in supermarket car parks collect 'donations for deaf people', take a small card payment with PIN on a mobile card reader, and nearly 2,000 euros is debited instead"
   },
   {
@@ -1937,6 +1922,11 @@
    "t": "Barranquilla Metropolitan Police (Colombia) Christmas warning: fake shopping pages, suspicious links and identity impersonation with too-cheap promotions ask for bank passwords and security codes"
   },
   {
+   "d": "2026-12-13",
+   "c": "us",
+   "t": "Jonesboro Police (Arkansas): holiday texts and emails posing as shipping companies about a package, or as Apple Pay warning about a charge, push you to click a link, call a number or give personal information - stop and verify with the company directly"
+  },
+  {
    "d": "2026-12-14",
    "c": "us",
    "t": "Sheridan Police (Wyoming): virtual-kidnapping calls claim a family member was taken, sometimes by a 'Mexican Drug Cartel', play a voice imitating the relative and demand ransom paid with money orders bought at local stores - hang up and call the relative directly"
@@ -1945,11 +1935,6 @@
    "d": "2026-12-14",
    "c": "us",
    "t": "Hawaii Police Department holiday warning: calls, texts or emails say you won a lottery, sweepstakes or cash prize and must pay taxes or fees upfront; fake charities seek donations for needy families, disaster relief or veterans; caller ID is spoofed to look like banks, agencies or local numbers"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "us",
-   "t": "Jonesboro Police (Arkansas): holiday texts and emails posing as shipping companies about a package, or as Apple Pay warning about a charge, push you to click a link, call a number or give personal information - stop and verify with the company directly"
   },
   {
    "d": "2026-12-14",
@@ -1980,6 +1965,21 @@
    "d": "2026-12-14",
    "c": "my",
    "t": "Selangor police (Malaysia): scam syndicates make video calls posing as police officers in Royal Malaysia Police (PDRM) uniforms with logos and a fake Pahang police headquarters backdrop, telling victims they are implicated in a police investigation to pressure them into paying"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "de",
+   "t": "Suedhessen police (Nauheim, Germany): caller posing as a bank employee reports a suspicious debit and gets your card PINs, then a fake 'colleague' comes to the door to 'check' the cards for an alleged adjustment and takes them - banks never ask for PINs or collect cards at home"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "de",
+   "t": "Rhein-Erft police (Pulheim, Germany): fake bank employee says 'Klarna' has warned all banks about ongoing fraud and you must protect your money by moving it, then gets access to your online accounts and makes transfers - banks never ask for login data or software downloads"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "us",
+   "t": "Fresno County Superior Court (California): callers target people with a jury summons, say a warrant will be issued for not appearing and demand money to 'release' it, threatening arrest by the Sheriff's Office - the court never phones to demand payment"
   }
  ],
  "safePhrases": [
