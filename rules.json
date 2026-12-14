@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-14T11:40",
+ "version": "2026-12-14T12:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1233,11 +1233,6 @@
  "recent": [
   {
    "d": "2026-12-10",
-   "c": "us",
-   "t": "Brown County Sheriff (Horton, Kansas): calls to seniors posing as the FTC and an 'American Dream Corporation' say you won 3.2 million dollars paid 8,000 a month, but must first pay 900 dollars in taxes"
-  },
-  {
-   "d": "2026-12-10",
    "c": "de",
    "t": "Cham police (Vilzing, Bavaria, Germany): shock call over an hour with a fake doctor, police officers, a prosecutor and a crying 'daughter' who supposedly caused a fatal traffic accident; to avoid prison valuables are handed to a courier at the door"
   },
@@ -1980,6 +1975,11 @@
    "d": "2026-12-14",
    "c": "de",
    "t": "Gotha police (Thuringia, Germany): investment fraud promising very high returns - a senior paid 50,000 euros for supposed gold, which a 'courier' of the fake investment firm then collected; the promised 200,000+ euro profit never came"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "my",
+   "t": "Selangor police (Malaysia): scam syndicates make video calls posing as police officers in Royal Malaysia Police (PDRM) uniforms with logos and a fake Pahang police headquarters backdrop, telling victims they are implicated in a police investigation to pressure them into paying"
   }
  ],
  "safePhrases": [
