@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-14T22:30",
+ "version": "2026-12-14T23:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1241,16 +1241,6 @@
  "recent": [
   {
    "d": "2026-12-11",
-   "c": "gb",
-   "t": "South Yorkshire Police (UK): callers spoofing a real police phone number pose as a detective constable investigating financial fraud and ask for your cryptocurrency account details; police never ask you to move money, hand over valuables or share crypto details - hang up and call 101"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "de",
-   "t": "Jena police (Apolda area, Thuringia, Germany): late-evening call from a fake police officer says an arrested gang had photos of your house and knew about cash kept there; a woman posing as an officer then comes to 'check the serial numbers' of your banknotes and takes the cash (nearly 15,000 euros)"
-  },
-  {
-   "d": "2026-12-11",
    "c": "de",
    "t": "Westpfalz police (Kaiserslautern, Germany): hijacked WhatsApp accounts ask the owner's contacts for money ('ghost pairing' links from trusted contacts take over accounts), and WhatsApp messages from a supposedly terminally ill stranger promise an inheritance but first demand 'insurance fees'"
   },
@@ -1988,6 +1978,16 @@
    "d": "2026-12-14",
    "c": "us",
    "t": "Craven County Sheriff (North Carolina): callers say a civil process was issued and you must pay a fee to avoid arrest for failing to appear (callback recording claims to be the 'County Sheriff's Office'), demanding gift-card numbers; also grandparent scams asking bail or hospital money"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "de",
+   "t": "Aurich/Wittmund police (Germany): 'Ghost Pairing' - links from already-hijacked WhatsApp contacts (supposed photos or voting contests) lead to a fake site asking your phone number and an 8-digit code, which links the scammers' device to your WhatsApp; they then read chats and ask your contacts for money over an emergency or online-banking problem"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "us",
+   "t": "Jefferson County Sheriff (Missouri): callers pose as sheriff's office staff, say you have a warrant for missing jury duty and must pay a fine now or be arrested, send fake court documents by text or email during the call and ask payment via Bitcoin ATM - law enforcement never calls about warrants"
   }
  ],
  "safePhrases": [
