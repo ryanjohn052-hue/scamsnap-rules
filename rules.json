@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-14T02:26",
+ "version": "2026-12-14T02:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1233,11 +1233,6 @@
   {
    "d": "2026-12-10",
    "c": "de",
-   "t": "Cologne police (nationwide in Germany): doctors and medical staff get forged letters posing as apoBank (Deutsche Apotheker- und Aerztebank) with QR codes to fake banking sites, plus calls spoofing the bank's real service number claiming security problems and asking for TANs or approval of transfers (about 600,000 euros lost in Cologne)"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "de",
    "t": "Rhein-Pfalz police (Ludwigshafen area, Germany): caller posing as bank security staff says a large unauthorised debit was detected and you must create and share a transaction code 'for verification' to cancel it; the code actually approves a five-figure debit"
   },
   {
@@ -1979,6 +1974,11 @@
    "d": "2026-12-13",
    "c": "us",
    "t": "Jonesboro Police (Arkansas): holiday texts and emails posing as shipping companies about a package, or as Apple Pay warning about a charge, push you to click a link, call a number or give personal information - stop and verify with the company directly"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "sg",
+   "t": "Thai police/Singapore case: man met on Hinge poses as a Singapore-based consultant, avoids video calls, then pitches a fake CapitaLand-branded investment platform from a small deposit; early payouts, then the account is frozen and 25% fees or large 'tier upgrade' payments are demanded (S$250,000 lost)"
   }
  ],
  "safePhrases": [
