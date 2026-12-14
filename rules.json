@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-14T02:40",
+ "version": "2026-12-14T03:45",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1233,11 +1233,6 @@
   {
    "d": "2026-12-10",
    "c": "de",
-   "t": "Rhein-Pfalz police (Ludwigshafen area, Germany): caller posing as bank security staff says a large unauthorised debit was detected and you must create and share a transaction code 'for verification' to cancel it; the code actually approves a five-figure debit"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "de",
    "t": "Trier police (Germany): criminals intercept postal or emailed invoices (via phished email accounts, sometimes AI-polished) and swap in their own bank details, so you pay the scammers and still owe the real biller; confirm changed bank details with the biller by phone"
   },
   {
@@ -1979,6 +1974,11 @@
    "d": "2026-12-14",
    "c": "sg",
    "t": "Thai police/Singapore case: man met on Hinge poses as a Singapore-based consultant, avoids video calls, then pitches a fake CapitaLand-branded investment platform from a small deposit; early payouts, then the account is frozen and 25% fees or large 'tier upgrade' payments are demanded (S$250,000 lost)"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "ru",
+   "t": "Russian Interior Ministry (MVD): callers posing as police, FSB or prosecutors tell soldiers in the 'special military operation' or their relatives that 195,000 rubles will be deducted from military pay over a made-up disciplinary violation, and that to avoid it all savings must be moved to a 'safe account'; no such accounts exist"
   }
  ],
  "safePhrases": [
