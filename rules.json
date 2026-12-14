@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T00:45",
+ "version": "2026-12-15T01:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1242,16 +1242,6 @@
   {
    "d": "2026-12-11",
    "c": "de",
-   "t": "Rhein-Sieg police (Hennef, Germany): Russian-speaking caller posing as police persuades a senior to hand over 20,000 euros in cash; real police never collect money or valuables"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "at",
-   "t": "Verbraucherzentrale phishing radar: emails posing as easybank say your registered mobile number is not yet confirmed and access may be restricted from 15 December, pushing you to 'confirm' it via a link to a fake banking page"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "de",
    "t": "Aalen criminal police (Ostalbkreis, Lorch, Germany): newspaper ads offer to buy gold at 25% above the daily price; sellers get little or no cash on the spot, the promised bank transfer for the rest never arrives and the shop is then closed (over 140,000 euros lost)"
   },
   {
@@ -1988,6 +1978,16 @@
    "d": "2026-12-14",
    "c": "us",
    "t": "Tonganoxie Police (Kansas): callers posing as police officers, FBI agents or sheriff's deputies say a family member has been arrested and demand bail or release money paid over the phone - police never call to demand payment"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "us",
+   "t": "Cole County Sheriff (Missouri): after you post about a missing pet, a caller posing as an animal-shelter veterinarian says your dog was hit by a car and needs surgery, asking payment via Cash App/Venmo ($100, then $900 more) - verify by calling the shelter yourself"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "at",
+   "t": "Carinthia police (Klagenfurt-Land, Austria): caller claims your daughter is seriously ill and demands 300,000 euros for her treatment, offering to take part of it in gold coins - hang up and call your relative on their usual number"
   }
  ],
  "safePhrases": [
