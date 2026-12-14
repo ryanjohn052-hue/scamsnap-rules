@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-14T13:25",
+ "version": "2026-12-14T14:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1234,11 +1234,6 @@
   {
    "d": "2026-12-10",
    "c": "de",
-   "t": "Borken police (Gronau-Epe and Borken, Germany): strangers in supermarket car parks collect 'donations for deaf people', take a small card payment with PIN on a mobile card reader, and nearly 2,000 euros is debited instead"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "de",
    "t": "Saalfeld police (Saale-Orla-Kreis: Schleiz, Neustadt an der Orla, Thuringia, Germany): wave of shock calls to seniors aged 72-93 from fake police officers who play recordings of crying 'relatives' and say a close family member caused a serious traffic accident, followed by fake prosecutors demanding bail"
   },
   {
@@ -1980,6 +1975,11 @@
    "d": "2026-12-14",
    "c": "us",
    "t": "Fresno County Superior Court (California): callers target people with a jury summons, say a warrant will be issued for not appearing and demand money to 'release' it, threatening arrest by the Sheriff's Office - the court never phones to demand payment"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "ch",
+   "t": "Schaffhausen police (Switzerland): caller posing as a bank employee says your account is blocked and has you log into e-banking during the call, while the scammers take the money (about CHF 56,000 lost) - banks never ask you to log in on their call"
   }
  ],
  "safePhrases": [
