@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-14T23:35",
+ "version": "2026-12-15T00:45",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1242,21 +1242,6 @@
   {
    "d": "2026-12-11",
    "c": "de",
-   "t": "Westpfalz police (Kaiserslautern, Germany): hijacked WhatsApp accounts ask the owner's contacts for money ('ghost pairing' links from trusted contacts take over accounts), and WhatsApp messages from a supposedly terminally ill stranger promise an inheritance but first demand 'insurance fees'"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "de",
-   "t": "Herford police (Germany): fake charity collectors in supermarket and city car parks ask for a small card donation on a mobile terminal or phone, have you enter your PIN and then debit thousands of euros"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "de",
-   "t": "Gotha police (Thuringia, Germany): shock call says relatives caused a serious traffic accident and cash is needed to avoid a prison sentence; a senior handed over about 78,000 euros"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "de",
    "t": "Rhein-Sieg police (Hennef, Germany): Russian-speaking caller posing as police persuades a senior to hand over 20,000 euros in cash; real police never collect money or valuables"
   },
   {
@@ -1800,6 +1785,11 @@
    "t": "Jonesboro Police (Arkansas): holiday texts and emails posing as shipping companies about a package, or as Apple Pay warning about a charge, push you to click a link, call a number or give personal information - stop and verify with the company directly"
   },
   {
+   "d": "2026-12-13",
+   "c": "sg",
+   "t": "Singapore Police/CPF Board: callers posing as Chinese government officials (or CPF Board officers who pass you to a 'police officer') say you are implicated in money laundering, collect cash in person, then tell you to leave Singapore, renounce PR status and withdraw CPF savings into crypto (S$410,000 lost)"
+  },
+  {
    "d": "2026-12-14",
    "c": "at",
    "t": "Mimikama/Watchlist (Austria): phishing mail posing as BTV Vier Laender Bank, subject 'Datenaktualisierung 2026 fuer Ihr BTV-Konto', asks you to confirm contact details via a 'Daten jetzt bestaetigen' button leading to a fake meinebtv page that steals banking logins"
@@ -1988,6 +1978,16 @@
    "d": "2026-12-14",
    "c": "us",
    "t": "Jefferson County Sheriff (Missouri): callers pose as sheriff's office staff, say you have a warrant for missing jury duty and must pay a fine now or be arrested, send fake court documents by text or email during the call and ask payment via Bitcoin ATM - law enforcement never calls about warrants"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "us",
+   "t": "South Hadley Police (Massachusetts): FDIC impersonators send official-looking documents, threaten legal action or arrest, or offer to recover money lost in an earlier scam, asking bank logins, passwords or SSN and payment by gift card, wire or crypto - the FDIC never contacts people unexpectedly for money"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "us",
+   "t": "Tonganoxie Police (Kansas): callers posing as police officers, FBI agents or sheriff's deputies say a family member has been arrested and demand bail or release money paid over the phone - police never call to demand payment"
   }
  ],
  "safePhrases": [
