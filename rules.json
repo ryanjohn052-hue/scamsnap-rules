@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-14T03:45",
+ "version": "2026-12-14T04:45",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1232,16 +1232,6 @@
  "recent": [
   {
    "d": "2026-12-10",
-   "c": "de",
-   "t": "Trier police (Germany): criminals intercept postal or emailed invoices (via phished email accounts, sometimes AI-polished) and swap in their own bank details, so you pay the scammers and still owe the real biller; confirm changed bank details with the biller by phone"
-  },
-  {
-   "d": "2026-12-10",
-   "c": "us",
-   "t": "Ashtabula County Sheriff's Office (Ohio): callers on hidden numbers claim to work with the courts and contact relatives of jail inmates offering to lower the inmate's bond in exchange for a payment; never pay unsolicited callers"
-  },
-  {
-   "d": "2026-12-10",
    "c": "us",
    "t": "Knox County Sheriff (Indiana): callers posing as the College Board (SAT/PSAT/AP) already know the child's name, school and address, offer test-prep materials and ask for a 'refundable' deposit of several hundred dollars by credit card"
   },
@@ -1979,6 +1969,16 @@
    "d": "2026-12-14",
    "c": "ru",
    "t": "Russian Interior Ministry (MVD): callers posing as police, FSB or prosecutors tell soldiers in the 'special military operation' or their relatives that 195,000 rubles will be deducted from military pay over a made-up disciplinary violation, and that to avoid it all savings must be moved to a 'safe account'; no such accounts exist"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "mx",
+   "t": "Mexico security ministry (SSPC): AI-made fake images, voices and videos use officials' names, photos and logos to promote fake social-support programs, benefits or prizes via social media, messaging apps, ads and imitation government sites, then ask for personal or banking data or payment into personal accounts"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "ph",
+   "t": "GCash (Philippines) holiday warning: fake online stores, fake delivery notices, QR-code scams and bogus travel deals use urgency to get your OTP, MPIN or login, or push you to install apps or click links posing as refunds, rewards or account recovery"
   }
  ],
  "safePhrases": [
