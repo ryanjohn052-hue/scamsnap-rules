@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T10:31",
+ "version": "2026-12-15T11:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1147,7 +1147,8 @@
   "đánh giá phim nhận hoa hồng",
   "to ensure your safety and process your full refund without delay, please sign in to your account",
   "冬の家電を抽選で｜お金をかけずにご応募いただけます",
-  "【申請忘れにご注意】全国対象の住宅補助金（最大125万円）受付終了までカウントダウン"
+  "【申請忘れにご注意】全国対象の住宅補助金（最大125万円）受付終了までカウントダウン",
+  "未出金の暗号資産イーサリアム (eth) 焼却予定のご案内"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1267,7 +1268,8 @@
   "gtwaqw.com",
   "lplcz.recetastartas.com",
   "sheisfreak.com",
-  "cmkamalyojna.com"
+  "cmkamalyojna.com",
+  "roiuyt.asia"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1299,46 +1301,6 @@
   "3989347691"
  ],
  "recent": [
-  {
-   "d": "2026-12-12",
-   "c": "de",
-   "t": "Dresden police (Saxony, Germany): shock call from a woman claiming your son caused a fatal accident and can stay free only if you pay a high bail (Kaution); a 92-year-old hung up and called police"
-  },
-  {
-   "d": "2026-12-12",
-   "c": "gb",
-   "t": "DWP (UK): after its cyber incident took Universal Credit and other online services offline, scammers pose as the DWP by text, email and phone claiming benefit or pension payments are suspended and asking you to 'verify your details' or bank information; DWP never asks for personal or financial details by text or email"
-  },
-  {
-   "d": "2026-12-12",
-   "c": "world",
-   "t": "WhatsApp (Chile/Argentina reports): fake 'exclusive' audio-sticker packs promoted on TikTok and Facebook ask for the six-digit WhatsApp verification code sent by SMS to 'activate' them, or push an APK from outside the app store, to hijack your account"
-  },
-  {
-   "d": "2026-12-12",
-   "c": "kr",
-   "t": "Korean National Police Agency and Interior Ministry: Telegram group messages say the chat room 'is being moved' and post a mini-app invite link; the fake verification page asks for your phone number and the 5-digit Telegram login code, hijacking your account to spread the same message"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "us",
-   "t": "Calcasieu Parish Sheriff (Louisiana): callers posing as law enforcement or bonding companies tell families a jailed loved one can be released early with an ankle monitor or a special program if they pay an upfront fee by gift card, cryptocurrency or barcode payment; jails never collect release fees this way"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "ru",
-   "t": "Russia (Solar security experts via RIA): messages personalised with leaked real names and details claim your spouse is cheating, offering fabricated 'evidence' for a fee or a link to view it, to get payment or a click on a malicious link"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "my",
-   "t": "Tangkak police (Johor, Malaysia): callers posing as bank and police officers accuse you of money laundering and demand payment for a supposed Bank Negara Malaysia 'audit', by bank transfer and cash left at a drop point (RM698,000 lost)"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "ru",
-   "t": "Russia (RIA): scammers send malicious audio/voice files in messengers; playing them installs malware with the messenger's permissions, reading chats and files and hijacking the account - don't play voice messages from unknown senders or suspicious group chats"
-  },
   {
    "d": "2026-12-13",
    "c": "sg",
@@ -2048,6 +2010,46 @@
    "d": "2026-12-15",
    "c": "vn",
    "t": "Ninh Binh police (Vietnam): scammers pose as officials or bank staff and tell people to 'integrate' or link a bank account to receive social allowances, pensions or insurance payments, then steal passwords, OTP codes and money"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Nordhausen police (Kyffhaeuserkreis, Germany): callers tell an older person that a grandchild has an incurable illness and needs expensive special medication, then try to collect cash - hang up and call your relative on their usual number"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "jp",
+   "t": "Japan (fraudnavi): emails posing as Coinbase say your unclaimed 74.8 ETH (about 18 million yen) will be 'burned' on 20 December and tell you to contact a 'recovery' support agent on LINE to stop it; the sender domain is roiuyt.asia"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "jp",
+   "t": "Japan (University of Electro-Communications alert): emails posing as the Bakuraku invoice service, 'electronic invoice issued', carry a ZIP file that installs the ValleyRAT remote-control malware"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "jp",
+   "t": "Japan (fraudnavi): calls from 080/090 mobile numbers posing as Aichi or Kanagawa police or the Immigration Services Agency say a bank card in your name was found at a fraud gang's base and you are suspected of money laundering"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "kr",
+   "t": "Korean police: callers posing as prosecutors or investigators say you are implicated in a crime, order you to isolate alone in lodgings for days, then take out a loan and send the money to 'protect' your account"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "mo",
+   "t": "Macau Judiciary Police: social media ads for leak and waterproofing repairs quote a price in unusual units that looks cheap, then after half an hour claim large amounts of slurry were injected and demand 25,000-40,000 patacas"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "vn",
+   "t": "Vinh Long police (Vietnam): missed-ring or silent calls from prefixes 022, 024 and 059 test whether your number is active, may record your voice for AI cloning and lead to scam calls or costly call-backs - do not call back"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "za",
+   "t": "South Africa (Mail & Guardian): social media ad for a discounted airline ticket moves you to WhatsApp, where you are persuaded to install a malicious app; unauthorised bank transactions follow (R120,000 lost)"
   }
  ],
  "safePhrases": [
