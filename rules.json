@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T16:32",
+ "version": "2026-12-15T17:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1157,7 +1157,9 @@
   "studio-eskalation bei maischberger",
   "sie bestehlen deutsche familien!",
   "ohne bestätigung wird ihre buchung nach ablauf der frist aus dem system entfernt",
-  "account verification status update notice"
+  "account verification status update notice",
+  "kontakt- und kontodaten: bestätigung erforderlich",
+  "l'amministrazione comunale richiede un contatto tempestivo"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1287,7 +1289,8 @@
   "threatdefense.click",
   "tagesschau.com.bz",
   "faktenfokus.click",
-  "suldan-dpgdx8ln8j5x.edgeone.dev"
+  "suldan-dpgdx8ln8j5x.edgeone.dev",
+  "sitground-us.mail-web-ssl.org"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1319,26 +1322,6 @@
   "3989347691"
  ],
  "recent": [
-  {
-   "d": "2026-12-14",
-   "c": "us",
-   "t": "Hawaii Police Department holiday warning: calls, texts or emails say you won a lottery, sweepstakes or cash prize and must pay taxes or fees upfront; fake charities seek donations for needy families, disaster relief or veterans; caller ID is spoofed to look like banks, agencies or local numbers"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "sg",
-   "t": "Thai police/Singapore case: man met on Hinge poses as a Singapore-based consultant, avoids video calls, then pitches a fake CapitaLand-branded investment platform from a small deposit; early payouts, then the account is frozen and 25% fees or large 'tier upgrade' payments are demanded (S$250,000 lost)"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "ru",
-   "t": "Russian Interior Ministry (MVD): callers posing as police, FSB or prosecutors tell soldiers in the 'special military operation' or their relatives that 195,000 rubles will be deducted from military pay over a made-up disciplinary violation, and that to avoid it all savings must be moved to a 'safe account'; no such accounts exist"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "mx",
-   "t": "Mexico security ministry (SSPC): AI-made fake images, voices and videos use officials' names, photos and logos to promote fake social-support programs, benefits or prizes via social media, messaging apps, ads and imitation government sites, then ask for personal or banking data or payment into personal accounts"
-  },
   {
    "d": "2026-12-14",
    "c": "ph",
@@ -2068,6 +2051,26 @@
    "d": "2026-12-15",
    "c": "ae",
    "t": "Dubai consumer protection (DCCPFT): scammers now use normal-looking prices for insurance renewals, holiday homes, car ads and event tickets, copying genuine ads and asking for a deposit before you see the item - pay only to the verified company's own account"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Volksbanken Raiffeisenbanken customers (Germany): phishing mail 'Kontakt- und Kontodaten: Bestätigung erforderlich' claims a legally required data check is incomplete, sets a deadline of 18 December and threatens account limits; the button 'Weiter zur Verifizierung' leads to a fake verification page"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "us",
+   "t": "Oak Island officials (North Carolina): callers using fake phone numbers pose as federal law enforcement or bank representatives and claim suspicious activity on your bank account - never withdraw or transfer money at a caller's direction"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "it",
+   "t": "San Salvo and Sassuolo (Italy): more SMS posing as the 'Amministrazione Comunale' ask citizens to call a number urgently about administrative matters; the number has nothing to do with the municipality - do not call back"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "world",
+   "t": "PCrisk: email posing as web host SiteGround says your domain has expired; the 'Renew Your Domain' button opens a fake payment page (about $6.99 a year) that steals full card details"
   }
  ],
  "safePhrases": [
