@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T05:31",
+ "version": "2026-12-15T06:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1129,7 +1129,9 @@
   "es liegt ein zugunsten ihres kontos ausstehender betrag vor",
   "bescheid über ihre steuerrerstattung für das jahr 2025",
   "他の人を追加せず、あなた一人だけが入っている状態にしてください",
-  "担当者lineのqrコードを返信いただき、ご意向をお知らせください"
+  "担当者lineのqrコードを返信いただき、ご意向をお知らせください",
+  "сейчас сверяем карточки, не хватает вашего роста и веса",
+  "【緊急】現在のセッションはまもなく終了されます"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1213,7 +1215,10 @@
   "wunay.com",
   "bessere-gesundheitbp-at.com",
   "hepativa.de",
-  "card.sxhaiwenkaoyan.com"
+  "card.sxhaiwenkaoyan.com",
+  "ytssht.com",
+  "sdjsqcgz.com",
+  "xkpqr.net"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1244,26 +1249,6 @@
   "13255252554"
  ],
  "recent": [
-  {
-   "d": "2026-12-11",
-   "c": "us",
-   "t": "Cedar Park Police (Texas): callers posing as ICE / federal immigration agents, spoofing the police non-emergency number, say there is a warrant for your arrest and push for money or personal and financial details"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "ca",
-   "t": "OPP (Ontario, Canada): callers posing as bank employees say your bank account has been compromised and pressure you to act; hang up and call the number on the back of your card"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "us",
-   "t": "Flint Downtown Development Authority (Michigan): texts and voicemails about 'overdue parking tickets' link to a fake copy of the Secretary of State website to take payment"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "us",
-   "t": "Fake DMV texts: 'Traffic citation notice. Your traffic citation requires prompt attention' send you to look-alike sites such as dmvkft.com to pay by a deadline"
-  },
   {
    "d": "2026-12-11",
    "c": "gb",
@@ -1993,6 +1978,26 @@
    "d": "2026-12-15",
    "c": "jp",
    "t": "Japan (University of Electro-Communications alert): emails posing as the Digital Agency about the expiry of your My Number card, with odd spaces inside the words, link to a site that makes you install malware - do not open the link"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ru",
+   "t": "Russia (RIA): messenger messages posing as medical staff say they are checking medical records and need your 'current' height and weight; if you ask which clinic, they send a phishing link to its 'website' that steals your phone number, login, password or SMS code"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "ca",
+   "t": "Brantford Police (Ontario, Canada): caller posing as a grandchild, police officer or lawyer says the grandchild was arrested and needs about $4,000-$5,000 for release, by e-transfer, wire or cash collected from your home by a courier"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "jp",
+   "t": "Japan (University of Electro-Communications alert): emails posing as the Kyokai Kenpo health insurer, with garbled sender names, say a refund will lapse if you do not claim it in time; links lead to scam or malware sites"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "jp",
+   "t": "Japan (University of Electro-Communications alert): tech-support scam emails from a 'Session Manager' urgently claim your current session is about to be ended and pressure you to call or click"
   }
  ],
  "safePhrases": [
