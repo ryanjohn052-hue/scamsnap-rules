@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T13:31",
+ "version": "2026-12-15T14:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1313,61 +1313,6 @@
  "recent": [
   {
    "d": "2026-12-13",
-   "c": "in",
-   "t": "Maharashtra Cyber Police (India): fake bank officials report a suspicious transaction and get you to install a remote-access app; fake KYC officers threaten account suspension and move to a WhatsApp video call with a KYC link; fake shops with 'Limited Time Offer, Pay Now' pressure; 'Mega Lucky Draw' prize messages asking bank details and OTP"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "ru",
-   "t": "Russia (Moshelovka project): emails/messages posing as the Federal Tax Service (FNS) say your property tax payment deadline has passed and threaten fines, forced debiting or blocked bank accounts unless you pay immediately via a link to a fake government payment page"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "ru",
-   "t": "Russian Interior Ministry (MVD): scammers posing as class teachers or school principals ask parents and pupils to 'update data' in the electronic diary or school messenger to steal Gosuslugi access and SMS codes, and fake parent chats collect money for New Year teacher gifts or excursions"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "us",
-   "t": "Marquette County Sheriff's Office (Michigan): calls or texts say you missed a court hearing or jury duty and must pay a fine immediately to avoid an arrest warrant, by phone, QR code, gift cards or payment apps; caller ID may look real and they may know your address"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "de",
-   "t": "Munich police (Schwabing, Germany): caller posing as a police officer, with 110 spoofed on the display, says burglars arrested on your street had a list with your name and tells you to leave your valuables in a bag at the garden fence for officers to collect (over-90 woman lost a six-figure sum)"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "at",
-   "t": "Graz court case (Austria, nationwide series): callers from a call centre posing as police say there was a break-in in the neighbourhood and you are next on the burglars' list, so you should put cash or gold outside your front door for an 'undercover officer' to collect (one man lost 350,000 euros in gold)"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "ca",
-   "t": "Ontario Provincial Police (Collingwood/The Blue Mountains): callers posing as bank fraud investigators say your account is compromised, send you to a fake online-banking page for your login or ask you to install an app 'to assist with the investigation', then have you withdraw cash for a crypto ATM or buy gift cards"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "us",
-   "t": "Cape Coral Police (Florida): caller posing as American Express says an account in your name bought guns, then a fake FBI agent claims a money-laundering arrest warrant and has you buy gold bars and crypto for 'safekeeping'; a fake CIA agent may even come to your home with 'arrest paperwork' - police never ask for gold or crypto"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "my",
-   "t": "Tangkak police (Johor, Malaysia): callers posing as bank officers and police say you are involved in fraud and money laundering and demand payments 'for an audit by Bank Negara Malaysia', with cash left at a drop-off spot (a tree near a school) and transfers to mule accounts (RM698,000 lost)"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "gb",
-   "t": "Which? (UK): fake red Royal Mail missed-delivery cards posted through letterboxes carry a QR code to a fake site asking a small fee to rearrange delivery and your card details; real cards are grey ('Fee to pay'/'Something for you') with a nine-digit reference - Royal Mail never charges to rearrange"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "mx",
-   "t": "Baja California Sur security officials (Los Cabos, Mexico): holiday scams aimed at tourists - fake travel packages and too-cheap bookings, delivery texts and emails asking a small fee, and social-media sales demanding advance transfers to personal bank accounts or banking passwords, PINs and one-time codes"
-  },
-  {
-   "d": "2026-12-13",
    "c": "us",
    "t": "New Bedford Police (Massachusetts): holiday grandparent scams - callers, texts or emails posing as a grandchild or relative in trouble urgently ask seniors to send money; hang up and check with the family member directly"
   },
@@ -2060,6 +2005,61 @@
    "d": "2026-12-15",
    "c": "ru",
    "t": "Russia (News.ru): fake online shops sell New Year trees far below market price; a 'manager' sends a link to confirm the order and asks for bank card details, or wants payment by QR code or to a private card"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ch",
+   "t": "BACS (Swiss federal cyber office): CEO fraud now via Microsoft Teams - a chat from an outside account with a senior executive's name, sometimes in Swiss German dialect, avoids video calls and asks finance staff for a large transfer to an account it names"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ch",
+   "t": "Zurich city police (Switzerland): scammers first build a relationship of trust with older people, then suddenly ask for cash and disappear with it; a request to keep it secret is a warning sign"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "lu",
+   "t": "Luxembourg police: emails from an allegedly official LuxTrust address claim an outstanding payment of almost 3,000 euros is due and tell you to contact 'LuxTrust' on the fake contact details given to stop it"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Konstanz police (Germany): caller posing as an employee of your own bank gets you to log in to online banking and give remote access to your phone or laptop, then makes numerous transfers"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Steinfurt police (Ibbenbueren, Germany): email posing as your bank says a new web security system must be activated or your Secure-Go TAN will be blocked; the 'Aktivierung' link prepares transfers that you are asked to approve with a TAN"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "at",
+   "t": "Carinthia police (Voelkermarkt, Austria): current calls from fake police officers invent emergencies, keep older people on the phone and demand money, gold or valuables handed to strangers - hang up and call 133"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "it",
+   "t": "Arezzo local police and Comune di Gualdo Tadino (Italy): SMS posing as the municipality, some opening 'Gentile Cittadino', ask you to call back urgently on a number starting 893 - a premium-rate line; the municipality never asks this by SMS"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "es",
+   "t": "Guardia Civil (Malaga, Spain): social media ads from a fake profile copying a real driving school offer a driving licence without the practical exam, then keep asking for administrative, shipping and DGT fees and a personal photo"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ru",
+   "t": "Russia (RIA, 'Ne day sebya obmanut' project): emails styled as Gosuslugi claim a leak of your passport, SNILS, INN, 2-NDFL and property data was detected and urge you to call fake 'hotline' numbers listed in the message"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ru",
+   "t": "Russian Interior Ministry (Moscow region): callers posing as Gosuslugi staff offer to help you set a self-ban on loans (samozapret) to get into your account - Gosuslugi staff never call users"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "in",
+   "t": "Rajasthan Police (India): fake overseas job ads (data entry, customer support, IT, hotels) on Facebook, Instagram, Telegram and WhatsApp send people to Cambodia, Myanmar, Laos or Thailand on tourist visas, where passports are seized and they are forced into online fraud"
   }
  ],
  "safePhrases": [
