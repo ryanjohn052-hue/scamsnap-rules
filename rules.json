@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T00:31",
+ "version": "2026-12-16T01:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1169,7 +1169,8 @@
   "in order to continue accessing your mailbox after 12/14/2026",
   "your graphics processing mining funds since the first day",
   "ha solo 15 secondi per impedire che le portino via tutto",
-  "complete with docu-sign:"
+  "complete with docu-sign:",
+  "regularize a taxa agora e evite perder o embarque"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1337,36 +1338,6 @@
   "3989347691"
  ],
  "recent": [
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Postbank (Verbraucherzentrale Phishing-Radar, Germany): phishing mail claims BestSign must be updated or re-registered within 5 days or you lose account access, with a 'Jetzt aktualisieren' button - open Postbank only via its app or by typing the address"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "at",
-   "t": "Watchlist Internet (Austria): ads or emails lead to a 'free' online health test (sleep, stress, vitamins) on sites such as bessere-gesundheitbp-at.com and hepativa.de; after you enter contact details an invoice of 39-69 euros arrives, then reminders and debt-collection letters - the price was only in the small print"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "us",
-   "t": "Brown County Sheriff (Kansas): callers claiming to be from the FTC say you won $3.2 million plus $8,000 a month from the 'American Dream Corporation', then ask for a $900 'tax' payment first; they target elderly people"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "ca",
-   "t": "Brantford Police (Ontario, Canada): caller posing as a grandchild, police officer or lawyer says the grandchild was arrested and needs about $4,000-$5,000 for release, by e-transfer, wire or cash collected from your home by a courier"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "il",
-   "t": "Globes (Israel): SMS posing as the financial newspaper Globes, with its name misspelled, invite you to a 'stock group' (קבוצת מניות) hinting at investment tips; likely pump-and-dump - Globes says it has no such SMS, WhatsApp groups or Facebook pages"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "world",
-   "t": "Trezor (crypto wallets): after a leak of 114,133 customers' order data at delivery partner Skladon, phishing texts use your name and the exact Trezor model you bought - Trezor never contacts customers by SMS or phone; do not click links"
-  },
   {
    "d": "2026-12-14",
    "c": "jo",
@@ -2086,6 +2057,36 @@
    "d": "2026-12-15",
    "c": "us",
    "t": "Sioux County Sheriff (Iowa): callers posing as deputies, from private or spoofed numbers, tell families of newly booked inmates that early release is possible because of jail overcrowding and ask for bail or ankle-monitor fees via Venmo, Apple Pay or Zelle"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "br",
+   "t": "Gol airline passengers (Brazil): after a data breach, WhatsApp messages with Gol's logo and your real trip details claim an unpaid boarding fee and link to a copy of Gol's site ending in '.site' - Gol does not charge fees by messaging app"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ru",
+   "t": "Russia (Moshelovka via RIA): messages posing as company management, accounting or HR say an annual or New Year bonus has been credited to you and ask you to confirm bank details - check bonuses only through your employer's usual internal channels"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ua",
+   "t": "Ukraine (Center for Countering Disinformation): texts posing as postal operators claim a delivery problem or address error and link to a fake postal site to 'confirm recipient data', which asks for bank card details"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "it",
+   "t": "Comune di Ladispoli (Italy): fake SMS in the municipality's name urge you to call back a number urgently - it is a premium-rate line"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ca",
+   "t": "Northumberland OPP (Ontario, Canada): caller posing as a postal-service investigator says a suspicious package in your name was intercepted, then a fake OPP officer demands secrecy and has you deposit cash at Bitcoin kiosks"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Verbraucherschutz.com (Germany): email 'Your campaign has been paused' posing as the marketing platform ActiveCampaign has a button leading to an unrelated phishing site"
   }
  ],
  "safePhrases": [
