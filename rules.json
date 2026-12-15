@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T18:31",
+ "version": "2026-12-15T19:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1330,21 +1330,6 @@
  "recent": [
   {
    "d": "2026-12-14",
-   "c": "gb",
-   "t": "Nottinghamshire Police (UK) '12 scams of Christmas': fake bank/police/government callers ask you to move money to a 'safe account' or share PINs; fake HMRC/retailer/tech-support refunds want AnyDesk or TeamViewer installed; 'new number' family texts ask urgent transfers; missed-delivery texts with malware links; fake Christmas e-cards, charities and seasonal jobs asking upfront fees"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "us",
-   "t": "Newtown Police (Connecticut): ATM card-swap scam - something is jammed in the card slot so your card won't go in, a 'helpful' stranger steps in and swaps your card for another while watching your PIN, then uses the real card; accept help only from bank staff and cover your PIN"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Munich police (Schwabing, Germany): shock call from a fake police officer says burglars were arrested on your street with a list naming you, and tells a 90+-year-old to leave valuables in a bag at the garden fence 'for safekeeping', where a collector takes them (six-figure loss) - police never ask for money or valuables"
-  },
-  {
-   "d": "2026-12-14",
    "c": "sz",
    "t": "Royal Eswatini Police: fake job ads on social media, then WhatsApp from foreign numbers, 'hire' you for a big gadget/iPhone seller and have customers pay into your personal bank account so you forward the money on - goods never arrive and you can be implicated (19 cases); also too-cheap vehicle ads"
   },
@@ -2077,6 +2062,21 @@
    "d": "2026-12-15",
    "c": "world",
    "t": "PCrisk: emails say outgoing mail is paused on your account, or your mailbox was flagged for 'outdated client protocol usage' with a 'Confirm Active Account' button - they lead to fake login pages that steal the email password"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "us",
+   "t": "Canton Police (Georgia): fake texts say your package is stuck or your delivery needs an update; the link opens a look-alike website that collects card and personal details - check the tracking number on the carrier's own site or app"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Limburg police (Villmar, Germany): caller posing as a bank employee says someone is trying to withdraw a large sum from your account and has you hand your EC card to a 'bank employee' who rings the doorbell while you are still on the phone"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "it",
+   "t": "Vicenza area Carabinieri (Italy): SMS reports an online payment you never made; when you call the number in it, a fake Carabinieri officer has you transfer your money 'to protect your savings' (4,300 euros lost)"
   }
  ],
  "safePhrases": [
