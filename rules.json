@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T01:30",
+ "version": "2026-12-15T02:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1242,21 +1242,6 @@
   {
    "d": "2026-12-11",
    "c": "de",
-   "t": "Aalen criminal police (Ostalbkreis, Lorch, Germany): newspaper ads offer to buy gold at 25% above the daily price; sellers get little or no cash on the spot, the promised bank transfer for the rest never arrives and the shop is then closed (over 140,000 euros lost)"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "de",
-   "t": "Nienburg/Schaumburg police (Germany): WhatsApp messages from an unknown number address you by your real first name, pose as your child with a new number because the old phone is broken, and then ask for a bank transfer"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "us",
-   "t": "Indiana State Police (Goshen, Nappanee, Crawfordsville): callers, texts or emails posing as the FDIC or other agencies say your money is needed for a 'sting operation', a fraud investigation or a relative's medical issue, and have you withdraw 10,000-50,000 dollars in cash for a courier"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "de",
    "t": "North Hesse police (Witzenhausen and Frankenberg, Germany): caller posing as a bank employee says your bank card and PIN must be exchanged and a courier will collect them; a man comes to the door, takes the card and money is withdrawn - banks never collect cards or PINs at home"
   },
   {
@@ -1988,6 +1973,21 @@
    "d": "2026-12-14",
    "c": "at",
    "t": "Carinthia police (Klagenfurt-Land, Austria): caller claims your daughter is seriously ill and demands 300,000 euros for her treatment, offering to take part of it in gold coins - hang up and call your relative on their usual number"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "us",
+   "t": "FTC holiday warning: work-from-home job offers (reshipping packages, flexible data entry) send a check to buy 'office supplies' and tell you to forward part of the money to a vendor; the check bounces and you owe the bank the full amount"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "kw",
+   "t": "Kuwait Ministry of Transport: emails impersonating Kuwait Post with links ask you to pay postal fees or enter personal and bank details - Kuwait Post does not collect fees by email, only at its post offices"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ca",
+   "t": "Langley RCMP (British Columbia, Canada): callers spoofing the detachment's real phone number pose as officers investigating identity theft and ask for your personal information - a police number on caller ID does not prove the call is real"
   }
  ],
  "safePhrases": [
