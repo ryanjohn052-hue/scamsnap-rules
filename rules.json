@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T03:27",
+ "version": "2026-12-15T04:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1127,7 +1127,9 @@
   "im rahmen der jährlichen aktualisierung 2026 bitten wir sie, ihre kontaktdaten bei der btv",
   "datenaktualisierung 2026 für ihr btv-konto",
   "es liegt ein zugunsten ihres kontos ausstehender betrag vor",
-  "bescheid über ihre steuerrerstattung für das jahr 2025"
+  "bescheid über ihre steuerrerstattung für das jahr 2025",
+  "他の人を追加せず、あなた一人だけが入っている状態にしてください",
+  "担当者lineのqrコードを返信いただき、ご意向をお知らせください"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1239,26 +1241,6 @@
   "13255252554"
  ],
  "recent": [
-  {
-   "d": "2026-12-11",
-   "c": "de",
-   "t": "Wesermarsch police (Elsfleth and Brake, Germany): people posing as collectors for the needy ask passers-by for a donation by bank card, then charge 900-1,000 euros or trigger contactless payments unnoticed; never hand over your card, check the amount"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "de",
-   "t": "Aurich/Wittmund police (Germany): 'Ghost Pairing' - fake photo or voting links ask for your phone number and the 8-digit WhatsApp code, linking the scammer's device; they then message your contacts with an emergency or online-banking problem asking for a quick transfer"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "de",
-   "t": "Karlsruhe police (Bruchsal, Germany): fake police officer says documents from a nearby burglary name your home as a target and your valuables must be photographed and documented, then sends a courier to collect them (an 18-year-old courier was arrested)"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "us",
-   "t": "Carmel Police (Putnam County, New York): 65 fraud reports - callers posing as your bank, the FBI or government agents say 'your money isn't safe', plus grandparent bail calls, fake tech support, gift-card demands and fake TikTok rental listings"
-  },
   {
    "d": "2026-12-11",
    "c": "ch",
@@ -1965,6 +1947,16 @@
    "t": "FTC holiday warning: work-from-home job offers (reshipping packages, flexible data entry) send a check to buy 'office supplies' and tell you to forward part of the money to a vendor; the check bounces and you owe the bank the full amount"
   },
   {
+   "d": "2026-12-14",
+   "c": "de",
+   "t": "Postbank (Verbraucherzentrale Phishing-Radar, Germany): phishing mail claims BestSign must be updated or re-registered within 5 days or you lose account access, with a 'Jetzt aktualisieren' button - open Postbank only via its app or by typing the address"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "us",
+   "t": "Lapeer County Sheriff's Office (Michigan): over 100 calls from a fake 'detective' of the sheriff's office claiming you have a federal court warrant and giving an extension to call back - police never phone people about warrants"
+  },
+  {
    "d": "2026-12-15",
    "c": "kw",
    "t": "Kuwait Ministry of Transport: emails impersonating Kuwait Post with links ask you to pay postal fees or enter personal and bank details - Kuwait Post does not collect fees by email, only at its post offices"
@@ -1988,6 +1980,16 @@
    "d": "2026-12-15",
    "c": "it",
    "t": "Carabinieri (Pfatten/Vadena, South Tyrol): caller posing as a Carabiniere asks for your mobile number, then a fake 'commander' says a jewel heist is linked to a car rented in your name and, staying on the line, has you bring cash and gold jewellery to an 'agent' - Carabinieri never ask for money or jewellery"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "jp",
+   "t": "Japan (Kyoto, Kure, Funabashi, Hamamatsu, Hirakata and other cities): emails posing as the city mayor or education chief say the mayor wants to visit your company, or ask you to create a LINE group with only yourself in it, and to reply with the LINE QR code or invite link - do not reply"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ru",
+   "t": "Russian Interior Ministry (MVD): fake intermediaries offer to book apartments, villas and hotels abroad, ask for passport details and flight information, then send a payment link - use verified booking services and check the landlord before paying"
   }
  ],
  "safePhrases": [
