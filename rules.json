@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T21:32",
+ "version": "2026-12-15T22:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1336,26 +1336,6 @@
   {
    "d": "2026-12-14",
    "c": "us",
-   "t": "Craven County Sheriff (North Carolina): callers say a civil process was issued and you must pay a fee to avoid arrest for failing to appear (callback recording claims to be the 'County Sheriff's Office'), demanding gift-card numbers; also grandparent scams asking bail or hospital money"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Aurich/Wittmund police (Germany): 'Ghost Pairing' - links from already-hijacked WhatsApp contacts (supposed photos or voting contests) lead to a fake site asking your phone number and an 8-digit code, which links the scammers' device to your WhatsApp; they then read chats and ask your contacts for money over an emergency or online-banking problem"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "us",
-   "t": "Jefferson County Sheriff (Missouri): callers pose as sheriff's office staff, say you have a warrant for missing jury duty and must pay a fine now or be arrested, send fake court documents by text or email during the call and ask payment via Bitcoin ATM - law enforcement never calls about warrants"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "us",
-   "t": "South Hadley Police (Massachusetts): FDIC impersonators send official-looking documents, threaten legal action or arrest, or offer to recover money lost in an earlier scam, asking bank logins, passwords or SSN and payment by gift card, wire or crypto - the FDIC never contacts people unexpectedly for money"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "us",
    "t": "Tonganoxie Police (Kansas): callers posing as police officers, FBI agents or sheriff's deputies say a family member has been arrested and demand bail or release money paid over the phone - police never call to demand payment"
   },
   {
@@ -2082,6 +2062,26 @@
    "d": "2026-12-15",
    "c": "de",
    "t": "Vogelsbergkreis police (Schotten, Germany): caller posing as a bank employee reports an unauthorised withdrawal and has an older man give his bank card and PIN to a courier, who withdraws 2,000 euros - banks never collect cards or ask for a PIN"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ca",
+   "t": "Thunder Bay police (Ontario, Canada): caller posing as a company's own bank, possibly with a spoofed caller ID, got enough details from staff to log in to the business account - hang up and call the bank on its official number"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "es",
+   "t": "Vila-real local police (Castellon, Spain): callers offer shops and businesses paid advertising in a supposed magazine of the Policia Local and ask for money - the force has no such magazine"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ru",
+   "t": "Russia (expert via VladNews): you are added to a chat about yard and neighbourhood improvement (благоустройство) and asked for an SMS code; then fake Gosuslugi, treasury or police staff threaten a search and have a courier collect your cash for 'digitisation'"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ru",
+   "t": "Russia (Vesti.ru): letters posing as the tax service before New Year demand payment of a supposed debt on transport, land or property tax or on deposit interest - check only in your own tax-service account or on Gosuslugi"
   }
  ],
  "safePhrases": [
