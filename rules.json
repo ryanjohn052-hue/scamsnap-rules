@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T23:26",
+ "version": "2026-12-16T00:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1168,7 +1168,8 @@
   "action required: access to your webmail deny",
   "in order to continue accessing your mailbox after 12/14/2026",
   "your graphics processing mining funds since the first day",
-  "ha solo 15 secondi per impedire che le portino via tutto"
+  "ha solo 15 secondi per impedire che le portino via tutto",
+  "complete with docu-sign:"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1301,7 +1302,10 @@
   "suldan-dpgdx8ln8j5x.edgeone.dev",
   "sitground-us.mail-web-ssl.org",
   "yansnddjsksshauxux.weebly.com",
-  "digi.xcadey.co"
+  "digi.xcadey.co",
+  "kryptohelp.com",
+  "rsb-gmbh.org",
+  "security-server-stat-q75x.bolt.host"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1340,28 +1344,8 @@
   },
   {
    "d": "2026-12-14",
-   "c": "us",
-   "t": "Lapeer County Sheriff's Office (Michigan): over 100 calls from a fake 'detective' of the sheriff's office claiming you have a federal court warrant and giving an extension to call back - police never phone people about warrants"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "do",
-   "t": "Dominican National Police: WhatsApp messages use President Luis Abinader's name to offer a fake RD$5,000 Christmas bonus; the link leads to sites that steal personal data and bank logins and take over accounts"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "ru",
-   "t": "Russian Interior Ministry (cybercrime unit): phone-scam couriers pose as cash collectors of the 'RosInkas' service with fake documents citing Central Bank orders to make handing over your savings look legal - never give cash to strangers"
-  },
-  {
-   "d": "2026-12-14",
    "c": "at",
    "t": "Watchlist Internet (Austria): ads or emails lead to a 'free' online health test (sleep, stress, vitamins) on sites such as bessere-gesundheitbp-at.com and hepativa.de; after you enter contact details an invoice of 39-69 euros arrives, then reminders and debt-collection letters - the price was only in the small print"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "us",
-   "t": "Bryan Texas Utilities: callers threaten to disconnect service unless you pay immediately - BTU never demands immediate payment under threat of disconnection; hang up and call the utility yourself"
   },
   {
    "d": "2026-12-14",
@@ -1417,6 +1401,11 @@
    "d": "2026-12-14",
    "c": "de",
    "t": "Mimikama (Germany): fake SPIEGEL article on faktenfokus.click about a supposed scandal in an ARD show with the Bundesbank president and Richard David Precht lures readers into a bogus investment"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "world",
+   "t": "PCrisk: email posing as Docusign ('Your Docusign envelope is ready', sign before 15 December) has a 'Review Document' button leading to a fake login page on bolt.host that steals the email password"
   },
   {
    "d": "2026-12-15",
@@ -2082,6 +2071,21 @@
    "d": "2026-12-15",
    "c": "de",
    "t": "North Hesse police (Schrecksbach and Bad Arolsen, Germany): caller posing as a bank employee reports unauthorised withdrawals and has you take out your bank card to be checked; a man is already at the door to collect or snatch the card and ask for the PIN"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "BaFin (Germany): warns of kryptohelp.com, linked to an alleged Berlin 'Kryptohelp GmbH', which offers crypto, banking and financial services without a licence - check any provider in BaFin's company database before paying"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "BaFin (Germany): warns of rsb-gmbh.org, whose unknown operators pose as the licensed Munich firm RSB Geld- und Wertpapierhandels GmbH (identity misuse) to offer financial services; the real company has nothing to do with the site"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "us",
+   "t": "Sioux County Sheriff (Iowa): callers posing as deputies, from private or spoofed numbers, tell families of newly booked inmates that early release is possible because of jail overcrowding and ask for bail or ankle-monitor fees via Venmo, Apple Pay or Zelle"
   }
  ],
  "safePhrases": [
