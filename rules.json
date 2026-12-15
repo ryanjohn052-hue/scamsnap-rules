@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T17:31",
+ "version": "2026-12-15T18:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1159,7 +1159,12 @@
   "ohne bestätigung wird ihre buchung nach ablauf der frist aus dem system entfernt",
   "account verification status update notice",
   "kontakt- und kontodaten: bestätigung erforderlich",
-  "l'amministrazione comunale richiede un contatto tempestivo"
+  "l'amministrazione comunale richiede un contatto tempestivo",
+  "congratulations! euro-jackpot lottery prize notification",
+  "is included in the q4 2026 corporate webmail maintenance programme",
+  "due to outdated client protocol usage",
+  "cpanel system emergency: smtp relay blocked",
+  "validate a temporary 10gb storage extension immediately"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1290,7 +1295,8 @@
   "tagesschau.com.bz",
   "faktenfokus.click",
   "suldan-dpgdx8ln8j5x.edgeone.dev",
-  "sitground-us.mail-web-ssl.org"
+  "sitground-us.mail-web-ssl.org",
+  "yansnddjsksshauxux.weebly.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1322,51 +1328,6 @@
   "3989347691"
  ],
  "recent": [
-  {
-   "d": "2026-12-14",
-   "c": "ph",
-   "t": "GCash (Philippines) holiday warning: fake online stores, fake delivery notices, QR-code scams and bogus travel deals use urgency to get your OTP, MPIN or login, or push you to install apps or click links posing as refunds, rewards or account recovery"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Gotha police (Thuringia, Germany): investment fraud promising very high returns - a senior paid 50,000 euros for supposed gold, which a 'courier' of the fake investment firm then collected; the promised 200,000+ euro profit never came"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "my",
-   "t": "Selangor police (Malaysia): scam syndicates make video calls posing as police officers in Royal Malaysia Police (PDRM) uniforms with logos and a fake Pahang police headquarters backdrop, telling victims they are implicated in a police investigation to pressure them into paying"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Suedhessen police (Nauheim, Germany): caller posing as a bank employee reports a suspicious debit and gets your card PINs, then a fake 'colleague' comes to the door to 'check' the cards for an alleged adjustment and takes them - banks never ask for PINs or collect cards at home"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Rhein-Erft police (Pulheim, Germany): fake bank employee says 'Klarna' has warned all banks about ongoing fraud and you must protect your money by moving it, then gets access to your online accounts and makes transfers - banks never ask for login data or software downloads"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "us",
-   "t": "Fresno County Superior Court (California): callers target people with a jury summons, say a warrant will be issued for not appearing and demand money to 'release' it, threatening arrest by the Sheriff's Office - the court never phones to demand payment"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "ch",
-   "t": "Schaffhausen police (Switzerland): caller posing as a bank employee says your account is blocked and has you log into e-banking during the call, while the scammers take the money (about CHF 56,000 lost) - banks never ask you to log in on their call"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Rhein-Erft police (Bruehl, Germany): phishing email posing as the Finanzamt (tax office) gets you to click a link and enter your bank account details, then money is taken; such mails often carry a fake tax assessment or invoice attachment, links or QR codes to fake sites"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Lower Bavaria police (Niederbayern, Germany): several callers posing as police officers and prosecutors pressure seniors to hand over cash and valuables to a collector (recent handovers in Straubing and Passau) - police never ask about your money or valuables by phone"
-  },
   {
    "d": "2026-12-14",
    "c": "gb",
@@ -2071,6 +2032,51 @@
    "d": "2026-12-15",
    "c": "world",
    "t": "PCrisk: email posing as web host SiteGround says your domain has expired; the 'Renew Your Domain' button opens a fake payment page (about $6.99 a year) that steals full card details"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Pforzheim police (Calw district, Germany): letter posing as your bank asks you to update online banking via a QR code leading to a fake site; then a caller from the bank's 'security department' reports an unauthorised debit, says the account will be blocked and has you open your banking app - nearly 100,000 euros lost"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "us",
+   "t": "Virginia Beach Sheriff (Virginia): scammers posing as jail staff ask inmates' families for bond money by phone or at a meeting in a shop to release a relative - bonds are only set by a magistrate or judge and paid there or through a licensed bondsman"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ca",
+   "t": "Battlefords RCMP (Saskatchewan, Canada): fake landlords in a local social media rental group arrange viewings, collect a deposit, cancel the viewing and keep asking for more money"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "mx",
+   "t": "Mexico's federal security ministry (SSPC): sponsored social media ads with AI-made images, audio and video of officials promote non-existent government support and ask for CURP, card details, codes or a deposit to a personal account"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "pl",
+   "t": "JYSK (Poland): data of about 30,000 business customers leaked (names, phones, invoice details) - beware of callers or emails citing a real past order and asking for an extra payment, a changed bank account or opening an invoice file"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "il",
+   "t": "Israel (police case, Abu Ghosh): social media ads sell large canisters of 'olive oil' that turn out to be soy oil or an unknown liquid; a small cup of real oil at the canister's neck fools the taste test, and the courier takes cash or app payment"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "world",
+   "t": "PCrisk: email 'Congratulations! Euro-Jackpot Lottery Prize Notification' says your address won 4,000,000 euros and tells you to send an 'agent' your ID, phone number and home address"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "world",
+   "t": "PCrisk: fake cPanel emails - 'SMTP Relay Blocked' / 'Disk Quota Overflow' demanding a 10GB storage extension, or a 'Q4 2026 corporate webmail maintenance programme' with a 31 December deadline and a 'SECURE MY ACCOUNT' button - steal the email password"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "world",
+   "t": "PCrisk: emails say outgoing mail is paused on your account, or your mailbox was flagged for 'outdated client protocol usage' with a 'Confirm Active Account' button - they lead to fake login pages that steal the email password"
   }
  ],
  "safePhrases": [
