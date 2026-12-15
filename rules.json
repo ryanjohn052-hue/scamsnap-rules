@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T07:26",
+ "version": "2026-12-15T08:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1131,7 +1131,11 @@
   "他の人を追加せず、あなた一人だけが入っている状態にしてください",
   "担当者lineのqrコードを返信いただき、ご意向をお知らせください",
   "сейчас сверяем карточки, не хватает вашего роста и веса",
-  "【緊急】現在のセッションはまもなく終了されます"
+  "【緊急】現在のセッションはまもなく終了されます",
+  "給与明細に変更があります。振込前にご確認ください",
+  "受診券がお手元になくても予約できます（期限：12月26日）",
+  "みずほ銀行より生前相続のご依頼",
+  "詳細の確認・お手続きには、専用の申請アプリ（無料）のダウンロードが必要です"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1218,7 +1222,14 @@
   "card.sxhaiwenkaoyan.com",
   "ytssht.com",
   "sdjsqcgz.com",
-  "xkpqr.net"
+  "xkpqr.net",
+  "ixevre.asia",
+  "lmczwt.asia",
+  "mancodev.com",
+  "8xnenz.com",
+  "ccd-15846.com",
+  "taihujiaoyou.com",
+  "pingtan66.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1249,56 +1260,6 @@
   "13255252554"
  ],
  "recent": [
-  {
-   "d": "2026-12-11",
-   "c": "at",
-   "t": "Carinthia police (Austria): new wave of grandchild/nephew tricks, fake police officers, supposed prosecutors and supposed oil-rig workers using emotional pressure (e.g. a daughter's 185,000-euro cancer treatment) to get cash, jewellery and gold handed over at the door"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "us",
-   "t": "Phone-number deactivation scam (Clark Howard): callers posing as the FTC or other federal agencies say your long-held cell phone number will be taken away unless you comply, pushing hasty payments - hang up"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "us",
-   "t": "FBI Honolulu (Hawaii): callers spoofing FBI phone numbers, even using the name of the Special Agent in Charge, threaten arrest and demand money or personal and financial details; the FBI never calls to demand money"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "us",
-   "t": "Fall River County Sheriff (South Dakota): callers posing as law enforcement or government demand an urgent fine paid with gift cards (card number, PIN or photo), plus fake USPS/UPS/FedEx 'problem with a package' links and fake holiday online stores"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "us",
-   "t": "Skagit County (Washington): spoofed emails appearing to come from county offices demand payment of alleged permit fees or other overdue county fees"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "ca",
-   "t": "Sûreté du Québec / Gatineau police (Canada): callers using real officers' names and badge numbers say counterfeit-money fraud is linked to your bank, then tell you to leave your debit/credit cards and PINs in an envelope at home for an 'officer' to collect"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "gb",
-   "t": "Hertfordshire Police (UK): calls and emails made to look genuine, from fake Herts officers who know your name, claim to investigate stolen identity or cryptocurrency scams and ask for bank details, PIN or for your bank cards to be sent by courier or taxi"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "de",
-   "t": "Rheingau-Taunus police (Kiedrich, Hesse, Germany): caller posing as a police officer tells a senior her son hit a child with his car and must pay several thousand euros; police never collect money or valuables - hang up"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "at",
-   "t": "Watchlist Internet (Austria): phishing posing as BTV bank says an app update reset device bindings so payments can no longer be approved, and asks you to 'set up the approval method now' with your activation code - giving criminals control of your banking app"
-  },
-  {
-   "d": "2026-12-12",
-   "c": "us",
-   "t": "Clark County Sheriff's Office (Indiana): callers posing as your bank ask about 'suspicious transactions' in other states, then a fake FBI agent tells you to withdraw cash and pack it in a box as 'evidence' for a driver to pick up, and gives you a login to a fake website showing your 'funds'"
-  },
   {
    "d": "2026-12-12",
    "c": "us",
@@ -1998,6 +1959,56 @@
    "d": "2026-12-15",
    "c": "ph",
    "t": "Microsoft Philippines warning before 13th-month pay: messages posing as HR, payroll officers or colleagues about payroll updates, benefits or HR forms, sometimes with QR codes or a number to call; others pose as employees to redirect salaries"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "jp",
+   "t": "Japan (fraudnavi): emails posing as an HR department, subject 'Important: your pay slip has changed, check before the transfer', set a same-day deadline and link to a fake page to view your pay slip"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "jp",
+   "t": "Japan (fraudnavi): emails posing as Saison Card, 'Notice of December payment amount', with a 'check your bill here' button leading to a fake login page on ixevre.asia"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "jp",
+   "t": "Japan (fraudnavi): emails posing as the Kyokai Kenpo health insurer say you can book a health check or free cancer screening without your voucher (deadline 26 December), via a button to mancodev.com instead of the official kyoukaikenpo.or.jp"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "jp",
+   "t": "Japan (fraudnavi): SMS claiming a 'lifetime inheritance request from Mizuho Bank' links to 8xnenz.com and a fake page about a 3-billion-yen gift from a wealthy stranger"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "jp",
+   "t": "Japan (fraudnavi): emails posing as Sumitomo Mitsui Card (Vpass) say your email address was changed ('click here if you don't recognise this') or that you must install a one-time-password app, linking to fake sites such as taihujiaoyou.com and pingtan66.com"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "jp",
+   "t": "Japan (fraudnavi): emails posing as the Hojyokin Portal subsidy site offer up to 30,000 yen off electricity and gas bills and say you must download a special 'application app' first"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ru",
+   "t": "Perm region social ministry (Russia): fake charity collectors ask for money, clothes, food or gifts for children's homes and elderly-care centres before New Year - check with the institution's director before giving"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ru",
+   "t": "Russia (Digital Platforms expert via Lenta.ru): New Year schemes - fake courier asks for an SMS code to 'confirm the address', fake '13th salary' or holiday payments ask for card details, and greeting cards or horoscopes carry a malicious .apk"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "mx",
+   "t": "Puebla state security ministry (Mexico): WhatsApp messages offer a fake Christmas bonus from the federal government or social programs, with links to pages or forms asking for bank details and passwords"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "jo",
+   "t": "Jordan Post: fake texts and emails with its logo say delivery details are missing or the address was lost and ask for information or payment - Jordan Post never asks for financial details by text or email"
   }
  ],
  "safePhrases": [
