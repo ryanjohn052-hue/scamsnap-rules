@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T04:31",
+ "version": "2026-12-15T05:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1210,7 +1210,10 @@
   "hkmonetaryauthority.co",
   "losungen-at24.com",
   "chemionix.com",
-  "wunay.com"
+  "wunay.com",
+  "bessere-gesundheitbp-at.com",
+  "hepativa.de",
+  "card.sxhaiwenkaoyan.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1241,41 +1244,6 @@
   "13255252554"
  ],
  "recent": [
-  {
-   "d": "2026-12-11",
-   "c": "ch",
-   "t": "Geneva police (Switzerland): recruiters, often abroad, approach teenagers and young adults on social media and messaging apps with 'quick money' job offers or favours that are really collecting bank cards, cash or jewellery from victims of fake-police and fake-bank-adviser fraud; over 100 couriers arrested this year"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "us",
-   "t": "Winnebago County Sheriff's Office (Wisconsin): caller calling himself 'Sergeant Walker' says you missed a jury duty summons and demands payment, apparently in gift cards; no such sergeant exists and police never call demanding payment to resolve a warrant"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "us",
-   "t": "Jackson Police (Mississippi): callers posing as U.S. Treasury representatives, spoofing the police department's phone number, tell you to withdraw cash from your bank and hand it over, and ask for photos of the cash and a copy of your driver's license"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "us",
-   "t": "Bergen County (New Jersey): caller posing as an FDIC representative says your bank accounts are compromised and your money must be moved for safekeeping, then sends Uber/rideshare couriers to collect cash ($80,000 lost); the FDIC never asks for money or personal information by phone"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "us",
-   "t": "Wilbraham Police (Massachusetts): rise in SIM-swap fraud - criminals get your carrier to move your number to their SIM, intercept text codes and take over email (mainly Gmail/Google on Android), social media, bank and investment accounts; lock your SIM with your carrier and use strong MFA"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "us",
-   "t": "Sheridan Police (Arkansas): callers posing as detention officers ask families of inmates to send money 'to secure an inmate's release' via Red Dot, Cash App or Venmo; the jail never calls asking for bond payments"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "us",
-   "t": "Virginia State Police: after-hours callers spoofing the State Police main number pose as a detective (e.g. 'Detective Brown') investigating cryptocurrency; State Police have no such detectives - hang up"
-  },
   {
    "d": "2026-12-11",
    "c": "us",
@@ -1990,6 +1958,41 @@
    "d": "2026-12-15",
    "c": "ru",
    "t": "Russian Interior Ministry (MVD): fake intermediaries offer to book apartments, villas and hotels abroad, ask for passport details and flight information, then send a payment link - use verified booking services and check the landlord before paying"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "do",
+   "t": "Dominican National Police: WhatsApp messages use President Luis Abinader's name to offer a fake RD$5,000 Christmas bonus; the link leads to sites that steal personal data and bank logins and take over accounts"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "ru",
+   "t": "Russian Interior Ministry (cybercrime unit): phone-scam couriers pose as cash collectors of the 'RosInkas' service with fake documents citing Central Bank orders to make handing over your savings look legal - never give cash to strangers"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "at",
+   "t": "Watchlist Internet (Austria): ads or emails lead to a 'free' online health test (sleep, stress, vitamins) on sites such as bessere-gesundheitbp-at.com and hepativa.de; after you enter contact details an invoice of 39-69 euros arrives, then reminders and debt-collection letters - the price was only in the small print"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "us",
+   "t": "Bryan Texas Utilities: callers threaten to disconnect service unless you pay immediately - BTU never demands immediate payment under threat of disconnection; hang up and call the utility yourself"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "us",
+   "t": "Brown County Sheriff (Kansas): callers claiming to be from the FTC say you won $3.2 million plus $8,000 a month from the 'American Dream Corporation', then ask for a $900 'tax' payment first; they target elderly people"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "us",
+   "t": "Los Angeles County Sheriff (California): callers posing as deputies, from 'No Caller ID' or a number resembling the department's, say an arrest warrant was issued for missed jury duty or another civil matter - deputies never ask for payment by phone, email or gift card"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "jp",
+   "t": "Japan (University of Electro-Communications alert): emails posing as the Digital Agency about the expiry of your My Number card, with odd spaces inside the words, link to a site that makes you install malware - do not open the link"
   }
  ],
  "safePhrases": [
