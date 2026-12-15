@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T09:23",
+ "version": "2026-12-15T09:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1139,7 +1139,13 @@
   "il tuo comune di appartenenza chiede con urgenza",
   "la tua carta è stata inibita parzialmente",
   "legen sie bargeld und schmuck bereit",
-  "an garda siochana fixed charge processing office: you have"
+  "an garda siochana fixed charge processing office: you have",
+  "twoja paczka została wstrzymana. uzupełnij dane",
+  "dopłać 1,99 zł za ponowną dostawę",
+  "kurier nie mógł doręczyć przesyłki. kliknij link",
+  "xem càng nhiều, rút tiền càng nhanh",
+  "đánh giá phim nhận hoa hồng",
+  "to ensure your safety and process your full refund without delay, please sign in to your account"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1233,7 +1239,24 @@
   "8xnenz.com",
   "ccd-15846.com",
   "taihujiaoyou.com",
-  "pingtan66.com"
+  "pingtan66.com",
+  "hansainvestment.com",
+  "pellegrincorp.com",
+  "hh-beratung.com",
+  "aurenta.finance",
+  "qonto-geldanlage.com",
+  "reimannam.org",
+  "zinvero.de",
+  "finrateam.net",
+  "institutedigitalcurrency.com",
+  "steubing.org",
+  "institut-isf.org",
+  "blauveltadvisor.com",
+  "blauveltadvisor.cc",
+  "checkfinanz.eu",
+  "kekhaithuedientuvn.com",
+  "congthongtindichvucong.com",
+  "app.thuedientuvn.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1261,69 +1284,10 @@
   "542644080553",
   "5492644080553",
   "34638632498",
-  "13255252554"
+  "13255252554",
+  "3989347691"
  ],
  "recent": [
-  {
-   "d": "2026-12-12",
-   "c": "us",
-   "t": "Millsboro Police (Delaware): callers posing as law enforcement officers say you missed jury duty and must pay a fine to avoid arrest, pressuring you for money or personal information"
-  },
-  {
-   "d": "2026-12-12",
-   "c": "us",
-   "t": "Barren County Sheriff's Office (Kentucky): caller claiming to be a sergeant at the Barren County Detention Center asks for bond or ankle-monitor payments via Cash App; government staff never call about payments"
-  },
-  {
-   "d": "2026-12-12",
-   "c": "us",
-   "t": "Anderson County Sheriff's Office (South Carolina): callers posing as named deputies say you have an active warrant, missed jury duty or civil papers filed against you, and demand a fine paid to 'resolve' it"
-  },
-  {
-   "d": "2026-12-12",
-   "c": "us",
-   "t": "Taylor County Sheriff's Office (Texas): callers posing as the sheriff's office demand payment for an ankle monitor or threaten arrest over missed jury duty or a warrant, asking for payment by phone or bitcoin; scam calls tied to 325-525-2554"
-  },
-  {
-   "d": "2026-12-12",
-   "c": "au",
-   "t": "Australia: after December data breaches at Woolworths, Australia Post, Bunnings and others, expect texts, emails and calls posing as these firms or your bank offering refunds, bonus reward points or discounts, or 'checking a suspicious transaction', using your real details to get card or login data; the firms never ask for passwords or bank details"
-  },
-  {
-   "d": "2026-12-12",
-   "c": "nl",
-   "t": "Dutch police (Achterhoek, Schiedam, spreading nationally): fake charity collectors outside supermarkets, posing for a foundation for disabled, deaf or blind children, ask older shoppers for a small donation by QR code, but the payment takes far more (1,000-2,000 euros)"
-  },
-  {
-   "d": "2026-12-12",
-   "c": "us",
-   "t": "Burleson County Sheriff (Texas): callers tell families of jail inmates the jail is full and the relative will be fitted with an ankle monitor and released at once if they send $400 via Cash App, Chime, Venmo or gift cards; the jail never calls to collect money"
-  },
-  {
-   "d": "2026-12-12",
-   "c": "de",
-   "t": "Saalfeld police (Thuringia, Germany): a man in orange clothing posing as a German Red Cross (DRK) membership canvasser, with a fake ID and a donation box, collects cash donations door to door; real DRK canvassers accept no cash or goods"
-  },
-  {
-   "d": "2026-12-12",
-   "c": "de",
-   "t": "Gera police (Berga-Wuenschendorf, Thuringia, Germany): shock call says your son caused a traffic accident and will go to prison unless you hand over valuables; a pensioner gave gold and silver coins worth about 40,000 euros to a young courier calling himself 'Herr Kowalski'"
-  },
-  {
-   "d": "2026-12-12",
-   "c": "de",
-   "t": "Zwickau police (Vogtlandkreis, Saxony, Germany): caller posing as a bank employee claims an unauthorized transaction from Turkey and has you confirm two approvals in your bank's security app to 'cancel' it - this actually releases debits (25,000 euros lost); never approve app requests on a caller's instructions"
-  },
-  {
-   "d": "2026-12-12",
-   "c": "ca",
-   "t": "Ottawa Police (Canada): holiday wave of online marketplace sales where paid-for goods never arrive, and emails/texts posing as mail delivery services saying a package could not be delivered with a link to click; never pay or respond immediately"
-  },
-  {
-   "d": "2026-12-12",
-   "c": "de",
-   "t": "Verbraucherzentrale (Germany): phishing emails posing as the Deutsche Rentenversicherung announce a recalculated pension notice ('Neuberechnung abgeschlossen', 2,847.36 euros) with a 'Rentenbescheid öffnen' button leading to a fake customer portal to steal personal and bank data"
-  },
   {
    "d": "2026-12-12",
    "c": "us",
@@ -2013,6 +1977,66 @@
    "d": "2026-12-14",
    "c": "jo",
    "t": "Jordan Post: fake texts and emails with its logo say delivery details are missing or the address was lost and ask for information or payment - Jordan Post never asks for financial details by text or email"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "iq",
+   "t": "Central Bank of Iraq warning: messages say you won a prize, a financial offer or humanitarian aid and ask for bank card details or a payment to receive the 'grant'"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "vn",
+   "t": "Vietnam Ministry of Public Security: AI short-film channels stop at the exciting moment and push unknown links or apps, QR 'donations' or unlock fees; 'watch films and earn money' offers then demand VIP upgrades or fees before any withdrawal"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "vn",
+   "t": "Da Nang police and tax offices (Vietnam): fake eTax/public-service sites (kekhaithuedientuvn.com, congthongtindichvucong.com, app.thuedientuvn.com) and fake tax officials on SMS, Zalo or Facebook collect ID and bank details, send APKs and fake payment QR codes"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "vn",
+   "t": "Vietnam: money is 'mistakenly' sent to your account, sometimes with a loan note ('cho vay', 'giai ngan'), then callers posing as bank staff or officials press you to return it by QR code or to a different account - go through your bank only"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "vn",
+   "t": "Khanh Hoa police (Vietnam): fake Facebook/Zalo shops sell phones, motorbikes and appliances far below market price ('clearance', 'shop liquidation'), take a deposit, then ask for more fees or block the buyer"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "pl",
+   "t": "Poland: new wave of fake courier SMS - parcel held, complete your data, or pay 1.99 zl for redelivery - with a link to a fake courier or bank site that takes card data, bank login and SMS codes, or installs malware"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "it",
+   "t": "Comune di Brescia (Italy): fake SMS in the municipality's name urge you to call 893 47691 urgently - it is a premium-rate number that charges the caller"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "us",
+   "t": "Yavapai County Sheriff (Arizona): callers with a fake name and badge number demand payment for a relative's '6-week pre-trial release program' or for missed jury duty; they may also request a real welfare check so an officer arrives during the call"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "tr",
+   "t": "Turkey: people are told they are being sued for illegal betting and get a fake case petition with links to fake e-Devlet or UYAP sites - check cases only in the official systems"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "us",
+   "t": "USA (SLED, FTC): fake recall texts posing as Amazon, Walmart or Costco say an item you ordered was recalled or failed an inspection and push a sign-in link for a full refund, stealing passwords and card data"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "de",
+   "t": "BaFin (Germany): warns of hansainvestment.com, offering financial services without a licence; other recent BaFin warnings cover fake fixed-deposit, loan and crypto sites such as qonto-geldanlage.com, zinvero.de, aurenta.finance and pellegrincorp.com"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "BaFin (Germany): warns of 'IDC-Institute of Digital Currency' (institutedigitalcurrency.com), an unlicensed forex/crypto trading site taking deposits by bank transfer, Bitcoin, Ether or USDT while claiming Swiss and UK licences"
   }
  ],
  "safePhrases": [
