@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T20:31",
+ "version": "2026-12-15T21:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1167,7 +1167,8 @@
   "validate a temporary 10gb storage extension immediately",
   "action required: access to your webmail deny",
   "in order to continue accessing your mailbox after 12/14/2026",
-  "your graphics processing mining funds since the first day"
+  "your graphics processing mining funds since the first day",
+  "ha solo 15 secondi per impedire che le portino via tutto"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1332,21 +1333,6 @@
   "3989347691"
  ],
  "recent": [
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Maerkischer Kreis police (Balve, Germany): online posts falsely claim Defence Minister Boris Pistorius (or even the Chancellor) recommends an investment; after a small first deposit (252 euros) 'financial experts' and an 'account manager' show fake growth to 15,000 euros, get personal data, then open credit lines, cards and online-banking devices in your name"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Rheingau-Taunus police (Idstein, Germany): callers posing as police officers keep a senior on the landline for about 30 minutes, urging her to 'secure' her valuables - police never collect or safeguard your money or valuables"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "us",
-   "t": "Rawlins Police / Carbon County Sheriff (Wyoming): virtual-kidnapping calls, possibly from spoofed numbers or callers posing as police or bank staff, claim your child was taken 'into custody' after a 'bad situation' and play a crying voice to pressure parents into paying or giving personal information"
-  },
   {
    "d": "2026-12-14",
    "c": "us",
@@ -2081,6 +2067,21 @@
    "d": "2026-12-15",
    "c": "world",
    "t": "Researchers: a Microsoft 365 flaw ('SoftSeal') let scammers send phishing emails that pass sender checks as over 100 brands, including GitHub, Cisco, Hilton, American Airlines and UBS - a correct sender address does not prove an email is real"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "us",
+   "t": "Rankin County Sheriff (Mississippi): callers use the name of a real county investigator and claim you have a warrant for missing jury duty, then seek a payment - the department never calls residents to ask for money"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "it",
+   "t": "Italy (Cefalunews): SMS shows a payment code for an old, blocked bank card, in the same thread as real bank messages; then a fake bank anti-fraud caller says you have only 15 seconds and pushes you to move your savings to another account"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Vogelsbergkreis police (Schotten, Germany): caller posing as a bank employee reports an unauthorised withdrawal and has an older man give his bank card and PIN to a courier, who withdraws 2,000 euros - banks never collect cards or ask for a PIN"
   }
  ],
  "safePhrases": [
