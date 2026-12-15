@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T08:26",
+ "version": "2026-12-15T09:23",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1135,7 +1135,11 @@
   "給与明細に変更があります。振込前にご確認ください",
   "受診券がお手元になくても予約できます（期限：12月26日）",
   "みずほ銀行より生前相続のご依頼",
-  "詳細の確認・お手続きには、専用の申請アプリ（無料）のダウンロードが必要です"
+  "詳細の確認・お手続きには、専用の申請アプリ（無料）のダウンロードが必要です",
+  "il tuo comune di appartenenza chiede con urgenza",
+  "la tua carta è stata inibita parzialmente",
+  "legen sie bargeld und schmuck bereit",
+  "an garda siochana fixed charge processing office: you have"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -2018,108 +2022,111 @@
   "réunion parents-professeurs",
   "при предъявлении теудат зеут",
   "to your credit card was received on",
-  "في حسابك من مؤسسة التأمين الوطني - مخصصات الأولاد لشهر"
+  "في حسابك من مؤسسة التأمين الوطني - مخصصات الأولاد لشهر",
+  "geben sie diese tan an niemanden weiter.",
+  "geben sie diesen code niemals weiter, auch nicht an ing-mitarbeite",
+  "geben sie diesen code niemals an dritte weiter."
  ],
  "qa": [
   {
-   "t": "GOV IL: נרשם לחובתך דוח תנועה על סך 250 ₪ שטרם שולם. להסדרת התשלום ולמניעת תוספת פיגורים עד 16.12 היכנס: https://gov-il-tashlumim.com/p",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "שלום, אני יועצת השקעות מקבוצת \"פסגות פלוס\". בקבוצת הווטסאפ שלנו המשתתפים הרוויחו 18% השבוע. שלח לי הודעה ואצרף אותך בחינם",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "Здравствуйте! Вам положена бесплатная сиделка от Битуах Леуми и доплата к пенсии 900 шекелей. Продиктуйте номер теудат зеута и код из SMS, чтобы оформить",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "ماما هاد رقمي الجديد، تلفوني انكسر. بدي تحوليلي 1,800 شيكل بالبيت، ضروري اليوم وبرجعهم بكرا",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "ቢቱዋህ ለኡሚ፡ የ1,300 ሼቄል ክፍያ ተፈቅዶልዎታል። ገንዘቡን ለመቀበል የባንክ መረጃዎን በዚህ ሊንክ ያረጋግጡ፡ https://btl-am-pay.com",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "Deutsche Rentenversicherung: Ihr aktueller Rentenbescheid – Neuberechnung abgeschlossen (2 847,36 €). Klicken Sie auf \"Rentenbescheid öffnen\", um die Nachzahlung zu erhalten: https://drv-bescheid-online.de",
-   "e": "scam",
-   "c": "DE"
-  },
-  {
-   "t": "Post: Ihr Paket wartet auf Zustellung. Bitte begleichen Sie die offene Zollgebühr von 1,99 € innerhalb von 24 Std.: https://post-at-zoll.com/p",
-   "e": "scam",
-   "c": "AT"
-  },
-  {
-   "t": "Hi Mum, I dropped my phone and this is my new number. I can't get into my banking app – could you pay a bill for me today? I'll pay you back tomorrow x",
+   "t": "Hi Dad, my phone went down the loo so I am using a friend's. Can you send £480 for my rent? I will pay you back Friday x",
    "e": "scam",
    "c": "GB"
   },
   {
-   "t": "כאל: בוצעה עסקה בכרטיסך המסתיים ב-4471 בסך 189.90 ₪ בשופרסל דיל. אם לא ביצעת עסקה זו, פנה למוקד בטלפון שבגב הכרטיס.",
-   "e": "legit",
+   "t": "An Garda Siochana Fixed Charge Processing Office: you have an outstanding speeding fine of EUR 160. Pay online before it goes to court: https://garda-fcpo-pay.com",
+   "e": "scam",
+   "c": "IE"
+  },
+  {
+   "t": "Bank of America: Did you authorize a $1,200 charge? If not, call 1-866-555-0134 right away to speak with our fraud team.",
+   "e": "scam",
+   "c": "US"
+  },
+  {
+   "t": "Hier ist die Polizei Niederbayern. In Ihrer Nachbarschaft wurde eingebrochen. Legen Sie Bargeld und Schmuck bereit, ein Kollege holt alles zur Sicherheit ab.",
+   "e": "scam",
+   "c": "DE"
+  },
+  {
+   "t": "Мамуль, у меня сломался телефон, пишу с нового номера. Можешь срочно перевести 1800 шекелей по Биту? Вечером верну",
+   "e": "scam",
    "c": "IL"
   },
   {
-   "t": "דואר ישראל: החבילה RR123456789IL הגיעה לסניף דיזנגוף סנטר וממתינה לאיסוף עד 24.12. יש להציג תעודה מזהה.",
-   "e": "legit",
+   "t": "يمّا هاد رقمي الجديد، تلفوني انكسر. بدي منك تحويل 1500 شيكل بالبيت ضروري اليوم وبرجعلك ياهم بكرا",
+   "e": "scam",
    "c": "IL"
   },
   {
-   "t": "Маккаби: напоминаем о записи к врачу 17.12 в 09:15, филиал Ашдод. Для отмены ответьте 0.",
-   "e": "legit",
+   "t": "היי, הצטרפו לקבוצת המניות של גלובוס! אנליסט בכיר משתף כל בוקר מניה אחת לפני שהיא עולה. כניסה חינם: https://chat-globuss.top/vip",
+   "e": "scam",
    "c": "IL"
   },
   {
-   "t": "رمز التحقق الخاص بك لتطبيق بنك ليئومي هو 402918. لا تشارك هذا الرمز مع أي شخص.",
-   "e": "legit",
-   "c": "IL"
+   "t": "Postbank: Ihr BestSign-Verfahren muss innerhalb von 5 Tagen aktualisiert oder neu registriert werden, sonst verlieren Sie den Zugriff auf Ihr Konto. Jetzt aktualisieren: https://bestsign-erneuern.com",
+   "e": "scam",
+   "c": "DE"
   },
   {
-   "t": "Sparkasse: Ihre neue Sparkassen-Card wurde versandt und kommt in den nächsten Tagen bei Ihnen an. Es ist keine Aktion erforderlich.",
+   "t": "ING: Ihre TAN für die Überweisung von 84,90 € an Stadtwerke Köln lautet 559201. Geben Sie diese TAN an niemanden weiter.",
    "e": "legit",
    "c": "DE"
   },
   {
-   "t": "Ihr SBB Mobile Bestätigungscode lautet 482917. Er ist 10 Minuten gültig.",
+   "t": "Hi Emma, your appointment at Bondi Dental is tomorrow at 9:40am. Reply Y to confirm or call us to change.",
    "e": "legit",
-   "c": "CH"
+   "c": "AU"
   },
   {
-   "t": "Chase: You received a Zelle payment of $45.00 from JOHN SMITH. No action needed.",
+   "t": "Barclays: your new debit card is on its way and should arrive within 5 working days. You don't need to do anything.",
    "e": "legit",
-   "c": "US"
+   "c": "GB"
   },
   {
-   "t": "ማካቢ፡ ከዶ/ር ኮሄን ጋር ያለዎት ቀጠሮ ሐሙስ 17.12 በ11:00 ነው። ለመሰረዝ 0 ይመልሱ",
+   "t": "Hermes: Ihre Sendung von OTTO wurde heute um 12:48 Uhr bei Ihrem Nachbarn Familie Schulz, Hausnummer 14, abgegeben.",
+   "e": "legit",
+   "c": "DE"
+  },
+  {
+   "t": "ישראכרט: החיוב החודשי שלך בסך 3,412.50 ש\"ח ירד מהחשבון ב-15.12. לפירוט היכנסו לאפליקציה.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "שלום, קיבלתי את המספר שלך מחבר, אפשר לדבר רגע?",
+   "t": "Почта Израиля: посылка RB998877665IL прибыла в отделение на ул. Герцль 12. Возьмите с собой удостоверение личности.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "بريد إسرائيل: وصل طردك RB112233445IL إلى فرع أم الفحم. يرجى إحضار بطاقة الهوية.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "የእስራኤል ፖስታ፡ ጥቅልዎ RB556677889IL ወደ ረሆቮት ቅርንጫፍ ደርሷል። መታወቂያዎን ይዘው ይምጡ።",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "היי, זה המספר של דני?",
    "e": "unclear",
    "c": "IL"
   },
   {
-   "t": "Ruf mich bitte zurück, ist wichtig.",
+   "t": "Ruf mich bitte zurück",
    "e": "unclear",
    "c": "DE"
   },
   {
-   "t": "https://bit.ly/3xK9pQa",
+   "t": "Hi, is this Linda?",
    "e": "unclear",
    "c": "US"
   },
   {
-   "t": "Hey! Long time no see 😊",
+   "t": "Перезвоните мне, пожалуйста",
    "e": "unclear",
-   "c": "US"
+   "c": "IL"
   }
  ],
  "extraRules": [
