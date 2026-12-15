@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T14:31",
+ "version": "2026-12-15T15:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1152,7 +1152,12 @@
   "abhoeraktivitaet auf ihrem geraet festgestellt",
   "fuehren sie eine dateipruefung auf ihrem geraet durch",
   "ヨドバシドットコムご利用確認のお願い",
-  "ストレージ容量が100%に達しました — 写真・メールの同期が停止中"
+  "ストレージ容量が100%に達しました — 写真・メールの同期が停止中",
+  "schließen sie die prüfung ihrer kontodaten ab, damit die zahlung angewiesen werden kann",
+  "studio-eskalation bei maischberger",
+  "sie bestehlen deutsche familien!",
+  "ohne bestätigung wird ihre buchung nach ablauf der frist aus dem system entfernt",
+  "account verification status update notice"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1279,7 +1284,10 @@
   "hgptjl.com",
   "zhyjj.com",
   "qrbdw.mistressar.com",
-  "threatdefense.click"
+  "threatdefense.click",
+  "tagesschau.com.bz",
+  "faktenfokus.click",
+  "suldan-dpgdx8ln8j5x.edgeone.dev"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1311,56 +1319,6 @@
   "3989347691"
  ],
  "recent": [
-  {
-   "d": "2026-12-13",
-   "c": "us",
-   "t": "New Bedford Police (Massachusetts): holiday grandparent scams - callers, texts or emails posing as a grandchild or relative in trouble urgently ask seniors to send money; hang up and check with the family member directly"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "us",
-   "t": "City of Malibu (California): scam emails and texts posing as city staff send unexpected invoices asking for payment by wire transfer or for personal information; the city never asks for wire transfers and its staff emails end in @malibucity.org"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "il",
-   "t": "Israel bank-OTP takeover (warning by presenter Haim Etgar, ice.co.il): caller spoofs the bank's number, poses as a bank representative, already has your login details from leaks, says someone is breaking into your account, then triggers a real one-time code and asks you to read it out - never give any code; hang up and call the bank yourself"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "it",
-   "t": "Carabinieri South Tyrol (Suedtirol, Italy): online fraud, phone scams and doorstep tricksters target older people with invented family emergencies, artificial time pressure and fake identities as police officers, lawyers or technicians"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "us",
-   "t": "Kingsbury County Sheriff's Office (South Dakota): scam calls from people pretending to be sheriff's staff, e.g. about an active warrant; the office is very unlikely to call about a warrant - hang up and call the sheriff's office directly"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "us",
-   "t": "Washington County Sheriff (Ohio): recorded calls say a family member is in jail and needs bond money; callers posing as AEP power company threaten shutoff within an hour unless you pay; fake TikTok rental listings ask online deposits for homes the poster does not own"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "ca",
-   "t": "RCMP (Cowichan Valley, British Columbia): romance scams via fake dating profiles or Facebook friendships using fake names and old photos; the contact keeps avoiding meeting in person, then claims an emergency and asks for money"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "co",
-   "t": "Barranquilla Metropolitan Police (Colombia) Christmas warning: fake shopping pages, suspicious links and identity impersonation with too-cheap promotions ask for bank passwords and security codes"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "us",
-   "t": "Jonesboro Police (Arkansas): holiday texts and emails posing as shipping companies about a package, or as Apple Pay warning about a charge, push you to click a link, call a number or give personal information - stop and verify with the company directly"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "sg",
-   "t": "Singapore Police/CPF Board: callers posing as Chinese government officials (or CPF Board officers who pass you to a 'police officer') say you are implicated in money laundering, collect cash in person, then tell you to leave Singapore, renounce PR status and withdraw CPF savings into crypto (S$410,000 lost)"
-  },
   {
    "d": "2026-12-14",
    "c": "at",
@@ -1587,6 +1545,81 @@
    "t": "Lapeer County Sheriff's Office (Michigan): over 100 calls from a fake 'detective' of the sheriff's office claiming you have a federal court warrant and giving an extension to call back - police never phone people about warrants"
   },
   {
+   "d": "2026-12-14",
+   "c": "do",
+   "t": "Dominican National Police: WhatsApp messages use President Luis Abinader's name to offer a fake RD$5,000 Christmas bonus; the link leads to sites that steal personal data and bank logins and take over accounts"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "ru",
+   "t": "Russian Interior Ministry (cybercrime unit): phone-scam couriers pose as cash collectors of the 'RosInkas' service with fake documents citing Central Bank orders to make handing over your savings look legal - never give cash to strangers"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "at",
+   "t": "Watchlist Internet (Austria): ads or emails lead to a 'free' online health test (sleep, stress, vitamins) on sites such as bessere-gesundheitbp-at.com and hepativa.de; after you enter contact details an invoice of 39-69 euros arrives, then reminders and debt-collection letters - the price was only in the small print"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "us",
+   "t": "Bryan Texas Utilities: callers threaten to disconnect service unless you pay immediately - BTU never demands immediate payment under threat of disconnection; hang up and call the utility yourself"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "us",
+   "t": "Brown County Sheriff (Kansas): callers claiming to be from the FTC say you won $3.2 million plus $8,000 a month from the 'American Dream Corporation', then ask for a $900 'tax' payment first; they target elderly people"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "ca",
+   "t": "Brantford Police (Ontario, Canada): caller posing as a grandchild, police officer or lawyer says the grandchild was arrested and needs about $4,000-$5,000 for release, by e-transfer, wire or cash collected from your home by a courier"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "il",
+   "t": "Globes (Israel): SMS posing as the financial newspaper Globes, with its name misspelled, invite you to a 'stock group' (קבוצת מניות) hinting at investment tips; likely pump-and-dump - Globes says it has no such SMS, WhatsApp groups or Facebook pages"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "world",
+   "t": "Trezor (crypto wallets): after a leak of 114,133 customers' order data at delivery partner Skladon, phishing texts use your name and the exact Trezor model you bought - Trezor never contacts customers by SMS or phone; do not click links"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "jo",
+   "t": "Jordan Post: fake texts and emails with its logo say delivery details are missing or the address was lost and ask for information or payment - Jordan Post never asks for financial details by text or email"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "us",
+   "t": "Yavapai County Sheriff (Arizona): callers with a fake name and badge number demand payment for a relative's '6-week pre-trial release program' or for missed jury duty; they may also request a real welfare check so an officer arrives during the call"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "tr",
+   "t": "Turkey: people are told they are being sued for illegal betting and get a fake case petition with links to fake e-Devlet or UYAP sites - check cases only in the official systems"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "de",
+   "t": "BaFin (Germany): warns of hansainvestment.com, offering financial services without a licence; other recent BaFin warnings cover fake fixed-deposit, loan and crypto sites such as qonto-geldanlage.com, zinvero.de, aurenta.finance and pellegrincorp.com"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "de",
+   "t": "Mimikama (Germany): fake Europol 'Gerichtliche Ladung' mail signed 'EUROPOL EC3' claims criminal proceedings against you, threatens arrest and public exposure and demands an email reply within 48 hours"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "de",
+   "t": "Mimikama (Germany): email posing as EasyPark, 'Die Zahlung wurde abgelehnt', asks you to pay 1.23 euros for your last parking; the fake page takes your phone number and full card details"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "de",
+   "t": "Mimikama (Germany): fake SPIEGEL article on faktenfokus.click about a supposed scandal in an ARD show with the Bundesbank president and Richard David Precht lures readers into a bogus investment"
+  },
+  {
    "d": "2026-12-15",
    "c": "kw",
    "t": "Kuwait Ministry of Transport: emails impersonating Kuwait Post with links ask you to pay postal fees or enter personal and bank details - Kuwait Post does not collect fees by email, only at its post offices"
@@ -1622,31 +1655,6 @@
    "t": "Russian Interior Ministry (MVD): fake intermediaries offer to book apartments, villas and hotels abroad, ask for passport details and flight information, then send a payment link - use verified booking services and check the landlord before paying"
   },
   {
-   "d": "2026-12-14",
-   "c": "do",
-   "t": "Dominican National Police: WhatsApp messages use President Luis Abinader's name to offer a fake RD$5,000 Christmas bonus; the link leads to sites that steal personal data and bank logins and take over accounts"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "ru",
-   "t": "Russian Interior Ministry (cybercrime unit): phone-scam couriers pose as cash collectors of the 'RosInkas' service with fake documents citing Central Bank orders to make handing over your savings look legal - never give cash to strangers"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "at",
-   "t": "Watchlist Internet (Austria): ads or emails lead to a 'free' online health test (sleep, stress, vitamins) on sites such as bessere-gesundheitbp-at.com and hepativa.de; after you enter contact details an invoice of 39-69 euros arrives, then reminders and debt-collection letters - the price was only in the small print"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "us",
-   "t": "Bryan Texas Utilities: callers threaten to disconnect service unless you pay immediately - BTU never demands immediate payment under threat of disconnection; hang up and call the utility yourself"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "us",
-   "t": "Brown County Sheriff (Kansas): callers claiming to be from the FTC say you won $3.2 million plus $8,000 a month from the 'American Dream Corporation', then ask for a $900 'tax' payment first; they target elderly people"
-  },
-  {
    "d": "2026-12-15",
    "c": "us",
    "t": "Los Angeles County Sheriff (California): callers posing as deputies, from 'No Caller ID' or a number resembling the department's, say an arrest warrant was issued for missed jury duty or another civil matter - deputies never ask for payment by phone, email or gift card"
@@ -1662,11 +1670,6 @@
    "t": "Russia (RIA): messenger messages posing as medical staff say they are checking medical records and need your 'current' height and weight; if you ask which clinic, they send a phishing link to its 'website' that steals your phone number, login, password or SMS code"
   },
   {
-   "d": "2026-12-14",
-   "c": "ca",
-   "t": "Brantford Police (Ontario, Canada): caller posing as a grandchild, police officer or lawyer says the grandchild was arrested and needs about $4,000-$5,000 for release, by e-transfer, wire or cash collected from your home by a courier"
-  },
-  {
    "d": "2026-12-15",
    "c": "jp",
    "t": "Japan (University of Electro-Communications alert): emails posing as the Kyokai Kenpo health insurer, with garbled sender names, say a refund will lapse if you do not claim it in time; links lead to scam or malware sites"
@@ -1675,16 +1678,6 @@
    "d": "2026-12-15",
    "c": "jp",
    "t": "Japan (University of Electro-Communications alert): tech-support scam emails from a 'Session Manager' urgently claim your current session is about to be ended and pressure you to call or click"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "il",
-   "t": "Globes (Israel): SMS posing as the financial newspaper Globes, with its name misspelled, invite you to a 'stock group' (קבוצת מניות) hinting at investment tips; likely pump-and-dump - Globes says it has no such SMS, WhatsApp groups or Facebook pages"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "world",
-   "t": "Trezor (crypto wallets): after a leak of 114,133 customers' order data at delivery partner Skladon, phishing texts use your name and the exact Trezor model you bought - Trezor never contacts customers by SMS or phone; do not click links"
   },
   {
    "d": "2026-12-15",
@@ -1752,11 +1745,6 @@
    "t": "Puebla state security ministry (Mexico): WhatsApp messages offer a fake Christmas bonus from the federal government or social programs, with links to pages or forms asking for bank details and passwords"
   },
   {
-   "d": "2026-12-14",
-   "c": "jo",
-   "t": "Jordan Post: fake texts and emails with its logo say delivery details are missing or the address was lost and ask for information or payment - Jordan Post never asks for financial details by text or email"
-  },
-  {
    "d": "2026-12-15",
    "c": "iq",
    "t": "Central Bank of Iraq warning: messages say you won a prize, a financial offer or humanitarian aid and ask for bank card details or a payment to receive the 'grant'"
@@ -1792,24 +1780,9 @@
    "t": "Comune di Brescia (Italy): fake SMS in the municipality's name urge you to call 893 47691 urgently - it is a premium-rate number that charges the caller"
   },
   {
-   "d": "2026-12-14",
-   "c": "us",
-   "t": "Yavapai County Sheriff (Arizona): callers with a fake name and badge number demand payment for a relative's '6-week pre-trial release program' or for missed jury duty; they may also request a real welfare check so an officer arrives during the call"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "tr",
-   "t": "Turkey: people are told they are being sued for illegal betting and get a fake case petition with links to fake e-Devlet or UYAP sites - check cases only in the official systems"
-  },
-  {
    "d": "2026-12-15",
    "c": "us",
    "t": "USA (SLED, FTC): fake recall texts posing as Amazon, Walmart or Costco say an item you ordered was recalled or failed an inspection and push a sign-in link for a full refund, stealing passwords and card data"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "BaFin (Germany): warns of hansainvestment.com, offering financial services without a licence; other recent BaFin warnings cover fake fixed-deposit, loan and crypto sites such as qonto-geldanlage.com, zinvero.de, aurenta.finance and pellegrincorp.com"
   },
   {
    "d": "2026-12-15",
@@ -2060,6 +2033,41 @@
    "d": "2026-12-15",
    "c": "in",
    "t": "Rajasthan Police (India): fake overseas job ads (data entry, customer support, IT, hotels) on Facebook, Instagram, Telegram and WhatsApp send people to Cambodia, Myanmar, Laos or Thailand on tourist visas, where passports are seized and they are forced into online fraud"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Mimikama (Germany): fake Tagesschau 'Eilmeldung' on tagesschau.com.bz about a talk-show clash leads to a bogus investment system asking for a minimum payment of 250 euros"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Mimikama (Germany): mail posing as Deutsche Rentenversicherung says your pension was recalculated and 2,847.36 euros are waiting; the button 'Auszahlung jetzt veranlassen' leads to a page asking for card or PayPal details"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "at",
+   "t": "Watchlist Internet (Austria): WhatsApp messages from unrelated business accounts 'confirm' a gift voucher or restaurant table and, under a deadline (e.g. 200-euro deposit within 24 hours), link to a fake payment page that steals card data"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "by",
+   "t": "Grodno police (Belarus): ads posing as Alfa-Bank offer a 'New Year draw' survey with a 300 BYN prize; a copy of the bank's site asks for your phone number and SMS code and takes over your account"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ru",
+   "t": "Russia (Sravni security expert via Lenta.ru): scammers stick their own QR codes over real payment codes in car parks, building entrances and adverts, leading to a fake bank page that asks for card details"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "world",
+   "t": "PCrisk: email 'Account Verification Status Update Notice' says your mailbox authentication has expired and links to a fake login page that steals the email password"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "world",
+   "t": "PCrisk: email posing as Adobe Acrobat Sign, 'A Document is awaiting your attention', has a 'Review and Sign' button leading to a page that steals login details"
   }
  ],
  "safePhrases": [
