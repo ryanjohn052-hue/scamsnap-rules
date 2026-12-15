@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T11:31",
+ "version": "2026-12-15T12:37",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1269,7 +1269,12 @@
   "lplcz.recetastartas.com",
   "sheisfreak.com",
   "cmkamalyojna.com",
-  "roiuyt.asia"
+  "roiuyt.asia",
+  "prbzx.net",
+  "zdfgh.net",
+  "hgptjl.com",
+  "zhyjj.com",
+  "qrbdw.mistressar.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1301,56 +1306,6 @@
   "3989347691"
  ],
  "recent": [
-  {
-   "d": "2026-12-13",
-   "c": "sg",
-   "t": "Singapore Police and CPF Board: callers posing as CPF officers or Chinese government officials accuse you of money laundering and threaten arrest, then tell you to renounce Singapore citizenship or PR status so you can withdraw your CPF retirement savings and hand the money over (S$410,000 lost)"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "de",
-   "t": "Buchloe police (Ostallgaeu, Bavaria, Germany): caller posing as a bank employee talks you into handing over your bank card (EC card) and PIN, which an accomplice then collects in person; never give your PIN or card to anyone"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "gb",
-   "t": "North Wales Police (UK): courier fraud calls from fake police officers or bank officials claim a problem with your account or ask you to help an investigation, then ask for your PIN, cash withdrawals, expensive purchases or valuables handed to a 'courier', or a transfer to a 'safe account'"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "ch",
-   "t": "Aargau cantonal police (Aarburg, Switzerland): caller posing as a police officer says there were burglaries nearby and your valuables are not safe, has you gather jewellery in a safe, then a woman comes to take it for 'safekeeping' (sichere Aufbewahrung); police never collect valuables"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "at",
-   "t": "Salzburg seniors association with the Interior Ministry (Austria): fake helpers at ATMs (posing as passersby or bank staff) spy on your PIN and swap your card; also 'Hallo Mama/Oma' new-number messages asking for money, fake bank texts to 'unlock' online banking, small parcel fees to steal card data, and fake police collecting savings for safekeeping"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "ru",
-   "t": "Russian Interior Ministry (MVD): copies of bank, marketplace and delivery websites steal card and personal data - check the address bar; callers posing as bank, police or tech support ask you to move money to a 'safe account' or 'guarantee deposit' or to 'save a relative'"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "kr",
-   "t": "Financial Supervisory Service (Korea): smishing texts posing as couriers ('delivery cannot be processed', 'information update required') asking a small redelivery fee (4,000 won) or as traffic-fine notices (15,000 won), with links that install malware or steal card data; official notices never contain links"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "gb",
-   "t": "Norfolk Trading Standards (UK): texts posing as Nationwide say 'Transaction for £944.82 requires confirmation. If this wasn't you, contact customer service' and give a fake customer-service number, where callers try to take your bank details or money"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "de",
-   "t": "Mettmann district police (Hilden, Germany): shock call from a woman posing as a police officer says your daughter caused a serious traffic accident and offers to arrange bail (Kaution) to avoid her arrest, then a collector comes to your home for the cash - hang up and call 110 yourself"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "de",
-   "t": "Polizei NRW (Warendorf, Germany): WhatsApp message, often from a hacked friend's account, asks you to vote in a poll for an acquaintance's daughter and enter your phone number and a code; this hijacks your WhatsApp and the scammers ask your contacts for emergency money while refusing calls"
-  },
   {
    "d": "2026-12-13",
    "c": "fr",
@@ -2050,6 +2005,56 @@
    "d": "2026-12-15",
    "c": "za",
    "t": "South Africa (Mail & Guardian): social media ad for a discounted airline ticket moves you to WhatsApp, where you are persuaded to install a malicious app; unauthorised bank transactions follow (R120,000 lost)"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Suedhessen police (Kelsterbach, Germany): several callers posing as bank employees get older people to reveal their card PIN by phone, then a second 'bank employee' rings the doorbell and takes the bank card"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Steinfurt police (Ibbenbueren, Germany): caller posing as a bank employee says a bill is unpaid and your bank card may be defective, gives you a PIN by phone and sends a 'colleague' within minutes to collect the card for checking"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Unna police (Germany): man in a shop car park with a handwritten note 'collects donations for deaf people', takes card payments only, shows 10 euros on his smartphone, but a four-digit sum is charged after you enter your PIN"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Gera police (Greiz, Thuringia, Germany): fake online lender 'approves' a loan in a chat, then keeps asking for 'insurance and verification' fees to accounts in Belgium and Malta - the loan is never paid out"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "es",
+   "t": "Castilblanco de los Arroyos local police (Seville, Spain): callers posing as banks or utility companies claim improper charges, transfers or a need to update your details, and get you to press keys or take actions during the call"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ru",
+   "t": "Russia (RIA, 'Ne day sebya obmanut' project): fake accounts of retail chains and marketplaces invite you to a New Year gift raffle with a 'virtual drum' and ask you to read out four digits to 'confirm the win', then fake Roskomnadzor, Central Bank or FSB callers say your Gosuslugi account was hacked"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ua",
+   "t": "Kyiv police (Ukraine): call centre targeting people abroad used deepfakes to pose as government officials, said your bank account is involved in illegal transactions and pressed you to transfer money urgently to 'protect your savings'"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "id",
+   "t": "Indonesia (North Sumatra police case): WhatsApp contact posing as an ASABRI pension-fund employee says the ASABRI app must be updated, has you install AnyDesk and pay a small digital stamp duty, then changes the transfer amount remotely"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "jp",
+   "t": "Japan (fraudnavi): emails posing as the Hojyokin Portal subsidy site promote childcare-leave benefits of 'effectively up to 80%' with a 'see details and how to apply' link to an unrelated site; sender domain qrbdw.mistressar.com"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "jp",
+   "t": "Japan (fraudnavi): more fake Kyokai Kenpo health-insurer emails - reissue of a check-up voucher asking for your date of birth (prbzx.net) and colon-cancer screening booking (zdfgh.net); the official site is kyoukaikenpo.or.jp"
   }
  ],
  "safePhrases": [
