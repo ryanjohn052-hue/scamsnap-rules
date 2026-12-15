@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T09:27",
+ "version": "2026-12-15T10:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1145,7 +1145,9 @@
   "kurier nie mógł doręczyć przesyłki. kliknij link",
   "xem càng nhiều, rút tiền càng nhanh",
   "đánh giá phim nhận hoa hồng",
-  "to ensure your safety and process your full refund without delay, please sign in to your account"
+  "to ensure your safety and process your full refund without delay, please sign in to your account",
+  "冬の家電を抽選で｜お金をかけずにご応募いただけます",
+  "【申請忘れにご注意】全国対象の住宅補助金（最大125万円）受付終了までカウントダウン"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1256,7 +1258,16 @@
   "checkfinanz.eu",
   "kekhaithuedientuvn.com",
   "congthongtindichvucong.com",
-  "app.thuedientuvn.com"
+  "app.thuedientuvn.com",
+  "lxgly.com",
+  "rzzsxx.com",
+  "dyopty.com",
+  "asajg.com",
+  "lfong.com",
+  "gtwaqw.com",
+  "lplcz.recetastartas.com",
+  "sheisfreak.com",
+  "cmkamalyojna.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1288,46 +1299,6 @@
   "3989347691"
  ],
  "recent": [
-  {
-   "d": "2026-12-12",
-   "c": "us",
-   "t": "St. Charles County Police (Missouri): caller posing as your bank reports fraud on your account, an 'FDIC agent' joins and says the account is on hold until you pay the 'Federal Government', then emails drop-off times and places to hand cash to a courier ($25,000 lost at pharmacies); banks never ask you to give cash to a stranger"
-  },
-  {
-   "d": "2026-12-12",
-   "c": "us",
-   "t": "Knox County (Indiana): callers posing as the Knox County Chamber of Commerce demand immediate payment for advertising, pushing gift cards or cryptocurrency - hang up and call the Chamber's known number"
-  },
-  {
-   "d": "2026-12-12",
-   "c": "de",
-   "t": "Munich police (Milbertshofen, Bavaria, Germany): caller posing as a police officer says there were burglaries in your neighbourhood and an arrested gang carried a note with your name, so your valuables must be 'secured'; a 74-year-old handed gold worth a low six-figure sum to a collector - police never ask for money or valuables"
-  },
-  {
-   "d": "2026-12-12",
-   "c": "us",
-   "t": "St. Lucie County Sheriff (Florida): after recent flooding, callers claiming to be with the State Emergency Response Team offer help getting disaster assistance, then ask for personal or financial details and upfront fees; government disaster relief never charges fees"
-  },
-  {
-   "d": "2026-12-12",
-   "c": "my",
-   "t": "Taiping police (Malaysia): WeChat call from a supposed app 'manager' passes you to a fake Chinese police officer who accuses you of money laundering and threatens arrest and removal to China, then over Zoom tells you to withdraw cash for 'verification of financial sources' and hand it to couriers at home (RM860,000 lost)"
-  },
-  {
-   "d": "2026-12-12",
-   "c": "us",
-   "t": "Stillwater Police (Oklahoma): callers posing as the City of Stillwater tell businesses their utilities will be disconnected immediately unless they pay over the phone, sometimes asking them to call an 888 number to pay; the city never demands immediate phone payment"
-  },
-  {
-   "d": "2026-12-12",
-   "c": "us",
-   "t": "Navajo Nation Police (Arizona/New Mexico): fake TikTok accounts and a spoofed number made to look like the police and the Navajo Nation President's office message chapter officials offering financial help and a new chapter house"
-  },
-  {
-   "d": "2026-12-12",
-   "c": "us",
-   "t": "Patterson Police (St. Mary Parish, Louisiana): scammers posing as employees of the St. Mary Parish Sheriff's Office Process and Release Center send official-looking documents and ask for money to release a loved one from jail"
-  },
   {
    "d": "2026-12-12",
    "c": "de",
@@ -2037,6 +2008,46 @@
    "d": "2026-12-15",
    "c": "de",
    "t": "BaFin (Germany): warns of 'IDC-Institute of Digital Currency' (institutedigitalcurrency.com), an unlicensed forex/crypto trading site taking deposits by bank transfer, Bitcoin, Ether or USDT while claiming Swiss and UK licences"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Geseke police (North Rhine-Westphalia, Germany): caller posing as a Sparkasse employee reports irregularities on your account linked to an Amazon transaction, gets your card PIN, then a fake colleague comes to your home, says the card is defective and takes it - banks never send staff to collect cards"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Lower Bavaria police (Vilsheim, Landshut district, Germany): callers posing as police officers and prosecutors press older people to hand over cash and valuables to a collector at a meeting point - hang up and call 110 yourself"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "jp",
+   "t": "Japan (fraudnavi): emails posing as Panasonic / CLUB Panasonic 'WINTER GRAND CAMPAIGN 2026' offer a free scratch lottery for home appliances and ask you to sign up via a link on lxgly.com"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "jp",
+   "t": "Japan (fraudnavi): emails posing as the Hojyokin Portal subsidy site say applications for a home subsidy of up to 1.25 million yen are about to close (31 December) and push a 'details and how to apply' link to an unrelated site"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "jp",
+   "t": "Japan (fraudnavi): phone calls from 070 mobile numbers claiming to be Toyama Prefectural Police - hang up and call the police on their official number"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "in",
+   "t": "Uttar Pradesh government (India): fake 'CM Kamal Yojana' women's-scheme websites such as cmkamalyojna.com pose as the government portal before applications open - never enter Aadhaar, bank or mobile details; the only official site is cmkamal.up.gov.in"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "in",
+   "t": "Delhi Police (India): malicious reels and APK files sent to your phone compromise it and money is then transferred out without your approval (99,999 rupees lost) - never install APK files from links or messages"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "vn",
+   "t": "Ninh Binh police (Vietnam): scammers pose as officials or bank staff and tell people to 'integrate' or link a bank account to receive social allowances, pensions or insurance payments, then steal passwords, OTP codes and money"
   }
  ],
  "safePhrases": [
