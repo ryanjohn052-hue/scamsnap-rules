@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T19:27",
+ "version": "2026-12-15T20:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1164,7 +1164,10 @@
   "is included in the q4 2026 corporate webmail maintenance programme",
   "due to outdated client protocol usage",
   "cpanel system emergency: smtp relay blocked",
-  "validate a temporary 10gb storage extension immediately"
+  "validate a temporary 10gb storage extension immediately",
+  "action required: access to your webmail deny",
+  "in order to continue accessing your mailbox after 12/14/2026",
+  "your graphics processing mining funds since the first day"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1296,7 +1299,8 @@
   "faktenfokus.click",
   "suldan-dpgdx8ln8j5x.edgeone.dev",
   "sitground-us.mail-web-ssl.org",
-  "yansnddjsksshauxux.weebly.com"
+  "yansnddjsksshauxux.weebly.com",
+  "digi.xcadey.co"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1328,56 +1332,6 @@
   "3989347691"
  ],
  "recent": [
-  {
-   "d": "2026-12-14",
-   "c": "sz",
-   "t": "Royal Eswatini Police: fake job ads on social media, then WhatsApp from foreign numbers, 'hire' you for a big gadget/iPhone seller and have customers pay into your personal bank account so you forward the money on - goods never arrive and you can be implicated (19 cases); also too-cheap vehicle ads"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "gb",
-   "t": "North Wales Police: courier fraud - unexpected callers posing as police or bank staff claim an account problem or ask you to help an investigation, then push you to give your PIN, withdraw or transfer money, buy expensive items or hand cards/belongings to a courier - police and banks never ask you to withdraw money"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Rostock police (Germany): street 'donation collector' for disabled people refuses cash and takes a card payment on a SumUp card reader, keying in about 1,000 euros instead of 5 - check the amount on the terminal before confirming"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Osthessen police (Vogelsbergkreis, Germany): callers posing as bank staff or BaFin employees claim security problems or unauthorized debits, then send a collector to take your bank cards and PIN - neither banks nor BaFin ever ask for your card or PIN"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Nordhessen police (Bad Arolsen, Germany): caller posing as a bank employee reports unauthorized withdrawals and says your bank card must be collected and checked; a man comes to the door during the call, takes the card and you are asked for the PIN - banks never collect cards or ask for PINs"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Kassel police (Kassel/Hofgeismar, Germany): shock calls in Russian to Russian-speaking seniors say their son or daughter caused a traffic accident that seriously injured a child and only a large cash bail (Kaution) can prevent arrest; a fake police officer collects the cash at the door"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Augsburg police (Germany): callers say a police officer must check the cash you keep at home, then a fake officer comes and insists on taking all the cash; police never inspect or take your money"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Berlin police (Germany): manipulated gift cards placed on shop display racks - the voucher codes were already copied, so when you buy and activate the card the balance goes straight to the scammers; check packaging for tampering and keep the receipt"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "us",
-   "t": "Ocean County Sheriff (New Jersey): callers use real officers' names to say you missed jury duty and face an arrest warrant, send you to a county building for fake 'signature verification' while staying on the phone, then demand 'bail' via cash withdrawals and crypto kiosks; others pose as jail staff asking release fees"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "ie",
-   "t": "Garda (Ireland): fake emails claiming to be from the Garda Fixed Charge Processing Office ask you to pay a speeding fine via an online link that steals card and personal details; fake social media ads from a 'Garda National Cyber Crime Bureau' offer to recover crypto losses for a fee"
-  },
   {
    "d": "2026-12-14",
    "c": "de",
@@ -2077,6 +2031,56 @@
    "d": "2026-12-15",
    "c": "it",
    "t": "Vicenza area Carabinieri (Italy): SMS reports an online payment you never made; when you call the number in it, a fake Carabinieri officer has you transfer your money 'to protect your savings' (4,300 euros lost)"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Ravensburg police (Bodenseekreis, Germany): callers posing as bank employees report 'suspicious transfers', then put a fake detective on the line who presses older people for bank details and assets - banks and police never ask this by phone; hang up and call 110"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Forst (Lausitz, Germany): two callers posing as branch managers of the banks where you really have accounts claim there are problems with them and ask you to 'confirm' something; about 9,000 euros were then taken through online banking"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Obi customers (Germany, Techbook): after a hacker attack on the DIY chain, expect fake invoices demanding extra shipping costs and parcel messages asking for a fee or address check that cite real order details - check only in your Obi account"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "cl",
+   "t": "Chile's judiciary: emails imitating court notifications (e.g. 7th Guarantee Court of Santiago) claim a criminal complaint against you, with a case number, hearing date and a button to see the case that leads to a data-stealing site - real ones come from pjud.cl"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "it",
+   "t": "CERT-AgID (Italy): fake payment reminders sent from hacked certified mailboxes (PEC) carry a ZIP with a fake e-invoice page whose download button installs the MintsLoader malware on Windows"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "it",
+   "t": "Mondo Convenienza customers (Italy): names, phones, emails and order details were stolen in a cyberattack - beware of 'couriers' or 'admin office' staff citing your real order and asking for an urgent payment, OTP code, IBAN or card number"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "br",
+   "t": "SindSaude-PR (Parana, Brazil): scammers use the name of the union's law firm and real court-case details to ask for a Pix, deposit or boleto to 'release' money from your lawsuit, or for screenshots of your bank app"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "world",
+   "t": "PCrisk: email 'Webmail Roundcube' with the subject 'Action required: Access to your Webmail deny' says you must update your email password to keep using your mailbox; the link opens a fake login page that steals it"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "world",
+   "t": "Phishing emails promise over $1,200 a day from a GPU server you never owned ('Gpu2027') and show a waiting balance of $1,286.07; the site asks for an email and password, and a variant pushes malicious app downloads"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "world",
+   "t": "Researchers: a Microsoft 365 flaw ('SoftSeal') let scammers send phishing emails that pass sender checks as over 100 brands, including GitHub, Cisco, Hilton, American Airlines and UBS - a correct sender address does not prove an email is real"
   }
  ],
  "safePhrases": [
