@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T15:32",
+ "version": "2026-12-15T16:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1321,36 +1321,6 @@
  "recent": [
   {
    "d": "2026-12-14",
-   "c": "at",
-   "t": "Mimikama/Watchlist (Austria): phishing mail posing as BTV Vier Laender Bank, subject 'Datenaktualisierung 2026 fuer Ihr BTV-Konto', asks you to confirm contact details via a 'Daten jetzt bestaetigen' button leading to a fake meinebtv page that steals banking logins"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Mimikama (Germany): fake ELSTER/Finanzamt mail 'Bescheid ueber Ihre Steuererstattung fuer das Jahr 2025' promises a 325-euro refund with an 'Erstattung anfordern' button to a fake ELSTER site that harvests personal and bank data"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Limburg-Weilburg police (Germany): a teenager's WhatsApp account was taken over and the scammers messaged all contacts asking for money - verify by calling the person on a known number before paying"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "ru",
-   "t": "Yekaterinburg city hall (Russia): callers posing as the city social-policy department offer pensioners a pre-New Year cash payment, ask for passport details and tell them to come collect cash at an address - the city makes no such calls"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "ru",
-   "t": "F6 (Russia): emails posing as Russian Post or bailiffs (FSSP) - 'GosPochta', court summons, 'information for [name]' - carry PDFs whose hidden links lead to a fake 145,000-ruble enforcement debt, fake CAPTCHA and hack notice, then SMS about a loan and a fake 'MFC hotline' to call"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "us",
-   "t": "Sheridan Police (Wyoming): virtual-kidnapping calls claim a family member was taken, sometimes by a 'Mexican Drug Cartel', play a voice imitating the relative and demand ransom paid with money orders bought at local stores - hang up and call the relative directly"
-  },
-  {
-   "d": "2026-12-14",
    "c": "us",
    "t": "Hawaii Police Department holiday warning: calls, texts or emails say you won a lottery, sweepstakes or cash prize and must pay taxes or fees upfront; fake charities seek donations for needy families, disaster relief or veterans; caller ID is spoofed to look like banks, agencies or local numbers"
   },
@@ -2068,6 +2038,36 @@
    "d": "2026-12-15",
    "c": "world",
    "t": "PCrisk: email posing as Adobe Acrobat Sign, 'A Document is awaiting your attention', has a 'Review and Sign' button leading to a page that steals login details"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "GMX users (Germany, teltarif): phishing mail says you reached a limit of 5,000 incoming messages a year and further mail will be blocked unless you upgrade; a short link opens a copied GMX ProMail order page with a 'free trial month' that takes credit card data"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Rottweil police (VS-Schwenningen, Germany): caller posing as a prosecutor reports burglaries in your neighbourhood, keeps an older person on the phone for hours, then a fake plain-clothes officer comes at night to 'secure' the cash - real police never collect cash or valuables"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Bochum police (Germany): callers warn older women that fraudsters are watching them or that there was a theft nearby, then a fake detective has their jewellery and valuables collected at the door 'for safety'"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Borken police (Reken, Germany): shopper asked for a 5-euro donation for a disabled people's facility; the man secretly changes the amount on the card terminal and over 1,000 euros is debited - never give street donations by card, check the amount before tapping"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "fr",
+   "t": "Loire prefecture (France): emails impersonating state services claim 'urgent administrative matters' and push you to click links or give personal and bank details - the state never asks for passwords or bank details by email or SMS"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ae",
+   "t": "Dubai consumer protection (DCCPFT): scammers now use normal-looking prices for insurance renewals, holiday homes, car ads and event tickets, copying genuine ads and asking for a deposit before you see the item - pay only to the verified company's own account"
   }
  ],
  "safePhrases": [
