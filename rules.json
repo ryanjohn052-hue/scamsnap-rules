@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T02:27",
+ "version": "2026-12-15T03:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1242,21 +1242,6 @@
   {
    "d": "2026-12-11",
    "c": "de",
-   "t": "North Hesse police (Witzenhausen and Frankenberg, Germany): caller posing as a bank employee says your bank card and PIN must be exchanged and a courier will collect them; a man comes to the door, takes the card and money is withdrawn - banks never collect cards or PINs at home"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "de",
-   "t": "Oberbergischer Kreis police (Engelskirchen, Germany): criminals take over WhatsApp/messenger accounts (reportedly even via a zero-click flaw) and message the owner's partner and contacts in their name asking for a money transfer for an emergency - call the person on a known number first"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "de",
-   "t": "Landau police (Woerth am Rhein, Germany): phone message says you will be gifted 35,000 euros for a good cause but must first pay fees with Apple gift cards; an 85-year-old was stopped by her bank while withdrawing more cash"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "de",
    "t": "Wesermarsch police (Elsfleth and Brake, Germany): people posing as collectors for the needy ask passers-by for a donation by bank card, then charge 900-1,000 euros or trigger contactless payments unnoticed; never hand over your card, check the amount"
   },
   {
@@ -1988,6 +1973,21 @@
    "d": "2026-12-15",
    "c": "ca",
    "t": "Langley RCMP (British Columbia, Canada): callers spoofing the detachment's real phone number pose as officers investigating identity theft and ask for your personal information - a police number on caller ID does not prove the call is real"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "us",
+   "t": "FBI Atlanta (Georgia): scammers use real FBI agents' names, stolen LinkedIn photos, fake credentials and video calls from a fake 'FBI office' (often after a fake bank call transfers you) to say you are under investigation, e.g. someone in China using your identity, send a fake arrest warrant, move you to Signal and demand 'bond' money"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Lower Bavaria police (Straubing/Fuerstenzell, Germany): caller posing as a hospital doctor says your daughter or niece is seriously ill and needs expensive special medication, and a collector comes to the door to take the cash"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "it",
+   "t": "Carabinieri (Pfatten/Vadena, South Tyrol): caller posing as a Carabiniere asks for your mobile number, then a fake 'commander' says a jewel heist is linked to a car rented in your name and, staying on the line, has you bring cash and gold jewellery to an 'agent' - Carabinieri never ask for money or jewellery"
   }
  ],
  "safePhrases": [
