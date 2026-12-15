@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T12:37",
+ "version": "2026-12-15T13:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1148,7 +1148,11 @@
   "to ensure your safety and process your full refund without delay, please sign in to your account",
   "冬の家電を抽選で｜お金をかけずにご応募いただけます",
   "【申請忘れにご注意】全国対象の住宅補助金（最大125万円）受付終了までカウントダウン",
-  "未出金の暗号資産イーサリアム (eth) 焼却予定のご案内"
+  "未出金の暗号資産イーサリアム (eth) 焼却予定のご案内",
+  "abhoeraktivitaet auf ihrem geraet festgestellt",
+  "fuehren sie eine dateipruefung auf ihrem geraet durch",
+  "ヨドバシドットコムご利用確認のお願い",
+  "ストレージ容量が100%に達しました — 写真・メールの同期が停止中"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1274,7 +1278,8 @@
   "zdfgh.net",
   "hgptjl.com",
   "zhyjj.com",
-  "qrbdw.mistressar.com"
+  "qrbdw.mistressar.com",
+  "threatdefense.click"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1306,66 +1311,6 @@
   "3989347691"
  ],
  "recent": [
-  {
-   "d": "2026-12-13",
-   "c": "fr",
-   "t": "Puy-de-Dome gendarmerie (Issoire, France): caller posing as a gendarme warns of a fraud targeting precious metals, then visits and takes your gold, silver and ID documents for 'safekeeping' (over 450,000 euros lost); gendarmes never collect valuables"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "de",
-   "t": "Diepholz police (Lower Saxony, Germany): caller posing as a police officer kept an 83-year-old on the phone for about three hours and talked her into leaving cash and her bank card with the PIN in her mailbox, where a man collected them; police never collect money or cards"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "de",
-   "t": "East Frisia police (Ostfriesland, Germany): criminals take over WhatsApp accounts and write to the owner's friends as 'a friend in need' asking for urgent money; call the friend on a known number before paying"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "ru",
-   "t": "Russian Interior Ministry (MVD): callers say 'your son/daughter is in trouble, had an accident, was detained by police' or 'is in hospital and urgently needs money for an operation', threaten criminal liability, and ask children 'Where are your parents? Are you home alone?' - hang up"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "ru",
-   "t": "Astrakhan police (Russia): fake 'especially profitable' New Year deals on goods, tours and tickets spread via messages and social media lead to fake shops; buy only in official marketplace apps and known tour operators, and distrust prices that look too low"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "gr",
-   "t": "Crete police (Chania, Greece): caller posing as an accountant says you are entitled to a state 'pass' (benefit) and asks for your online banking credentials, then empties the account; also fake online listings (a tractor) taking deposits"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "world",
-   "t": "Hollywood casting scams (US reports via Rossiyskaya Gazeta): fake emails in the names of real casting directors or celebrities invite actors and authors to roles, film adaptations or interviews, then ask for fees for insurance, membership, registration or 'taxes'"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "gb",
-   "t": "Ofcom (UK) Christmas warning: texts and WhatsApp messages like 'I've broken my phone at the work Christmas party!!' or 'Hi Mum/Dad' asking money for a bill or new handset, plus fake parcel-delivery texts, bogus festive giveaways, fake Christmas jobs asking upfront fees or ID copies, and fake Amazon/PayPal suspicious-purchase alerts"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "de",
-   "t": "Weimar police (Thuringia, Germany): wave of shock calls claiming your child has serious cancer and urgently needs money for treatment, or caused a fatal traffic accident and needs several thousand euros bail (Kaution) to avoid custody - hang up and call 110"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "us",
-   "t": "Wisconsin DATCP: holiday 'secret sister'/gift-exchange invitations by email, Facebook groups or Telegram (sometimes via friends) ask you to send a gift to a stranger and recruit others, promising many gifts back - a chain-letter pyramid scheme that also harvests your name and address"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "us",
-   "t": "Platteville Police (Wisconsin): callers posing as 'Officer Brown' or 'Sergeant Brown' say you must pay now to satisfy a warrant or court judgment against you and claim you have no time to hang up; police never collect warrant payments by phone - hang up and call the local department"
-  },
-  {
-   "d": "2026-12-13",
-   "c": "de",
-   "t": "Bocholt police (Borken district, Germany): callers announce a visit by 'carpet dealers' bringing a small gift to elderly people; two men then come to the home and steal cash and jewellery - never let strangers into your home, even with a gift"
-  },
   {
    "d": "2026-12-13",
    "c": "in",
@@ -2055,6 +2000,66 @@
    "d": "2026-12-15",
    "c": "jp",
    "t": "Japan (fraudnavi): more fake Kyokai Kenpo health-insurer emails - reissue of a check-up voucher asking for your date of birth (prbzx.net) and colon-cancer screening booking (zdfgh.net); the official site is kyoukaikenpo.or.jp"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Mimikama (Germany/Austria): fake 'Android Sicherheit' warning page claims listening activity was detected on your device and pushes a 'file check' button 'TEST STARTEN' on threatdefense.click"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Bielefeld police (Germany): current call wave - fake lawyer says your daughter caused a fatal accident and bail is due to avoid five years in prison, or fake policewoman 'Anita Schulz' reports a robbery nearby and asks about your assets"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Muenster police (Germany): caller posing as your bank says an employee spread counterfeit money among customers, then a 'colleague' comes to your home to check your cash and bank card and leaves with the money"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Steinfurt police (Hoerstel, Germany): email posing as PayPal asks you to update or confirm your data; the details are then used to buy a flight ticket costing over a thousand euros"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "Ingelheim police (Germany): man using sign language in a car park asks for a donation, refuses cash, has you pay twice on a card reader because of 'internet problems' and debits thousands of euros"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "jp",
+   "t": "Japan (INTERNET Watch): emails posing as the retailer Yodobashi.com ask you to confirm your usage because suspicious access was found on your account, and link to a site that is not yodobashi.com"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "jp",
+   "t": "Japan (fraudnavi): emails from a nameless 'Cloud' service say storage is 100% full and photo/mail sync has stopped, with a minutes-long countdown to pay 9,800 yen once for 10 TB"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "lk",
+   "t": "Sri Lanka police: fake bank head-office staff use bank logos on WhatsApp, say your account is deactivated and ask for ID and OTP; fake FCID officers tell pensioners to move deposits to 'designated accounts'; Facebook/Telegram jobs recruit money mules"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "in",
+   "t": "Bhiwandi police (India): 'digital arrest' video calls from fake National Investigation Agency officers claim Rs 250 crore linked to the banned PFI went through your account and demand transfers - no agency arrests people by video call"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "it",
+   "t": "Comune di Dogliani (Cuneo, Italy): SMS posing as municipal offices urge you to call back urgently about an administrative matter on a number starting 893 - a premium-rate line"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ru",
+   "t": "Kemerovo city administration (Russia): emails posing as the city architecture department tell property owners to click a link to reconcile property-registry (EGRN) data and recalculate land tax"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ru",
+   "t": "Russia (News.ru): fake online shops sell New Year trees far below market price; a 'manager' sends a link to confirm the order and asks for bank card details, or wants payment by QR code or to a private card"
   }
  ],
  "safePhrases": [
