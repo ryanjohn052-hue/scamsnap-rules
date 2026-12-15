@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T06:26",
+ "version": "2026-12-15T07:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1251,36 +1251,6 @@
  "recent": [
   {
    "d": "2026-12-11",
-   "c": "gb",
-   "t": "Ofcom (UK): Christmas wave of fake missed-delivery texts asking for a redelivery fee, fake giveaways, fake Amazon/PayPal account alerts, and 'Mum, I've broken my phone' texts from a supposed child on a new number"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "de",
-   "t": "Leutkirch police (Ravensburg area, Germany): shock call says a close relative is in hospital and urgently needs money for further treatment; a collector picked up several thousand euros in cash from a senior"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "de",
-   "t": "Borken police (Germany): fraudsters posing as carpet dealers use convincing, emotional pretexts to get into homes, and thefts follow; let no one in"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "us",
-   "t": "North Palm Beach Police (Florida): callers posing as police say an outstanding warrant needs immediate cash to avoid arrest and have you drop the cash in a 'no-contact deposit box' ($6,900 lost); police never demand cash to clear a warrant"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "gb",
-   "t": "Essex Police (UK): a stranger asks you to withdraw cash on their behalf or hand over money in exchange for a bank transfer, showing a fake payment screenshot as 'proof' - the transfer never arrives"
-  },
-  {
-   "d": "2026-12-11",
-   "c": "us",
-   "t": "Salem VA Credit Union (Virginia): callers spoofing the credit union's real number pose as its Fraud Department, claim your debit card was used at a Best Buy in Michigan, and ask for card numbers, online banking login, PIN or one-time codes"
-  },
-  {
-   "d": "2026-12-11",
    "c": "at",
    "t": "Carinthia police (Austria): new wave of grandchild/nephew tricks, fake police officers, supposed prosecutors and supposed oil-rig workers using emotional pressure (e.g. a daughter's 185,000-euro cancer treatment) to get cash, jewellery and gold handed over at the door"
   },
@@ -1998,6 +1968,36 @@
    "d": "2026-12-15",
    "c": "jp",
    "t": "Japan (University of Electro-Communications alert): tech-support scam emails from a 'Session Manager' urgently claim your current session is about to be ended and pressure you to call or click"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "il",
+   "t": "Globes (Israel): SMS posing as the financial newspaper Globes, with its name misspelled, invite you to a 'stock group' (קבוצת מניות) hinting at investment tips; likely pump-and-dump - Globes says it has no such SMS, WhatsApp groups or Facebook pages"
+  },
+  {
+   "d": "2026-12-14",
+   "c": "world",
+   "t": "Trezor (crypto wallets): after a leak of 114,133 customers' order data at delivery partner Skladon, phishing texts use your name and the exact Trezor model you bought - Trezor never contacts customers by SMS or phone; do not click links"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ru",
+   "t": "Russian Public Chamber: callers or SMS posing as court employees offer people with a pending case 'assistance' (содействие) in winning it, demanding 100% in advance, only in cash to a courier before the hearing"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ru",
+   "t": "Astrakhan police (Russia): fake car ads far below market price ('urgent sale' or car being brought from abroad) with photos of documents and a ready contract; seller says others are already coming and wants a deposit to take the ad down, then vanishes"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "es",
+   "t": "Spain 'ghost share' Christmas lottery scam: WhatsApp from an unknown number posing as a friend, relative or colleague says they bought the group's decimo and asks for a few euros by Bizum to that number - call the person on their usual number first"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ph",
+   "t": "Microsoft Philippines warning before 13th-month pay: messages posing as HR, payroll officers or colleagues about payroll updates, benefits or HR forms, sometimes with QR codes or a number to call; others pose as employees to redirect salaries"
   }
  ],
  "safePhrases": [
