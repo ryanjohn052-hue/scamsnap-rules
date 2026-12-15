@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-15T22:27",
+ "version": "2026-12-15T23:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1335,26 +1335,6 @@
  "recent": [
   {
    "d": "2026-12-14",
-   "c": "us",
-   "t": "Tonganoxie Police (Kansas): callers posing as police officers, FBI agents or sheriff's deputies say a family member has been arrested and demand bail or release money paid over the phone - police never call to demand payment"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "us",
-   "t": "Cole County Sheriff (Missouri): after you post about a missing pet, a caller posing as an animal-shelter veterinarian says your dog was hit by a car and needs surgery, asking payment via Cash App/Venmo ($100, then $900 more) - verify by calling the shelter yourself"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "at",
-   "t": "Carinthia police (Klagenfurt-Land, Austria): caller claims your daughter is seriously ill and demands 300,000 euros for her treatment, offering to take part of it in gold coins - hang up and call your relative on their usual number"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "us",
-   "t": "FTC holiday warning: work-from-home job offers (reshipping packages, flexible data entry) send a check to buy 'office supplies' and tell you to forward part of the money to a vendor; the check bounces and you owe the bank the full amount"
-  },
-  {
-   "d": "2026-12-14",
    "c": "de",
    "t": "Postbank (Verbraucherzentrale Phishing-Radar, Germany): phishing mail claims BestSign must be updated or re-registered within 5 days or you lose account access, with a 'Jetzt aktualisieren' button - open Postbank only via its app or by typing the address"
   },
@@ -2082,6 +2062,26 @@
    "d": "2026-12-15",
    "c": "ru",
    "t": "Russia (Vesti.ru): letters posing as the tax service before New Year demand payment of a supposed debt on transport, land or property tax or on deposit interest - check only in your own tax-service account or on Gosuslugi"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "us",
+   "t": "Columbus County Sheriff (North Carolina): callers posing as law enforcement, possibly with a spoofed caller ID, say you missed jury duty, have an active arrest warrant or owe fees, and demand immediate payment or gift cards to avoid arrest"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "us",
+   "t": "Howard County Office of Consumer Protection (Maryland): fake texts posing as delivery services say there is a problem with your package and push you to click a link or call a phone number to resolve it"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "ar",
+   "t": "Chaco province (Argentina): fake WhatsApp groups offer to process the title deed of your home and ask you to fill in forms with name, DNI and phone, or RUBH housing-registry data; SMS/WhatsApp codes can be used to hijack accounts"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "de",
+   "t": "North Hesse police (Schrecksbach and Bad Arolsen, Germany): caller posing as a bank employee reports unauthorised withdrawals and has you take out your bank card to be checked; a man is already at the door to collect or snatch the card and ask for the PIN"
   }
  ],
  "safePhrases": [
