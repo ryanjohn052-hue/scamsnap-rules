@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T22:32",
+ "version": "2026-12-16T23:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1483,6 +1483,26 @@
  "recent": [
   {
    "d": "2026-12-16",
+   "c": "us",
+   "t": "Chadbourn police (North Carolina): caller posing as the local police chief says you are a victim of identity theft and asks for financial information - police never call to ask for bank details or Social Security numbers"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "br",
+   "t": "Paulista city (Pernambuco, Brazil): a couple posing as Health Secretariat staff visits older people's homes, offers to book appointments and exams, takes personal data and a face photo, then uses it to approve loans"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "jo",
+   "t": "Jordan cybercrime unit: links sent by text or social media in the name of the Central Bank say your data is incomplete and your cards and wallets will be suspended unless you enter account details and the SMS code"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "bo",
+   "t": "Cochabamba police (Bolivia): text messages from unknown senders tell you to download an app; victims who use mobile banking then find transfers they never authorised"
+  },
+  {
+   "d": "2026-12-16",
    "c": "vn",
    "t": "An Giang police (Vietnam): links in Facebook and Zalo study groups offer free exam papers or revision outlines but open a fake Facebook login page that takes your username, password and OTP; the account is then used to borrow money from friends"
   },
@@ -2042,11 +2062,6 @@
    "t": "Village of Channahon (Illinois), also seen in Shorewood: fake emails and invoices with the village logo and real employee names, built on public permit and project data, ask for payment by wire transfer"
   },
   {
-   "d": "2026-12-15",
-   "c": "us",
-   "t": "Troutman police (North Carolina): callers posing as State Employees' Credit Union (SECU), with its name or number spoofed on caller ID, ask you to change your online banking password so they can get into your account"
-  },
-  {
    "d": "2026-12-16",
    "c": "it",
    "t": "Agropoli and other Cilento towns, and San Pellegrino Terme (Italy): callers posing as the Anagrafe registry office say your identity card was cloned, suspended or blocked, or that you must come to the municipal police at once to collect documents"
@@ -2212,24 +2227,9 @@
    "t": "Comune di Desio (Monza, Italy): fake SMS in the municipality's name ask for prompt contact about urgent communications on a number starting 893, already reported by many Italian towns - do not call, reply or give personal data"
   },
   {
-   "d": "2026-12-16",
-   "c": "sa",
-   "t": "Saudi Ehkaam real-estate ownership platform: fraudulent links lead to copies of the platform that steal beneficiaries' personal data - the real site is ehkaam.sa"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "de",
-   "t": "Bielefeld police (Germany): hijacked messenger account of a friend asks you to transfer money to a seller because 'their' instant transfer does not work; accounts are taken over through links to fake online polls that link a new device"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "nl",
-   "t": "Haarlem police case (Netherlands): caller posing as a police officer tells of burglars in the neighbourhood and has bank card and jewellery handed to a supposed undercover officer, then the account is emptied"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "mx",
-   "t": "Guadalupe municipality (Nuevo Leon, Mexico): callers posing as bank staff claim unknown purchases or movements on your account to obtain confidential data and then make transfers - hang up and call the bank"
+   "d": "2026-12-15",
+   "c": "ca",
+   "t": "Flair Airlines passengers (Canada): after a data breach, emails with your real booking reference say a payment failed or must be confirmed and ask for card details on a linked page - Flair does not email to ask for card details"
   }
  ],
  "safePhrases": [
