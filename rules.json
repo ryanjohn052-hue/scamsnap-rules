@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-17T00:31",
+ "version": "2026-12-17T01:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1478,9 +1478,50 @@
   "13255252554",
   "3989347691",
   "559293395778",
-  "3989347585"
+  "3989347585",
+  "3989347680"
  ],
  "recent": [
+  {
+   "d": "2026-12-16",
+   "c": "tt",
+   "t": "Trinidad and Tobago Police (TTPS): video calls with someone who looks like the Commissioner of Police, then a text, tell officers they were selected for promotion and must keep it confidential - completely false; end the call and share nothing"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "us",
+   "t": "Greater Birmingham Humane Society (Alabama): callers posing as shelter staff, possibly with its number on caller ID, contact owners of lost pets and demand money for emergency treatment"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "br",
+   "t": "Curitiba city (Brazil): WhatsApp messages to municipal staff, retirees and pensioners promise refunds of interest or contract amounts linked to Banco Master - they are not official; do not open links or give personal data"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "br",
+   "t": "Pe-de-Meia student benefit (Brazil): government warns of WhatsApp messages about a false extra instalment of the benefit"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "world",
+   "t": "Booking.com guests: WhatsApp accounts posing as your hotel, with a photo of a supposed manager, quote your real stay dates and say the reservation is cancelled within 24 hours unless you fill in missing details on a copied Booking page that steals card data"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "us",
+   "t": "Henderson County Detention Center (Kentucky): soon after a booking, a caller tells the family there is a $5,000 bond, asks how much they can afford, mentions an ankle monitor and tells them to buy a prepaid card - contact the jail directly"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "es",
+   "t": "Puente Genil local police (Cordoba, Spain): a man in the street claims to have just found a lot of cash and offers to share it, while a second 'stranger' urges you to join - you end up losing your own money or belongings"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "it",
+   "t": "Comune di Desio (Monza, Italy): SMS in the municipality's name ask for prompt contact about urgent communications on a number starting 893 - the municipality says do not reply, do not call and give no personal data"
+  },
   {
    "d": "2026-12-16",
    "c": "ar",
@@ -2185,46 +2226,6 @@
    "d": "2026-12-16",
    "c": "de",
    "t": "Mimikama (Germany): message in the name of 'Teburio' claims you are owed a refund of the broadcasting fee (Rundfunkbeitrag) and tells you to have your bank card ready"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "at",
-   "t": "BKS Bank (Austria, via Mimikama): professional-looking email from a supposed 'Privatkunden-Service' demands an annual 2026 data update - phishing"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "it",
-   "t": "Comune di Forli (Italy): fake SMS starting 'Gentile cittadino, l'Amministrazione comunale richiede un contatto tempestivo' urge you to call a number - do not call, the municipality did not send it"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "us",
-   "t": "North Castle police (New York, USA): caller posing as Direct Energy says it is taking over billing from Con Edison and demands a 'service transfer fee' - Con Edison confirmed it is a scam"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "ca",
-   "t": "Guelph police (Ontario, Canada): callers posing as RCMP officers investigating a cryptocurrency data breach already know some of your details and ask for your help; one man may have lost $32,000"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "ie",
-   "t": "Garda (Donegal, Ireland): social media ads falsely in the name of the Garda National Cyber Crime Bureau offer to recover money lost in crypto scams, then ask for a fee or personal and bank details"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "th",
-   "t": "Thai Social Security Office: fake emails and websites ask members to fill in a form to choose a hospital for 2027, 'first come, first served' with a 16 December deadline - use only the official site sso.go.th"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "mx",
-   "t": "Puebla security ministry (Mexico): WhatsApp messages offer fake Christmas bonuses supposedly from the federal government or social programmes, with links to forms that collect confidential data"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "ru",
-   "t": "Russia (News.ru): emails posing as the Federal Tax Service claim a small unpaid transport, land or property tax, e.g. 800 roubles; the pay button opens a copy of the tax service site"
   },
   {
    "d": "2026-12-16",
