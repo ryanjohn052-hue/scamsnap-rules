@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T21:32",
+ "version": "2026-12-16T22:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1205,7 +1205,17 @@
   "legal notice regarding your account - case reference:",
   "generaldirektion für digitale sicherheit",
   "ich leihe dir 4.000 €",
-  "bitte aktualisieren sie phototan bis zum"
+  "bitte aktualisieren sie phototan bis zum",
+  "tinyurl.com/police-404",
+  "tinyurl.com/police-statement404",
+  "tinyurl.com/policemusad",
+  "tinyurl.com/avast-2026-free",
+  "tinyurl.com/gov-israei",
+  "tinyurl.com/idf-israel",
+  "tinyurl.com/police20026-pdf",
+  "tinyurl.com/police-26-pdf",
+  "tinyurl.com/polis-100",
+  "bit.ly/2026police"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1405,7 +1415,39 @@
   "steyrwies.at",
   "steyrwies-online.at",
   "steyrwiesonline.at",
-  "steyrwies-kredit.at"
+  "steyrwies-kredit.at",
+  "info-sospolice-pdf.com",
+  "invoicpolice.com",
+  "sumsinvois.com",
+  "invos-sc.com",
+  "ispolic.com",
+  "policeisrael.info",
+  "simpelpdf.com",
+  "dobrore-eng.github.io",
+  "ed.ophyhs.net",
+  "info4pdf.com",
+  "infososo.com",
+  "invoice4u-pdf.com",
+  "miriaharonowitz-droid.github.io",
+  "pdf-sos.com",
+  "invos-pdf.com",
+  "rovider.net",
+  "social-vpdf.com",
+  "supportsimpel.com",
+  "soka-nline.com",
+  "soka-turkya.com",
+  "thebangbros.com",
+  "usapdfa.com",
+  "woerkpdf.com",
+  "sosossaos.com",
+  "supoort-pdf.com",
+  "relay.storonger.com",
+  "suport-sosim.com",
+  "pdf-supoort.com",
+  "infosuport.com",
+  "ddncsoso.com",
+  "micronmeet.com",
+  "po434.github.io"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1439,36 +1481,6 @@
   "3989347585"
  ],
  "recent": [
-  {
-   "d": "2026-12-15",
-   "c": "us",
-   "t": "Arizona MVD (ADOT): texts with a copied MVD logo claim a traffic citation or parking violation is linked to your account and threaten consequences if unpaid - check only on the official azmvdnow.gov"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "us",
-   "t": "Maricopa County Sheriff (Arizona): callers pose as the sheriff's office to families of people just listed on the jail booking page, say the person needs bonding out and demand an electronic payment"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "us",
-   "t": "New Lisbon Police (Wisconsin): virtual-kidnapping calls claim a family member was abducted and demand immediate payment, possibly with an AI-cloned voice - hang up and call the relative on a saved number"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "mx",
-   "t": "Tlaxcala security ministry (Mexico): strangers call or send WhatsApp messages posing as the Policia Cibernetica and ask for money for supposed services, advice or interventions - the unit never charges"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "it",
-   "t": "Comune di Lusciano (Caserta, Italy): fake SMS in the municipality's name cite supposed administrative matters and ask you to call +39 893150 - the municipality did not send them; do not call"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "br",
-   "t": "Banco do Brasil business customers: fake tech support by email, WhatsApp or phone threatens account closure within 24 hours and has you install a Firefox 'Diagnostico' add-on and type a 6-digit code; 19 such add-ons stole passwords, cookies and one-time codes (Socket)"
-  },
   {
    "d": "2026-12-16",
    "c": "vn",
@@ -2188,6 +2200,36 @@
    "d": "2026-12-16",
    "c": "ru",
    "t": "Russia (News.ru): emails posing as the Federal Tax Service claim a small unpaid transport, land or property tax, e.g. 800 roubles; the pay button opens a copy of the tax service site"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "il",
+   "t": "Israel (Group-IB, 'Operation Fake Badge'): Hebrew emails posing as the Israel Police or an invoice use short links to a fake PDF download page with a simple sum to solve; the file (e.g. POLICE-45202.exe) gives attackers remote control of the computer"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "it",
+   "t": "Comune di Desio (Monza, Italy): fake SMS in the municipality's name ask for prompt contact about urgent communications on a number starting 893, already reported by many Italian towns - do not call, reply or give personal data"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "sa",
+   "t": "Saudi Ehkaam real-estate ownership platform: fraudulent links lead to copies of the platform that steal beneficiaries' personal data - the real site is ehkaam.sa"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Bielefeld police (Germany): hijacked messenger account of a friend asks you to transfer money to a seller because 'their' instant transfer does not work; accounts are taken over through links to fake online polls that link a new device"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "nl",
+   "t": "Haarlem police case (Netherlands): caller posing as a police officer tells of burglars in the neighbourhood and has bank card and jewellery handed to a supposed undercover officer, then the account is emptied"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "mx",
+   "t": "Guadalupe municipality (Nuevo Leon, Mexico): callers posing as bank staff claim unknown purchases or movements on your account to obtain confidential data and then make transfers - hang up and call the bank"
   }
  ],
  "safePhrases": [
