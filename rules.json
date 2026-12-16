@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T10:32",
+ "version": "2026-12-16T10:55",
  "words": {
   "ORGS": [
    "abn amro",
@@ -2329,6 +2329,27 @@
    "detail": {
     "he": "שוטרים אמיתיים לעולם לא מבקשים לשמור אצלם כסף, זהב או תכשיטים, ולא שולחים שליח לאסוף אותם. נתקו והתקשרו בעצמכם ל-100.",
     "en": "Real police never ask to keep your cash, gold or jewellery for safekeeping, and never send someone to collect it. Hang up and call the police yourself."
+   }
+  },
+  {
+   "id": "x-comune-premium",
+   "mode": "watch",
+   "points": 3,
+   "words": [
+    "chiede con urgenza un immediato contatto",
+    "un immediato contatto per questioni amministrative",
+    "richiede un contatto tempestivo per comunicazioni",
+    "contattare con urgenza gli uffici comunali"
+   ],
+   "label": {
+    "he": "התחזות לעירייה באיטליה: בקשה להתקשר בדחיפות למספר יקר",
+    "en": "Fake Italian town hall: 'call back urgently' on a premium-rate number",
+    "ru": "Фальшивая мэрия в Италии: срочно перезвонить на платный номер",
+    "ar": "انتحال صفة بلدية في إيطاليا: طلب الاتصال العاجل برقم مرتفع التكلفة"
+   },
+   "detail": {
+    "he": "עיריות באיטליה הזהירו מהודעות כאלה. מספרים שמתחילים ב-893 או 899 הם יקרים מאוד. אל תתקשרו. בדקו מול המספר באתר הרשמי של העירייה.",
+    "en": "Italian town halls have warned about these texts. Numbers starting with 893 or 899 are premium-rate. Do not call back. Check with the number on the town hall's official website."
    }
   }
  ]
