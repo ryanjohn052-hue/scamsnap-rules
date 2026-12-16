@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T12:27",
+ "version": "2026-12-16T13:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1396,41 +1396,6 @@
   {
    "d": "2026-12-15",
    "c": "de",
-   "t": "Gera police (Greiz, Thuringia, Germany): fake online lender 'approves' a loan in a chat, then keeps asking for 'insurance and verification' fees to accounts in Belgium and Malta - the loan is never paid out"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "es",
-   "t": "Castilblanco de los Arroyos local police (Seville, Spain): callers posing as banks or utility companies claim improper charges, transfers or a need to update your details, and get you to press keys or take actions during the call"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "ru",
-   "t": "Russia (RIA, 'Ne day sebya obmanut' project): fake accounts of retail chains and marketplaces invite you to a New Year gift raffle with a 'virtual drum' and ask you to read out four digits to 'confirm the win', then fake Roskomnadzor, Central Bank or FSB callers say your Gosuslugi account was hacked"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "ua",
-   "t": "Kyiv police (Ukraine): call centre targeting people abroad used deepfakes to pose as government officials, said your bank account is involved in illegal transactions and pressed you to transfer money urgently to 'protect your savings'"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "id",
-   "t": "Indonesia (North Sumatra police case): WhatsApp contact posing as an ASABRI pension-fund employee says the ASABRI app must be updated, has you install AnyDesk and pay a small digital stamp duty, then changes the transfer amount remotely"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "jp",
-   "t": "Japan (fraudnavi): emails posing as the Hojyokin Portal subsidy site promote childcare-leave benefits of 'effectively up to 80%' with a 'see details and how to apply' link to an unrelated site; sender domain qrbdw.mistressar.com"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "jp",
-   "t": "Japan (fraudnavi): more fake Kyokai Kenpo health-insurer emails - reissue of a check-up voucher asking for your date of birth (prbzx.net) and colon-cancer screening booking (zdfgh.net); the official site is kyoukaikenpo.or.jp"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
    "t": "Mimikama (Germany/Austria): fake 'Android Sicherheit' warning page claims listening activity was detected on your device and pushes a 'file check' button 'TEST STARTEN' on threatdefense.click"
   },
   {
@@ -2142,6 +2107,41 @@
    "d": "2026-12-16",
    "c": "se",
    "t": "Sweden (Nyheter STO): SMS posing as OKQ8 about a rental car gets you to call a number and use your BankID (65,000 kronor lost); other fake SMS from 'Trafikmyndigheten' tell you to have your vehicle checked - do not click or call"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "es",
+   "t": "Imserso (Spain): callers posing as staff of the seniors' holiday programme cite a problem with your trip and ask for bank details - Imserso never asks for bank data by phone, WhatsApp or SMS"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "es",
+   "t": "INCIBE and Banco de Espana (Spain): fake buyers on Wallapop move sellers to WhatsApp or email and send links to copied Wallapop pages or pose as its support to 'confirm' a sale and take card or bank data"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "es",
+   "t": "Spain: hijacked WhatsApp accounts message the owner's family, friends and work groups asking for 5 or 10 euros by Bizum for a share in a Christmas lottery ticket that does not exist - call the organiser first"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "at",
+   "t": "Upper Austria criminal police (LKA): new wave of phone calls posing as police officers or doctors, mainly to older people, who hand over money and valuables - hang up and call the police yourself"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "at",
+   "t": "Salzburg police (Austria): fake buyer on an online sales platform sends the seller to a supposed payment service asking for account details and PIN; a seller lost more than 10,000 euros"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "br",
+   "t": "Piaui police (Brazil): WhatsApp and email alerts say a Bolsa Familia recipient's bank account will be blocked within four days over tax issues; the link uses the Sisbajud name and opens a fake site that steals bank data"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "it",
+   "t": "Comune di Fasano (Brindisi, Italy): fake SMS in the municipality's name ask for urgent contact on a number starting 893, which is premium-rate - the municipality did not send them"
   }
  ],
  "safePhrases": [
