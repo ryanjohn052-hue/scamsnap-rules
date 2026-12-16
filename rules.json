@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T18:31",
+ "version": "2026-12-16T19:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1203,7 +1203,8 @@
   "entschädigung für betrugsopfer. ticket: (ic3)",
   "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum",
   "legal notice regarding your account - case reference:",
-  "generaldirektion für digitale sicherheit"
+  "generaldirektion für digitale sicherheit",
+  "ich leihe dir 4.000 €"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1390,7 +1391,20 @@
   "eventrsvp-authenticate.com",
   "continue-to-event.claudewebinar.com",
   "claudewebinnar.com",
-  "myeducation-gov-bc.ca"
+  "myeducation-gov-bc.ca",
+  "alpenberg.at",
+  "alpenbergkredit.at",
+  "alpenberg-online.at",
+  "donausteinkredit.at",
+  "drauhof.at",
+  "drauhof-online.at",
+  "kampbrunnkredit.at",
+  "kampbrunn-kredit.at",
+  "kampbrunnonline.at",
+  "steyrwies.at",
+  "steyrwies-online.at",
+  "steyrwiesonline.at",
+  "steyrwies-kredit.at"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1424,31 +1438,6 @@
   "3989347585"
  ],
  "recent": [
-  {
-   "d": "2026-12-15",
-   "c": "world",
-   "t": "PCrisk: email 'Webmail Roundcube' with the subject 'Action required: Access to your Webmail deny' says you must update your email password to keep using your mailbox; the link opens a fake login page that steals it"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "world",
-   "t": "Phishing emails promise over $1,200 a day from a GPU server you never owned ('Gpu2027') and show a waiting balance of $1,286.07; the site asks for an email and password, and a variant pushes malicious app downloads"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "world",
-   "t": "Researchers: a Microsoft 365 flaw ('SoftSeal') let scammers send phishing emails that pass sender checks as over 100 brands, including GitHub, Cisco, Hilton, American Airlines and UBS - a correct sender address does not prove an email is real"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "us",
-   "t": "Rankin County Sheriff (Mississippi): callers use the name of a real county investigator and claim you have a warrant for missing jury duty, then seek a payment - the department never calls residents to ask for money"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "it",
-   "t": "Italy (Cefalunews): SMS shows a payment code for an old, blocked bank card, in the same thread as real bank messages; then a fake bank anti-fraud caller says you have only 15 seconds and pushes you to move your savings to another account"
-  },
   {
    "d": "2026-12-15",
    "c": "de",
@@ -2173,6 +2162,31 @@
    "d": "2026-12-16",
    "c": "ru",
    "t": "Russia (EADaily): fake channels offer 'hot' tickets or free invitations to New Year shows such as the Kremlin Yolka for a small 'service fee' or SMS code, and fake box offices tell real ticket buyers the show moved and send a link for an instant refund"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "at",
+   "t": "Watchlist Internet (Austria): social media ads such as 'Ich leihe dir 4.000 €' for loans with no credit check lead to invented lenders (Alpenberg, Steyrwies, Donausteinkredit, Drauhof, Kampbrunn) that want ID photos and a 55-euro fee up front, then threaten court action"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Bochum police (Stiepel, Germany): fake police officers phone an older woman about burglaries nearby and have her empty her bank safe-deposit box; two men then come to the door to 'photograph' the valuables and take them"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ca",
+   "t": "Barrie police (Ontario, Canada): callers posing as Rogers or Fido offer discounts or free phones, or claim suspicious account activity, and ask for driver's licence, SIN and bank details; they order devices in your name and have you 'return' them by courier"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "gr",
+   "t": "Municipality of Halandri (Greece): callers from mobile numbers use names of municipal employees, claim a warrant or debt to the municipality's finance office and ask for bank account details"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "us",
+   "t": "Wethersfield police (Connecticut): emails and texts claim a problem with an order or a late package, sent even before any parcel is due - check only in the shop's or courier's own app"
   }
  ],
  "safePhrases": [
