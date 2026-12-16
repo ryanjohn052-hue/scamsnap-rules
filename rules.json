@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T23:32",
+ "version": "2026-12-17T00:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1483,6 +1483,16 @@
  "recent": [
   {
    "d": "2026-12-16",
+   "c": "ar",
+   "t": "Nueve de Julio city (Buenos Aires, Argentina): calls and messages posing as a non-existent \"Agencia de Recaudación Municipal\" - the city tax office has no messaging service and only writes to the email you registered; do not reply or open links"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "sa",
+   "t": "Saudi Arabia: fake links and sites copy the Ehkaam (إحكام) real-estate ownership platform to get personal data - the official site is ehkaam.sa; check the address before logging in"
+  },
+  {
+   "d": "2026-12-16",
    "c": "us",
    "t": "Chadbourn police (North Carolina): caller posing as the local police chief says you are a victim of identity theft and asks for financial information - police never call to ask for bank details or Social Security numbers"
   },
@@ -2220,16 +2230,6 @@
    "d": "2026-12-16",
    "c": "il",
    "t": "Israel (Group-IB, 'Operation Fake Badge'): Hebrew emails posing as the Israel Police or an invoice use short links to a fake PDF download page with a simple sum to solve; the file (e.g. POLICE-45202.exe) gives attackers remote control of the computer"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "it",
-   "t": "Comune di Desio (Monza, Italy): fake SMS in the municipality's name ask for prompt contact about urgent communications on a number starting 893, already reported by many Italian towns - do not call, reply or give personal data"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "ca",
-   "t": "Flair Airlines passengers (Canada): after a data breach, emails with your real booking reference say a payment failed or must be confirmed and ask for card details on a linked page - Flair does not email to ask for card details"
   }
  ],
  "safePhrases": [
