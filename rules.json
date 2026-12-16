@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T06:37",
+ "version": "2026-12-16T07:36",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1357,31 +1357,6 @@
  "recent": [
   {
    "d": "2026-12-15",
-   "c": "jp",
-   "t": "Japan (fraudnavi): emails posing as the Kyokai Kenpo health insurer say you can book a health check or free cancer screening without your voucher (deadline 26 December), via a button to mancodev.com instead of the official kyoukaikenpo.or.jp"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "jp",
-   "t": "Japan (fraudnavi): SMS claiming a 'lifetime inheritance request from Mizuho Bank' links to 8xnenz.com and a fake page about a 3-billion-yen gift from a wealthy stranger"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "jp",
-   "t": "Japan (fraudnavi): emails posing as Sumitomo Mitsui Card (Vpass) say your email address was changed ('click here if you don't recognise this') or that you must install a one-time-password app, linking to fake sites such as taihujiaoyou.com and pingtan66.com"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "jp",
-   "t": "Japan (fraudnavi): emails posing as the Hojyokin Portal subsidy site offer up to 30,000 yen off electricity and gas bills and say you must download a special 'application app' first"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "ru",
-   "t": "Perm region social ministry (Russia): fake charity collectors ask for money, clothes, food or gifts for children's homes and elderly-care centres before New Year - check with the institution's director before giving"
-  },
-  {
-   "d": "2026-12-15",
    "c": "ru",
    "t": "Russia (Digital Platforms expert via Lenta.ru): New Year schemes - fake courier asks for an SMS code to 'confirm the address', fake '13th salary' or holiday payments ask for card details, and greeting cards or horoscopes carry a malicious .apk"
   },
@@ -2104,6 +2079,31 @@
    "d": "2026-12-16",
    "c": "jp",
    "t": "Japan (fraudnavi): SMS says there is something they need to tell you and asks you to urgently call a person such as 'Sano', 'Sugano' or 'Mizuno' on a Tokyo 03 number, with no company name - suspected fake billing"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ru",
+   "t": "Russia ('Perezvoni sam' project): callers posing as a university dean's office or department tell students they will be barred from exams, must e-sign a grade sheet or register for a retake, and ask for an SMS code that opens their Gosuslugi account"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "tw",
+   "t": "Taiwan police: social media ads for very cheap cruise or air tickets move you to LINE and ask for a private bank transfer, then the seller vanishes; also fake hotel 'booking system error' texts asking to charge your card again"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "us",
+   "t": "DeKalb County Sheriff (Alabama): callers posing as deputies, court officials or pretrial release officers tell families of recently arrested people that they are bond-eligible and a fee must be paid over the phone"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "vn",
+   "t": "Khanh Hoa traffic police (Vietnam): fake TikTok account 'PCSGT Phuong Bao An' copies official police posts; police warn that scammers use the traffic police name to send violation notices, collect fines or ask for identity verification"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "jp",
+   "t": "Japan (fraudnavi, suspicious, not confirmed as fraud): unsolicited SMS promising pocket money without working, with a short link to a prize site that asks you to add a LINE account and register for its offers"
   }
  ],
  "safePhrases": [
