@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T13:32",
+ "version": "2026-12-16T14:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1361,7 +1361,10 @@
   "rzwec.com",
   "walmart-noelpack.com",
   "urospinxmas.com",
-  "msfoodsantapack.com"
+  "msfoodsantapack.com",
+  "kronhorst.com",
+  "kronhorst-kredit.de",
+  "kronhorst-online.de"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1390,64 +1393,10 @@
   "5492644080553",
   "34638632498",
   "13255252554",
-  "3989347691"
+  "3989347691",
+  "559293395778"
  ],
  "recent": [
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "Mimikama (Germany/Austria): fake 'Android Sicherheit' warning page claims listening activity was detected on your device and pushes a 'file check' button 'TEST STARTEN' on threatdefense.click"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "Bielefeld police (Germany): current call wave - fake lawyer says your daughter caused a fatal accident and bail is due to avoid five years in prison, or fake policewoman 'Anita Schulz' reports a robbery nearby and asks about your assets"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "Muenster police (Germany): caller posing as your bank says an employee spread counterfeit money among customers, then a 'colleague' comes to your home to check your cash and bank card and leaves with the money"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "Steinfurt police (Hoerstel, Germany): email posing as PayPal asks you to update or confirm your data; the details are then used to buy a flight ticket costing over a thousand euros"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "Ingelheim police (Germany): man using sign language in a car park asks for a donation, refuses cash, has you pay twice on a card reader because of 'internet problems' and debits thousands of euros"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "jp",
-   "t": "Japan (INTERNET Watch): emails posing as the retailer Yodobashi.com ask you to confirm your usage because suspicious access was found on your account, and link to a site that is not yodobashi.com"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "jp",
-   "t": "Japan (fraudnavi): emails from a nameless 'Cloud' service say storage is 100% full and photo/mail sync has stopped, with a minutes-long countdown to pay 9,800 yen once for 10 TB"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "lk",
-   "t": "Sri Lanka police: fake bank head-office staff use bank logos on WhatsApp, say your account is deactivated and ask for ID and OTP; fake FCID officers tell pensioners to move deposits to 'designated accounts'; Facebook/Telegram jobs recruit money mules"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "in",
-   "t": "Bhiwandi police (India): 'digital arrest' video calls from fake National Investigation Agency officers claim Rs 250 crore linked to the banned PFI went through your account and demand transfers - no agency arrests people by video call"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "it",
-   "t": "Comune di Dogliani (Cuneo, Italy): SMS posing as municipal offices urge you to call back urgently about an administrative matter on a number starting 893 - a premium-rate line"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "ru",
-   "t": "Kemerovo city administration (Russia): emails posing as the city architecture department tell property owners to click a link to reconcile property-registry (EGRN) data and recalculate land tax"
-  },
   {
    "d": "2026-12-15",
    "c": "ru",
@@ -2142,6 +2091,61 @@
    "d": "2026-12-16",
    "c": "it",
    "t": "Comune di Fasano (Brindisi, Italy): fake SMS in the municipality's name ask for urgent contact on a number starting 893, which is premium-rate - the municipality did not send them"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "BaFin (Germany) warned on 16 December about the unknown operators of kronhorst.com, kronhorst-kredit.de and kronhorst-online.de ('Kronhorst Kredit GmbH', allegedly in Munich), suspected of offering loans without a licence - pay nothing in advance and send no ID copies"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Duesseldorf police (Germany): 'Ghost Pairing' - fraudulent links in messages connect the scammer's device to your WhatsApp, often unnoticed; they then write to your contacts as you, claim a financial emergency and ask for money - check your linked devices"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "South Hesse police (Trebur, Moerfelden-Walldorf, Germany): caller posing as a bank employee invents a story to get an older person's PIN, then a courier comes to the door to collect the bank card"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Unna police (Froendenberg, Germany): man in a supermarket car park poses as deaf with a handwritten donation note, refuses cash, pushes a card terminal and hugs the shopper; a low four-figure sum was later missing from the account"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "at",
+   "t": "Feratel booking system breach (Austria): since 13 December guests get WhatsApp messages that use their real holiday booking details and ask them to pay or 'confirm' the booking via a link - check with the accommodation on its known number"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ae",
+   "t": "UAE embassy in Beirut: suspicious messages and phone calls claiming to come from the embassy or its staff ask for money transfers - its services run only through official verified channels"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "br",
+   "t": "Amazonprev (Amazonas state pension fund, Brazil): WhatsApp profiles and calls, one named 'Fabio Santos', pose as the fund or its director, threaten to suspend benefits unless you do 're-registration and proof of life', or offer payroll loans, and ask for passwords or app installs"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "br",
+   "t": "Canaa dos Carajas city (Para, Brazil): fake WhatsApp with the name and photo of the vice-mayor sells cheap building, electrical and plumbing materials, demands payment up front, then sends you to a shop to collect goods that were never ordered"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "pl",
+   "t": "Poland (info112.pl): emails posing as streaming or music services such as Spotify say a payment was rejected or the subscription is about to expire and link to a copied site asking for your card details"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "us",
+   "t": "Black Hawk County Sheriff (Iowa): callers say you missed jury duty and tell you to withdraw cash and pay to resolve it - court officials never ask for cash by phone"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "us",
+   "t": "Grant County Sheriff (Washington State), after cases in Idaho: an unexpected SIM card with invoices arrives by post because someone opened a wireless account in your name - do not activate it or scan the QR codes, contact the provider via its official site"
   }
  ],
  "safePhrases": [
