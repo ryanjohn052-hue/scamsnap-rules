@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T11:26",
+ "version": "2026-12-16T12:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1192,7 +1192,8 @@
   "በቢት ልትልክልኝ ትችላለህ? አስቸኳይ",
   "በቢት ልትልኪልኝ ትችያለሽ? አስቸኳይ",
   "年金生活者支援給付金、月額15,000円。申請は2027年1月4日まで",
-  "荷物が届いているが不在だったため再配達を希望の方は１を押してください"
+  "荷物が届いているが不在だったため再配達を希望の方は１を押してください",
+  "сейчас сверяем карточки, не хватает вашего роста и веса"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1347,7 +1348,20 @@
   "baveltaai.com",
   "bavelta.com",
   "bavelta-ki.com",
-  "baveltaki.org"
+  "baveltaki.org",
+  "dinnerivparty.brainworks.digital",
+  "endyeardinnerparty.brainworks.digital",
+  "christmasdinnerparty.brainworks.digital",
+  "solidladder.fearandthefarbank.surf",
+  "fundline.vu",
+  "pub-b0a888112eb34edbbe8e9e462ae4ab9d.r2.dev",
+  "ptgbyas.com",
+  "uqwtrcf.com",
+  "arcorglowhamper.com",
+  "rzwec.com",
+  "walmart-noelpack.com",
+  "urospinxmas.com",
+  "msfoodsantapack.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1379,41 +1393,6 @@
   "3989347691"
  ],
  "recent": [
-  {
-   "d": "2026-12-15",
-   "c": "kr",
-   "t": "Korean police: callers posing as prosecutors or investigators say you are implicated in a crime, order you to isolate alone in lodgings for days, then take out a loan and send the money to 'protect' your account"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "mo",
-   "t": "Macau Judiciary Police: social media ads for leak and waterproofing repairs quote a price in unusual units that looks cheap, then after half an hour claim large amounts of slurry were injected and demand 25,000-40,000 patacas"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "vn",
-   "t": "Vinh Long police (Vietnam): missed-ring or silent calls from prefixes 022, 024 and 059 test whether your number is active, may record your voice for AI cloning and lead to scam calls or costly call-backs - do not call back"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "za",
-   "t": "South Africa (Mail & Guardian): social media ad for a discounted airline ticket moves you to WhatsApp, where you are persuaded to install a malicious app; unauthorised bank transactions follow (R120,000 lost)"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "Suedhessen police (Kelsterbach, Germany): several callers posing as bank employees get older people to reveal their card PIN by phone, then a second 'bank employee' rings the doorbell and takes the bank card"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "Steinfurt police (Ibbenbueren, Germany): caller posing as a bank employee says a bill is unpaid and your bank card may be defective, gives you a PIN by phone and sends a 'colleague' within minutes to collect the card for checking"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "Unna police (Germany): man in a shop car park with a handwritten note 'collects donations for deaf people', takes card payments only, shows 10 euros on his smartphone, but a four-digit sum is charged after you enter your PIN"
-  },
   {
    "d": "2026-12-15",
    "c": "de",
@@ -2128,6 +2107,41 @@
    "d": "2026-12-16",
    "c": "us",
    "t": "Priest River police (Idaho, USA): caller says a package was delivered to you by mistake and asks you to send it on or pay to have it forwarded; others pose as officers demanding bail or work-release money - hang up and call the agency yourself"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "world",
+   "t": "Fake Christmas dinner invitation emails posing as your employer or a US company attach a PDF with a QR code to RSVP; it opens a 'visitor verification' page and then a fake Microsoft login that steals your password"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "world",
+   "t": "Fake digital greeting card page posing as a 'client relations office' asks you to open the greeting on a Windows computer; the downloaded file installs remote-control software (ScreenConnect)"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "world",
+   "t": "Fake Christmas giveaway sites use the names of Walmart, Sam's Club, M&S Food, SuperValu, Eurospin and Arcor (e.g. walmart-noelpack.com, msfoodsantapack.com, urospinxmas.com) - check promotions only on the store's official site"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "world",
+   "t": "Trezor crypto wallet buyers: order data of 114,133 customers leaked from delivery partner Skladon; phishing texts and calls use your real name and wallet model - Trezor never texts or calls about orders, never share the recovery phrase"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Neubrandenburg police (Roebel/Mueritz, Germany): fake police officers call people over 70, claim burglary gangs are active or that they received counterfeit money, and want cash, jewellery or bank cards with PIN handed over for safekeeping"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ru",
+   "t": "Russia (VladNews): messenger messages posing as medical staff say they are checking patient cards and your height and weight are missing; if you ask which clinic it is, they send a phishing link"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "se",
+   "t": "Sweden (Nyheter STO): SMS posing as OKQ8 about a rental car gets you to call a number and use your BankID (65,000 kronor lost); other fake SMS from 'Trafikmyndigheten' tell you to have your vehicle checked - do not click or call"
   }
  ],
  "safePhrases": [
