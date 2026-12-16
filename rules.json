@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T07:36",
+ "version": "2026-12-16T08:37",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1177,7 +1177,8 @@
   "traffic citation notice or parking violation linked to your account",
   "家電製品の税金の還付手続きについて",
   "今すぐ税金の還付金を受け取る",
-  "目指せ！一攫千金！参加者全員特典あり"
+  "目指せ！一攫千金！参加者全員特典あり",
+  "【口座情報】を送って頂いても 無料申し込みの対応させていただきます"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1323,7 +1324,8 @@
   "dvmanagement.net",
   "reimann-investors.org",
   "kqvnv.yusufvictory.com",
-  "75millon.info"
+  "75millon.info",
+  "navy98navy28.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1355,36 +1357,6 @@
   "3989347691"
  ],
  "recent": [
-  {
-   "d": "2026-12-15",
-   "c": "ru",
-   "t": "Russia (Digital Platforms expert via Lenta.ru): New Year schemes - fake courier asks for an SMS code to 'confirm the address', fake '13th salary' or holiday payments ask for card details, and greeting cards or horoscopes carry a malicious .apk"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "mx",
-   "t": "Puebla state security ministry (Mexico): WhatsApp messages offer a fake Christmas bonus from the federal government or social programs, with links to pages or forms asking for bank details and passwords"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "iq",
-   "t": "Central Bank of Iraq warning: messages say you won a prize, a financial offer or humanitarian aid and ask for bank card details or a payment to receive the 'grant'"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "vn",
-   "t": "Vietnam Ministry of Public Security: AI short-film channels stop at the exciting moment and push unknown links or apps, QR 'donations' or unlock fees; 'watch films and earn money' offers then demand VIP upgrades or fees before any withdrawal"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "vn",
-   "t": "Da Nang police and tax offices (Vietnam): fake eTax/public-service sites (kekhaithuedientuvn.com, congthongtindichvucong.com, app.thuedientuvn.com) and fake tax officials on SMS, Zalo or Facebook collect ID and bank details, send APKs and fake payment QR codes"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "vn",
-   "t": "Vietnam: money is 'mistakenly' sent to your account, sometimes with a loan note ('cho vay', 'giai ngan'), then callers posing as bank staff or officials press you to return it by QR code or to a different account - go through your bank only"
-  },
   {
    "d": "2026-12-15",
    "c": "vn",
@@ -2104,6 +2076,36 @@
    "d": "2026-12-16",
    "c": "jp",
    "t": "Japan (fraudnavi, suspicious, not confirmed as fraud): unsolicited SMS promising pocket money without working, with a short link to a prize site that asks you to add a LINE account and register for its offers"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "jp",
+   "t": "Japan (fraudnavi, suspected fraud): SMS posing as a warning about bad sites links to navy98navy28.com, where a supposed 'special relief support organisation' offers about 120 million yen and asks for your name and bank account details"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "jp",
+   "t": "Japan (fraudnavi, suspected fraud): calls from 070/080 mobile numbers claiming to be Hyogo, Kyoto, Kanagawa or Tokyo Metropolitan Police - hang up and call the police on their official number"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "vn",
+   "t": "Vietnam police: ahead of Tet 2027, sellers use Ministry of Public Security logos to offer 'Pháo hoa Bộ Công an' fireworks; fake sites and accounts sell train and bus tickets for a deposit; texts promise free tickets or Tet cash support via links or apps"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "es",
+   "t": "Policia Nacional (Spain) Christmas lottery warning: fake online shops show the browser padlock and https to look safe - the padlock only means the connection is encrypted, not that the seller is genuine"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "th",
+   "t": "Thai government: overseas job offers (farm work, welding, cooking, IT) at over 100,000 baht a month with free flights on tourist visas; families say men were sent to Russia and made to sign military contracts in Russian"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "gt",
+   "t": "Guatemala police (PNC): year-end SMS, emails and WhatsApp messages promise prizes, supermarket discounts or airline miles and link to fake sites asking for passwords or bank logins; also sellers who take advance payment and never deliver"
   }
  ],
  "safePhrases": [
