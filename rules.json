@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T20:26",
+ "version": "2026-12-16T21:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1204,7 +1204,8 @@
   "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum",
   "legal notice regarding your account - case reference:",
   "generaldirektion für digitale sicherheit",
-  "ich leihe dir 4.000 €"
+  "ich leihe dir 4.000 €",
+  "bitte aktualisieren sie phototan bis zum"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1438,61 +1439,6 @@
   "3989347585"
  ],
  "recent": [
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "BaFin (Germany): warns of rsb-gmbh.org, whose unknown operators pose as the licensed Munich firm RSB Geld- und Wertpapierhandels GmbH (identity misuse) to offer financial services; the real company has nothing to do with the site"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "us",
-   "t": "Sioux County Sheriff (Iowa): callers posing as deputies, from private or spoofed numbers, tell families of newly booked inmates that early release is possible because of jail overcrowding and ask for bail or ankle-monitor fees via Venmo, Apple Pay or Zelle"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "br",
-   "t": "Gol airline passengers (Brazil): after a data breach, WhatsApp messages with Gol's logo and your real trip details claim an unpaid boarding fee and link to a copy of Gol's site ending in '.site' - Gol does not charge fees by messaging app"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "ru",
-   "t": "Russia (Moshelovka via RIA): messages posing as company management, accounting or HR say an annual or New Year bonus has been credited to you and ask you to confirm bank details - check bonuses only through your employer's usual internal channels"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "ua",
-   "t": "Ukraine (Center for Countering Disinformation): texts posing as postal operators claim a delivery problem or address error and link to a fake postal site to 'confirm recipient data', which asks for bank card details"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "it",
-   "t": "Comune di Ladispoli (Italy): fake SMS in the municipality's name urge you to call back a number urgently - it is a premium-rate line"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "ca",
-   "t": "Northumberland OPP (Ontario, Canada): caller posing as a postal-service investigator says a suspicious package in your name was intercepted, then a fake OPP officer demands secrecy and has you deposit cash at Bitcoin kiosks"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "Verbraucherschutz.com (Germany): email 'Your campaign has been paused' posing as the marketing platform ActiveCampaign has a button leading to an unrelated phishing site"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "us",
-   "t": "Jefferson County Sheriff (Missouri): callers posing as the sheriff's office claim a warrant for missed jury duty, send fake court documents by text or email during the call and demand a fine, often at a Bitcoin ATM"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "us",
-   "t": "San Leandro city (California): emails and payment requests posing as city staff demand fake fees or fines tied to permits or applications - verify directly with the city before paying"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "us",
-   "t": "Grand Island police (Nebraska): caller posing as an FBI agent keeps an older person on the phone while she withdraws cash, has her lock it in a security box and ship it by courier to another state - the FBI never asks for cash"
-  },
   {
    "d": "2026-12-15",
    "c": "us",
@@ -2187,6 +2133,61 @@
    "d": "2026-12-16",
    "c": "us",
    "t": "Blaine County Sheriff (Idaho): callers posing as sheriff's deputies say you missed jury duty and ask for money or personal information - the office never takes warrant payments by phone"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Commerzbank customers (Germany): phishing email 'Bitte aktualisieren Sie photoTan bis zum 17.12.2026' demands a supposedly mandatory security update by a next-day deadline; the link opens a fake online-banking page"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Mimikama (Germany): message posing as the drugstore chain Rossmann says you won a 500-euro voucher - phishing, do not open the link or enter data"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Mimikama (Germany): message in the name of 'Teburio' claims you are owed a refund of the broadcasting fee (Rundfunkbeitrag) and tells you to have your bank card ready"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "at",
+   "t": "BKS Bank (Austria, via Mimikama): professional-looking email from a supposed 'Privatkunden-Service' demands an annual 2026 data update - phishing"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "it",
+   "t": "Comune di Forli (Italy): fake SMS starting 'Gentile cittadino, l'Amministrazione comunale richiede un contatto tempestivo' urge you to call a number - do not call, the municipality did not send it"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "us",
+   "t": "North Castle police (New York, USA): caller posing as Direct Energy says it is taking over billing from Con Edison and demands a 'service transfer fee' - Con Edison confirmed it is a scam"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ca",
+   "t": "Guelph police (Ontario, Canada): callers posing as RCMP officers investigating a cryptocurrency data breach already know some of your details and ask for your help; one man may have lost $32,000"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ie",
+   "t": "Garda (Donegal, Ireland): social media ads falsely in the name of the Garda National Cyber Crime Bureau offer to recover money lost in crypto scams, then ask for a fee or personal and bank details"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "th",
+   "t": "Thai Social Security Office: fake emails and websites ask members to fill in a form to choose a hospital for 2027, 'first come, first served' with a 16 December deadline - use only the official site sso.go.th"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "mx",
+   "t": "Puebla security ministry (Mexico): WhatsApp messages offer fake Christmas bonuses supposedly from the federal government or social programmes, with links to forms that collect confidential data"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ru",
+   "t": "Russia (News.ru): emails posing as the Federal Tax Service claim a small unpaid transport, land or property tax, e.g. 800 roubles; the pay button opens a copy of the tax service site"
   }
  ],
  "safePhrases": [
