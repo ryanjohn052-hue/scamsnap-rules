@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T04:33",
+ "version": "2026-12-16T05:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1174,7 +1174,9 @@
   "信頼済みデバイスに届いた 6 桁のコードを、下記のページでご入力ください",
   "ご利用中の動画コンテンツのご利用料金及びお引き落とし状況について重要なお知らせです",
   "大島まで050-6869-4607ご連絡ください",
-  "traffic citation notice or parking violation linked to your account"
+  "traffic citation notice or parking violation linked to your account",
+  "家電製品の税金の還付手続きについて",
+  "今すぐ税金の還付金を受け取る"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1318,7 +1320,8 @@
   "ormexo.com",
   "garmexia.com",
   "dvmanagement.net",
-  "reimann-investors.org"
+  "reimann-investors.org",
+  "kqvnv.yusufvictory.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1350,26 +1353,6 @@
   "3989347691"
  ],
  "recent": [
-  {
-   "d": "2026-12-15",
-   "c": "jp",
-   "t": "Japan (University of Electro-Communications alert): tech-support scam emails from a 'Session Manager' urgently claim your current session is about to be ended and pressure you to call or click"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "ru",
-   "t": "Russian Public Chamber: callers or SMS posing as court employees offer people with a pending case 'assistance' (содействие) in winning it, demanding 100% in advance, only in cash to a courier before the hearing"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "ru",
-   "t": "Astrakhan police (Russia): fake car ads far below market price ('urgent sale' or car being brought from abroad) with photos of documents and a ready contract; seller says others are already coming and wants a deposit to take the ad down, then vanishes"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "es",
-   "t": "Spain 'ghost share' Christmas lottery scam: WhatsApp from an unknown number posing as a friend, relative or colleague says they bought the group's decimo and asks for a few euros by Bizum to that number - call the person on their usual number first"
-  },
   {
    "d": "2026-12-15",
    "c": "ph",
@@ -2099,6 +2082,26 @@
    "d": "2026-12-16",
    "c": "ru",
    "t": "Russia (expert via TASS): fake Ded Moroz and New Year character accounts on social networks and messengers invite children to write a letter or enter a gift draw, with forms asking for home address, school, phone and when parents are home"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "jp",
+   "t": "Japan (fraudnavi): emails posing as the Hojyokin Portal subsidy site, 'tax refund procedure for home appliances', promise 14,614 yen with a 24 December deadline and ask you to register a receiving account"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "tw",
+   "t": "Taiwan Ministry of the Interior: iMessages posing as Apple, 'account security alert', claim about NT$90,000 of Nintendo or Apple gift cards was bought and tell you to add a LINE 'customer service' account to cancel"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ru",
+   "t": "Russian Interior Ministry: offers to young people of money for 'safe rental' of their messenger account; the account is then used for crimes and the owner may be held liable"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "nz",
+   "t": "New Zealand and worldwide: shopper data (names, emails, phones, addresses, orders) was stolen from the Yotpo reviews and loyalty platform, affecting stores such as Kathmandu - beware of fake order emails with your real details"
   }
  ],
  "safePhrases": [
