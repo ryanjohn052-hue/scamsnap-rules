@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T16:27",
+ "version": "2026-12-16T17:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1202,7 +1202,8 @@
   "an encrypted document package was uploaded for",
   "entschädigung für betrugsopfer. ticket: (ic3)",
   "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum",
-  "legal notice regarding your account - case reference:"
+  "legal notice regarding your account - case reference:",
+  "generaldirektion für digitale sicherheit"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1383,7 +1384,12 @@
   "viewinvoicepdf.com",
   "mailgoogle.app",
   "mailgoogle.net",
-  "drivewindows.com"
+  "drivewindows.com",
+  "connect-manager.app",
+  "nvidia-careers.eventsvp-authenticate.com",
+  "eventrsvp-authenticate.com",
+  "continue-to-event.claudewebinar.com",
+  "claudewebinnar.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1417,36 +1423,6 @@
   "3989347585"
  ],
  "recent": [
-  {
-   "d": "2026-12-15",
-   "c": "it",
-   "t": "San Salvo and Sassuolo (Italy): more SMS posing as the 'Amministrazione Comunale' ask citizens to call a number urgently about administrative matters; the number has nothing to do with the municipality - do not call back"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "world",
-   "t": "PCrisk: email posing as web host SiteGround says your domain has expired; the 'Renew Your Domain' button opens a fake payment page (about $6.99 a year) that steals full card details"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "Pforzheim police (Calw district, Germany): letter posing as your bank asks you to update online banking via a QR code leading to a fake site; then a caller from the bank's 'security department' reports an unauthorised debit, says the account will be blocked and has you open your banking app - nearly 100,000 euros lost"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "us",
-   "t": "Virginia Beach Sheriff (Virginia): scammers posing as jail staff ask inmates' families for bond money by phone or at a meeting in a shop to release a relative - bonds are only set by a magistrate or judge and paid there or through a licensed bondsman"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "ca",
-   "t": "Battlefords RCMP (Saskatchewan, Canada): fake landlords in a local social media rental group arrange viewings, collect a deposit, cancel the viewing and keep asking for more money"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "mx",
-   "t": "Mexico's federal security ministry (SSPC): sponsored social media ads with AI-made images, audio and video of officials promote non-existent government support and ask for CURP, card details, codes or a deposit to a personal account"
-  },
   {
    "d": "2026-12-15",
    "c": "pl",
@@ -2161,6 +2137,41 @@
    "d": "2026-12-16",
    "c": "de",
    "t": "Verbraucherschutz.com (Germany): email 'Entschädigung für Betrugsopfer' posing as the FBI's IC3 and the World Bank promises 3.5 million euros to fraud victims and asks for a reply - an advance-fee trick"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Verbraucherschutzforum (Germany): email 'Gerichtliche Ermittlung' from an invented 'Generaldirektion für Digitale Sicherheit' posing as the police claims your IP address was logged on illegal content and demands 8,287 euros within five days, threatening a house search"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Borken district (Germany): callers tell an older woman her bank card has a problem; a man then comes to her home to 'replace' the damaged card and gets her PIN - banks never ask for a PIN or collect cards"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "us",
+   "t": "West Hollywood Sheriff's Station (California): multiple reports of callers posing as law enforcement officers to get money or personal data, possibly with a spoofed caller ID - deputies never demand payment by phone"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "us",
+   "t": "Lavonia police (Georgia), about a nationwide trend: an unordered package with trash or a random item contains a QR code that opens a fake site stealing personal data - do not scan it"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "kz",
+   "t": "Kazakhstan Interior Ministry: fake accounts copying event organisers sell invalid e-tickets to children's New Year shows, and sellers offer last-minute tours or discounted gifts, take a prepayment to a personal account and vanish"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "jp",
+   "t": "Yamanashi police (Japan): caller posing as a police officer and then a prosecutor gave instructions to a man in his 60s in Minami-Alps, who lost 66 million yen"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "world",
+   "t": "Cofense: emails and calendar invites posing as OpenAI and NVIDIA offer AI webinars, early access to unannounced models or free ChatGPT Pro; pop-up windows imitating Google or Microsoft sign-in steal work logins"
   }
  ],
  "safePhrases": [
