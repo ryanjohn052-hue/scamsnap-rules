@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T09:22",
+ "version": "2026-12-16T09:36",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1337,7 +1337,9 @@
   "reimann-investors.org",
   "kqvnv.yusufvictory.com",
   "75millon.info",
-  "navy98navy28.com"
+  "navy98navy28.com",
+  "xh131419.com",
+  "vrhlvf.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1369,26 +1371,6 @@
   "3989347691"
  ],
  "recent": [
-  {
-   "d": "2026-12-15",
-   "c": "vn",
-   "t": "Khanh Hoa police (Vietnam): fake Facebook/Zalo shops sell phones, motorbikes and appliances far below market price ('clearance', 'shop liquidation'), take a deposit, then ask for more fees or block the buyer"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "pl",
-   "t": "Poland: new wave of fake courier SMS - parcel held, complete your data, or pay 1.99 zl for redelivery - with a link to a fake courier or bank site that takes card data, bank login and SMS codes, or installs malware"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "it",
-   "t": "Comune di Brescia (Italy): fake SMS in the municipality's name urge you to call 893 47691 urgently - it is a premium-rate number that charges the caller"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "us",
-   "t": "USA (SLED, FTC): fake recall texts posing as Amazon, Walmart or Costco say an item you ordered was recalled or failed an inspection and push a sign-in link for a full refund, stealing passwords and card data"
-  },
   {
    "d": "2026-12-15",
    "c": "de",
@@ -2118,6 +2100,26 @@
    "d": "2026-12-16",
    "c": "gt",
    "t": "Guatemala police (PNC): year-end SMS, emails and WhatsApp messages promise prizes, supermarket discounts or airline miles and link to fake sites asking for passwords or bank logins; also sellers who take advance payment and never deliver"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Bonn police (Germany): rising number of cases - callers posing as staff of your own bank cite a fraud wave or a recent Sparkasse break-in, get your PIN by phone, then a 'colleague' collects your bank and credit cards at home"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email posing as the Kyokai Kenpo health insurer, 'cancer screening at no extra cost', sets a 26 December deadline and pushes a 'book together with your check-up' button - the official site is kyoukaikenpo.or.jp"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email posing as American Express about your card bill says a 6,420 yen debit was not completed and asks you to re-register your payment method"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "vn",
+   "t": "Nghe An police (Vietnam): texts posing as the police claim a camera-detected traffic fine ('phat nguoi'), some offering 50% off for paying early, with a link to a fake copy of the National Public Service Portal"
   }
  ],
  "safePhrases": [
