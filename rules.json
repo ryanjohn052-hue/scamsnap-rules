@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T02:31",
+ "version": "2026-12-16T03:33",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1171,7 +1171,9 @@
   "ha solo 15 secondi per impedire che le portino via tutto",
   "complete with docu-sign:",
   "regularize a taxa agora e evite perder o embarque",
-  "信頼済みデバイスに届いた 6 桁のコードを、下記のページでご入力ください"
+  "信頼済みデバイスに届いた 6 桁のコードを、下記のページでご入力ください",
+  "ご利用中の動画コンテンツのご利用料金及びお引き落とし状況について重要なお知らせです",
+  "大島まで050-6869-4607ご連絡ください"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1311,7 +1313,11 @@
   "knwqcq.asia",
   "texqze.asia",
   "ptnonb.com",
-  "youhestone.com"
+  "youhestone.com",
+  "ormexo.com",
+  "garmexia.com",
+  "dvmanagement.net",
+  "reimann-investors.org"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1343,26 +1349,6 @@
   "3989347691"
  ],
  "recent": [
-  {
-   "d": "2026-12-15",
-   "c": "ca",
-   "t": "Langley RCMP (British Columbia, Canada): callers spoofing the detachment's real phone number pose as officers investigating identity theft and ask for your personal information - a police number on caller ID does not prove the call is real"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "us",
-   "t": "FBI Atlanta (Georgia): scammers use real FBI agents' names, stolen LinkedIn photos, fake credentials and video calls from a fake 'FBI office' (often after a fake bank call transfers you) to say you are under investigation, e.g. someone in China using your identity, send a fake arrest warrant, move you to Signal and demand 'bond' money"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "Lower Bavaria police (Straubing/Fuerstenzell, Germany): caller posing as a hospital doctor says your daughter or niece is seriously ill and needs expensive special medication, and a collector comes to the door to take the cash"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "it",
-   "t": "Carabinieri (Pfatten/Vadena, South Tyrol): caller posing as a Carabiniere asks for your mobile number, then a fake 'commander' says a jewel heist is linked to a car rented in your name and, staying on the line, has you bring cash and gold jewellery to an 'agent' - Carabinieri never ask for money or jewellery"
-  },
   {
    "d": "2026-12-15",
    "c": "jp",
@@ -2092,6 +2078,26 @@
    "d": "2026-12-16",
    "c": "world",
    "t": "Email 'Payment Issue: Microsoft 365 Business Basic' sent from a Gmail address claims an unpaid renewal invoice; the 'Pay invoice now' button opens a page on Amazon S3 storage that asks for a sign-in and card details (fraudnavi)"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ru",
+   "t": "Russia (Moshelovka platform via RIA): messages posing as company management, accounting or HR say an annual or New Year bonus has been credited to you and ask you to confirm bank details or enter your corporate password on an unknown page"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "jp",
+   "t": "Japan (fraudnavi): automated calls from a mobile number posing as NTT Finance say there is an important notice about video-content fees and debits and tell you to press 1; a vague SMS with a link for 'details' comes from the same number"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "jp",
+   "t": "Japan (fraudnavi): SMS with no company name or reason says they tried to reach you several times and asks you to call back a person such as 'Oshima' or 'Nagase' on a 050 number - suspected fake billing"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ph",
+   "t": "Philippine Supreme Court: scammers posing as justices, judges or court staff contact people with pending cases and their families directly and demand cash for a favourable ruling; fake court orders and notices also circulate"
   }
  ],
  "safePhrases": [
