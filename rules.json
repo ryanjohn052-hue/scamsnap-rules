@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T05:31",
+ "version": "2026-12-16T06:37",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1176,7 +1176,8 @@
   "大島まで050-6869-4607ご連絡ください",
   "traffic citation notice or parking violation linked to your account",
   "家電製品の税金の還付手続きについて",
-  "今すぐ税金の還付金を受け取る"
+  "今すぐ税金の還付金を受け取る",
+  "目指せ！一攫千金！参加者全員特典あり"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1321,7 +1322,8 @@
   "garmexia.com",
   "dvmanagement.net",
   "reimann-investors.org",
-  "kqvnv.yusufvictory.com"
+  "kqvnv.yusufvictory.com",
+  "75millon.info"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1353,21 +1355,6 @@
   "3989347691"
  ],
  "recent": [
-  {
-   "d": "2026-12-15",
-   "c": "ph",
-   "t": "Microsoft Philippines warning before 13th-month pay: messages posing as HR, payroll officers or colleagues about payroll updates, benefits or HR forms, sometimes with QR codes or a number to call; others pose as employees to redirect salaries"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "jp",
-   "t": "Japan (fraudnavi): emails posing as an HR department, subject 'Important: your pay slip has changed, check before the transfer', set a same-day deadline and link to a fake page to view your pay slip"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "jp",
-   "t": "Japan (fraudnavi): emails posing as Saison Card, 'Notice of December payment amount', with a 'check your bill here' button leading to a fake login page on ixevre.asia"
-  },
   {
    "d": "2026-12-15",
    "c": "jp",
@@ -2102,6 +2089,21 @@
    "d": "2026-12-16",
    "c": "nz",
    "t": "New Zealand and worldwide: shopper data (names, emails, phones, addresses, orders) was stolen from the Yotpo reviews and loyalty platform, affecting stores such as Kathmandu - beware of fake order emails with your real details"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "kr",
+   "t": "Jeju police (South Korea): texts posing as the police or the Road Traffic Authority, 'traffic fine payment notice', carry a link that asks for a transfer or installs a malicious app; one man lost 10.8 million won"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "jp",
+   "t": "Japan (fraudnavi): SMS 'aim for a quick fortune, gifts for all participants, free entry' leads to a 'Kaiun Roulette' on 75millon.info that shows a 75 million yen win - suspected fake-prize scam"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "jp",
+   "t": "Japan (fraudnavi): SMS says there is something they need to tell you and asks you to urgently call a person such as 'Sano', 'Sugano' or 'Mizuno' on a Tokyo 03 number, with no company name - suspected fake billing"
   }
  ],
  "safePhrases": [
