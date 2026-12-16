@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T03:33",
+ "version": "2026-12-16T04:33",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1173,7 +1173,8 @@
   "regularize a taxa agora e evite perder o embarque",
   "信頼済みデバイスに届いた 6 桁のコードを、下記のページでご入力ください",
   "ご利用中の動画コンテンツのご利用料金及びお引き落とし状況について重要なお知らせです",
-  "大島まで050-6869-4607ご連絡ください"
+  "大島まで050-6869-4607ご連絡ください",
+  "traffic citation notice or parking violation linked to your account"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1349,36 +1350,6 @@
   "3989347691"
  ],
  "recent": [
-  {
-   "d": "2026-12-15",
-   "c": "jp",
-   "t": "Japan (Kyoto, Kure, Funabashi, Hamamatsu, Hirakata and other cities): emails posing as the city mayor or education chief say the mayor wants to visit your company, or ask you to create a LINE group with only yourself in it, and to reply with the LINE QR code or invite link - do not reply"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "ru",
-   "t": "Russian Interior Ministry (MVD): fake intermediaries offer to book apartments, villas and hotels abroad, ask for passport details and flight information, then send a payment link - use verified booking services and check the landlord before paying"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "us",
-   "t": "Los Angeles County Sheriff (California): callers posing as deputies, from 'No Caller ID' or a number resembling the department's, say an arrest warrant was issued for missed jury duty or another civil matter - deputies never ask for payment by phone, email or gift card"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "jp",
-   "t": "Japan (University of Electro-Communications alert): emails posing as the Digital Agency about the expiry of your My Number card, with odd spaces inside the words, link to a site that makes you install malware - do not open the link"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "ru",
-   "t": "Russia (RIA): messenger messages posing as medical staff say they are checking medical records and need your 'current' height and weight; if you ask which clinic, they send a phishing link to its 'website' that steals your phone number, login, password or SMS code"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "jp",
-   "t": "Japan (University of Electro-Communications alert): emails posing as the Kyokai Kenpo health insurer, with garbled sender names, say a refund will lapse if you do not claim it in time; links lead to scam or malware sites"
-  },
   {
    "d": "2026-12-15",
    "c": "jp",
@@ -2098,6 +2069,36 @@
    "d": "2026-12-16",
    "c": "ph",
    "t": "Philippine Supreme Court: scammers posing as justices, judges or court staff contact people with pending cases and their families directly and demand cash for a favourable ruling; fake court orders and notices also circulate"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "us",
+   "t": "Arizona MVD (ADOT): texts with a copied MVD logo claim a traffic citation or parking violation is linked to your account and threaten consequences if unpaid - check only on the official azmvdnow.gov"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "us",
+   "t": "Maricopa County Sheriff (Arizona): callers pose as the sheriff's office to families of people just listed on the jail booking page, say the person needs bonding out and demand an electronic payment"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "us",
+   "t": "New Lisbon Police (Wisconsin): virtual-kidnapping calls claim a family member was abducted and demand immediate payment, possibly with an AI-cloned voice - hang up and call the relative on a saved number"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "mx",
+   "t": "Tlaxcala security ministry (Mexico): strangers call or send WhatsApp messages posing as the Policia Cibernetica and ask for money for supposed services, advice or interventions - the unit never charges"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "it",
+   "t": "Comune di Lusciano (Caserta, Italy): fake SMS in the municipality's name cite supposed administrative matters and ask you to call +39 893150 - the municipality did not send them; do not call"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ru",
+   "t": "Russia (expert via TASS): fake Ded Moroz and New Year character accounts on social networks and messengers invite children to write a letter or enter a gift draw, with forms asking for home address, school, phone and when parents are home"
   }
  ],
  "safePhrases": [
