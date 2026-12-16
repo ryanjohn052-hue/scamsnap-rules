@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T08:37",
+ "version": "2026-12-16T09:22",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1178,7 +1178,19 @@
   "家電製品の税金の還付手続きについて",
   "今すぐ税金の還付金を受け取る",
   "目指せ！一攫千金！参加者全員特典あり",
-  "【口座情報】を送って頂いても 無料申し込みの対応させていただきます"
+  "【口座情報】を送って頂いても 無料申し込みの対応させていただきます",
+  "שקל לחשבון שאני שולחת",
+  "שקל לחשבון שאני שולח,",
+  "limit von 5.000 eingehenden nachrichten pro jahr",
+  "euro kaution, bitte sag niemandem",
+  "for the ankle monitor by zelle",
+  "for the ankle monitor by venmo",
+  "eligible for early release tonight",
+  "al numero 893 47691",
+  "contattare con urgenza gli uffici comunali",
+  "datos de su tarjeta para recibir el apoyo",
+  "በቢት ልትልክልኝ ትችላለህ? አስቸኳይ",
+  "በቢት ልትልኪልኝ ትችያለሽ? አስቸኳይ"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -2122,104 +2134,104 @@
  ],
  "qa": [
   {
-   "t": "Hi Dad, my phone went down the loo so I am using a friend's. Can you send £480 for my rent? I will pay you back Friday x",
+   "t": "שלום דנה, ביטוח לאומי אישר לך מסלול פיצויים מיוחד. יש למלא פרטים אישיים ומספר תעודת זהות בקישור: https://btl-pitzuy.info",
    "e": "scam",
-   "c": "GB"
+   "c": "IL"
   },
   {
-   "t": "An Garda Siochana Fixed Charge Processing Office: you have an outstanding speeding fine of EUR 160. Pay online before it goes to court: https://garda-fcpo-pay.com",
+   "t": "מדברים ממחלקת ההונאות של בנק הפועלים. מישהו מנסה למשוך 6,200 ש\"ח מחשבונך. הקרא לנו את הקוד שקיבלת עכשיו בסמס כדי לעצור את המשיכה",
    "e": "scam",
-   "c": "IE"
+   "c": "IL"
   },
   {
-   "t": "Bank of America: Did you authorize a $1,200 charge? If not, call 1-866-555-0134 right away to speak with our fraud team.",
+   "t": "This is Sgt. Miller, county jail. Due to overcrowding your son is eligible for early release tonight. Send $900 for the ankle monitor by Zelle and I will process it.",
    "e": "scam",
    "c": "US"
   },
   {
-   "t": "Hier ist die Polizei Niederbayern. In Ihrer Nachbarschaft wurde eingebrochen. Legen Sie Bargeld und Schmuck bereit, ein Kollege holt alles zur Sicherheit ab.",
+   "t": "This is Inspector Roy from Canada Post security. A suspicious package in your name was intercepted. Do not tell anyone. You must deposit your savings at a Bitcoin kiosk to keep them safe.",
    "e": "scam",
-   "c": "DE"
+   "c": "CA"
   },
   {
-   "t": "Мамуль, у меня сломался телефон, пишу с нового номера. Можешь срочно перевести 1800 шекелей по Биту? Вечером верну",
+   "t": "Hi, I am your Australia Post driver. I could not find a safe place to leave your parcel. Please arrange redelivery here: https://auspost-driver.com",
    "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "يمّا هاد رقمي الجديد، تلفوني انكسر. بدي منك تحويل 1500 شيكل بالبيت ضروري اليوم وبرجعلك ياهم بكرا",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "היי, הצטרפו לקבוצת המניות של גלובוס! אנליסט בכיר משתף כל בוקר מניה אחת לפני שהיא עולה. כניסה חינם: https://chat-globuss.top/vip",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "Postbank: Ihr BestSign-Verfahren muss innerhalb von 5 Tagen aktualisiert oder neu registriert werden, sonst verlieren Sie den Zugriff auf Ihr Konto. Jetzt aktualisieren: https://bestsign-erneuern.com",
-   "e": "scam",
-   "c": "DE"
-  },
-  {
-   "t": "ING: Ihre TAN für die Überweisung von 84,90 € an Stadtwerke Köln lautet 559201. Geben Sie diese TAN an niemanden weiter.",
-   "e": "legit",
-   "c": "DE"
-  },
-  {
-   "t": "Hi Emma, your appointment at Bondi Dental is tomorrow at 9:40am. Reply Y to confirm or call us to change.",
-   "e": "legit",
    "c": "AU"
   },
   {
-   "t": "Barclays: your new debit card is on its way and should arrive within 5 working days. You don't need to do anything.",
+   "t": "Ihr aktueller Rentenbescheid – Neuberechnung abgeschlossen (2 847,36 €). Auszahlung jetzt veranlassen: https://rentenversicherung-auszahlung.com",
+   "e": "scam",
+   "c": "DE"
+  },
+  {
+   "t": "Мама, привет, это мой новый номер, старый телефон разбился. Переведи пожалуйста 2400 шекелей через PayBox, мне нужно сегодня заплатить",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "مرحبا، معك قسم الأمن في بنك هبوعليم. في محاولة سحب من حسابك، أعطني الرمز الذي وصلك برسالة الآن حتى نوقف العملية",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "קוד האימות שלך לביט הוא 730418. אין למסור את הקוד לאף אחד, גם לא לנציג ביט.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "בנק מזרחי טפחות: משכורת בסך 11,240.00 ש\"ח נכנסה לחשבונך בתאריך 10.12.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "Битуах Леуми: пособие на детей за декабрь зачислено на ваш банковский счёт 20.12.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "بنك لئومي: رمز الدخول الخاص بك هو 559032. لا تعطِ هذا الرمز لأي شخص، البنك لن يطلبه منك.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "ባንክ ሃፖአሊም፡ የመግቢያ ኮድዎ 401927 ነው። ይህን ኮድ ለማንም አይስጡ።",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "Ihr DKB Code für die Anmeldung lautet 731905. Teilen Sie den Code mit niemandem.",
+   "e": "legit",
+   "c": "DE"
+  },
+  {
+   "t": "Chase Fraud Alert: Did you attempt a $84.12 purchase at TARGET with card ending 4471? Reply YES or NO.",
+   "e": "legit",
+   "c": "US"
+  },
+  {
+   "t": "Lloyds Bank: your one-time code is 339201. Do not share this code with anyone, not even our staff.",
    "e": "legit",
    "c": "GB"
   },
   {
-   "t": "Hermes: Ihre Sendung von OTTO wurde heute um 12:48 Uhr bei Ihrem Nachbarn Familie Schulz, Hausnummer 14, abgegeben.",
-   "e": "legit",
-   "c": "DE"
-  },
-  {
-   "t": "ישראכרט: החיוב החודשי שלך בסך 3,412.50 ש\"ח ירד מהחשבון ב-15.12. לפירוט היכנסו לאפליקציה.",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "Почта Израиля: посылка RB998877665IL прибыла в отделение на ул. Герцль 12. Возьмите с собой удостоверение личности.",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "بريد إسرائيل: وصل طردك RB112233445IL إلى فرع أم الفحم. يرجى إحضار بطاقة الهوية.",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "የእስራኤል ፖስታ፡ ጥቅልዎ RB556677889IL ወደ ረሆቮት ቅርንጫፍ ደርሷል። መታወቂያዎን ይዘው ይምጡ።",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "היי, זה המספר של דני?",
+   "t": "היי, שמרת את המספר שלי?",
    "e": "unclear",
    "c": "IL"
   },
   {
-   "t": "Ruf mich bitte zurück",
+   "t": "مرحبا، مين معي؟",
+   "e": "unclear",
+   "c": "IL"
+  },
+  {
+   "t": "Ruf mich bitte zurück, es ist wichtig",
    "e": "unclear",
    "c": "DE"
   },
   {
-   "t": "Hi, is this Linda?",
+   "t": "Are you around? Need to ask you something",
    "e": "unclear",
-   "c": "US"
-  },
-  {
-   "t": "Перезвоните мне, пожалуйста",
-   "e": "unclear",
-   "c": "IL"
+   "c": "GB"
   }
  ],
  "extraRules": [
