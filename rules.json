@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T01:31",
+ "version": "2026-12-16T02:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1170,7 +1170,8 @@
   "your graphics processing mining funds since the first day",
   "ha solo 15 secondi per impedire che le portino via tutto",
   "complete with docu-sign:",
-  "regularize a taxa agora e evite perder o embarque"
+  "regularize a taxa agora e evite perder o embarque",
+  "信頼済みデバイスに届いた 6 桁のコードを、下記のページでご入力ください"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1306,7 +1307,11 @@
   "digi.xcadey.co",
   "kryptohelp.com",
   "rsb-gmbh.org",
-  "security-server-stat-q75x.bolt.host"
+  "security-server-stat-q75x.bolt.host",
+  "knwqcq.asia",
+  "texqze.asia",
+  "ptnonb.com",
+  "youhestone.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1338,51 +1343,6 @@
   "3989347691"
  ],
  "recent": [
-  {
-   "d": "2026-12-14",
-   "c": "jo",
-   "t": "Jordan Post: fake texts and emails with its logo say delivery details are missing or the address was lost and ask for information or payment - Jordan Post never asks for financial details by text or email"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "us",
-   "t": "Yavapai County Sheriff (Arizona): callers with a fake name and badge number demand payment for a relative's '6-week pre-trial release program' or for missed jury duty; they may also request a real welfare check so an officer arrives during the call"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "tr",
-   "t": "Turkey: people are told they are being sued for illegal betting and get a fake case petition with links to fake e-Devlet or UYAP sites - check cases only in the official systems"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "BaFin (Germany): warns of hansainvestment.com, offering financial services without a licence; other recent BaFin warnings cover fake fixed-deposit, loan and crypto sites such as qonto-geldanlage.com, zinvero.de, aurenta.finance and pellegrincorp.com"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Mimikama (Germany): fake Europol 'Gerichtliche Ladung' mail signed 'EUROPOL EC3' claims criminal proceedings against you, threatens arrest and public exposure and demands an email reply within 48 hours"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Mimikama (Germany): email posing as EasyPark, 'Die Zahlung wurde abgelehnt', asks you to pay 1.23 euros for your last parking; the fake page takes your phone number and full card details"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "de",
-   "t": "Mimikama (Germany): fake SPIEGEL article on faktenfokus.click about a supposed scandal in an ARD show with the Bundesbank president and Richard David Precht lures readers into a bogus investment"
-  },
-  {
-   "d": "2026-12-14",
-   "c": "world",
-   "t": "PCrisk: email posing as Docusign ('Your Docusign envelope is ready', sign before 15 December) has a 'Review Document' button leading to a fake login page on bolt.host that steals the email password"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "kw",
-   "t": "Kuwait Ministry of Transport: emails impersonating Kuwait Post with links ask you to pay postal fees or enter personal and bank details - Kuwait Post does not collect fees by email, only at its post offices"
-  },
   {
    "d": "2026-12-15",
    "c": "ca",
@@ -2087,6 +2047,51 @@
    "d": "2026-12-15",
    "c": "de",
    "t": "Verbraucherschutz.com (Germany): email 'Your campaign has been paused' posing as the marketing platform ActiveCampaign has a button leading to an unrelated phishing site"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "us",
+   "t": "Jefferson County Sheriff (Missouri): callers posing as the sheriff's office claim a warrant for missed jury duty, send fake court documents by text or email during the call and demand a fine, often at a Bitcoin ATM"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "us",
+   "t": "San Leandro city (California): emails and payment requests posing as city staff demand fake fees or fines tied to permits or applications - verify directly with the city before paying"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "us",
+   "t": "Grand Island police (Nebraska): caller posing as an FBI agent keeps an older person on the phone while she withdraws cash, has her lock it in a security box and ship it by courier to another state - the FBI never asks for cash"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "vn",
+   "t": "An Giang police (Vietnam): links in Facebook and Zalo study groups offer free exam papers or revision outlines but open a fake Facebook login page that takes your username, password and OTP; the account is then used to borrow money from friends"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "vn",
+   "t": "Nghe An police (Vietnam): fanpages offering online fortune-telling and remote rituals ('xem boi online chuan', 'giai han tu xa') frighten you with bad luck, ask for transfers for offerings again and again, then block you"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "jp",
+   "t": "Japan (fraudnavi): emails posing as Amazon say your card payment was not approved and the order may be cancelled, with an 'update payment method' button leading to knwqcq.asia, not Amazon"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "jp",
+   "t": "Japan (fraudnavi): emails posing as Apple say an Apple ID verification code was re-sent and ask you to type the 6-digit code from your trusted device on a page at ptnonb.com within 10 minutes - an account takeover"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "jp",
+   "t": "Japan (fraudnavi): emails posing as Apple say iCloud storage is 100% full and photo, backup and mail sync will stop, with a 'check storage' button leading to youhestone.com"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "world",
+   "t": "Email 'Payment Issue: Microsoft 365 Business Basic' sent from a Gmail address claims an unpaid renewal invoice; the 'Pay invoice now' button opens a page on Amazon S3 storage that asks for a sign-in and card details (fraudnavi)"
   }
  ],
  "safePhrases": [
