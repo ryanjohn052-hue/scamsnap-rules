@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T09:36",
+ "version": "2026-12-16T10:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1190,7 +1190,9 @@
   "contattare con urgenza gli uffici comunali",
   "datos de su tarjeta para recibir el apoyo",
   "በቢት ልትልክልኝ ትችላለህ? አስቸኳይ",
-  "በቢት ልትልኪልኝ ትችያለሽ? አስቸኳይ"
+  "በቢት ልትልኪልኝ ትችያለሽ? አስቸኳይ",
+  "年金生活者支援給付金、月額15,000円。申請は2027年1月4日まで",
+  "荷物が届いているが不在だったため再配達を希望の方は１を押してください"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1339,7 +1341,9 @@
   "75millon.info",
   "navy98navy28.com",
   "xh131419.com",
-  "vrhlvf.com"
+  "vrhlvf.com",
+  "vincentbussez.com",
+  "ahjwc.crownbyjulez.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1371,31 +1375,6 @@
   "3989347691"
  ],
  "recent": [
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "BaFin (Germany): warns of 'IDC-Institute of Digital Currency' (institutedigitalcurrency.com), an unlicensed forex/crypto trading site taking deposits by bank transfer, Bitcoin, Ether or USDT while claiming Swiss and UK licences"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "Geseke police (North Rhine-Westphalia, Germany): caller posing as a Sparkasse employee reports irregularities on your account linked to an Amazon transaction, gets your card PIN, then a fake colleague comes to your home, says the card is defective and takes it - banks never send staff to collect cards"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "Lower Bavaria police (Vilsheim, Landshut district, Germany): callers posing as police officers and prosecutors press older people to hand over cash and valuables to a collector at a meeting point - hang up and call 110 yourself"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "jp",
-   "t": "Japan (fraudnavi): emails posing as Panasonic / CLUB Panasonic 'WINTER GRAND CAMPAIGN 2026' offer a free scratch lottery for home appliances and ask you to sign up via a link on lxgly.com"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "jp",
-   "t": "Japan (fraudnavi): emails posing as the Hojyokin Portal subsidy site say applications for a home subsidy of up to 1.25 million yen are about to close (31 December) and push a 'details and how to apply' link to an unrelated site"
-  },
   {
    "d": "2026-12-15",
    "c": "jp",
@@ -2120,6 +2099,31 @@
    "d": "2026-12-16",
    "c": "vn",
    "t": "Nghe An police (Vietnam): texts posing as the police claim a camera-detected traffic fine ('phat nguoi'), some offering 50% off for paying early, with a link to a fake copy of the National Public Service Portal"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "br",
+   "t": "Banco do Brasil business customers: fake tech support by email, WhatsApp or phone threatens account closure within 24 hours and has you install a Firefox 'Diagnostico' add-on and type a 6-digit code; 19 such add-ons stole passwords, cookies and one-time codes (Socket)"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "at",
+   "t": "bank99 (Austria): callers posing as bank staff or retailer support claim they must protect your money or cancel an order and push you to approve payments; fake buyers on resale platforms and 'data must be updated' messages link to fake bank pages"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "es",
+   "t": "Policia Nacional (Spain): Christmas parcel messages posing as Correos, SEUR or Amazon say delivery is blocked and a payment of under 3 euros will release it; the link opens a fake page that takes your card details"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "jp",
+   "t": "Maebashi police (Japan): automated calls to many landlines pose as a major delivery company, say a parcel could not be delivered and tell you to press 1 for redelivery, then fish for personal details - hang up"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "jp",
+   "t": "Japan (fraudnavi): emails posing as the Hojyokin Portal subsidy site offer a pension support benefit of 15,000 yen a month with a 4 January 2027 deadline; the button leads to vincentbussez.com and an app download"
   }
  ],
  "safePhrases": [
