@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T19:31",
+ "version": "2026-12-16T20:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1441,56 +1441,6 @@
   {
    "d": "2026-12-15",
    "c": "de",
-   "t": "Vogelsbergkreis police (Schotten, Germany): caller posing as a bank employee reports an unauthorised withdrawal and has an older man give his bank card and PIN to a courier, who withdraws 2,000 euros - banks never collect cards or ask for a PIN"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "ca",
-   "t": "Thunder Bay police (Ontario, Canada): caller posing as a company's own bank, possibly with a spoofed caller ID, got enough details from staff to log in to the business account - hang up and call the bank on its official number"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "es",
-   "t": "Vila-real local police (Castellon, Spain): callers offer shops and businesses paid advertising in a supposed magazine of the Policia Local and ask for money - the force has no such magazine"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "ru",
-   "t": "Russia (expert via VladNews): you are added to a chat about yard and neighbourhood improvement (благоустройство) and asked for an SMS code; then fake Gosuslugi, treasury or police staff threaten a search and have a courier collect your cash for 'digitisation'"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "ru",
-   "t": "Russia (Vesti.ru): letters posing as the tax service before New Year demand payment of a supposed debt on transport, land or property tax or on deposit interest - check only in your own tax-service account or on Gosuslugi"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "us",
-   "t": "Columbus County Sheriff (North Carolina): callers posing as law enforcement, possibly with a spoofed caller ID, say you missed jury duty, have an active arrest warrant or owe fees, and demand immediate payment or gift cards to avoid arrest"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "us",
-   "t": "Howard County Office of Consumer Protection (Maryland): fake texts posing as delivery services say there is a problem with your package and push you to click a link or call a phone number to resolve it"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "ar",
-   "t": "Chaco province (Argentina): fake WhatsApp groups offer to process the title deed of your home and ask you to fill in forms with name, DNI and phone, or RUBH housing-registry data; SMS/WhatsApp codes can be used to hijack accounts"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "North Hesse police (Schrecksbach and Bad Arolsen, Germany): caller posing as a bank employee reports unauthorised withdrawals and has you take out your bank card to be checked; a man is already at the door to collect or snatch the card and ask for the PIN"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "BaFin (Germany): warns of kryptohelp.com, linked to an alleged Berlin 'Kryptohelp GmbH', which offers crypto, banking and financial services without a licence - check any provider in BaFin's company database before paying"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
    "t": "BaFin (Germany): warns of rsb-gmbh.org, whose unknown operators pose as the licensed Munich firm RSB Geld- und Wertpapierhandels GmbH (identity misuse) to offer financial services; the real company has nothing to do with the site"
   },
   {
@@ -2187,6 +2137,56 @@
    "d": "2026-12-16",
    "c": "us",
    "t": "Wethersfield police (Connecticut): emails and texts claim a problem with an order or a late package, sent even before any parcel is due - check only in the shop's or courier's own app"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Calw/Pforzheim police (Germany): a fake letter from your bank asks you to update online banking via a QR code; then a caller posing as bank security cites an unauthorised debit and has you open the banking app - nearly 100,000 euros lost"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Muenster police (Germany): men posing as tradesmen ring the bell, claim to have found roof damage, get inside and have the couple open their safe to 'inspect' it, then take the jewellery - do not let unannounced workers in"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "fr",
+   "t": "La Baule police (France): callers posing as police officers tell residents of La Baule and Pornichet, often older people, that they are investigating burglaries and ask for bank data - hang up and call a known number"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "pt",
+   "t": "Policia Judiciaria (Portugal): messages posing as the registry institute IRN, titled 'Comunicado do Registo Comercial' or 'Actualização dos Dados da Empresa', target companies to steal data via links or attachments"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ru",
+   "t": "Russia (State Duma warning via ABN24): fake invitations to a residents' meeting before New Year, posing as the building management company, link to a 'schedule and guest list' that asks for personal data or a Gosuslugi login code"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "uk",
+   "t": "The Range, Wilko and Homebase customers (UK): after a breach at owner CDS, names, contacts and order details may be used in fake refund, delivery or payment-problem emails, texts and calls - use only the retailer's own site or app"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "jo",
+   "t": "Jordan Post: messages with its logo titled 'معلومات عن حالة الإرسالية' claim a parcel cannot be delivered because the address is missing and ask you to update your city through a link - do not open it"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "us",
+   "t": "LaGrange County Sheriff (Indiana): caller calling himself 'Officer Cooper' says you have outstanding warrants and asks for personal data or payment - hang up and report it"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "us",
+   "t": "Jefferson County Sheriff (Arkansas): people bring 'certified mail' about jury duty to your door, then fake deputies phone to claim a bench warrant and demand fines by Venmo, warning against visiting the office; 2,500 dollars lost"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "us",
+   "t": "Blaine County Sheriff (Idaho): callers posing as sheriff's deputies say you missed jury duty and ask for money or personal information - the office never takes warrant payments by phone"
   }
  ],
  "safePhrases": [
