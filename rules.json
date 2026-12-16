@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T10:55",
+ "version": "2026-12-16T11:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1343,7 +1343,11 @@
   "xh131419.com",
   "vrhlvf.com",
   "vincentbussez.com",
-  "ahjwc.crownbyjulez.com"
+  "ahjwc.crownbyjulez.com",
+  "baveltaai.com",
+  "bavelta.com",
+  "bavelta-ki.com",
+  "baveltaki.org"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1375,46 +1379,6 @@
   "3989347691"
  ],
  "recent": [
-  {
-   "d": "2026-12-15",
-   "c": "jp",
-   "t": "Japan (fraudnavi): phone calls from 070 mobile numbers claiming to be Toyama Prefectural Police - hang up and call the police on their official number"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "in",
-   "t": "Uttar Pradesh government (India): fake 'CM Kamal Yojana' women's-scheme websites such as cmkamalyojna.com pose as the government portal before applications open - never enter Aadhaar, bank or mobile details; the only official site is cmkamal.up.gov.in"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "in",
-   "t": "Delhi Police (India): malicious reels and APK files sent to your phone compromise it and money is then transferred out without your approval (99,999 rupees lost) - never install APK files from links or messages"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "vn",
-   "t": "Ninh Binh police (Vietnam): scammers pose as officials or bank staff and tell people to 'integrate' or link a bank account to receive social allowances, pensions or insurance payments, then steal passwords, OTP codes and money"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "Nordhausen police (Kyffhaeuserkreis, Germany): callers tell an older person that a grandchild has an incurable illness and needs expensive special medication, then try to collect cash - hang up and call your relative on their usual number"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "jp",
-   "t": "Japan (fraudnavi): emails posing as Coinbase say your unclaimed 74.8 ETH (about 18 million yen) will be 'burned' on 20 December and tell you to contact a 'recovery' support agent on LINE to stop it; the sender domain is roiuyt.asia"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "jp",
-   "t": "Japan (University of Electro-Communications alert): emails posing as the Bakuraku invoice service, 'electronic invoice issued', carry a ZIP file that installs the ValleyRAT remote-control malware"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "jp",
-   "t": "Japan (fraudnavi): calls from 080/090 mobile numbers posing as Aichi or Kanagawa police or the Immigration Services Agency say a bank card in your name was found at a fraud gang's base and you are suspected of money laundering"
-  },
   {
    "d": "2026-12-15",
    "c": "kr",
@@ -2124,6 +2088,46 @@
    "d": "2026-12-16",
    "c": "jp",
    "t": "Japan (fraudnavi): emails posing as the Hojyokin Portal subsidy site offer a pension support benefit of 15,000 yen a month with a 4 January 2027 deadline; the button leads to vincentbussez.com and an app download"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Oberberg police (Waldbroel, Germany): SMS shows a confirmation code for a transfer you never ordered and a number to call; a fake bank employee then claims hacking attacks on your account and has you move your money to a 'trust account' (Treuhandkonto) - never call the number in the SMS"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Hochsauerland police (Arnsberg, Germany): man in a supermarket car park collects for a 'children's aid organisation', insists on card payment by phone and PIN; 1,000 euros was charged instead of the agreed 5 - never enter your PIN on a stranger's phone"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Steinfurt police (Emsdetten, Germany): 'American working in Southeast Asia' met on a social network moves to WhatsApp, then asks for customs fees because his account is 'frozen' and later for medicine money - never send money to someone you only know online"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Leer police (Germany): dating-portal contact leads to a cybertrading platform showing large fake profits; when you try to withdraw, it demands a six-figure sum in extra 'fees or interest' - never pay to get your own money out"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "RESCH law firm (Germany): warns of 'Bavelta KI' AI-trading sites (baveltaai.com, bavelta.com, bavelta-ki.com, baveltaki.org) asking a 250-euro minimum deposit, promising 500-1,500 euros a day and using politicians' and billionaires' names as fake endorsements"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "es",
+   "t": "Policia Nacional (Logrono, Spain): callers or emails posing as a company's senior executive order urgent payments for supposed supplier invoices, or prepaid cards, sometimes by video call - confirm with your manager through another channel before paying"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "pl",
+   "t": "Poland (Glos Pomorza): mass SMS posing as a courier say a parcel is held or could not be delivered and ask for a small top-up (1.99 zloty); the link steals card and bank logins or installs malware - check only in the carrier's own app"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "us",
+   "t": "Priest River police (Idaho, USA): caller says a package was delivered to you by mistake and asks you to send it on or pay to have it forwarded; others pose as officers demanding bail or work-release money - hang up and call the agency yourself"
   }
  ],
  "safePhrases": [
