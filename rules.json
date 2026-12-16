@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T14:31",
+ "version": "2026-12-16T15:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1193,7 +1193,13 @@
   "በቢት ልትልኪልኝ ትችያለሽ? አስቸኳይ",
   "年金生活者支援給付金、月額15,000円。申請は2027年1月4日まで",
   "荷物が届いているが不在だったため再配達を希望の方は１を押してください",
-  "сейчас сверяем карточки, не хватает вашего роста и веса"
+  "сейчас сверяем карточки, не хватает вашего роста и веса",
+  "nicht mehr möglich sein wird, ihre kreditkarte zu benutzen",
+  "ihr refund-antrag 2024 ist bearbeitet",
+  "ihr spotify premium-abonnement wurde aufgrund eines zahlungsproblems gesperrt",
+  "lettera ufficiale – risposta richiesta",
+  "ihr denizbank konto wird in 24 stunden gesperrt",
+  "an encrypted document package was uploaded for"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1364,7 +1370,12 @@
   "msfoodsantapack.com",
   "kronhorst.com",
   "kronhorst-kredit.de",
-  "kronhorst-online.de"
+  "kronhorst-online.de",
+  "ccprotezione-minori.com",
+  "worktogetherr.com",
+  "ocaoaooaevcian.com",
+  "ehoieaeetoold.com",
+  "ateieriot.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1394,89 +1405,10 @@
   "34638632498",
   "13255252554",
   "3989347691",
-  "559293395778"
+  "559293395778",
+  "3989347585"
  ],
  "recent": [
-  {
-   "d": "2026-12-15",
-   "c": "ru",
-   "t": "Russia (News.ru): fake online shops sell New Year trees far below market price; a 'manager' sends a link to confirm the order and asks for bank card details, or wants payment by QR code or to a private card"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "ch",
-   "t": "BACS (Swiss federal cyber office): CEO fraud now via Microsoft Teams - a chat from an outside account with a senior executive's name, sometimes in Swiss German dialect, avoids video calls and asks finance staff for a large transfer to an account it names"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "ch",
-   "t": "Zurich city police (Switzerland): scammers first build a relationship of trust with older people, then suddenly ask for cash and disappear with it; a request to keep it secret is a warning sign"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "lu",
-   "t": "Luxembourg police: emails from an allegedly official LuxTrust address claim an outstanding payment of almost 3,000 euros is due and tell you to contact 'LuxTrust' on the fake contact details given to stop it"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "Konstanz police (Germany): caller posing as an employee of your own bank gets you to log in to online banking and give remote access to your phone or laptop, then makes numerous transfers"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "Steinfurt police (Ibbenbueren, Germany): email posing as your bank says a new web security system must be activated or your Secure-Go TAN will be blocked; the 'Aktivierung' link prepares transfers that you are asked to approve with a TAN"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "at",
-   "t": "Carinthia police (Voelkermarkt, Austria): current calls from fake police officers invent emergencies, keep older people on the phone and demand money, gold or valuables handed to strangers - hang up and call 133"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "it",
-   "t": "Arezzo local police and Comune di Gualdo Tadino (Italy): SMS posing as the municipality, some opening 'Gentile Cittadino', ask you to call back urgently on a number starting 893 - a premium-rate line; the municipality never asks this by SMS"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "es",
-   "t": "Guardia Civil (Malaga, Spain): social media ads from a fake profile copying a real driving school offer a driving licence without the practical exam, then keep asking for administrative, shipping and DGT fees and a personal photo"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "ru",
-   "t": "Russia (RIA, 'Ne day sebya obmanut' project): emails styled as Gosuslugi claim a leak of your passport, SNILS, INN, 2-NDFL and property data was detected and urge you to call fake 'hotline' numbers listed in the message"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "ru",
-   "t": "Russian Interior Ministry (Moscow region): callers posing as Gosuslugi staff offer to help you set a self-ban on loans (samozapret) to get into your account - Gosuslugi staff never call users"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "in",
-   "t": "Rajasthan Police (India): fake overseas job ads (data entry, customer support, IT, hotels) on Facebook, Instagram, Telegram and WhatsApp send people to Cambodia, Myanmar, Laos or Thailand on tourist visas, where passports are seized and they are forced into online fraud"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "Mimikama (Germany): fake Tagesschau 'Eilmeldung' on tagesschau.com.bz about a talk-show clash leads to a bogus investment system asking for a minimum payment of 250 euros"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "Mimikama (Germany): mail posing as Deutsche Rentenversicherung says your pension was recalculated and 2,847.36 euros are waiting; the button 'Auszahlung jetzt veranlassen' leads to a page asking for card or PayPal details"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "at",
-   "t": "Watchlist Internet (Austria): WhatsApp messages from unrelated business accounts 'confirm' a gift voucher or restaurant table and, under a deadline (e.g. 200-euro deposit within 24 hours), link to a fake payment page that steals card data"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "by",
-   "t": "Grodno police (Belarus): ads posing as Alfa-Bank offer a 'New Year draw' survey with a 300 BYN prize; a copy of the bank's site asks for your phone number and SMS code and takes over your account"
-  },
   {
    "d": "2026-12-15",
    "c": "ru",
@@ -2146,6 +2078,86 @@
    "d": "2026-12-16",
    "c": "us",
    "t": "Grant County Sheriff (Washington State), after cases in Idaho: an unexpected SIM card with invoices arrives by post because someone opened a wireless account in your name - do not activate it or scan the QR codes, contact the provider via its official site"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "at",
+   "t": "Watchlist Internet (Austria): two phishing mails posing as DenizBank - one says your credit card stops working from 15 December and the account is blocked unless you update within 24 hours ('Hier bestätigen'), the other has a 'Nachricht öffnen' button to steal your banking login"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "at",
+   "t": "Watchlist Internet (Austria): email from an invented 'Zentrales Register-Amt' claims a secured reserve of 187,450 euros is held for you and asks you to reply to confirm your identity; no such reserve exists"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "at",
+   "t": "Watchlist Internet (Austria): phishing mail posing as the social insurer SVS, 'Ihr Refund-Antrag 2024 ist bearbeitet', promises 1,887.69 euros and asks you to confirm a payout account by 9 January 2027"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "at",
+   "t": "Watchlist Internet (Austria): phishing mail posing as Spotify says your Premium subscription was suspended over a payment problem; the 'ABONNEMENT REAKTIVIEREN' button leads to a scam page"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ch",
+   "t": "Swiss crime prevention: someone says they sent money to your account by mistake and asks you to send it back or on - a trick to make you a money mule; do not transfer it yourself, contact your bank"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ch",
+   "t": "Switzerland (unfallmeldungen.ch): email claims you lose access to mail, calendar and contacts unless you accept new Office Online / Microsoft Exchange terms; the fake login address uses 'rnicrosoft' (r+n) instead of 'microsoft'"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Osthessen police (Breitenbach, Germany): caller posing as a bank employee says an older person's bank card is defective; two people come to the door to 'exchange' it, then withdraw cash"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "it",
+   "t": "CERT-AgID (Italy): emails posing as the Polizia Postale and Europol attach a fake court summons about child abuse offences, demand a reply within 72 hours and threaten arrest, to steal data or extort money"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "it",
+   "t": "Vercelli area municipality (Italy): SMS asks you to contact 'the Comune' urgently on +39 893 47585 - a premium-rate number; the municipality did not send it, do not call"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "uk",
+   "t": "Grantham police (Lincolnshire, UK): more calls from fake police officers who say a relative is in custody and get people to withdraw thousands of pounds in cash"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "us",
+   "t": "Bucks County Sheriff (Pennsylvania): callers posing as deputies, often with a spoofed caller ID, claim a warrant for missed jury duty and demand crypto, gift cards, wire or reloadable cards"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ru",
+   "t": "Russian Interior Ministry: besides the 'safe account', scammers now tell people to move money to a 'declaration', 'secret', 'reserve', 'special', 'transport' or 'cryptocurrency' account - all belong to the criminals"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "tr",
+   "t": "Erzincan police (Turkey): fake scholarship sites and 'Burs kazandınız' messages imitate public bodies and foundations and ask students for e-Devlet passwords, bank details, SMS codes and an 'activation' fee"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "tr",
+   "t": "Turkey (Takvim): copied hotel and restaurant sites take deposits for New Year's Eve stays, and messages say you won a New Year draw but must first pay cargo or customs fees"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "world",
+   "t": "PCrisk: email 'New File Shared via ... Portal' with the subject 'Action Required - Please Confirm to Continue' says an encrypted document expires in 48 hours; the 'Open Document' button opens a fake login page"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "world",
+   "t": "Researchers: fake 'I am human' checks on hacked websites tell Windows users to paste a command into a terminal; it installs malware (SnappyClient) that steals saved passwords and cookies within minutes"
   }
  ],
  "safePhrases": [
