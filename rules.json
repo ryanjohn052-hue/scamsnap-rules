@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-16T17:31",
+ "version": "2026-12-16T18:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1389,7 +1389,8 @@
   "nvidia-careers.eventsvp-authenticate.com",
   "eventrsvp-authenticate.com",
   "continue-to-event.claudewebinar.com",
-  "claudewebinnar.com"
+  "claudewebinnar.com",
+  "myeducation-gov-bc.ca"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1423,81 +1424,6 @@
   "3989347585"
  ],
  "recent": [
-  {
-   "d": "2026-12-15",
-   "c": "pl",
-   "t": "JYSK (Poland): data of about 30,000 business customers leaked (names, phones, invoice details) - beware of callers or emails citing a real past order and asking for an extra payment, a changed bank account or opening an invoice file"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "il",
-   "t": "Israel (police case, Abu Ghosh): social media ads sell large canisters of 'olive oil' that turn out to be soy oil or an unknown liquid; a small cup of real oil at the canister's neck fools the taste test, and the courier takes cash or app payment"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "world",
-   "t": "PCrisk: email 'Congratulations! Euro-Jackpot Lottery Prize Notification' says your address won 4,000,000 euros and tells you to send an 'agent' your ID, phone number and home address"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "world",
-   "t": "PCrisk: fake cPanel emails - 'SMTP Relay Blocked' / 'Disk Quota Overflow' demanding a 10GB storage extension, or a 'Q4 2026 corporate webmail maintenance programme' with a 31 December deadline and a 'SECURE MY ACCOUNT' button - steal the email password"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "world",
-   "t": "PCrisk: emails say outgoing mail is paused on your account, or your mailbox was flagged for 'outdated client protocol usage' with a 'Confirm Active Account' button - they lead to fake login pages that steal the email password"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "us",
-   "t": "Canton Police (Georgia): fake texts say your package is stuck or your delivery needs an update; the link opens a look-alike website that collects card and personal details - check the tracking number on the carrier's own site or app"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "Limburg police (Villmar, Germany): caller posing as a bank employee says someone is trying to withdraw a large sum from your account and has you hand your EC card to a 'bank employee' who rings the doorbell while you are still on the phone"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "it",
-   "t": "Vicenza area Carabinieri (Italy): SMS reports an online payment you never made; when you call the number in it, a fake Carabinieri officer has you transfer your money 'to protect your savings' (4,300 euros lost)"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "Ravensburg police (Bodenseekreis, Germany): callers posing as bank employees report 'suspicious transfers', then put a fake detective on the line who presses older people for bank details and assets - banks and police never ask this by phone; hang up and call 110"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "Forst (Lausitz, Germany): two callers posing as branch managers of the banks where you really have accounts claim there are problems with them and ask you to 'confirm' something; about 9,000 euros were then taken through online banking"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "de",
-   "t": "Obi customers (Germany, Techbook): after a hacker attack on the DIY chain, expect fake invoices demanding extra shipping costs and parcel messages asking for a fee or address check that cite real order details - check only in your Obi account"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "cl",
-   "t": "Chile's judiciary: emails imitating court notifications (e.g. 7th Guarantee Court of Santiago) claim a criminal complaint against you, with a case number, hearing date and a button to see the case that leads to a data-stealing site - real ones come from pjud.cl"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "it",
-   "t": "CERT-AgID (Italy): fake payment reminders sent from hacked certified mailboxes (PEC) carry a ZIP with a fake e-invoice page whose download button installs the MintsLoader malware on Windows"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "it",
-   "t": "Mondo Convenienza customers (Italy): names, phones, emails and order details were stolen in a cyberattack - beware of 'couriers' or 'admin office' staff citing your real order and asking for an urgent payment, OTP code, IBAN or card number"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "br",
-   "t": "SindSaude-PR (Parana, Brazil): scammers use the name of the union's law firm and real court-case details to ask for a Pix, deposit or boleto to 'release' money from your lawsuit, or for screenshots of your bank app"
-  },
   {
    "d": "2026-12-15",
    "c": "world",
@@ -1629,6 +1555,36 @@
    "t": "Grand Island police (Nebraska): caller posing as an FBI agent keeps an older person on the phone while she withdraws cash, has her lock it in a security box and ship it by courier to another state - the FBI never asks for cash"
   },
   {
+   "d": "2026-12-15",
+   "c": "us",
+   "t": "Arizona MVD (ADOT): texts with a copied MVD logo claim a traffic citation or parking violation is linked to your account and threaten consequences if unpaid - check only on the official azmvdnow.gov"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "us",
+   "t": "Maricopa County Sheriff (Arizona): callers pose as the sheriff's office to families of people just listed on the jail booking page, say the person needs bonding out and demand an electronic payment"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "us",
+   "t": "New Lisbon Police (Wisconsin): virtual-kidnapping calls claim a family member was abducted and demand immediate payment, possibly with an AI-cloned voice - hang up and call the relative on a saved number"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "mx",
+   "t": "Tlaxcala security ministry (Mexico): strangers call or send WhatsApp messages posing as the Policia Cibernetica and ask for money for supposed services, advice or interventions - the unit never charges"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "it",
+   "t": "Comune di Lusciano (Caserta, Italy): fake SMS in the municipality's name cite supposed administrative matters and ask you to call +39 893150 - the municipality did not send them; do not call"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "br",
+   "t": "Banco do Brasil business customers: fake tech support by email, WhatsApp or phone threatens account closure within 24 hours and has you install a Firefox 'Diagnostico' add-on and type a 6-digit code; 19 such add-ons stole passwords, cookies and one-time codes (Socket)"
+  },
+  {
    "d": "2026-12-16",
    "c": "vn",
    "t": "An Giang police (Vietnam): links in Facebook and Zalo study groups offer free exam papers or revision outlines but open a fake Facebook login page that takes your username, password and OTP; the account is then used to borrow money from friends"
@@ -1677,31 +1633,6 @@
    "d": "2026-12-16",
    "c": "ph",
    "t": "Philippine Supreme Court: scammers posing as justices, judges or court staff contact people with pending cases and their families directly and demand cash for a favourable ruling; fake court orders and notices also circulate"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "us",
-   "t": "Arizona MVD (ADOT): texts with a copied MVD logo claim a traffic citation or parking violation is linked to your account and threaten consequences if unpaid - check only on the official azmvdnow.gov"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "us",
-   "t": "Maricopa County Sheriff (Arizona): callers pose as the sheriff's office to families of people just listed on the jail booking page, say the person needs bonding out and demand an electronic payment"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "us",
-   "t": "New Lisbon Police (Wisconsin): virtual-kidnapping calls claim a family member was abducted and demand immediate payment, possibly with an AI-cloned voice - hang up and call the relative on a saved number"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "mx",
-   "t": "Tlaxcala security ministry (Mexico): strangers call or send WhatsApp messages posing as the Policia Cibernetica and ask for money for supposed services, advice or interventions - the unit never charges"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "it",
-   "t": "Comune di Lusciano (Caserta, Italy): fake SMS in the municipality's name cite supposed administrative matters and ask you to call +39 893150 - the municipality did not send them; do not call"
   },
   {
    "d": "2026-12-16",
@@ -1817,11 +1748,6 @@
    "d": "2026-12-16",
    "c": "vn",
    "t": "Nghe An police (Vietnam): texts posing as the police claim a camera-detected traffic fine ('phat nguoi'), some offering 50% off for paying early, with a link to a fake copy of the National Public Service Portal"
-  },
-  {
-   "d": "2026-12-15",
-   "c": "br",
-   "t": "Banco do Brasil business customers: fake tech support by email, WhatsApp or phone threatens account closure within 24 hours and has you install a Firefox 'Diagnostico' add-on and type a 6-digit code; 19 such add-ons stole passwords, cookies and one-time codes (Socket)"
   },
   {
    "d": "2026-12-16",
@@ -2172,6 +2098,81 @@
    "d": "2026-12-16",
    "c": "world",
    "t": "Cofense: emails and calendar invites posing as OpenAI and NVIDIA offer AI webinars, early access to unannounced models or free ChatGPT Pro; pop-up windows imitating Google or Microsoft sign-in steal work logins"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Coesfeld police (Ascheberg, Germany): caller posing as a 'Sperr-Notruf' card-blocking hotline says suspicious transfers must be stopped, gets into your online banking and sends a five-figure sum - never give a caller access to your banking"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "North Hesse police (Schwalmstadt and Homberg, Germany): callers posing as bank security cite large withdrawals or pending mail-order debits, ask for your PIN and send someone to collect your bank card 'for checking'"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Rhineland-Palatinate LKA and consumer centre (Germany): dubious emergency locksmiths, plumbers and heating repairers found online charge huge prices and push for immediate cash; warning signs are no company address or the same name listed in many towns"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "nl",
+   "t": "Coinmerce (Netherlands, Fraudehelpdesk): email from 'Coinmerce Verificatie', 'Je verificatie is nog niet afgerond', cites the MiCA rules and says withdrawals stop after 17 December 23:59 unless you verify via the button"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "nl",
+   "t": "Fraudehelpdesk (Netherlands): WhatsApp accounts of iPhone owners are taken over and message their contacts asking for money, sometimes without the owner seeing the messages - call the person on a known number before paying"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ca",
+   "t": "Manitoba Hydro (Canada): emails posing as the utility say a refund payment is waiting and ask you to fill in a form with your credit card details; real refunds are only credited to your account"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ca",
+   "t": "British Columbia schools (Canada): emails shown as 'Aspen Support' ask you to verify your MyEducation BC email address and link to a copied site, myeducation-gov-bc.ca, that steals the login"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "us",
+   "t": "Tomah police (Wisconsin): callers claim a family member was kidnapped, play crying or screaming and use personal details, then demand cash at a meeting place or a money order; two high school students were targeted"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "us",
+   "t": "Village of Channahon (Illinois), also seen in Shorewood: fake emails and invoices with the village logo and real employee names, built on public permit and project data, ask for payment by wire transfer"
+  },
+  {
+   "d": "2026-12-15",
+   "c": "us",
+   "t": "Troutman police (North Carolina): callers posing as State Employees' Credit Union (SECU), with its name or number spoofed on caller ID, ask you to change your online banking password so they can get into your account"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "it",
+   "t": "Agropoli and other Cilento towns, and San Pellegrino Terme (Italy): callers posing as the Anagrafe registry office say your identity card was cloned, suspended or blocked, or that you must come to the municipal police at once to collect documents"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "it",
+   "t": "Vibo Valentia Carabinieri (Italy): callers posing as Polizia Postale or Carabinieri, one by video call with a Carabinieri profile picture, send older people to a bank or post office to transfer money or claim their car was used in a robbery"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "it",
+   "t": "Jewellers in Pesaro and Bergamo (Italy): callers posing as the Questura say the shop is linked to stolen gold, may send a fake police report by WhatsApp, then a fake officer comes to collect the gold 'for checking'"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "sg",
+   "t": "Singapore police: BTS concert ticket sellers on Telegram, Threads, X and Carousell take a deposit, then ask for repeated 'administrative or processing fees' and vanish or send invalid passes; at least 188 victims"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ru",
+   "t": "Russia (EADaily): fake channels offer 'hot' tickets or free invitations to New Year shows such as the Kremlin Yolka for a small 'service fee' or SMS code, and fake box offices tell real ticket buyers the show moved and send a link for an instant refund"
   }
  ],
  "safePhrases": [
