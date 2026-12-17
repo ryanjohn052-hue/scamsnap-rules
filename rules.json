@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-17T15:27",
+ "version": "2026-12-17T16:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1231,7 +1231,9 @@
   "ihre kontaktdaten bei der bks bank kurz zu bestätigen",
   "ihr firmenkonto wurde mit ihrem neuen betrieb verknüpft",
   "giảm 50% nếu nộp phạt sớm",
-  "gregor hirt kapitalzirkel"
+  "gregor hirt kapitalzirkel",
+  "your amazon account reflects a recent login event and a paypal charge",
+  "мой близкий лежит в больнице, принесите, пожалуйста, еду, я заплачу"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1510,7 +1512,33 @@
   "auroraex.top",
   "festgeldvermittlung.com",
   "bitrex.digital",
-  "penoxcapitalfund.ltd"
+  "penoxcapitalfund.ltd",
+  "avantiq-ai-app.com",
+  "bit-code-ai.com",
+  "blazequp-app.com",
+  "blitz-kapitenz-app.com",
+  "blixmova-ai-platform.com",
+  "dravqelo-ulzimer-ai-apps.com",
+  "druvexi-aqmeno-app.com",
+  "falke-kapithal-platform.com",
+  "froxenteltrade-ai.com",
+  "funke-anlagenz-app.com",
+  "gerwald-kronberg-ai-app.com",
+  "h-rorevion-pro-app.com",
+  "kanzlei-j-c-vogt-app.com",
+  "kelvatrixor-ai-app.com",
+  "klarvermogen-platform.com",
+  "lunirex-ai-apps.com",
+  "opulatrix-platform-ai.com",
+  "pfeil-tauschmehrat.site",
+  "pragfeste-wealth-app.com",
+  "r-f-wagner-app.com",
+  "silber-markt-gpt-app.com",
+  "summit-counsel-ai.com",
+  "novelli365.com",
+  "eigercinc.com",
+  "eigkker.com",
+  "fivearrowsmanagers-rothschild.co"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1545,6 +1573,61 @@
   "3989347680"
  ],
  "recent": [
+  {
+   "d": "2026-12-17",
+   "c": "de",
+   "t": "BaFin (Germany) warned about 22 near-identical sites with names like blitz-kapitenz-app.com, klarvermogen-platform.com and silber-markt-gpt-app.com: ads imitating news portals with invented celebrity stories lead to a contact form, then callers from unlicensed trading platforms press you to pay"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "de",
+   "t": "BaFin (Germany) warned about 'Eiger Capital Investment Inc' (eigercinc.com, eigkker.com, app 'EigerVIP'): a WhatsApp group led by a supposed CEO 'Julian Wiemann' promotes a '6. Investitionsplan' and misuses the names of two real Eiger firms"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "de",
+   "t": "BaFin (Germany) warned about novelli365.com: unknown operators offer financial, securities and crypto services without a licence - do not pay in or send personal data"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "uk",
+   "t": "Cardiff and Hinckley (Leicestershire) councils (UK): emails posing as the Council Tax team say your account is in credit or you are owed a refund and link to an online form that collects personal and bank details"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "world",
+   "t": "KnowBe4: genuine, correctly signed Amazon Web Services alarm emails are abused to show a fake login and a PayPal charge (e.g. $637.52) with a phone number; callers are pushed to give passwords and codes or install remote-access software"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "ru",
+   "t": "Russia: fake account of a retail chain or marketplace invites you to a holiday gift lottery of up to 3,000 rubles; the four digits you are asked to send as your 'prize amount' are really your Gosuslugi login code, followed by calls from fake officials"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "in",
+   "t": "Punjab National Bank (India, PIB Fact Check): fake appointment letters and selection messages in the bank's name carry links that collect personal data, or ask for fees, OTPs or bank details"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "za",
+   "t": "FNB (South Africa): strangers offering help at an ATM swap your card and watch the PIN; in the 'money bomb' a bundle of fake cash is dropped nearby, then supposed owners or fake police take the cash you withdrew"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "fr",
+   "t": "AMF (France) warned about emails from @fivearrowsmanagers-rothschild.co: the address imitates the Rothschild asset manager Five Arrows and is not a genuine company domain"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "Appleton police (Wisconsin): spoofed calls show the police non-emergency number, or even your own number, on caller ID - hang up and call back on a number you look up yourself"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "Indiana County Sheriff and state police (Pennsylvania): callers posing as law enforcement or government agents demand payment by gift card or bitcoin - the sheriff never demands payment by call or text for a warrant or missed jury duty"
+  },
   {
    "d": "2026-12-17",
    "c": "de",
@@ -2239,61 +2322,6 @@
    "d": "2026-12-16",
    "c": "de",
    "t": "Duesseldorf police (Germany): 'Ghost Pairing' - fraudulent links in messages connect the scammer's device to your WhatsApp, often unnoticed; they then write to your contacts as you, claim a financial emergency and ask for money - check your linked devices"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "de",
-   "t": "South Hesse police (Trebur, Moerfelden-Walldorf, Germany): caller posing as a bank employee invents a story to get an older person's PIN, then a courier comes to the door to collect the bank card"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "de",
-   "t": "Unna police (Froendenberg, Germany): man in a supermarket car park poses as deaf with a handwritten donation note, refuses cash, pushes a card terminal and hugs the shopper; a low four-figure sum was later missing from the account"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "at",
-   "t": "Feratel booking system breach (Austria): since 13 December guests get WhatsApp messages that use their real holiday booking details and ask them to pay or 'confirm' the booking via a link - check with the accommodation on its known number"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "at",
-   "t": "Watchlist Internet (Austria): two phishing mails posing as DenizBank - one says your credit card stops working from 15 December and the account is blocked unless you update within 24 hours ('Hier bestätigen'), the other has a 'Nachricht öffnen' button to steal your banking login"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "at",
-   "t": "Watchlist Internet (Austria): email from an invented 'Zentrales Register-Amt' claims a secured reserve of 187,450 euros is held for you and asks you to reply to confirm your identity; no such reserve exists"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "at",
-   "t": "Watchlist Internet (Austria): phishing mail posing as the social insurer SVS, 'Ihr Refund-Antrag 2024 ist bearbeitet', promises 1,887.69 euros and asks you to confirm a payout account by 9 January 2027"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "at",
-   "t": "Watchlist Internet (Austria): phishing mail posing as Spotify says your Premium subscription was suspended over a payment problem; the 'ABONNEMENT REAKTIVIEREN' button leads to a scam page"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "jp",
-   "t": "Japan (fraudnavi): SMS or FaceTime message with no company name says there is something you must be told and to urgently call 'Okamoto' on a 050 internet number - suspected phone scam; do not call back"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "es",
-   "t": "LaLiga (Spain): names, emails and phones of registered fans were accessed; it warns of fake emails, SMS, WhatsApp or calls posing as LaLiga or clubs, offering compensation or refunds - it never asks for passwords, codes, bank details or payments"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "id",
-   "t": "Indonesia civil service agency (BKN): tutoring services using its logo or claiming insiders sell leaked questions or a guaranteed pass in the CPNS 2026 exam before registration closes on 21 December - share no SSCASN login or OTP"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "jp",
-   "t": "Japan (user report): email posing as WhatsApp says your account has long been unverified and demands identity verification at once; the sender address is not WhatsApp's - do not open the link"
   }
  ],
  "safePhrases": [
