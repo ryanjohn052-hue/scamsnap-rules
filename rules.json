@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-17T10:36",
+ "version": "2026-12-17T10:56",
  "words": {
   "ORGS": [
    "abn amro",
@@ -2494,6 +2494,37 @@
     "he": "עיריות באיטליה הזהירו מהודעות כאלה. מספרים שמתחילים ב-893 או 899 הם יקרים מאוד. אל תתקשרו. בדקו מול המספר באתר הרשמי של העירייה.",
     "en": "Italian town halls have warned about these texts. Numbers starting with 893 or 899 are premium-rate. Do not call back. Check with the number on the town hall's official website."
    }
+  },
+  {
+   "id": "x-webmail-cutoff",
+   "mode": "watch",
+   "points": 3,
+   "words": [
+    "outdated client protocol",
+    "cpanel system emergency",
+    "continue accessing your mailbox after",
+    "access to your webmail deny",
+    "webmail maintenance programme",
+    "your mailbox authentication has expired"
+   ],
+   "label": {
+    "he": "הודעה מזויפת: 'תיבת המייל שלך תיחסם' ובקשה להיכנס עם סיסמה",
+    "en": "Fake notice: 'your mailbox will be blocked', sign in to keep it",
+    "ru": "Поддельное письмо: «ваш почтовый ящик заблокируют», введите пароль",
+    "ar": "إشعار مزيف: «سيتم إيقاف بريدك الإلكتروني» وطلب إدخال كلمة المرور"
+   },
+   "detail": {
+    "he": "נוכלים שולחים מייל שנראה כמו הודעה מחברת הדואר האלקטרוני, עם קישור לדף כניסה מזויף שגונב את הסיסמה. אל תלחצו. היכנסו לתיבת המייל רק בדרך הרגילה שלכם.",
+    "en": "Scammers send emails that look like a notice from your email provider, with a link to a fake sign-in page that steals your password. Do not click. Open your mailbox only the way you normally do."
+   }
   }
+ ],
+ "offRules": [
+  "x-cash-courier",
+  "x-comune-premium",
+  "x-fake-police-burglary",
+  "x-fake-warrant",
+  "x-inmate-bail",
+  "x-webmail-cutoff"
  ]
 }
