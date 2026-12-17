@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-17T13:27",
+ "version": "2026-12-17T14:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1230,7 +1230,8 @@
   "datenaktualisierung 2026 für ihr bks-konto",
   "ihre kontaktdaten bei der bks bank kurz zu bestätigen",
   "ihr firmenkonto wurde mit ihrem neuen betrieb verknüpft",
-  "giảm 50% nếu nộp phạt sớm"
+  "giảm 50% nếu nộp phạt sớm",
+  "gregor hirt kapitalzirkel"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1501,7 +1502,9 @@
   "evo-finance.com",
   "evo-finances.com",
   "dance-kids-vote2026.xyz",
-  "childrens-competition-md.online"
+  "childrens-competition-md.online",
+  "swisscharteredinfo.com",
+  "isiklarmenkul.com.tr"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1536,6 +1539,61 @@
   "3989347680"
  ],
  "recent": [
+  {
+   "d": "2026-12-17",
+   "c": "at",
+   "t": "FMA (Austria) warned on 17 December about the WhatsApp group 'Gregor Hirt Kapitalzirkel - F8': investment tips from a provider with no licence - do not transfer money or send ID copies"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "at",
+   "t": "Vienna police (Austria): caller posing as a criminal police officer cites break-ins nearby and says your jewellery must be secured; a man collects it and even asks for the key to a second home - real police never ask for valuables"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "ch",
+   "t": "FINMA (Switzerland) put 'SwissChartered' (swisscharteredinfo.com) on its warning list: claims a Zurich address but is not in the commercial register - do not invest"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "ch",
+   "t": "Thurgau cantonal police (Switzerland): callers posing as support staff of well-known technology companies cite a problem, obtain contact and access data and empty the victim's crypto wallet"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "de",
+   "t": "Marl police (Germany): caller posing as a bank employee says an unusual withdrawal is pending and asks for your PIN to 'stop' it, then a man posing as Sparkasse staff comes to collect the bank card"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "tr",
+   "t": "Turkey: fake copies of the MHRS hospital appointment site in search ads, or SMS, claim a fine of about 33-110 lira for a missed appointment and take card details; the Health Ministry charges no such fine"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "tr",
+   "t": "Turkey: Isiklar Enerji ve Yapi Holding says isiklarmenkul.com.tr misuses its name and that of Isiklar Holding for investment offers - do not pay or share personal data there"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "nl",
+   "t": "Katwijk police (Netherlands): callers pose as detectives, say a burglary is threatened at your home and ask you to hand over money, jewellery or bank cards; the number shown can be faked"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "nl",
+   "t": "VodafoneZiggo (Netherlands): names, emails and some phone and customer numbers of 148,000 customers and staff leaked via voucher partner FrontWave; be alert to messages and calls that use these details"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "world",
+   "t": "Ryanair, Jet2 and Virgin Atlantic customers: names, contacts and booking numbers leaked via payment provider APEXX Global; messages quoting your real booking can be fake - use only the airline's app or site"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "ru",
+   "t": "Russian Interior Ministry: besides the 'safe account', phone scammers now tell victims to move money to a 'crypto', 'declaration', 'secret', 'reserve', 'special' or 'transport' account - all belong to the criminals"
+  },
   {
    "d": "2026-12-17",
    "c": "de",
@@ -2073,43 +2131,8 @@
   },
   {
    "d": "2026-12-16",
-   "c": "world",
-   "t": "Fake Christmas giveaway sites use the names of Walmart, Sam's Club, M&S Food, SuperValu, Eurospin and Arcor (e.g. walmart-noelpack.com, msfoodsantapack.com, urospinxmas.com) - check promotions only on the store's official site"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "world",
-   "t": "Trezor crypto wallet buyers: order data of 114,133 customers leaked from delivery partner Skladon; phishing texts and calls use your real name and wallet model - Trezor never texts or calls about orders, never share the recovery phrase"
-  },
-  {
-   "d": "2026-12-16",
    "c": "de",
    "t": "Neubrandenburg police (Roebel/Mueritz, Germany): fake police officers call people over 70, claim burglary gangs are active or that they received counterfeit money, and want cash, jewellery or bank cards with PIN handed over for safekeeping"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "ru",
-   "t": "Russia (VladNews): messenger messages posing as medical staff say they are checking patient cards and your height and weight are missing; if you ask which clinic it is, they send a phishing link"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "se",
-   "t": "Sweden (Nyheter STO): SMS posing as OKQ8 about a rental car gets you to call a number and use your BankID (65,000 kronor lost); other fake SMS from 'Trafikmyndigheten' tell you to have your vehicle checked - do not click or call"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "es",
-   "t": "Imserso (Spain): callers posing as staff of the seniors' holiday programme cite a problem with your trip and ask for bank details - Imserso never asks for bank data by phone, WhatsApp or SMS"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "es",
-   "t": "INCIBE and Banco de Espana (Spain): fake buyers on Wallapop move sellers to WhatsApp or email and send links to copied Wallapop pages or pose as its support to 'confirm' a sale and take card or bank data"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "es",
-   "t": "Spain: hijacked WhatsApp accounts message the owner's family, friends and work groups asking for 5 or 10 euros by Bizum for a share in a Christmas lottery ticket that does not exist - call the organiser first"
   },
   {
    "d": "2026-12-16",
@@ -2120,11 +2143,6 @@
    "d": "2026-12-16",
    "c": "at",
    "t": "Salzburg police (Austria): fake buyer on an online sales platform sends the seller to a supposed payment service asking for account details and PIN; a seller lost more than 10,000 euros"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "br",
-   "t": "Piaui police (Brazil): WhatsApp and email alerts say a Bolsa Familia recipient's bank account will be blocked within four days over tax issues; the link uses the Sisbajud name and opens a fake site that steals bank data"
   },
   {
    "d": "2026-12-16",
@@ -2150,21 +2168,6 @@
    "d": "2026-12-16",
    "c": "at",
    "t": "Feratel booking system breach (Austria): since 13 December guests get WhatsApp messages that use their real holiday booking details and ask them to pay or 'confirm' the booking via a link - check with the accommodation on its known number"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "ae",
-   "t": "UAE embassy in Beirut: suspicious messages and phone calls claiming to come from the embassy or its staff ask for money transfers - its services run only through official verified channels"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "br",
-   "t": "Amazonprev (Amazonas state pension fund, Brazil): WhatsApp profiles and calls, one named 'Fabio Santos', pose as the fund or its director, threaten to suspend benefits unless you do 're-registration and proof of life', or offer payroll loans, and ask for passwords or app installs"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "br",
-   "t": "Canaa dos Carajas city (Para, Brazil): fake WhatsApp with the name and photo of the vice-mayor sells cheap building, electrical and plumbing materials, demands payment up front, then sends you to a shop to collect goods that were never ordered"
   },
   {
    "d": "2026-12-16",
