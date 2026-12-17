@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-17T12:27",
+ "version": "2026-12-17T13:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1229,7 +1229,8 @@
   "長期間未認証です。すぐに本人確認を行ってください",
   "datenaktualisierung 2026 für ihr bks-konto",
   "ihre kontaktdaten bei der bks bank kurz zu bestätigen",
-  "ihr firmenkonto wurde mit ihrem neuen betrieb verknüpft"
+  "ihr firmenkonto wurde mit ihrem neuen betrieb verknüpft",
+  "giảm 50% nếu nộp phạt sớm"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1488,7 +1489,19 @@
   "kanyetickets.net",
   "dakdekker-oisterwijk.nl",
   "elektriciendongen.nl",
-  "loodgieter-hilvarenbeek.nl"
+  "loodgieter-hilvarenbeek.nl",
+  "primuskred.de",
+  "prkred.de",
+  "primskred.de",
+  "priemuskred.de",
+  "schaffner-partner.com",
+  "leinegroup.org",
+  "finoafx.com",
+  "evo-finance.net",
+  "evo-finance.com",
+  "evo-finances.com",
+  "dance-kids-vote2026.xyz",
+  "childrens-competition-md.online"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1523,6 +1536,66 @@
   "3989347680"
  ],
  "recent": [
+  {
+   "d": "2026-12-17",
+   "c": "de",
+   "t": "BaFin (Germany) warned on 17 December about loan offers on primuskred.de, prkred.de, primskred.de and priemuskred.de: the 'Kreditlizenz' shown there, supposedly issued by the Bundesbank, is a forgery - do not apply or pay anything"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "de",
+   "t": "BaFin (Germany) warned on 17 December about 'Schaffner & Partner A.G.' (schaffner-partner.com and emails from info@ that domain): overnight and fixed-term deposits offered without a licence - do not transfer money"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "de",
+   "t": "BaFin (Germany) warned on 17 December about leinegroup.org: unlicensed financial services misusing the identity of the real Leine Leasing Service GmbH (Elztal), which has no connection to the site"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "de",
+   "t": "BaFin (Germany) warned on 17 December about 'Finoa FX' (Frankfurt address, site finoafx.com): unlicensed crypto, forex and CFD trading misusing the name of the real Finoa GmbH; asking for tax or fees before a payout is a red flag"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "de",
+   "t": "Germany (law firm warning, 17 December): fake trading platform 'Evo-Finance' (evo-finance.net, evo-finance.com, evo-finances.com) lures through social media ads and calls, shows invented profits and pushes for more transfers"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "de",
+   "t": "Recklinghausen police (Germany): caller posing as a bank employee says the cash you keep at home is probably counterfeit; a man comes to 'check' it and takes the money, bank card and PIN"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "de",
+   "t": "Greven police (Germany): caller posing as a bank employee says he stopped several scheduled transfers from your account, then has you make transfers yourself to an unknown account - hang up and call your bank"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "de",
+   "t": "Reutlingen and Wittlich police (Germany): shock calls from a fake police officer and 'judge' say a relative caused a fatal accident and demand cash or gold as bail, collected at your door - hang up and call the relative"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "at",
+   "t": "Austrian police before Christmas: SMS, emails and calls pose as booking platforms, parcel services or banks and ask for a small payment or data through a link to a fake site - never enter card details or TANs there"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "pl",
+   "t": "CERT Polska (Poland): SMS, email and messenger messages posing as DHL, InPost, DPD or Poczta Polska say the parcel address is incomplete and give about three hours to fix it; the form then asks for a redelivery fee and card details"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "world",
+   "t": "Silent Push ('Pointe Fisher'): a WhatsApp message from someone you know asks you to vote for a friend's daughter in a ballet contest; the 'vote verification' asks for your phone number and a pairing code that links the attacker to your WhatsApp"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "world",
+   "t": "Phishing links that start at the genuine Microsoft sign-in page, also planted in customer support cases, redirect to a malicious page or ask you to enter a device code, which gives the attacker your account - never enter a code you did not request"
+  },
   {
    "d": "2026-12-17",
    "c": "at",
@@ -2095,16 +2168,6 @@
   },
   {
    "d": "2026-12-16",
-   "c": "pl",
-   "t": "Poland (info112.pl): emails posing as streaming or music services such as Spotify say a payment was rejected or the subscription is about to expire and link to a copied site asking for your card details"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "us",
-   "t": "Grant County Sheriff (Washington State), after cases in Idaho: an unexpected SIM card with invoices arrives by post because someone opened a wireless account in your name - do not activate it or scan the QR codes, contact the provider via its official site"
-  },
-  {
-   "d": "2026-12-16",
    "c": "at",
    "t": "Watchlist Internet (Austria): two phishing mails posing as DenizBank - one says your credit card stops working from 15 December and the account is blocked unless you update within 24 hours ('Hier bestätigen'), the other has a 'Nachricht öffnen' button to steal your banking login"
   },
@@ -2137,56 +2200,6 @@
    "d": "2026-12-16",
    "c": "de",
    "t": "Osthessen police (Breitenbach, Germany): caller posing as a bank employee says an older person's bank card is defective; two people come to the door to 'exchange' it, then withdraw cash"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "it",
-   "t": "CERT-AgID (Italy): emails posing as the Polizia Postale and Europol attach a fake court summons about child abuse offences, demand a reply within 72 hours and threaten arrest, to steal data or extort money"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "uk",
-   "t": "Grantham police (Lincolnshire, UK): more calls from fake police officers who say a relative is in custody and get people to withdraw thousands of pounds in cash"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "ru",
-   "t": "Russian Interior Ministry: besides the 'safe account', scammers now tell people to move money to a 'declaration', 'secret', 'reserve', 'special', 'transport' or 'cryptocurrency' account - all belong to the criminals"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "tr",
-   "t": "Erzincan police (Turkey): fake scholarship sites and 'Burs kazandınız' messages imitate public bodies and foundations and ask students for e-Devlet passwords, bank details, SMS codes and an 'activation' fee"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "tr",
-   "t": "Turkey (Takvim): copied hotel and restaurant sites take deposits for New Year's Eve stays, and messages say you won a New Year draw but must first pay cargo or customs fees"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "world",
-   "t": "PCrisk: email 'New File Shared via ... Portal' with the subject 'Action Required - Please Confirm to Continue' says an encrypted document expires in 48 hours; the 'Open Document' button opens a fake login page"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "world",
-   "t": "Researchers: fake 'I am human' checks on hacked websites tell Windows users to paste a command into a terminal; it installs malware (SnappyClient) that steals saved passwords and cookies within minutes"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "world",
-   "t": "PCrisk: email 'You Have Won' claims $600,000 from a Western Union 175th Annual Anniversary draw and asks you to send bank details to a 'transferring manager' - Western Union runs no prize draws"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "za",
-   "t": "PCrisk: email posing as the South African Revenue Service (SARS), 'Legal Notice Regarding Your Account', attaches a PDF demanding R12,100 by 23 December to avoid legal action, paid to private bank accounts"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "ca",
-   "t": "Prince Edward County OPP (Ontario, Canada): callers posing as the fire department tell businesses that a fire inspection will take place - check with the real fire department before agreeing to anything"
   },
   {
    "d": "2026-12-16",
