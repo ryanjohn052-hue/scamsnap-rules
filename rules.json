@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-17T08:31",
+ "version": "2026-12-17T09:22",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1223,7 +1223,8 @@
   "医療費控除（最大200万円）・高額療養費の申請受付のご案内",
   "tăng mức phạt nếu không thực hiện trong 48 giờ",
   "本日中に200を準備します",
-  "受給対象者」５名、あなたが４人目"
+  "受給対象者」５名、あなたが４人目",
+  "there is a warrant for your arrest for missed jury duty"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -2272,108 +2273,110 @@
   "في حسابك من مؤسسة التأمين الوطني - مخصصات الأولاد لشهر",
   "geben sie diese tan an niemanden weiter.",
   "geben sie diesen code niemals weiter, auch nicht an ing-mitarbeite",
-  "geben sie diesen code niemals an dritte weiter."
+  "geben sie diesen code niemals an dritte weiter.",
+  "td will never call or text you to ask for this code",
+  "the end of year prizegiving starts at"
  ],
  "qa": [
   {
-   "t": "שלום דנה, ביטוח לאומי אישר לך מסלול פיצויים מיוחד. יש למלא פרטים אישיים ומספר תעודת זהות בקישור: https://btl-pitzuy.info",
+   "t": "ביטוח לאומי: אושרו לך 5 שעות סיעוד נוספות או 1,200 ש\"ח בחודש. כדי להפעיל את הזכאות שלח לנו שם וטלפון של איש הקשר הקרוב ומספר תעודת זהות",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "מדברים ממחלקת ההונאות של בנק הפועלים. מישהו מנסה למשוך 6,200 ש\"ח מחשבונך. הקרא לנו את הקוד שקיבלת עכשיו בסמס כדי לעצור את המשיכה",
+   "t": "Здравствуйте, это Битуах Леуми. Вам положено ещё пять часов ухода или 1200 шекелей. Сообщите имя и телефон вашего доверенного лица и номер теудат зеут, чтобы оформить",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "This is Sgt. Miller, county jail. Due to overcrowding your son is eligible for early release tonight. Send $900 for the ankle monitor by Zelle and I will process it.",
+   "t": "الشرطة الإسرائيلية: سُجلت باسمك مخالفة سير بقيمة 250 شيكل. ادفع الآن لتجنب الغرامة: https://shurta-mukhalafa.com",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "እማ፣ ይህ አዲሱ ቁጥሬ ነው፣ ስልኬ ተሰበረ። ዛሬ በአስቸኳይ 1,800 ሰቅል በፔይቦክስ ላኪልኝ",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "Commerzbank: Bitte aktualisieren Sie photoTan bis zum 17.12.2026. Das Sicherheitsupdate ist verpflichtend. Konto jetzt prüfen: https://commerz-phototan-update.com",
+   "e": "scam",
+   "c": "DE"
+  },
+  {
+   "t": "This is Sergeant Brown with the police department. There is a warrant for your arrest for missed jury duty. Pay $1,500 today to clear it or a deputy will come to your home.",
    "e": "scam",
    "c": "US"
   },
   {
-   "t": "This is Inspector Roy from Canada Post security. A suspicious package in your name was intercepted. Do not tell anyone. You must deposit your savings at a Bitcoin kiosk to keep them safe.",
+   "t": "Hi Mam, dropped my phone down the toilet, this is my new number. Can you text me back on WhatsApp? I need to pay a bill today",
+   "e": "scam",
+   "c": "IE"
+  },
+  {
+   "t": "Manitoba Hydro: a refund payment of $142.75 is waiting for you. Fill in the form with your credit card details to receive it: https://mbhydro-refund.com",
    "e": "scam",
    "c": "CA"
   },
   {
-   "t": "Hi, I am your Australia Post driver. I could not find a safe place to leave your parcel. Please arrange redelivery here: https://auspost-driver.com",
-   "e": "scam",
+   "t": "ישראכרט: אושרה עסקה בסך 318.50 ש\"ח בשופרסל דיל בתאריך 16.12. אם לא ביצעת את העסקה, פנה למספר שעל גב הכרטיס.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "Почта Израиля: посылка RU445566778IL ждёт вас в отделении Ашдод до 30.12. Возьмите с собой удостоверение личности.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "التأمين الوطني: تم تحويل مخصصات الأولاد لشهر 12 إلى حسابك البنكي.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "የቢት መግቢያ ኮድዎ 518302 ነው። ለማንም አያጋሩ።",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "Ihr PostFinance Code lautet 407715. Geben Sie ihn niemandem weiter, auch nicht unseren Mitarbeitenden.",
+   "e": "legit",
+   "c": "CH"
+  },
+  {
+   "t": "Your TD verification code is 715503. TD will never call or text you to ask for this code.",
+   "e": "legit",
+   "c": "CA"
+  },
+  {
+   "t": "Barclays: did you just try to spend £212.00 at CURRYS? Reply Y if this was you or N if not.",
+   "e": "legit",
+   "c": "GB"
+  },
+  {
+   "t": "קיבלת 120 ש\"ח מנועה בביט. הכסף כבר בחשבון הבנק שלך.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "אפשר לדבר רגע? זה חשוב",
+   "e": "unclear",
+   "c": "IL"
+  },
+  {
+   "t": "Können Sie mich bitte heute noch zurückrufen?",
+   "e": "unclear",
+   "c": "DE"
+  },
+  {
+   "t": "Please call me back when you get this, thanks",
+   "e": "unclear",
    "c": "AU"
   },
   {
-   "t": "Ihr aktueller Rentenbescheid – Neuberechnung abgeschlossen (2 847,36 €). Auszahlung jetzt veranlassen: https://rentenversicherung-auszahlung.com",
-   "e": "scam",
-   "c": "DE"
-  },
-  {
-   "t": "Мама, привет, это мой новый номер, старый телефон разбился. Переведи пожалуйста 2400 шекелей через PayBox, мне нужно сегодня заплатить",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "مرحبا، معك قسم الأمن في بنك هبوعليم. في محاولة سحب من حسابك، أعطني الرمز الذي وصلك برسالة الآن حتى نوقف العملية",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "קוד האימות שלך לביט הוא 730418. אין למסור את הקוד לאף אחד, גם לא לנציג ביט.",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "בנק מזרחי טפחות: משכורת בסך 11,240.00 ש\"ח נכנסה לחשבונך בתאריך 10.12.",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "Битуах Леуми: пособие на детей за декабрь зачислено на ваш банковский счёт 20.12.",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "بنك لئومي: رمز الدخول الخاص بك هو 559032. لا تعطِ هذا الرمز لأي شخص، البنك لن يطلبه منك.",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "ባንክ ሃፖአሊም፡ የመግቢያ ኮድዎ 401927 ነው። ይህን ኮድ ለማንም አይስጡ።",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "Ihr DKB Code für die Anmeldung lautet 731905. Teilen Sie den Code mit niemandem.",
-   "e": "legit",
-   "c": "DE"
-  },
-  {
-   "t": "Chase Fraud Alert: Did you attempt a $84.12 purchase at TARGET with card ending 4471? Reply YES or NO.",
-   "e": "legit",
-   "c": "US"
-  },
-  {
-   "t": "Lloyds Bank: your one-time code is 339201. Do not share this code with anyone, not even our staff.",
-   "e": "legit",
-   "c": "GB"
-  },
-  {
-   "t": "היי, שמרת את המספר שלי?",
+   "t": "مرحبا، ممكن تتصل فيي ضروري؟",
    "e": "unclear",
    "c": "IL"
-  },
-  {
-   "t": "مرحبا، مين معي؟",
-   "e": "unclear",
-   "c": "IL"
-  },
-  {
-   "t": "Ruf mich bitte zurück, es ist wichtig",
-   "e": "unclear",
-   "c": "DE"
-  },
-  {
-   "t": "Are you around? Need to ask you something",
-   "e": "unclear",
-   "c": "GB"
   }
  ],
  "extraRules": [
