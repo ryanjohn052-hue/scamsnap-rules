@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-17T09:22",
+ "version": "2026-12-17T09:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1224,7 +1224,8 @@
   "tăng mức phạt nếu không thực hiện trong 48 giờ",
   "本日中に200を準備します",
   "受給対象者」５名、あなたが４人目",
-  "there is a warrant for your arrest for missed jury duty"
+  "there is a warrant for your arrest for missed jury duty",
+  "извините, уже не нужно, переведите деньги на другой счет"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1514,6 +1515,16 @@
  "recent": [
   {
    "d": "2026-12-17",
+   "c": "kz",
+   "t": "Kazakhstan police: emotional social media and city-group posts say a relative is in hospital after surgery in another city and ask you to bring food, send you money in advance, then say it is no longer needed and ask you to transfer it to another account - that makes you a money mule"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "it",
+   "t": "Bra and Fasano municipalities (Italy): fake SMS and chat messages in the Comune's name ask you to call a number urgently (in Fasano a premium-rate 893 number) - the numbers are not the municipality's, use only its official contacts"
+  },
+  {
+   "d": "2026-12-17",
    "c": "th",
    "t": "Thailand police (CIB): SMS ahead of New Year says you received a New Year gift, prize or special privilege and links to a fake site asking for ID number, bank details, passwords or OTP codes, or a fee to claim the prize"
   },
@@ -1696,11 +1707,6 @@
    "d": "2026-12-16",
    "c": "us",
    "t": "FedEx delivery texts and calls (USA): tell you to visit fedexph.com by 21 December to verify your order or delivery information - the official site is fedex.com"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "ky",
-   "t": "Cayman Islands police: FedEx delivery payment scam is circulating - do not pay through links in messages, check with the courier directly"
   },
   {
    "d": "2026-12-16",
@@ -2016,11 +2022,6 @@
    "d": "2026-12-16",
    "c": "br",
    "t": "Piaui police (Brazil): WhatsApp and email alerts say a Bolsa Familia recipient's bank account will be blocked within four days over tax issues; the link uses the Sisbajud name and opens a fake site that steals bank data"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "it",
-   "t": "Comune di Fasano (Brindisi, Italy): fake SMS in the municipality's name ask for urgent contact on a number starting 893, which is premium-rate - the municipality did not send them"
   },
   {
    "d": "2026-12-16",
