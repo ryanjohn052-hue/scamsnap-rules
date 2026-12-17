@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-18T00:27",
+ "version": "2026-12-18T01:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1562,7 +1562,8 @@
   "finanzonline-gv1.cc",
   "jetzt-beantragen.net",
   "einlosen-ra.vip",
-  "omaposti-service.com"
+  "omaposti-service.com",
+  "digitalasset-guard.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1598,6 +1599,21 @@
   "3989349158"
  ],
  "recent": [
+  {
+   "d": "2026-12-17",
+   "c": "ca",
+   "t": "Langley RCMP (British Columbia, Canada): after calls showing the detachment's number, scammers now send emails, some with links, from addresses made to look like those of its officers - neither the caller ID nor the address is proof"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "pa",
+   "t": "Panama foreign ministry: people posing as officials of the Ministry of the Presidency contact embassies and diplomats by messaging app, phone or unofficial email and ask for 'humanitarian aid', donations or money"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "ch",
+   "t": "Swiss cyber police (cybercrimepolice.ch) put the online platform digitalasset-guard.com on its warning list of suspicious platforms on 17 December after user reports - do not pay in or send personal data"
+  },
   {
    "d": "2026-12-17",
    "c": "us",
@@ -2332,21 +2348,6 @@
    "d": "2026-12-17",
    "c": "hk",
    "t": "Hong Kong: concert ticket seller on Threads moves you to WhatsApp; fake ticketing-platform emails from a look-alike domain (an 'i' in place of an 'l') say the transfer failed, then demand 'deposit' and 'verification' fees before any refund - over HK$660,000 lost"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email posing as Matsui Securities says passkey login is now mandatory and losses may not be compensated without it; sent from jialingzuwu.cfd and leads to lvshuyun.cfd, not the official matsui.co.jp"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email posing as PayPay says the web statement service ends this month and offers 5,000 points for moving to the app; the link goes to cifrcore.com"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email posing as the Hojyokin Portal subsidy site says a medical refund of 31,833 yen is unclaimed and will lapse after the deadline; leads to rosneftoil.com"
   }
  ],
  "safePhrases": [
