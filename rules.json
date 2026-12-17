@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-17T17:32",
+ "version": "2026-12-17T18:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1237,7 +1237,10 @@
   "bestätigung der aktualisierten datenschutzbestimmungen im oberbank-portal",
   "eine kurze bestätigung im portal genügt, damit ihr zugang weiterhin uneingeschränkt verfügbar bleibt",
   "easybank: bitte bestätigen sie ihre mobilfunknummer",
-  "ihnen winkt ein rossmann-gutschein im wert von 500"
+  "ihnen winkt ein rossmann-gutschein im wert von 500",
+  "ihr chatgpt plus wird in 24 stunden gesperrt",
+  "klimabonus 2026 antrag noch einreichbar",
+  "ха-ха-ха, посмотри, как тебя записали"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1546,7 +1549,13 @@
   "multinfo.shop",
   "service-authsys.com",
   "hilfe-at24.com",
-  "top-chancen247.de"
+  "top-chancen247.de",
+  "chatgpt-openai.one",
+  "terass3.site",
+  "energie-bonus.com",
+  "finanzonline-gv1.cc",
+  "jetzt-beantragen.net",
+  "einlosen-ra.vip"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1581,6 +1590,61 @@
   "3989347680"
  ],
  "recent": [
+  {
+   "d": "2026-12-17",
+   "c": "de",
+   "t": "ChatGPT users (Germany and worldwide, verbraucherschutz.com): emails posing as OpenAI say your payment failed or 'Ihr Chatgpt PLUS wird in 24 Stunden gesperrt'; the button leads via Google links or chatgpt-openai.one to a page that steals passwords and payment details"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "de",
+   "t": "Iserlohn police (Germany): WhatsApp messages from your daughter's real but hijacked account ask for an instant transfer, here to Italy; accounts are taken over through links asking you to join a vote - check by phone and look at 'Verknüpfte Geräte'"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "de",
+   "t": "North Hesse police (Neukirchen, Homberg, Melsungen, Germany): callers or visitors posing as bank staff say unauthorised transactions must be stopped and your bank card checked, then take the card and PIN; one collector claimed to be a plainclothes policeman"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "de",
+   "t": "Osnabrueck police (Germany): Russian-speaking 'lawyer' says your daughter badly injured a child and needs cash; days later fake bank employees call the same victim about a loan in his name and demand more cash to 'reverse' it"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "kz",
+   "t": "Kazakhstan: message 'Ха-ха-ха, посмотри, как тебя записали' links to a fake service showing how others saved your number; the link hijacks your account, which is then used to ask your contacts for urgent loans"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "Randolph County (North Carolina, USA): 'reply trap' texts from unknown numbers look sent to the wrong person (e.g. asking if dinner tomorrow is still on); any reply confirms your number is active and brings more scams - do not answer, block"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "uk",
+   "t": "Derry and Strabane police (Northern Ireland): fake texts and emails say a fee must be paid before your parcel can be delivered; the link steals personal and bank details - check in the delivery company's own app or site"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "sk",
+   "t": "Slovak police: emails and messages before Christmas ask for a few euros for a domain, service, parcel delivery or gift voucher; the link opens a fake payment gateway that takes your card details and the SMS or banking-app code"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "vn",
+   "t": "Nghe An police (Vietnam): fake Zalo account with a friend's name and photo has you call the real friend on speaker about a loan, under a false pretext, so the request sounds genuine, then diverts the money to another account"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email posing as the JCB campaign office says you won a pair of Universal Studios Japan tickets and must enter a code by 20 December 23:59 to collect them via Lawson Ticket - check on JCB's own site, not through the button"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "se",
+   "t": "Sweden (Stenungsund): second victim, about 90,000 kronor, of SMS posing as OKQ8 about a rental car you never booked; the person answering the number gets you to use your BankID - do not call the number in the SMS"
+  },
   {
    "d": "2026-12-17",
    "c": "at",
@@ -2275,61 +2339,6 @@
    "d": "2026-12-16",
    "c": "th",
    "t": "Thai government: overseas job offers (farm work, welding, cooking, IT) at over 100,000 baht a month with free flights on tourist visas; families say men were sent to Russia and made to sign military contracts in Russian"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "de",
-   "t": "Bonn police (Germany): rising number of cases - callers posing as staff of your own bank cite a fraud wave or a recent Sparkasse break-in, get your PIN by phone, then a 'colleague' collects your bank and credit cards at home"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "at",
-   "t": "bank99 (Austria): callers posing as bank staff or retailer support claim they must protect your money or cancel an order and push you to approve payments; fake buyers on resale platforms and 'data must be updated' messages link to fake bank pages"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "de",
-   "t": "Hochsauerland police (Arnsberg, Germany): man in a supermarket car park collects for a 'children's aid organisation', insists on card payment by phone and PIN; 1,000 euros was charged instead of the agreed 5 - never enter your PIN on a stranger's phone"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "de",
-   "t": "Steinfurt police (Emsdetten, Germany): 'American working in Southeast Asia' met on a social network moves to WhatsApp, then asks for customs fees because his account is 'frozen' and later for medicine money - never send money to someone you only know online"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "de",
-   "t": "Leer police (Germany): dating-portal contact leads to a cybertrading platform showing large fake profits; when you try to withdraw, it demands a six-figure sum in extra 'fees or interest' - never pay to get your own money out"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "de",
-   "t": "RESCH law firm (Germany): warns of 'Bavelta KI' AI-trading sites (baveltaai.com, bavelta.com, bavelta-ki.com, baveltaki.org) asking a 250-euro minimum deposit, promising 500-1,500 euros a day and using politicians' and billionaires' names as fake endorsements"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "de",
-   "t": "Neubrandenburg police (Roebel/Mueritz, Germany): fake police officers call people over 70, claim burglary gangs are active or that they received counterfeit money, and want cash, jewellery or bank cards with PIN handed over for safekeeping"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "at",
-   "t": "Upper Austria criminal police (LKA): new wave of phone calls posing as police officers or doctors, mainly to older people, who hand over money and valuables - hang up and call the police yourself"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "at",
-   "t": "Salzburg police (Austria): fake buyer on an online sales platform sends the seller to a supposed payment service asking for account details and PIN; a seller lost more than 10,000 euros"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "de",
-   "t": "BaFin (Germany) warned on 16 December about the unknown operators of kronhorst.com, kronhorst-kredit.de and kronhorst-online.de ('Kronhorst Kredit GmbH', allegedly in Munich), suspected of offering loans without a licence - pay nothing in advance and send no ID copies"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "de",
-   "t": "Duesseldorf police (Germany): 'Ghost Pairing' - fraudulent links in messages connect the scammer's device to your WhatsApp, often unnoticed; they then write to your contacts as you, claim a financial emergency and ask for money - check your linked devices"
   }
  ],
  "safePhrases": [
