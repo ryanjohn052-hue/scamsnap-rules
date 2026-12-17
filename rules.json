@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-17T10:56",
+ "version": "2026-12-17T11:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1226,7 +1226,9 @@
   "受給対象者」５名、あなたが４人目",
   "there is a warrant for your arrest for missed jury duty",
   "извините, уже не нужно, переведите деньги на другой счет",
-  "長期間未認証です。すぐに本人確認を行ってください"
+  "長期間未認証です。すぐに本人確認を行ってください",
+  "datenaktualisierung 2026 für ihr bks-konto",
+  "ihre kontaktdaten bei der bks bank kurz zu bestätigen"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1481,7 +1483,8 @@
   "farmont-estate.com",
   "huuba.jp",
   "cifmarkets.vip",
-  "btambb.com"
+  "btambb.com",
+  "kanyetickets.net"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1516,6 +1519,36 @@
   "3989347680"
  ],
  "recent": [
+  {
+   "d": "2026-12-17",
+   "c": "de",
+   "t": "Saalfeld police (Bad Lobenstein, Tanna, Wurzbach, Germany): wave of calls on 16 December from fake police officers who cite break-ins nearby and say they must secure an older person's cash and valuables; one victim handed over 2,000 euros and a credit card - hang up"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "at",
+   "t": "Wattens (Tyrol, Austria): caller says your son is seriously ill and needs an expensive medicine, then puts on a fake doctor and a 'son'; a courier collects cash and gold jewellery - hang up and call your son on his usual number"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "ch",
+   "t": "Bern cantonal police (Switzerland): ongoing wave of callers posing as bank security, police or Fedpol staff cite suspicious transactions and tell you to withdraw cash for a 'counterfeit check', use a 'Sicherheitskonto', buy vouchers or pay into a crypto ATM"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "at",
+   "t": "BKS Bank customers (Austria, via Mimikama): email 'Datenaktualisierung 2026 für Ihr BKS-Konto' asks you to confirm your contact details; its button opens a fake bank login page - open your bank only by typing its address or in its app"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "vn",
+   "t": "Vietnam cybersecurity department: repeated missed calls ('nhay may') from prefixes 022, 024 or 059 hang up after seconds or stay silent to find active numbers; calling back may cost money or expose your data - do not call back or share an OTP"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "mx",
+   "t": "Nayarit cyber police (Mexico): fake online shops with very low prices copy well-known stores such as Liverpool with small changes in the name, for example zeros instead of the letter o - check the address before entering card details"
+  },
   {
    "d": "2026-12-17",
    "c": "kz",
@@ -1689,17 +1722,7 @@
   {
    "d": "2026-12-16",
    "c": "us",
-   "t": "Allegany County C3I (Maryland): callers posing as local or federal police say your money is at risk and must move to a 'protective' account, or tell you to package cash and leave it at a business or mail it out of state"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "us",
    "t": "MidAmerican Energy customers (USA): caller says a payment was not received and power will be cut the same day unless you pay now by prepaid card, wire or gift card - hang up and call the number on your bill"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "us",
-   "t": "Appleton police (Wisconsin): calls spoof the department's real non-emergency number on caller ID - do not trust caller ID, share no personal or financial information, call the police back yourself"
   },
   {
    "d": "2026-12-16",
@@ -1710,11 +1733,6 @@
    "d": "2026-12-16",
    "c": "us",
    "t": "Amazon recall robocall (USA): 'urgent notice' says an item you bought is recalled over safety and sends you to amzkht.com for a full refund - check only in your Amazon account"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "tt",
-   "t": "Trinidad and Tobago Police (TTPS): video calls with someone who looks like the Commissioner of Police, then a text, tell officers they were selected for promotion and must keep it confidential - completely false; end the call and share nothing"
   },
   {
    "d": "2026-12-16",
@@ -1743,18 +1761,8 @@
   },
   {
    "d": "2026-12-16",
-   "c": "ar",
-   "t": "Nueve de Julio city (Buenos Aires, Argentina): calls and messages posing as a non-existent \"Agencia de Recaudación Municipal\" - the city tax office has no messaging service and only writes to the email you registered; do not reply or open links"
-  },
-  {
-   "d": "2026-12-16",
    "c": "sa",
    "t": "Saudi Arabia: fake links and sites copy the Ehkaam (إحكام) real-estate ownership platform to get personal data - the official site is ehkaam.sa; check the address before logging in"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "us",
-   "t": "Chadbourn police (North Carolina): caller posing as the local police chief says you are a victim of identity theft and asks for financial information - police never call to ask for bank details or Social Security numbers"
   },
   {
    "d": "2026-12-16",
@@ -1935,11 +1943,6 @@
    "d": "2026-12-16",
    "c": "pl",
    "t": "Poland (Glos Pomorza): mass SMS posing as a courier say a parcel is held or could not be delivered and ask for a small top-up (1.99 zloty); the link steals card and bank logins or installs malware - check only in the carrier's own app"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "us",
-   "t": "Priest River police (Idaho, USA): caller says a package was delivered to you by mistake and asks you to send it on or pay to have it forwarded; others pose as officers demanding bail or work-release money - hang up and call the agency yourself"
   },
   {
    "d": "2026-12-16",
