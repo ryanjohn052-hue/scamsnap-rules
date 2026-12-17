@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-17T03:36",
+ "version": "2026-12-17T04:36",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1218,7 +1218,9 @@
   "bit.ly/2026police",
   "受取期限を過ぎると還付金が失効し、再支給ができなくなります",
   "お支払いいただいた医療費のうち、還付対象の金額が未請求のままです",
-  "確認が完了次第、ゴールドカードのご利用を順次再開させていただきます"
+  "確認が完了次第、ゴールドカードのご利用を順次再開させていただきます",
+  "再送：期限内に確認できない場合、資格を取り消します",
+  "医療費控除（最大200万円）・高額療養費の申請受付のご案内"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1459,7 +1461,12 @@
   "fedexph.com",
   "amzkht.com",
   "elecx.de",
-  "quimbyhenry-pp.com"
+  "quimbyhenry-pp.com",
+  "cocoaeoran.com",
+  "ynskxw.com",
+  "viaverne.com",
+  "lzszyddc.com",
+  "tdrhjkcy.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1494,6 +1501,36 @@
   "3989347680"
  ],
  "recent": [
+  {
+   "d": "2026-12-17",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email posing as the Kyokai Kenpo health insurer says a dependant's insurance will be cancelled unless you confirm in time; sent from ynskxw.com, leads to cocoaeoran.com and carries an attachment - do not open it"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "il",
+   "t": "Israel (HaifaRu reader report): Russian-speaking caller posing as Bituach Leumi offers five extra care hours or about 1,200 shekels, then presses for the name and phone of your trusted contact or relative; a second caller repeats it - hang up and call the institute yourself"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ca",
+   "t": "Guelph police (Ontario, Canada): callers posing as the RCMP who already know personal details say they are investigating a cryptocurrency data breach and ask you to help; one man may have lost $32,000 - hang up and call the police yourself"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ru",
+   "t": "Russia (EADaily): fake ticket offices and theatres say a New Year show was moved and send an 'instant refund' link that empties your card; fake channels also sell last-minute tickets or raffle Kremlin show invitations to get card data or SMS codes"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email posing as the Hojyokin Portal subsidy site invites you to apply for a medical expense deduction of up to 2 million yen and high-cost medical benefits; sent from and leading to viaverne.com"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "jp",
+   "t": "Japan (fraudnavi): emails posing as Seven-Eleven's 7NOW app offer free points for logging in or spinning a roulette; sent from lzszyddc.com and tdrhjkcy.com, not the official service"
+  },
   {
    "d": "2026-12-17",
    "c": "hk",
@@ -1552,11 +1589,6 @@
   {
    "d": "2026-12-16",
    "c": "us",
-   "t": "Madison Parish Sheriff (Louisiana): scam calls display the sheriff's office's real number - hang up and call the office back yourself"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "us",
    "t": "FedEx delivery texts and calls (USA): tell you to visit fedexph.com by 21 December to verify your order or delivery information - the official site is fedex.com"
   },
   {
@@ -1603,11 +1635,6 @@
    "d": "2026-12-16",
    "c": "es",
    "t": "Puente Genil local police (Cordoba, Spain): a man in the street claims to have just found a lot of cash and offers to share it, while a second 'stranger' urges you to join - you end up losing your own money or belongings"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "it",
-   "t": "Comune di Desio (Monza, Italy): SMS in the municipality's name ask for prompt contact about urgent communications on a number starting 893 - the municipality says do not reply, do not call and give no personal data"
   },
   {
    "d": "2026-12-16",
@@ -1972,11 +1999,6 @@
   {
    "d": "2026-12-16",
    "c": "us",
-   "t": "Black Hawk County Sheriff (Iowa): callers say you missed jury duty and tell you to withdraw cash and pay to resolve it - court officials never ask for cash by phone"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "us",
    "t": "Grant County Sheriff (Washington State), after cases in Idaho: an unexpected SIM card with invoices arrives by post because someone opened a wireless account in your name - do not activate it or scan the QR codes, contact the provider via its official site"
   },
   {
@@ -2018,11 +2040,6 @@
    "d": "2026-12-16",
    "c": "it",
    "t": "CERT-AgID (Italy): emails posing as the Polizia Postale and Europol attach a fake court summons about child abuse offences, demand a reply within 72 hours and threaten arrest, to steal data or extort money"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "it",
-   "t": "Vercelli area municipality (Italy): SMS asks you to contact 'the Comune' urgently on +39 893 47585 - a premium-rate number; the municipality did not send it, do not call"
   },
   {
    "d": "2026-12-16",
@@ -2122,22 +2139,12 @@
   {
    "d": "2026-12-16",
    "c": "us",
-   "t": "West Hollywood Sheriff's Station (California): multiple reports of callers posing as law enforcement officers to get money or personal data, possibly with a spoofed caller ID - deputies never demand payment by phone"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "us",
    "t": "Lavonia police (Georgia), about a nationwide trend: an unordered package with trash or a random item contains a QR code that opens a fake site stealing personal data - do not scan it"
   },
   {
    "d": "2026-12-16",
    "c": "kz",
    "t": "Kazakhstan Interior Ministry: fake accounts copying event organisers sell invalid e-tickets to children's New Year shows, and sellers offer last-minute tours or discounted gifts, take a prepayment to a personal account and vanish"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "jp",
-   "t": "Yamanashi police (Japan): caller posing as a police officer and then a prosecutor gave instructions to a man in his 60s in Minami-Alps, who lost 66 million yen"
   },
   {
    "d": "2026-12-16",
