@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-17T05:32",
+ "version": "2026-12-17T06:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1220,7 +1220,8 @@
   "お支払いいただいた医療費のうち、還付対象の金額が未請求のままです",
   "確認が完了次第、ゴールドカードのご利用を順次再開させていただきます",
   "再送：期限内に確認できない場合、資格を取り消します",
-  "医療費控除（最大200万円）・高額療養費の申請受付のご案内"
+  "医療費控除（最大200万円）・高額療養費の申請受付のご案内",
+  "tăng mức phạt nếu không thực hiện trong 48 giờ"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1507,6 +1508,16 @@
   "3989347680"
  ],
  "recent": [
+  {
+   "d": "2026-12-17",
+   "c": "ru",
+   "t": "Russia (Moshelovka platform via TASS): strangers on social media tell a child they won a New Year prize, then have them 'confirm identity' in a parent's banking app, sending or approving a transfer - and ask the child to hurry and hide the chat from parents"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ck",
+   "t": "Bank South Pacific (BSP, Cook Islands): callers on WhatsApp and other messaging apps pose as the bank, use your real name or card details and mention a fraudulent Amazon transaction - BSP never uses WhatsApp or calling apps and never asks for PIN or one-time codes"
+  },
   {
    "d": "2026-12-17",
    "c": "tw",
@@ -1875,11 +1886,6 @@
   {
    "d": "2026-12-16",
    "c": "de",
-   "t": "Oberberg police (Waldbroel, Germany): SMS shows a confirmation code for a transfer you never ordered and a number to call; a fake bank employee then claims hacking attacks on your account and has you move your money to a 'trust account' (Treuhandkonto) - never call the number in the SMS"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "de",
    "t": "Hochsauerland police (Arnsberg, Germany): man in a supermarket car park collects for a 'children's aid organisation', insists on card payment by phone and PIN; 1,000 euros was charged instead of the agreed 5 - never enter your PIN on a stranger's phone"
   },
   {
@@ -2076,11 +2082,6 @@
    "d": "2026-12-16",
    "c": "uk",
    "t": "Grantham police (Lincolnshire, UK): more calls from fake police officers who say a relative is in custody and get people to withdraw thousands of pounds in cash"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "us",
-   "t": "Bucks County Sheriff (Pennsylvania): callers posing as deputies, often with a spoofed caller ID, claim a warrant for missed jury duty and demand crypto, gift cards, wire or reloadable cards"
   },
   {
    "d": "2026-12-16",
