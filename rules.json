@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-17T06:31",
+ "version": "2026-12-17T07:37",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1221,7 +1221,9 @@
   "確認が完了次第、ゴールドカードのご利用を順次再開させていただきます",
   "再送：期限内に確認できない場合、資格を取り消します",
   "医療費控除（最大200万円）・高額療養費の申請受付のご案内",
-  "tăng mức phạt nếu không thực hiện trong 48 giờ"
+  "tăng mức phạt nếu không thực hiện trong 48 giờ",
+  "本日中に200を準備します",
+  "受給対象者」５名、あなたが４人目"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1473,7 +1475,8 @@
   "cifmarkets.services",
   "vaczip.com",
   "frm-estates.com",
-  "farmont-estate.com"
+  "farmont-estate.com",
+  "huuba.jp"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1508,6 +1511,36 @@
   "3989347680"
  ],
  "recent": [
+  {
+   "d": "2026-12-17",
+   "c": "bo",
+   "t": "Bolivia consumer-rights vice-ministry: TikTok and Facebook posts of Turkish or Korean soap operas lead to a message to install an app 'to keep watching', which gives access to your phone; others offer loans or investments to borrow your bank QR code for moving fraud money"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "jp",
+   "t": "Chigasaki city and police (Japan): many calls today posing as police officers or post office staff claim your bank account is being used fraudulently - hang up and call the police yourself"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "jp",
+   "t": "Japan (fraudnavi): SMS about a 'special living support payment' ('とくべつ生活応援金') says you are the 4th of 5 eligible recipients; reported as a lure to register on LINE and hand over personal data or fees"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "jp",
+   "t": "Japan (fraudnavi): SMS addressed to a stranger's name, '<依子様>', promises to prepare '200' today and links to the Hub dating site (huuba.jp), which wants a LINE sign-up and paid points"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "jp",
+   "t": "Japan (fraudnavi): caller posing as NTT Finance claims a network equipment failure - fake billing call"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "jp",
+   "t": "Japan (fraudnavi): callers pose as Tokyo police investigators together with the Yamato Transport courier company"
+  },
   {
    "d": "2026-12-17",
    "c": "ru",
@@ -2192,36 +2225,6 @@
    "d": "2026-12-16",
    "c": "ca",
    "t": "Manitoba Hydro (Canada): emails posing as the utility say a refund payment is waiting and ask you to fill in a form with your credit card details; real refunds are only credited to your account"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "ca",
-   "t": "British Columbia schools (Canada): emails shown as 'Aspen Support' ask you to verify your MyEducation BC email address and link to a copied site, myeducation-gov-bc.ca, that steals the login"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "us",
-   "t": "Tomah police (Wisconsin): callers claim a family member was kidnapped, play crying or screaming and use personal details, then demand cash at a meeting place or a money order; two high school students were targeted"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "us",
-   "t": "Village of Channahon (Illinois), also seen in Shorewood: fake emails and invoices with the village logo and real employee names, built on public permit and project data, ask for payment by wire transfer"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "it",
-   "t": "Agropoli and other Cilento towns, and San Pellegrino Terme (Italy): callers posing as the Anagrafe registry office say your identity card was cloned, suspended or blocked, or that you must come to the municipal police at once to collect documents"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "it",
-   "t": "Vibo Valentia Carabinieri (Italy): callers posing as Polizia Postale or Carabinieri, one by video call with a Carabinieri profile picture, send older people to a bank or post office to transfer money or claim their car was used in a robbery"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "it",
-   "t": "Jewellers in Pesaro and Bergamo (Italy): callers posing as the Questura say the shop is linked to stolen gold, may send a fake police report by WhatsApp, then a fake officer comes to collect the gold 'for checking'"
   },
   {
    "d": "2026-12-16",
