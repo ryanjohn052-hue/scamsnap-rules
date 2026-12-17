@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-17T11:31",
+ "version": "2026-12-17T12:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1228,7 +1228,8 @@
   "извините, уже не нужно, переведите деньги на другой счет",
   "長期間未認証です。すぐに本人確認を行ってください",
   "datenaktualisierung 2026 für ihr bks-konto",
-  "ihre kontaktdaten bei der bks bank kurz zu bestätigen"
+  "ihre kontaktdaten bei der bks bank kurz zu bestätigen",
+  "ihr firmenkonto wurde mit ihrem neuen betrieb verknüpft"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1484,7 +1485,10 @@
   "huuba.jp",
   "cifmarkets.vip",
   "btambb.com",
-  "kanyetickets.net"
+  "kanyetickets.net",
+  "dakdekker-oisterwijk.nl",
+  "elektriciendongen.nl",
+  "loodgieter-hilvarenbeek.nl"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1519,6 +1523,46 @@
   "3989347680"
  ],
  "recent": [
+  {
+   "d": "2026-12-17",
+   "c": "at",
+   "t": "Watchlist Internet (Austria): automated calls from German numbers pose as the Wirtschaftskammer (WKO), say a payment was reserved and 'Ihr Firmenkonto wurde mit Ihrem neuen Betrieb verknüpft', and tell you to press 1 for the 'Nationalbank' - hang up, press nothing"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "de",
+   "t": "Paderborn police (Germany): Russian-speaking callers pose as a bank employee, then a Bundesbank official, then a federal police officer; they cite a loan in your name and tell you to withdraw cash for a courier to check its serial numbers, and to tell nobody or face a fine"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "de",
+   "t": "Hagen, Paderborn and Euskirchen police (Germany): wave of calls (about 120 in Hagen) from fake police citing burglaries nearby or fake bank staff citing unauthorised transfers; a collector takes cash, valuables or your bank card and PIN - hang up and dial 110 yourself"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "il",
+   "t": "Israel: emails posing as the Israel Tax Authority claim a formal investigation against you or your business and push you to a copied site or an attachment to get ID, passwords or card details - type the official address yourself, do not open the mail's link"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "il",
+   "t": "Israel (BrandShield): SMS posing as the Israel Police demand immediate payment of a traffic fine; last week fakes also appeared inside the real GOV.IL message thread - do not use the link, check fines by opening gov.il yourself"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "nl",
+   "t": "Netherlands: over 1,400 linked websites pose as local roofers, electricians and plumbers with invented names, AI photos and copied reviews; an unmarked van comes and the bill is far above the quote - check the KvK number and address before booking"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "za",
+   "t": "Phoenix police (Durban, South Africa): people at shopping centres offer older residents grocery vouchers for signing up to a funeral policy; premiums are then deducted from social grants - never hand over ID, a SASSA or bank card, PIN or OTP"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "in",
+   "t": "India home affairs ministry: 'Evil Twin' Wi-Fi - a fake hotspot copies the name of a public network to capture logins and bank data; do not bank or enter passwords on public Wi-Fi"
+  },
   {
    "d": "2026-12-17",
    "c": "de",
@@ -2146,21 +2190,6 @@
   },
   {
    "d": "2026-12-16",
-   "c": "uk",
-   "t": "UK travel agents: emails and WhatsApp messages posing as your hotel quote your real hotel, dates and booking number and demand payment so the already-paid reservation is not cancelled before Christmas"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "ru",
-   "t": "Russia (expert via RIA): link to a fake shop's New Year prize draw shows a spinning drum with a four-digit 'prize amount' to send back - it is really your Gosuslugi login code; then fake FSB or Central Bank staff call"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "ru",
-   "t": "St Petersburg (Russia): a man posing as a specialist comes to an older person's flat, says a smoke detector must be installed and takes cash (7,000 roubles in one case)"
-  },
-  {
-   "d": "2026-12-16",
    "c": "de",
    "t": "Heidekreis police (Germany): fake trading platforms advertised with AI-made celebrity endorsements show invented profits; 'advisers' on WhatsApp or Telegram push for more money, then demand fees or taxes before a payout that never comes"
   },
@@ -2176,16 +2205,6 @@
   },
   {
    "d": "2026-12-16",
-   "c": "us",
-   "t": "Lavonia police (Georgia), about a nationwide trend: an unordered package with trash or a random item contains a QR code that opens a fake site stealing personal data - do not scan it"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "world",
-   "t": "Cofense: emails and calendar invites posing as OpenAI and NVIDIA offer AI webinars, early access to unannounced models or free ChatGPT Pro; pop-up windows imitating Google or Microsoft sign-in steal work logins"
-  },
-  {
-   "d": "2026-12-16",
    "c": "de",
    "t": "Coesfeld police (Ascheberg, Germany): caller posing as a 'Sperr-Notruf' card-blocking hotline says suspicious transfers must be stopped, gets into your online banking and sends a five-figure sum - never give a caller access to your banking"
   },
@@ -2198,21 +2217,6 @@
    "d": "2026-12-16",
    "c": "de",
    "t": "Rhineland-Palatinate LKA and consumer centre (Germany): dubious emergency locksmiths, plumbers and heating repairers found online charge huge prices and push for immediate cash; warning signs are no company address or the same name listed in many towns"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "nl",
-   "t": "Coinmerce (Netherlands, Fraudehelpdesk): email from 'Coinmerce Verificatie', 'Je verificatie is nog niet afgerond', cites the MiCA rules and says withdrawals stop after 17 December 23:59 unless you verify via the button"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "nl",
-   "t": "Fraudehelpdesk (Netherlands): WhatsApp accounts of iPhone owners are taken over and message their contacts asking for money, sometimes without the owner seeing the messages - call the person on a known number before paying"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "ca",
-   "t": "Manitoba Hydro (Canada): emails posing as the utility say a refund payment is waiting and ask you to fill in a form with your credit card details; real refunds are only credited to your account"
   },
   {
    "d": "2026-12-16",
