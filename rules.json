@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-17T04:36",
+ "version": "2026-12-17T05:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1466,7 +1466,13 @@
   "ynskxw.com",
   "viaverne.com",
   "lzszyddc.com",
-  "tdrhjkcy.com"
+  "tdrhjkcy.com",
+  "novaramarketsclients.org",
+  "tradeeu-global.tech",
+  "cifmarkets.services",
+  "vaczip.com",
+  "frm-estates.com",
+  "farmont-estate.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1501,6 +1507,46 @@
   "3989347680"
  ],
  "recent": [
+  {
+   "d": "2026-12-17",
+   "c": "tw",
+   "t": "Taiwan digital ministry and financial regulator: 'watch full episodes free' offers push short-drama app APK files from outside the store; the app asks for accessibility permission, reads bank logins and SMS codes, then moves money at night behind a black screen"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "id",
+   "t": "North Sumatra police (Indonesia): WhatsApp account with the ASABRI pension fund logo says your app must be updated to keep receiving your pension, has you install AnyDesk and pay a Rp10,000 stamp duty by mobile banking, then changes the amount and asks for your PIN"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Waldbroel police (Oberberg, Germany): SMS with a confirmation code for a transfer you did not order gives a phone number to call; the fake bank employee there claims your account was hacked and has you move your money to a 'Treuhandkonto' (escrow account)"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ca",
+   "t": "Barrie police (Ontario, Canada): callers posing as Rogers or Fido offer discounts or free phones or cite a problem, ask for licence, SIN and bank details, order devices in your name, then a second caller claims a mistake and sends a courier to collect them"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "us",
+   "t": "Platteville police (Wisconsin): callers posing as 'Officer Brown' or 'Sergeant Brown' demand payment to clear a warrant or judgment over child support or missed jury duty - hang up and call the police on their published number"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "jo",
+   "t": "Jordan Post: fake SMS and emails with its logo, titled 'information about the shipment status', ask you to update the city in your parcel's delivery address through a link - Jordan Post does not send such messages"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ru",
+   "t": "Russian police: messages posing as support of the Max messenger or other messengers say your account is about to be hacked and ask you to 'disable the code', confirm data or send the SMS code - real support never asks for it"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "mx",
+   "t": "Puebla security ministry (Mexico): WhatsApp messages offer a supposed Christmas bonus from the federal government or social programmes and link to fake pages or forms asking for bank details and passwords"
+  },
   {
    "d": "2026-12-17",
    "c": "jp",
@@ -1628,11 +1674,6 @@
   },
   {
    "d": "2026-12-16",
-   "c": "us",
-   "t": "Henderson County Detention Center (Kentucky): soon after a booking, a caller tells the family there is a $5,000 bond, asks how much they can afford, mentions an ankle monitor and tells them to buy a prepaid card - contact the jail directly"
-  },
-  {
-   "d": "2026-12-16",
    "c": "es",
    "t": "Puente Genil local police (Cordoba, Spain): a man in the street claims to have just found a lot of cash and offers to share it, while a second 'stranger' urges you to join - you end up losing your own money or belongings"
   },
@@ -1753,11 +1794,6 @@
   },
   {
    "d": "2026-12-16",
-   "c": "jp",
-   "t": "Japan (fraudnavi): SMS says there is something they need to tell you and asks you to urgently call a person such as 'Sano', 'Sugano' or 'Mizuno' on a Tokyo 03 number, with no company name - suspected fake billing"
-  },
-  {
-   "d": "2026-12-16",
    "c": "ru",
    "t": "Russia ('Perezvoni sam' project): callers posing as a university dean's office or department tell students they will be barred from exams, must e-sign a grade sheet or register for a retake, and ask for an SMS code that opens their Gosuslugi account"
   },
@@ -1770,11 +1806,6 @@
    "d": "2026-12-16",
    "c": "us",
    "t": "DeKalb County Sheriff (Alabama): callers posing as deputies, court officials or pretrial release officers tell families of recently arrested people that they are bond-eligible and a fee must be paid over the phone"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "vn",
-   "t": "Khanh Hoa traffic police (Vietnam): fake TikTok account 'PCSGT Phuong Bao An' copies official police posts; police warn that scammers use the traffic police name to send violation notices, collect fines or ask for identity verification"
   },
   {
    "d": "2026-12-16",
@@ -2093,11 +2124,6 @@
   },
   {
    "d": "2026-12-16",
-   "c": "us",
-   "t": "City of McCall (Idaho): fake invoices and emails posing as the city demand payment to finish a Planning and Zoning application, using real employee names and property addresses from public records"
-  },
-  {
-   "d": "2026-12-16",
    "c": "uk",
    "t": "UK travel agents: emails and WhatsApp messages posing as your hotel quote your real hotel, dates and booking number and demand payment so the already-paid reservation is not cancelled before Christmas"
   },
@@ -2110,11 +2136,6 @@
    "d": "2026-12-16",
    "c": "ru",
    "t": "St Petersburg (Russia): a man posing as a specialist comes to an older person's flat, says a smoke detector must be installed and takes cash (7,000 roubles in one case)"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "tr",
-   "t": "Turkish police (EGM): scammers take over WhatsApp accounts and message the owner's contacts asking for money - confirm by another channel before sending anything"
   },
   {
    "d": "2026-12-16",
@@ -2133,18 +2154,8 @@
   },
   {
    "d": "2026-12-16",
-   "c": "de",
-   "t": "Borken district (Germany): callers tell an older woman her bank card has a problem; a man then comes to her home to 'replace' the damaged card and gets her PIN - banks never ask for a PIN or collect cards"
-  },
-  {
-   "d": "2026-12-16",
    "c": "us",
    "t": "Lavonia police (Georgia), about a nationwide trend: an unordered package with trash or a random item contains a QR code that opens a fake site stealing personal data - do not scan it"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "kz",
-   "t": "Kazakhstan Interior Ministry: fake accounts copying event organisers sell invalid e-tickets to children's New Year shows, and sellers offer last-minute tours or discounted gifts, take a prepayment to a personal account and vanish"
   },
   {
    "d": "2026-12-16",
@@ -2215,11 +2226,6 @@
    "d": "2026-12-16",
    "c": "at",
    "t": "Watchlist Internet (Austria): social media ads such as 'Ich leihe dir 4.000 €' for loans with no credit check lead to invented lenders (Alpenberg, Steyrwies, Donausteinkredit, Drauhof, Kampbrunn) that want ID photos and a 55-euro fee up front, then threaten court action"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "de",
-   "t": "Bochum police (Stiepel, Germany): fake police officers phone an older woman about burglaries nearby and have her empty her bank safe-deposit box; two men then come to the door to 'photograph' the valuables and take them"
   },
   {
    "d": "2026-12-16",
