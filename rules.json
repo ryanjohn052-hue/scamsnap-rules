@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-17T22:31",
+ "version": "2026-12-17T23:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1244,7 +1244,9 @@
   "sie haben eine ausstehende rückerstattung von digistore24",
   "um die schnelle online-zahlung zu akzeptieren, klicken sie auf den folgenden link",
   "erstattungsbetrag 301,21 €",
-  "datenaktualisierung 2026 für ihr denizbank-konto"
+  "datenaktualisierung 2026 für ihr denizbank-konto",
+  "i broke my phone. this is my new number. can you save it? i need your help with something",
+  "grandma, i'm in trouble and need money immediately. please don't tell anyone"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1596,6 +1598,36 @@
   "3989349158"
  ],
  "recent": [
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "BBB (USA): holiday texts from unknown numbers pose as your child, grandchild or friend ('Hi Mom, I broke my phone. This is my new number'), cite an accident, lost wallet or being stranded and ask for gift cards, a wire or Zelle, Cash App or Venmo - call the person on the old number"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "mx",
+   "t": "Ciudad Juarez (Mexico): WhatsApp and SMS messages posing as the city government ask you to pay the property tax (predial) through outside links - the city says it does not use these channels to send payment notices or request payment"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "Xcel Energy customers (USA): callers pose as the utility, possibly with faked caller ID, threaten immediate shutoff and demand gift cards, prepaid cards, crypto or a wire transfer - the company sends disconnection warnings in writing"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "vn",
+   "t": "Dien Bien police (Vietnam): callers and texts posing as social insurance (BHXH) staff say you are owed a health insurance (BHYT) refund, then ask for bank details, passwords or OTP codes or send a link or fake app that takes over the phone"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "Worthington police (Minnesota): call showing the Rock County Sheriff's real number tells the family of someone just jailed to pay court and ignition-interlock fees before release; one family lost several thousand dollars"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "Las Vegas area (KTNV, USA): strangers start a FaceTime call, record your image, doctor the footage to look as if you were viewing illegal material and threaten to send it to police unless you pay - do not pay, stop contact and report it"
+  },
   {
    "d": "2026-12-17",
    "c": "ch",
@@ -2315,36 +2347,6 @@
    "d": "2026-12-17",
    "c": "jp",
    "t": "Japan (fraudnavi): email posing as the Hojyokin Portal subsidy site says a medical refund of 31,833 yen is unclaimed and will lapse after the deadline; leads to rosneftoil.com"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "hk",
-   "t": "Hong Kong: callers posing as IKEA customer service or UnionPay know your name and real order, offer a refund or compensation and guide you step by step or via a link into transferring money; HK$1.5 million lost in one case"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "de",
-   "t": "Verbraucherzentrale (Germany) warned on 16 December about the online electronics shop elecx.de: its imprint is probably copied from another company - do not order"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "br",
-   "t": "Vitoria (Brazil): WhatsApp callers posing as the building's gate or security company say the access system was updated, quote your name and floor and ask for your entry password - never share it, check with the building manager"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "us",
-   "t": "MidAmerican Energy customers (USA): caller says a payment was not received and power will be cut the same day unless you pay now by prepaid card, wire or gift card - hang up and call the number on your bill"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "us",
-   "t": "FedEx delivery texts and calls (USA): tell you to visit fedexph.com by 21 December to verify your order or delivery information - the official site is fedex.com"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "us",
-   "t": "Amazon recall robocall (USA): 'urgent notice' says an item you bought is recalled over safety and sends you to amzkht.com for a full refund - check only in your Amazon account"
   }
  ],
  "safePhrases": [
