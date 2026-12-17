@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-17T09:32",
+ "version": "2026-12-17T10:36",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1225,7 +1225,8 @@
   "本日中に200を準備します",
   "受給対象者」５名、あなたが４人目",
   "there is a warrant for your arrest for missed jury duty",
-  "извините, уже не нужно, переведите деньги на другой счет"
+  "извините, уже не нужно, переведите деньги на другой счет",
+  "長期間未認証です。すぐに本人確認を行ってください"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1478,7 +1479,9 @@
   "vaczip.com",
   "frm-estates.com",
   "farmont-estate.com",
-  "huuba.jp"
+  "huuba.jp",
+  "cifmarkets.vip",
+  "btambb.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1637,11 +1640,6 @@
    "d": "2026-12-16",
    "c": "ru",
    "t": "Russia (EADaily): fake ticket offices and theatres say a New Year show was moved and send an 'instant refund' link that empties your card; fake channels also sell last-minute tickets or raffle Kremlin show invitations to get card data or SMS codes"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email posing as the Hojyokin Portal subsidy site invites you to apply for a medical expense deduction of up to 2 million yen and high-cost medical benefits; sent from and leading to viaverne.com"
   },
   {
    "d": "2026-12-16",
@@ -1825,11 +1823,6 @@
   },
   {
    "d": "2026-12-16",
-   "c": "jp",
-   "t": "Japan (fraudnavi): emails posing as the Hojyokin Portal subsidy site, 'tax refund procedure for home appliances', promise 14,614 yen with a 24 December deadline and ask you to register a receiving account"
-  },
-  {
-   "d": "2026-12-16",
    "c": "tw",
    "t": "Taiwan Ministry of the Interior: iMessages posing as Apple, 'account security alert', claim about NT$90,000 of Nintendo or Apple gift cards was bought and tell you to add a LINE 'customer service' account to cancel"
   },
@@ -1867,11 +1860,6 @@
    "d": "2026-12-16",
    "c": "vn",
    "t": "Vietnam police: ahead of Tet 2027, sellers use Ministry of Public Security logos to offer 'Pháo hoa Bộ Công an' fireworks; fake sites and accounts sell train and bus tickets for a deposit; texts promise free tickets or Tet cash support via links or apps"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "es",
-   "t": "Policia Nacional (Spain) Christmas lottery warning: fake online shops show the browser padlock and https to look safe - the padlock only means the connection is encrypted, not that the seller is genuine"
   },
   {
    "d": "2026-12-16",
@@ -1917,11 +1905,6 @@
    "d": "2026-12-16",
    "c": "jp",
    "t": "Maebashi police (Japan): automated calls to many landlines pose as a major delivery company, say a parcel could not be delivered and tell you to press 1 for redelivery, then fish for personal details - hang up"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "jp",
-   "t": "Japan (fraudnavi): emails posing as the Hojyokin Portal subsidy site offer a pension support benefit of 15,000 yen a month with a 4 January 2027 deadline; the button leads to vincentbussez.com and an app download"
   },
   {
    "d": "2026-12-16",
@@ -2262,6 +2245,26 @@
    "d": "2026-12-16",
    "c": "il",
    "t": "Israel (Group-IB, 'Operation Fake Badge'): Hebrew emails posing as the Israel Police or an invoice use short links to a fake PDF download page with a simple sum to solve; the file (e.g. POLICE-45202.exe) gives attackers remote control of the computer"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "jp",
+   "t": "Japan (fraudnavi): SMS or FaceTime message with no company name says there is something you must be told and to urgently call 'Okamoto' on a 050 internet number - suspected phone scam; do not call back"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "es",
+   "t": "LaLiga (Spain): names, emails and phones of registered fans were accessed; it warns of fake emails, SMS, WhatsApp or calls posing as LaLiga or clubs, offering compensation or refunds - it never asks for passwords, codes, bank details or payments"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "id",
+   "t": "Indonesia civil service agency (BKN): tutoring services using its logo or claiming insiders sell leaked questions or a guaranteed pass in the CPNS 2026 exam before registration closes on 21 December - share no SSCASN login or OTP"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "jp",
+   "t": "Japan (user report): email posing as WhatsApp says your account has long been unverified and demands identity verification at once; the sender address is not WhatsApp's - do not open the link"
   }
  ],
  "safePhrases": [
