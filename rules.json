@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-17T07:37",
+ "version": "2026-12-17T08:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1513,6 +1513,36 @@
  "recent": [
   {
    "d": "2026-12-17",
+   "c": "th",
+   "t": "Thailand police (CIB): SMS ahead of New Year says you received a New Year gift, prize or special privilege and links to a fake site asking for ID number, bank details, passwords or OTP codes, or a fee to claim the prize"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "ph",
+   "t": "MIMAROPA regional police (Philippines): someone using an unauthorised mobile number poses as the police regional director, using a familiar name, photo and rank to win trust and ask for money or confidential information"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "jp",
+   "t": "Japan (fraudnavi): callers posing as Tokyo, Nara, Saitama or Kyoto police say a case in another prefecture involves you and tell you to move to a room where you are alone, refusing speakerphone; others ask if you lost a wallet or pose as Sagawa courier"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "ru",
+   "t": "Russia (Public Chamber via TASS): people offering home or office visits by Ded Moroz and Snegurochka take prepayment, refuse a contract and disappear; messages with a link to a video or greeting-card app download malware"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "ru",
+   "t": "Novosibirsk (Russia): fake online Christmas tree shops with prices far below market send a link to 'confirm' the order and ask for bank card details, or want payment by QR code or transfer to a personal card, then stop replying"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "ru",
+   "t": "Russia (Gazeta): New Year lottery asks for a small payment to 'register', then callers posing as law enforcement accuse you of sending money abroad; others pose as couriers with gift cards or ask for a contest vote to get your SMS code and messenger account"
+  },
+  {
+   "d": "2026-12-17",
    "c": "bo",
    "t": "Bolivia consumer-rights vice-ministry: TikTok and Facebook posts of Turkish or Korean soap operas lead to a message to install an app 'to keep watching', which gives access to your phone; others offer loans or investments to borrow your bank QR code for moving fraud money"
   },
@@ -2230,36 +2260,6 @@
    "d": "2026-12-16",
    "c": "at",
    "t": "Watchlist Internet (Austria): social media ads such as 'Ich leihe dir 4.000 €' for loans with no credit check lead to invented lenders (Alpenberg, Steyrwies, Donausteinkredit, Drauhof, Kampbrunn) that want ID photos and a 55-euro fee up front, then threaten court action"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "de",
-   "t": "Calw/Pforzheim police (Germany): a fake letter from your bank asks you to update online banking via a QR code; then a caller posing as bank security cites an unauthorised debit and has you open the banking app - nearly 100,000 euros lost"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "de",
-   "t": "Muenster police (Germany): men posing as tradesmen ring the bell, claim to have found roof damage, get inside and have the couple open their safe to 'inspect' it, then take the jewellery - do not let unannounced workers in"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "de",
-   "t": "Commerzbank customers (Germany): phishing email 'Bitte aktualisieren Sie photoTan bis zum 17.12.2026' demands a supposedly mandatory security update by a next-day deadline; the link opens a fake online-banking page"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "de",
-   "t": "Mimikama (Germany): message posing as the drugstore chain Rossmann says you won a 500-euro voucher - phishing, do not open the link or enter data"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "de",
-   "t": "Mimikama (Germany): message in the name of 'Teburio' claims you are owed a refund of the broadcasting fee (Rundfunkbeitrag) and tells you to have your bank card ready"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "il",
-   "t": "Israel (Group-IB, 'Operation Fake Badge'): Hebrew emails posing as the Israel Police or an invoice use short links to a fake PDF download page with a simple sum to solve; the file (e.g. POLICE-45202.exe) gives attackers remote control of the computer"
   }
  ],
  "safePhrases": [
