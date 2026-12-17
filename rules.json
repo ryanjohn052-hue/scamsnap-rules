@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-17T21:27",
+ "version": "2026-12-17T22:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1598,6 +1598,46 @@
  "recent": [
   {
    "d": "2026-12-17",
+   "c": "ch",
+   "t": "Aleno restaurant booking system hack (Switzerland, Germany, Austria; Zurich cantonal police): emails or WhatsApp messages in your restaurant's name quote your real booking, say it must be confirmed or a deposit paid, and link to a fake page asking for card details"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "br",
+   "t": "Gol airline passengers (Brazil): after a data leak, a WhatsApp business account with the Gol logo quotes your real booking, claims an unpaid boarding fee and links to a fake Gol site ending in .site to take a Pix payment"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "br",
+   "t": "Piauiprev (Piaui state pension fund, Brazil): callers and WhatsApp messages posing as foundation staff cite retirement or pension procedures and ask for personal data, documents and bank details"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "it",
+   "t": "Rieti municipal police (Italy): the fake 'Gentile Cittadino... contatto tempestivo' SMS in the Comune's name has reached the city and asks you to call back a number; do not call it"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "Grand Traverse County Sheriff (Michigan, USA): caller posing as 'Lt. Patrick Barker', who does not exist there, says you have a warrant for missed jury duty and demands payment; a man lost $9,500"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "DeKalb County Sheriff (Alabama, USA): callers use public jail booking logs, pose as deputies or court officials and tell families to pay for an ankle monitor by Venmo, Cash App, Zelle, crypto or gift cards to free a relative"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "ie",
+   "t": "Gardai (Ireland): a fake social media advert posing as the Garda National Cyber Crime Bureau claims it can recover money lost in cryptocurrency scams - Gardai never run compensation programmes"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "ru",
+   "t": "Russia: fake messenger accounts with a real colleague's, manager's or accountant's name and photo write about a 'New Year bonus' and ask for your card CVC, online banking login or SMS codes"
+  },
+  {
+   "d": "2026-12-17",
    "c": "world",
    "t": "Ski school guests (Austria, Switzerland and others): after a hack of an Austrian ski-school booking software provider, WhatsApp messages with your real course booking ask you to confirm, cancel or pay via a link - do not click; check with the ski school on its known number"
   },
@@ -2305,46 +2345,6 @@
    "d": "2026-12-16",
    "c": "us",
    "t": "Amazon recall robocall (USA): 'urgent notice' says an item you bought is recalled over safety and sends you to amzkht.com for a full refund - check only in your Amazon account"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "us",
-   "t": "Greater Birmingham Humane Society (Alabama): callers posing as shelter staff, possibly with its number on caller ID, contact owners of lost pets and demand money for emergency treatment"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "br",
-   "t": "Curitiba city (Brazil): WhatsApp messages to municipal staff, retirees and pensioners promise refunds of interest or contract amounts linked to Banco Master - they are not official; do not open links or give personal data"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "br",
-   "t": "Pe-de-Meia student benefit (Brazil): government warns of WhatsApp messages about a false extra instalment of the benefit"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "world",
-   "t": "Booking.com guests: WhatsApp accounts posing as your hotel, with a photo of a supposed manager, quote your real stay dates and say the reservation is cancelled within 24 hours unless you fill in missing details on a copied Booking page that steals card data"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "es",
-   "t": "Puente Genil local police (Cordoba, Spain): a man in the street claims to have just found a lot of cash and offers to share it, while a second 'stranger' urges you to join - you end up losing your own money or belongings"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "sa",
-   "t": "Saudi Arabia: fake links and sites copy the Ehkaam (إحكام) real-estate ownership platform to get personal data - the official site is ehkaam.sa; check the address before logging in"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "br",
-   "t": "Paulista city (Pernambuco, Brazil): a couple posing as Health Secretariat staff visits older people's homes, offers to book appointments and exams, takes personal data and a face photo, then uses it to approve loans"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "jo",
-   "t": "Jordan cybercrime unit: links sent by text or social media in the name of the Central Bank say your data is incomplete and your cards and wallets will be suspended unless you enter account details and the SMS code"
   }
  ],
  "safePhrases": [
