@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-17T19:26",
+ "version": "2026-12-17T20:37",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1240,7 +1240,11 @@
   "ihnen winkt ein rossmann-gutschein im wert von 500",
   "ihr chatgpt plus wird in 24 stunden gesperrt",
   "klimabonus 2026 antrag noch einreichbar",
-  "ха-ха-ха, посмотри, как тебя записали"
+  "ха-ха-ха, посмотри, как тебя записали",
+  "sie haben eine ausstehende rückerstattung von digistore24",
+  "um die schnelle online-zahlung zu akzeptieren, klicken sie auf den folgenden link",
+  "erstattungsbetrag 301,21 €",
+  "datenaktualisierung 2026 für ihr denizbank-konto"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1555,7 +1559,8 @@
   "energie-bonus.com",
   "finanzonline-gv1.cc",
   "jetzt-beantragen.net",
-  "einlosen-ra.vip"
+  "einlosen-ra.vip",
+  "omaposti-service.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1591,6 +1596,46 @@
   "3989349158"
  ],
  "recent": [
+  {
+   "d": "2026-12-17",
+   "c": "de",
+   "t": "Digistore24 users (Germany, via Mimikama): email says 'Sie haben eine ausstehende Rückerstattung von Digistore24' by PayPal; the link shows paypal.com but leads through redirects to the phishing site omaposti-service.com"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "at",
+   "t": "DenizBank customers (Austria, via Mimikama): email 'Datenaktualisierung 2026 für Ihr DenizBank-Konto', then a threatening reminder, asks you to check your contact details; the link opens a fake login page on hilfe-at24.com"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "br",
+   "t": "Magazine Luiza shoppers (Brazil, Agencia Lupa): a fake site registered on 12 December copies the store's look, asks for name, CPF and address, then takes a Pix payment for goods that never come - the official site is magazineluiza.com.br"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "br",
+   "t": "Pouso Alegre (Brazil): hijacked WhatsApp account tells your contacts you sold something for R$980 on Mercado Livre but your bank is under maintenance, and asks them to receive or move the money by Pix"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "it",
+   "t": "Trento (Italy): caller posing as the local police commander says your car's number plate was cloned and tells you to come to the police offices at once, to empty your home of people before a burglary or to get valuables"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "ru",
+   "t": "Sverdlovsk region FSB (Russia): before New Year, fake shops and country-house rentals, malicious files disguised as holiday cards and video greetings, and 'Secret Santa' gift swaps that ask for your account login or contacts"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "Ocean County Sheriff (New Jersey, USA): callers using real officers' names say you missed jury duty and have two $25,000 warrants, and send you with cash to a 'federal kiosk' that is really a cryptocurrency ATM"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "es",
+   "t": "El Bierzo (Spain): a person posing as a social worker tries to get into the homes of older people living alone, possibly to rob them - check identity before opening and call the police"
+  },
   {
    "d": "2026-12-17",
    "c": "at",
@@ -2300,46 +2345,6 @@
    "d": "2026-12-16",
    "c": "world",
    "t": "Email 'Payment Issue: Microsoft 365 Business Basic' sent from a Gmail address claims an unpaid renewal invoice; the 'Pay invoice now' button opens a page on Amazon S3 storage that asks for a sign-in and card details (fraudnavi)"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "ru",
-   "t": "Russia (Moshelovka platform via RIA): messages posing as company management, accounting or HR say an annual or New Year bonus has been credited to you and ask you to confirm bank details or enter your corporate password on an unknown page"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "jp",
-   "t": "Japan (fraudnavi): automated calls from a mobile number posing as NTT Finance say there is an important notice about video-content fees and debits and tell you to press 1; a vague SMS with a link for 'details' comes from the same number"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "ph",
-   "t": "Philippine Supreme Court: scammers posing as justices, judges or court staff contact people with pending cases and their families directly and demand cash for a favourable ruling; fake court orders and notices also circulate"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "ru",
-   "t": "Russia (expert via TASS): fake Ded Moroz and New Year character accounts on social networks and messengers invite children to write a letter or enter a gift draw, with forms asking for home address, school, phone and when parents are home"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "tw",
-   "t": "Taiwan Ministry of the Interior: iMessages posing as Apple, 'account security alert', claim about NT$90,000 of Nintendo or Apple gift cards was bought and tell you to add a LINE 'customer service' account to cancel"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "ru",
-   "t": "Russian Interior Ministry: offers to young people of money for 'safe rental' of their messenger account; the account is then used for crimes and the owner may be held liable"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "nz",
-   "t": "New Zealand and worldwide: shopper data (names, emails, phones, addresses, orders) was stolen from the Yotpo reviews and loyalty platform, affecting stores such as Kathmandu - beware of fake order emails with your real details"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "kr",
-   "t": "Jeju police (South Korea): texts posing as the police or the Road Traffic Authority, 'traffic fine payment notice', carry a link that asks for a transfer or installs a malicious app; one man lost 10.8 million won"
   }
  ],
  "safePhrases": [
