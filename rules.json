@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-17T23:27",
+ "version": "2026-12-18T00:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1601,6 +1601,26 @@
   {
    "d": "2026-12-17",
    "c": "us",
+   "t": "State police (USA, via WBNG): callers posing as police or government agents falsely accuse you of child-abuse material or money laundering, keep you on the phone for hours, order secrecy and have you buy gift cards and read out the numbers and PINs - police never take gift cards"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "Howard County Sheriff (Texas, USA): callers using real officers' names and faked local caller ID say there is a warrant for your arrest and press you to pay a fine at once - hang up and call the office on its published number"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "Cameron County Sheriff (Texas, USA): callers posing as the sheriff's office demand money for supposedly missed court appearances or unpaid fees - the office never calls to demand payment"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "ru",
+   "t": "Russia (lawyer via RIA Novosti): email or messenger message posing as the 'ГАС' court notification system says you missed a court hearing and must explain why; the link 'документация' starts a fake Gosuslugi hack and calls from fake law enforcement officers"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "us",
    "t": "BBB (USA): holiday texts from unknown numbers pose as your child, grandchild or friend ('Hi Mom, I broke my phone. This is my new number'), cite an accident, lost wallet or being stranded and ask for gift cards, a wire or Zelle, Cash App or Venmo - call the person on the old number"
   },
   {
@@ -2309,29 +2329,9 @@
    "t": "Israel (HaifaRu reader report): Russian-speaking caller posing as Bituach Leumi offers five extra care hours or about 1,200 shekels, then presses for the name and phone of your trusted contact or relative; a second caller repeats it - hang up and call the institute yourself"
   },
   {
-   "d": "2026-12-16",
-   "c": "ca",
-   "t": "Guelph police (Ontario, Canada): callers posing as the RCMP who already know personal details say they are investigating a cryptocurrency data breach and ask you to help; one man may have lost $32,000 - hang up and call the police yourself"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "ru",
-   "t": "Russia (EADaily): fake ticket offices and theatres say a New Year show was moved and send an 'instant refund' link that empties your card; fake channels also sell last-minute tickets or raffle Kremlin show invitations to get card data or SMS codes"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "jp",
-   "t": "Japan (fraudnavi): emails posing as Seven-Eleven's 7NOW app offer free points for logging in or spinning a roulette; sent from lzszyddc.com and tdrhjkcy.com, not the official service"
-  },
-  {
    "d": "2026-12-17",
    "c": "hk",
    "t": "Hong Kong: concert ticket seller on Threads moves you to WhatsApp; fake ticketing-platform emails from a look-alike domain (an 'i' in place of an 'l') say the transfer failed, then demand 'deposit' and 'verification' fees before any refund - over HK$660,000 lost"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email posing as Gold Point Card says a system upgrade or unusual card use requires you to re-confirm your details before the card is reactivated; leads to quimbyhenry-pp.com, not the official goldpoint.co.jp"
   },
   {
    "d": "2026-12-17",
