@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-17T01:26",
+ "version": "2026-12-17T02:36",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1215,7 +1215,9 @@
   "tinyurl.com/police20026-pdf",
   "tinyurl.com/police-26-pdf",
   "tinyurl.com/polis-100",
-  "bit.ly/2026police"
+  "bit.ly/2026police",
+  "受取期限を過ぎると還付金が失効し、再支給ができなくなります",
+  "お支払いいただいた医療費のうち、還付対象の金額が未請求のままです"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1447,7 +1449,15 @@
   "infosuport.com",
   "ddncsoso.com",
   "micronmeet.com",
-  "po434.github.io"
+  "po434.github.io",
+  "lvshuyun.cfd",
+  "jialingzuwu.cfd",
+  "cifrcore.com",
+  "cifrvault.com",
+  "rosneftoil.com",
+  "fedexph.com",
+  "amzkht.com",
+  "elecx.de"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1482,6 +1492,71 @@
   "3989347680"
  ],
  "recent": [
+  {
+   "d": "2026-12-17",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email posing as Matsui Securities says passkey login is now mandatory and losses may not be compensated without it; sent from jialingzuwu.cfd and leads to lvshuyun.cfd, not the official matsui.co.jp"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email posing as PayPay says the web statement service ends this month and offers 5,000 points for moving to the app; the link goes to cifrcore.com"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email posing as the Hojyokin Portal subsidy site says a medical refund of 31,833 yen is unclaimed and will lapse after the deadline; leads to rosneftoil.com"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "hk",
+   "t": "Hong Kong: callers posing as IKEA customer service or UnionPay know your name and real order, offer a refund or compensation and guide you step by step or via a link into transferring money; HK$1.5 million lost in one case"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Verbraucherzentrale (Germany) warned on 16 December about the online electronics shop elecx.de: its imprint is probably copied from another company - do not order"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "br",
+   "t": "Vitoria (Brazil): WhatsApp callers posing as the building's gate or security company say the access system was updated, quote your name and floor and ask for your entry password - never share it, check with the building manager"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "us",
+   "t": "Allegany County C3I (Maryland): callers posing as local or federal police say your money is at risk and must move to a 'protective' account, or tell you to package cash and leave it at a business or mail it out of state"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "us",
+   "t": "MidAmerican Energy customers (USA): caller says a payment was not received and power will be cut the same day unless you pay now by prepaid card, wire or gift card - hang up and call the number on your bill"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "us",
+   "t": "Appleton police (Wisconsin): calls spoof the department's real non-emergency number on caller ID - do not trust caller ID, share no personal or financial information, call the police back yourself"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "us",
+   "t": "Madison Parish Sheriff (Louisiana): scam calls display the sheriff's office's real number - hang up and call the office back yourself"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "us",
+   "t": "FedEx delivery texts and calls (USA): tell you to visit fedexph.com by 21 December to verify your order or delivery information - the official site is fedex.com"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "ky",
+   "t": "Cayman Islands police: FedEx delivery payment scam is circulating - do not pay through links in messages, check with the courier directly"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "us",
+   "t": "Amazon recall robocall (USA): 'urgent notice' says an item you bought is recalled over safety and sends you to amzkht.com for a full refund - check only in your Amazon account"
+  },
   {
    "d": "2026-12-16",
    "c": "tt",
@@ -2129,16 +2204,6 @@
   },
   {
    "d": "2026-12-16",
-   "c": "sg",
-   "t": "Singapore police: BTS concert ticket sellers on Telegram, Threads, X and Carousell take a deposit, then ask for repeated 'administrative or processing fees' and vanish or send invalid passes; at least 188 victims"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "ru",
-   "t": "Russia (EADaily): fake channels offer 'hot' tickets or free invitations to New Year shows such as the Kremlin Yolka for a small 'service fee' or SMS code, and fake box offices tell real ticket buyers the show moved and send a link for an instant refund"
-  },
-  {
-   "d": "2026-12-16",
    "c": "at",
    "t": "Watchlist Internet (Austria): social media ads such as 'Ich leihe dir 4.000 €' for loans with no credit check lead to invented lenders (Alpenberg, Steyrwies, Donausteinkredit, Drauhof, Kampbrunn) that want ID photos and a 55-euro fee up front, then threaten court action"
   },
@@ -2149,21 +2214,6 @@
   },
   {
    "d": "2026-12-16",
-   "c": "ca",
-   "t": "Barrie police (Ontario, Canada): callers posing as Rogers or Fido offer discounts or free phones, or claim suspicious account activity, and ask for driver's licence, SIN and bank details; they order devices in your name and have you 'return' them by courier"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "gr",
-   "t": "Municipality of Halandri (Greece): callers from mobile numbers use names of municipal employees, claim a warrant or debt to the municipality's finance office and ask for bank account details"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "us",
-   "t": "Wethersfield police (Connecticut): emails and texts claim a problem with an order or a late package, sent even before any parcel is due - check only in the shop's or courier's own app"
-  },
-  {
-   "d": "2026-12-16",
    "c": "de",
    "t": "Calw/Pforzheim police (Germany): a fake letter from your bank asks you to update online banking via a QR code; then a caller posing as bank security cites an unauthorised debit and has you open the banking app - nearly 100,000 euros lost"
   },
@@ -2171,46 +2221,6 @@
    "d": "2026-12-16",
    "c": "de",
    "t": "Muenster police (Germany): men posing as tradesmen ring the bell, claim to have found roof damage, get inside and have the couple open their safe to 'inspect' it, then take the jewellery - do not let unannounced workers in"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "fr",
-   "t": "La Baule police (France): callers posing as police officers tell residents of La Baule and Pornichet, often older people, that they are investigating burglaries and ask for bank data - hang up and call a known number"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "pt",
-   "t": "Policia Judiciaria (Portugal): messages posing as the registry institute IRN, titled 'Comunicado do Registo Comercial' or 'Actualização dos Dados da Empresa', target companies to steal data via links or attachments"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "ru",
-   "t": "Russia (State Duma warning via ABN24): fake invitations to a residents' meeting before New Year, posing as the building management company, link to a 'schedule and guest list' that asks for personal data or a Gosuslugi login code"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "uk",
-   "t": "The Range, Wilko and Homebase customers (UK): after a breach at owner CDS, names, contacts and order details may be used in fake refund, delivery or payment-problem emails, texts and calls - use only the retailer's own site or app"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "jo",
-   "t": "Jordan Post: messages with its logo titled 'معلومات عن حالة الإرسالية' claim a parcel cannot be delivered because the address is missing and ask you to update your city through a link - do not open it"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "us",
-   "t": "LaGrange County Sheriff (Indiana): caller calling himself 'Officer Cooper' says you have outstanding warrants and asks for personal data or payment - hang up and report it"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "us",
-   "t": "Jefferson County Sheriff (Arkansas): people bring 'certified mail' about jury duty to your door, then fake deputies phone to claim a bench warrant and demand fines by Venmo, warning against visiting the office; 2,500 dollars lost"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "us",
-   "t": "Blaine County Sheriff (Idaho): callers posing as sheriff's deputies say you missed jury duty and ask for money or personal information - the office never takes warrant payments by phone"
   },
   {
    "d": "2026-12-16",
