@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-17T18:32",
+ "version": "2026-12-17T19:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1587,9 +1587,35 @@
   "3989347691",
   "559293395778",
   "3989347585",
-  "3989347680"
+  "3989347680",
+  "3989349158"
  ],
  "recent": [
+  {
+   "d": "2026-12-17",
+   "c": "at",
+   "t": "bank99 (Austria): callers posing as the bank's security staff, possibly showing its real number, say suspicious transfers must be stopped and ask for PIN or TAN, or approval in the okay99 app to 'reverse' a payment - bank99 never asks for this"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "it",
+   "t": "Calcinaia and Villafranca municipalities (Italy): the 'Gentile cittadino... contatto tempestivo' SMS in the Comune's name has reached them with premium-rate 893 numbers - municipalities do not ask you to call by SMS, do not ring back"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "br",
+   "t": "Celesc (Santa Catarina power utility, Brazil): people posing as its contractors say your meter will be swapped for a digital one and promise a refund of overcharged bills, then ask for payment or bank details - Celesc makes no such contacts"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "World Insurance Associates (USA): Facebook and Instagram ads offer truck owners, often Spanish-speaking, cheap insurance in the broker's name, move to WhatsApp and ask for Zelle payment; the policies do not exist"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "Allegany County C3I police unit (Maryland, USA): callers, emails and social media messages with faked numbers pose as police, threaten you and demand large sums of cash - hang up and check with the real police"
+  },
   {
    "d": "2026-12-17",
    "c": "de",
@@ -2314,31 +2340,6 @@
    "d": "2026-12-16",
    "c": "kr",
    "t": "Jeju police (South Korea): texts posing as the police or the Road Traffic Authority, 'traffic fine payment notice', carry a link that asks for a transfer or installs a malicious app; one man lost 10.8 million won"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "ru",
-   "t": "Russia ('Perezvoni sam' project): callers posing as a university dean's office or department tell students they will be barred from exams, must e-sign a grade sheet or register for a retake, and ask for an SMS code that opens their Gosuslugi account"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "tw",
-   "t": "Taiwan police: social media ads for very cheap cruise or air tickets move you to LINE and ask for a private bank transfer, then the seller vanishes; also fake hotel 'booking system error' texts asking to charge your card again"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "us",
-   "t": "DeKalb County Sheriff (Alabama): callers posing as deputies, court officials or pretrial release officers tell families of recently arrested people that they are bond-eligible and a fee must be paid over the phone"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "vn",
-   "t": "Vietnam police: ahead of Tet 2027, sellers use Ministry of Public Security logos to offer 'Pháo hoa Bộ Công an' fireworks; fake sites and accounts sell train and bus tickets for a deposit; texts promise free tickets or Tet cash support via links or apps"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "th",
-   "t": "Thai government: overseas job offers (farm work, welding, cooking, IT) at over 100,000 baht a month with free flights on tourist visas; families say men were sent to Russia and made to sign military contracts in Russian"
   }
  ],
  "safePhrases": [
