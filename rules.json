@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-17T20:37",
+ "version": "2026-12-17T21:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1598,6 +1598,41 @@
  "recent": [
   {
    "d": "2026-12-17",
+   "c": "world",
+   "t": "Ski school guests (Austria, Switzerland and others): after a hack of an Austrian ski-school booking software provider, WhatsApp messages with your real course booking ask you to confirm, cancel or pay via a link - do not click; check with the ski school on its known number"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "Indian River County Sheriff (Florida): callers posing as bank staff, possibly showing the bank's real number, say your account is compromised; one victim was told to withdraw cash, box it and hand it to an Uber driver - banks never send a driver for money"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "FBI (USA): callers posing as police show a real department's number (in some cases the New York Police Department's), claim missed jury duty or an outstanding warrant and demand payment - police never ask for payment by phone to prevent an arrest"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "Corinth police (Mississippi): calls and texts spoof the police department's own number - caller ID is no proof, and police never demand money by phone to prevent an arrest or resolve a warrant"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "Walton County Sheriff (Florida): caller from a blocked number poses as a deputy, knows your home address and claims two arrest warrants over a missed court appearance - hang up and call the non-emergency line"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "ca",
+   "t": "Nanaimo RCMP (British Columbia, Canada): caller says your personal and bank data were compromised and that police and your bank need your help to catch the culprits by buying gift cards and reading out the numbers; one man lost $6,500"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "ar",
+   "t": "Argentina (Contexto Tucuman): caller or WhatsApp message posing as a courier says a parcel is pending and asks for a 'security code' to confirm delivery - it is really your WhatsApp registration code and hands over your account"
+  },
+  {
+   "d": "2026-12-17",
    "c": "de",
    "t": "Digistore24 users (Germany, via Mimikama): email says 'Sie haben eine ausstehende Rückerstattung von Digistore24' by PayPal; the link shows paypal.com but leads through redirects to the phishing site omaposti-service.com"
   },
@@ -2310,41 +2345,6 @@
    "d": "2026-12-16",
    "c": "jo",
    "t": "Jordan cybercrime unit: links sent by text or social media in the name of the Central Bank say your data is incomplete and your cards and wallets will be suspended unless you enter account details and the SMS code"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "bo",
-   "t": "Cochabamba police (Bolivia): text messages from unknown senders tell you to download an app; victims who use mobile banking then find transfers they never authorised"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "vn",
-   "t": "An Giang police (Vietnam): links in Facebook and Zalo study groups offer free exam papers or revision outlines but open a fake Facebook login page that takes your username, password and OTP; the account is then used to borrow money from friends"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "vn",
-   "t": "Nghe An police (Vietnam): fanpages offering online fortune-telling and remote rituals ('xem boi online chuan', 'giai han tu xa') frighten you with bad luck, ask for transfers for offerings again and again, then block you"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "jp",
-   "t": "Japan (fraudnavi): emails posing as Amazon say your card payment was not approved and the order may be cancelled, with an 'update payment method' button leading to knwqcq.asia, not Amazon"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "jp",
-   "t": "Japan (fraudnavi): emails posing as Apple say an Apple ID verification code was re-sent and ask you to type the 6-digit code from your trusted device on a page at ptnonb.com within 10 minutes - an account takeover"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "jp",
-   "t": "Japan (fraudnavi): emails posing as Apple say iCloud storage is 100% full and photo, backup and mail sync will stop, with a 'check storage' button leading to youhestone.com"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "world",
-   "t": "Email 'Payment Issue: Microsoft 365 Business Basic' sent from a Gmail address claims an unpaid renewal invoice; the 'Pay invoice now' button opens a page on Amazon S3 storage that asks for a sign-in and card details (fraudnavi)"
   }
  ],
  "safePhrases": [
