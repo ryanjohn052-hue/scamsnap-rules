@@ -1558,21 +1558,6 @@
   },
   {
    "d": "2026-12-17",
-   "c": "jp",
-   "t": "Japan (fraudnavi): SMS addressed to a stranger's name, '<依子様>', promises to prepare '200' today and links to the Hub dating site (huuba.jp), which wants a LINE sign-up and paid points"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "jp",
-   "t": "Japan (fraudnavi): caller posing as NTT Finance claims a network equipment failure - fake billing call"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "jp",
-   "t": "Japan (fraudnavi): callers pose as Tokyo police investigators together with the Yamato Transport courier company"
-  },
-  {
-   "d": "2026-12-17",
    "c": "ru",
    "t": "Russia (Moshelovka platform via TASS): strangers on social media tell a child they won a New Year prize, then have them 'confirm identity' in a parent's banking app, sending or approving a transfer - and ask the child to hurry and hide the chat from parents"
   },
@@ -1823,11 +1808,6 @@
   },
   {
    "d": "2026-12-16",
-   "c": "jp",
-   "t": "Japan (fraudnavi): SMS with no company name or reason says they tried to reach you several times and asks you to call back a person such as 'Oshima' or 'Nagase' on a 050 number - suspected fake billing"
-  },
-  {
-   "d": "2026-12-16",
    "c": "ph",
    "t": "Philippine Supreme Court: scammers posing as justices, judges or court staff contact people with pending cases and their families directly and demand cash for a favourable ruling; fake court orders and notices also circulate"
   },
@@ -1863,11 +1843,6 @@
   },
   {
    "d": "2026-12-16",
-   "c": "jp",
-   "t": "Japan (fraudnavi): SMS 'aim for a quick fortune, gifts for all participants, free entry' leads to a 'Kaiun Roulette' on 75millon.info that shows a 75 million yen win - suspected fake-prize scam"
-  },
-  {
-   "d": "2026-12-16",
    "c": "ru",
    "t": "Russia ('Perezvoni sam' project): callers posing as a university dean's office or department tell students they will be barred from exams, must e-sign a grade sheet or register for a retake, and ask for an SMS code that opens their Gosuslugi account"
   },
@@ -1880,11 +1855,6 @@
    "d": "2026-12-16",
    "c": "us",
    "t": "DeKalb County Sheriff (Alabama): callers posing as deputies, court officials or pretrial release officers tell families of recently arrested people that they are bond-eligible and a fee must be paid over the phone"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "jp",
-   "t": "Japan (fraudnavi, suspected fraud): calls from 070/080 mobile numbers claiming to be Hyogo, Kyoto, Kanagawa or Tokyo Metropolitan Police - hang up and call the police on their official number"
   },
   {
    "d": "2026-12-16",
@@ -2260,6 +2230,36 @@
    "d": "2026-12-16",
    "c": "at",
    "t": "Watchlist Internet (Austria): social media ads such as 'Ich leihe dir 4.000 €' for loans with no credit check lead to invented lenders (Alpenberg, Steyrwies, Donausteinkredit, Drauhof, Kampbrunn) that want ID photos and a 55-euro fee up front, then threaten court action"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Calw/Pforzheim police (Germany): a fake letter from your bank asks you to update online banking via a QR code; then a caller posing as bank security cites an unauthorised debit and has you open the banking app - nearly 100,000 euros lost"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Muenster police (Germany): men posing as tradesmen ring the bell, claim to have found roof damage, get inside and have the couple open their safe to 'inspect' it, then take the jewellery - do not let unannounced workers in"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Commerzbank customers (Germany): phishing email 'Bitte aktualisieren Sie photoTan bis zum 17.12.2026' demands a supposedly mandatory security update by a next-day deadline; the link opens a fake online-banking page"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Mimikama (Germany): message posing as the drugstore chain Rossmann says you won a 500-euro voucher - phishing, do not open the link or enter data"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "de",
+   "t": "Mimikama (Germany): message in the name of 'Teburio' claims you are owed a refund of the broadcasting fee (Rundfunkbeitrag) and tells you to have your bank card ready"
+  },
+  {
+   "d": "2026-12-16",
+   "c": "il",
+   "t": "Israel (Group-IB, 'Operation Fake Badge'): Hebrew emails posing as the Israel Police or an invoice use short links to a fake PDF download page with a simple sum to solve; the file (e.g. POLICE-45202.exe) gives attackers remote control of the computer"
   }
  ],
  "safePhrases": [
