@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-17T16:32",
+ "version": "2026-12-17T17:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1233,7 +1233,11 @@
   "giảm 50% nếu nộp phạt sớm",
   "gregor hirt kapitalzirkel",
   "your amazon account reflects a recent login event and a paypal charge",
-  "мой близкий лежит в больнице, принесите, пожалуйста, еду, я заплачу"
+  "мой близкий лежит в больнице, принесите, пожалуйста, еду, я заплачу",
+  "bestätigung der aktualisierten datenschutzbestimmungen im oberbank-portal",
+  "eine kurze bestätigung im portal genügt, damit ihr zugang weiterhin uneingeschränkt verfügbar bleibt",
+  "easybank: bitte bestätigen sie ihre mobilfunknummer",
+  "ihnen winkt ein rossmann-gutschein im wert von 500"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1538,7 +1542,11 @@
   "novelli365.com",
   "eigercinc.com",
   "eigkker.com",
-  "fivearrowsmanagers-rothschild.co"
+  "fivearrowsmanagers-rothschild.co",
+  "multinfo.shop",
+  "service-authsys.com",
+  "hilfe-at24.com",
+  "top-chancen247.de"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1573,6 +1581,56 @@
   "3989347680"
  ],
  "recent": [
+  {
+   "d": "2026-12-17",
+   "c": "at",
+   "t": "Oberbank customers (Austria, via Mimikama): 'Letzte Erinnerung' email asks you to confirm updated privacy rules in the 'Kundenportal' before 31 December; the button leads to a fake login page on multinfo.shop, not the bank"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "at",
+   "t": "PayLife cardholders (Austria, via Mimikama): email 'Neue Mitteilung – bitte zeitnah prüfen' says a message is waiting in your account; the 'Serviceportal aufrufen' button leads to a fake page on service-authsys.com"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "at",
+   "t": "easybank customers (Austria): email 'easybank: Bitte bestätigen Sie Ihre Mobilfunknummer' threatens restricted account and online banking access and links to a fake confirmation page"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "de",
+   "t": "Goettingen police (Germany): caller posing as staff of a Frankfurt clinic says your sister urgently needs 10 to 15 newly developed injections at 10,000 euros each; similar shock calls are increasing - hang up and call the relative yourself"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "es",
+   "t": "Diocese of Tui-Vigo (Spain): callers pose as Bishop Antonio Valin and ask members of brotherhoods and church groups for personal and bank details for 'donations' - the diocese never asks for money by phone"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "ar",
+   "t": "IPS pension institute (Buenos Aires province, Argentina): WhatsApp messages tell retirees they won a trip, to get personal data, bank details or security codes - the IPS gives no trips or gifts and its procedures are free"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "pl",
+   "t": "Krakow police (Poland): caller posing as a doctor says your daughter and granddaughter are seriously ill and need an expensive medicine; a 'courier' collects the cash in an envelope - hang up and call your relatives"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "jp",
+   "t": "Customers of Ehime, Miyazaki, Yamaguchi, Momiji and Kitakyushu banks (Japan): data may have leaked via SBI Neobanking System's app; the banks warn of fake emails and SMS in their name and never ask for PINs, passwords or one-time codes"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "world",
+   "t": "Malwarebytes and Resecurity: a wave of fake bank calls is expected around Christmas; caller ID shows the bank's real number and the caller cites a suspicious purchase, then wants codes, sign-in approval or a transfer to a 'safe' account"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "ru",
+   "t": "Russia (NEWS.ru): 'deposit rescue' calls from a fake bank employee, then a fake special services officer, draw you into a 'secret operation' to hand your cash to a courier for a 'protected' Central Bank account"
+  },
   {
    "d": "2026-12-17",
    "c": "de",
@@ -2220,43 +2278,13 @@
   },
   {
    "d": "2026-12-16",
-   "c": "gt",
-   "t": "Guatemala police (PNC): year-end SMS, emails and WhatsApp messages promise prizes, supermarket discounts or airline miles and link to fake sites asking for passwords or bank logins; also sellers who take advance payment and never deliver"
-  },
-  {
-   "d": "2026-12-16",
    "c": "de",
    "t": "Bonn police (Germany): rising number of cases - callers posing as staff of your own bank cite a fraud wave or a recent Sparkasse break-in, get your PIN by phone, then a 'colleague' collects your bank and credit cards at home"
   },
   {
    "d": "2026-12-16",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email posing as the Kyokai Kenpo health insurer, 'cancer screening at no extra cost', sets a 26 December deadline and pushes a 'book together with your check-up' button - the official site is kyoukaikenpo.or.jp"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email posing as American Express about your card bill says a 6,420 yen debit was not completed and asks you to re-register your payment method"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "vn",
-   "t": "Nghe An police (Vietnam): texts posing as the police claim a camera-detected traffic fine ('phat nguoi'), some offering 50% off for paying early, with a link to a fake copy of the National Public Service Portal"
-  },
-  {
-   "d": "2026-12-16",
    "c": "at",
    "t": "bank99 (Austria): callers posing as bank staff or retailer support claim they must protect your money or cancel an order and push you to approve payments; fake buyers on resale platforms and 'data must be updated' messages link to fake bank pages"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "es",
-   "t": "Policia Nacional (Spain): Christmas parcel messages posing as Correos, SEUR or Amazon say delivery is blocked and a payment of under 3 euros will release it; the link opens a fake page that takes your card details"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "jp",
-   "t": "Maebashi police (Japan): automated calls to many landlines pose as a major delivery company, say a parcel could not be delivered and tell you to press 1 for redelivery, then fish for personal details - hang up"
   },
   {
    "d": "2026-12-16",
@@ -2277,26 +2305,6 @@
    "d": "2026-12-16",
    "c": "de",
    "t": "RESCH law firm (Germany): warns of 'Bavelta KI' AI-trading sites (baveltaai.com, bavelta.com, bavelta-ki.com, baveltaki.org) asking a 250-euro minimum deposit, promising 500-1,500 euros a day and using politicians' and billionaires' names as fake endorsements"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "es",
-   "t": "Policia Nacional (Logrono, Spain): callers or emails posing as a company's senior executive order urgent payments for supposed supplier invoices, or prepaid cards, sometimes by video call - confirm with your manager through another channel before paying"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "pl",
-   "t": "Poland (Glos Pomorza): mass SMS posing as a courier say a parcel is held or could not be delivered and ask for a small top-up (1.99 zloty); the link steals card and bank logins or installs malware - check only in the carrier's own app"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "world",
-   "t": "Fake Christmas dinner invitation emails posing as your employer or a US company attach a PDF with a QR code to RSVP; it opens a 'visitor verification' page and then a fake Microsoft login that steals your password"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "world",
-   "t": "Fake digital greeting card page posing as a 'client relations office' asks you to open the greeting on a Windows computer; the downloaded file installs remote-control software (ScreenConnect)"
   },
   {
    "d": "2026-12-16",
