@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-18T02:26",
+ "version": "2026-12-18T03:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1246,7 +1246,9 @@
   "erstattungsbetrag 301,21 €",
   "datenaktualisierung 2026 für ihr denizbank-konto",
   "i broke my phone. this is my new number. can you save it? i need your help with something",
-  "grandma, i'm in trouble and need money immediately. please don't tell anyone"
+  "grandma, i'm in trouble and need money immediately. please don't tell anyone",
+  "【受信者様限定】年の瀬の特別な運試し",
+  "【ご案内限定】年の瀬の特別な運試し"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1563,7 +1565,9 @@
   "jetzt-beantragen.net",
   "einlosen-ra.vip",
   "omaposti-service.com",
-  "digitalasset-guard.com"
+  "digitalasset-guard.com",
+  "frdhealth.com",
+  "wztmn.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1599,6 +1603,31 @@
   "3989349158"
  ],
  "recent": [
+  {
+   "d": "2026-12-18",
+   "c": "jp",
+   "t": "Japan (fraudnavi): emails posing as Rakuten offer a '年末大感謝ジャンボ' year-end roulette with a 16-character exchange code and a 72-hour deadline; links lead to frdhealth.com or wztmn.com, not Rakuten - do not enter login or card details"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email styled as an Apple invoice says a 150 yen iCloud+ 50GB payment failed and the plan may be cancelled by the next day, and links to a 'payment information' update - check only in the device's own Apple settings"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "ru",
+   "t": "Russia (Moshelovka platform via TASS): messages posing as a bank or state agency offer a New Year bonus of a named sum, e.g. 15,000 rubles; the link asks for card details or an SMS code, or a 'tax' or 'commission' must be paid first"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "vn",
+   "t": "Vietnam (Noi Bai airport border police): Facebook and TikTok 'international doctor' with a peacekeeping force promises to move to Vietnam, then claims visa and customs trouble and a frozen account and presses for 46 million dong to a stranger's account"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "ky",
+   "t": "Cayman Islands police (RCIPS): SMS, iMessage and emails sent from iCloud accounts pose as FedEx and say a payment is needed to complete a delivery; the links lead to fake sites that collect personal and card details"
+  },
   {
    "d": "2026-12-18",
    "c": "ru",
@@ -2323,31 +2352,6 @@
    "d": "2026-12-17",
    "c": "id",
    "t": "North Sumatra police (Indonesia): WhatsApp account with the ASABRI pension fund logo says your app must be updated to keep receiving your pension, has you install AnyDesk and pay a Rp10,000 stamp duty by mobile banking, then changes the amount and asks for your PIN"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "de",
-   "t": "Waldbroel police (Oberberg, Germany): SMS with a confirmation code for a transfer you did not order gives a phone number to call; the fake bank employee there claims your account was hacked and has you move your money to a 'Treuhandkonto' (escrow account)"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "ca",
-   "t": "Barrie police (Ontario, Canada): callers posing as Rogers or Fido offer discounts or free phones or cite a problem, ask for licence, SIN and bank details, order devices in your name, then a second caller claims a mistake and sends a courier to collect them"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "us",
-   "t": "Platteville police (Wisconsin): callers posing as 'Officer Brown' or 'Sergeant Brown' demand payment to clear a warrant or judgment over child support or missed jury duty - hang up and call the police on their published number"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email posing as the Kyokai Kenpo health insurer says a dependant's insurance will be cancelled unless you confirm in time; sent from ynskxw.com, leads to cocoaeoran.com and carries an attachment - do not open it"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "hk",
-   "t": "Hong Kong: concert ticket seller on Threads moves you to WhatsApp; fake ticketing-platform emails from a look-alike domain (an 'i' in place of an 'l') say the transfer failed, then demand 'deposit' and 'verification' fees before any refund - over HK$660,000 lost"
   }
  ],
  "safePhrases": [
