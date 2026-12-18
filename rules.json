@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-18T17:31",
+ "version": "2026-12-18T18:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1641,6 +1641,31 @@
  "recent": [
   {
    "d": "2026-12-18",
+   "c": "uk",
+   "t": "Vinted app users (UK, Guardian): a scam ad with a gift icon and notification badge inside the app inbox looked like an offer from Vinted; it opened an outside site that used false urgency to collect personal data"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "ru",
+   "t": "Moscow education department (Russia): messages posing as a school's director or deputy send parents a link to a 'video' of their child supposedly breaking the rules; the link is malicious - do not open it, ask the teacher"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Steinfurt district police (Germany): 'ghost pairing' - a fake poll or prize draw asks for your phone number or a QR scan, then a code; this links the attacker's device to your WhatsApp, and your contacts get urgent requests for money"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "at",
+   "t": "Salzburg police (Austria): WhatsApp message from a hijacked contact asks you to vote for a young dancer ('Tanz-Voting'); the link takes your number and code or QR scan, then your contacts are asked for several hundred euros for an urgent dentist's bill"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "jp",
+   "t": "Oyabe, Tonami and other cities (Toyama, Japan): emails in the mayor's name reach companies and city offices and ask for your LINE account, a LINE QR code or invitation link - Toyama police say do not reply"
+  },
+  {
+   "d": "2026-12-18",
    "c": "ca",
    "t": "Revelstoke RCMP (British Columbia, Canada): callers showing the detachment's real non-emergency number pose as officers, sometimes 'investigating a fraud', and ask for bank or cryptocurrency account details - police never ask for money or PINs by phone"
   },
@@ -2363,26 +2388,6 @@
    "d": "2026-12-17",
    "c": "world",
    "t": "Malwarebytes and Resecurity: a wave of fake bank calls is expected around Christmas; caller ID shows the bank's real number and the caller cites a suspicious purchase, then wants codes, sign-in approval or a transfer to a 'safe' account"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "ru",
-   "t": "Russia (NEWS.ru): 'deposit rescue' calls from a fake bank employee, then a fake special services officer, draw you into a 'secret operation' to hand your cash to a courier for a 'protected' Central Bank account"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "BaFin (Germany) warned about 22 near-identical sites with names like blitz-kapitenz-app.com, klarvermogen-platform.com and silber-markt-gpt-app.com: ads imitating news portals with invented celebrity stories lead to a contact form, then callers from unlicensed trading platforms press you to pay"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "BaFin (Germany) warned about 'Eiger Capital Investment Inc' (eigercinc.com, eigkker.com, app 'EigerVIP'): a WhatsApp group led by a supposed CEO 'Julian Wiemann' promotes a '6. Investitionsplan' and misuses the names of two real Eiger firms"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "BaFin (Germany) warned about novelli365.com: unknown operators offer financial, securities and crypto services without a licence - do not pay in or send personal data"
   }
  ],
  "safePhrases": [
