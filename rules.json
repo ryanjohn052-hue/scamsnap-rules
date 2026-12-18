@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-18T10:51",
+ "version": "2026-12-18T11:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1618,6 +1618,61 @@
  "recent": [
   {
    "d": "2026-12-18",
+   "c": "at",
+   "t": "HYPO bank customers (Austria, Watchlist Internet): email says new online banking terms of use must be accepted within 1-2 days or new transfers are blocked; the link opens a copied HYPO site that has you pick your bank and asks for username, password and personal data"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Darmstadt police (Gross-Gerau, Moerfelden-Walldorf, Germany): callers posing as bank employees cite unauthorised withdrawals and send a 'colleague' to your door to collect your bank card and PIN to 'reverse' them - no bank does this"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "ch",
+   "t": "Fribourg cantonal police (Switzerland): callers pose as police, bank, telecom or postal staff and cite suspicious transactions, break-ins nearby, TV subscriptions or parcel fees; a courier collects cash or your card and PIN - even a card cut in two still works if the chip is intact"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Maerkischer Kreis police (Luedenscheid, Germany): a hijacked WhatsApp account asks contacts to vote in a poll; the link asks for login data and links the attacker's computer to your WhatsApp, which then asks your family for transfers"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Steinfurt district police (Lengerich, Germany): man in a supermarket car park collects for a 'sheltered workshop', holds out a card reader, says the payment failed, and several large debits follow - do not enter your PIN on a stranger's reader"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Gotha police (Thuringia, Germany): shock call says relatives caused a serious traffic accident and money must be paid to prevent a prison sentence, then the cash is handed over - about 78,000 euros lost; hang up and call your relatives"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "at",
+   "t": "Gift voucher buyers and restaurant guests (Watchlist Internet, teltarif.de; Austria, Germany): WhatsApp messages quote your real order or booking and ask you to confirm payment data through a link to avoid cancellation, or to prepay 200 euros within 24 hours for a table"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Amazon customers (Germany, produktwarnung.eu): fake recall email says a product you bought was recalled for safety reasons and asks you to confirm a refund through a link, to steal login and payment data - check recalls only inside your Amazon account"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "kz",
+   "t": "Abai region police (Kazakhstan): online ads ask you to bring food to a lonely patient in hospital, send you money for it, then say help is no longer needed and ask you to send the sum to a different account - the money may be stolen; contact your bank instead"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "vn",
+   "t": "Can Tho police (Vietnam): callers and Zalo or Facebook messages posing as social insurance, commune or police staff offer a free 'safe zone' (An toan khu) health insurance card or a 2026 premium refund, then ask for ID photos, OTP codes or an app that controls your screen"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "world",
+   "t": "Hotel guests (Avast, over 600 fake booking pages in 10 languages): WhatsApp, email or chat messages quote your real hotel, dates and confirmation code and demand you confirm within 24 hours by entering card details, claiming no charge will be made"
+  },
+  {
+   "d": "2026-12-18",
    "c": "de",
    "t": "Karlsruhe police (Germany): emails posing as ELSTER (with a tax refund) or the SecureGo banking app say it is about to expire; days later a fake bank employee calls showing your bank's real number and wants remote access to online banking for 'test transfers'"
   },
@@ -1754,11 +1809,6 @@
   {
    "d": "2026-12-17",
    "c": "us",
-   "t": "Springfield police (Ohio, USA): callers posing as officers, possibly with faked caller ID, claim an outstanding warrant or missed jury duty and demand fines or gift cards to avoid arrest - police never ask for money by phone"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
    "t": "Town of Belhaven (North Carolina, USA): callers ask residents, often older people, to wire money for supposed court appearances or utility bills - hang up and call the court or utility on its official number"
   },
   {
@@ -1780,16 +1830,6 @@
    "d": "2026-12-17",
    "c": "us",
    "t": "State police (USA, via WBNG): callers posing as police or government agents falsely accuse you of child-abuse material or money laundering, keep you on the phone for hours, order secrecy and have you buy gift cards and read out the numbers and PINs - police never take gift cards"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "Howard County Sheriff (Texas, USA): callers using real officers' names and faked local caller ID say there is a warrant for your arrest and press you to pay a fine at once - hang up and call the office on its published number"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "Cameron County Sheriff (Texas, USA): callers posing as the sheriff's office demand money for supposedly missed court appearances or unpaid fees - the office never calls to demand payment"
   },
   {
    "d": "2026-12-17",
@@ -1848,16 +1888,6 @@
   },
   {
    "d": "2026-12-17",
-   "c": "us",
-   "t": "Grand Traverse County Sheriff (Michigan, USA): caller posing as 'Lt. Patrick Barker', who does not exist there, says you have a warrant for missed jury duty and demands payment; a man lost $9,500"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "DeKalb County Sheriff (Alabama, USA): callers use public jail booking logs, pose as deputies or court officials and tell families to pay for an ankle monitor by Venmo, Cash App, Zelle, crypto or gift cards to free a relative"
-  },
-  {
-   "d": "2026-12-17",
    "c": "ie",
    "t": "Gardai (Ireland): a fake social media advert posing as the Garda National Cyber Crime Bureau claims it can recover money lost in cryptocurrency scams - Gardai never run compensation programmes"
   },
@@ -1880,16 +1910,6 @@
    "d": "2026-12-17",
    "c": "us",
    "t": "FBI (USA): callers posing as police show a real department's number (in some cases the New York Police Department's), claim missed jury duty or an outstanding warrant and demand payment - police never ask for payment by phone to prevent an arrest"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "Corinth police (Mississippi): calls and texts spoof the police department's own number - caller ID is no proof, and police never demand money by phone to prevent an arrest or resolve a warrant"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "Walton County Sheriff (Florida): caller from a blocked number poses as a deputy, knows your home address and claims two arrest warrants over a missed court appearance - hang up and call the non-emergency line"
   },
   {
    "d": "2026-12-17",
@@ -1955,11 +1975,6 @@
    "d": "2026-12-17",
    "c": "us",
    "t": "World Insurance Associates (USA): Facebook and Instagram ads offer truck owners, often Spanish-speaking, cheap insurance in the broker's name, move to WhatsApp and ask for Zelle payment; the policies do not exist"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "Allegany County C3I police unit (Maryland, USA): callers, emails and social media messages with faked numbers pose as police, threaten you and demand large sums of cash - hang up and check with the real police"
   },
   {
    "d": "2026-12-17",
@@ -2113,16 +2128,6 @@
   },
   {
    "d": "2026-12-17",
-   "c": "us",
-   "t": "Appleton police (Wisconsin): spoofed calls show the police non-emergency number, or even your own number, on caller ID - hang up and call back on a number you look up yourself"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "Indiana County Sheriff and state police (Pennsylvania): callers posing as law enforcement or government agents demand payment by gift card or bitcoin - the sheriff never demands payment by call or text for a warrant or missed jury duty"
-  },
-  {
-   "d": "2026-12-17",
    "c": "de",
    "t": "Rostock police (Germany): woman met on social media, supposedly living in France, builds a relationship, then sends 'hospital invoices' for her grandmother and asks for help with an inheritance; a man lost about 190,000 euros over months"
   },
@@ -2175,11 +2180,6 @@
    "d": "2026-12-17",
    "c": "us",
    "t": "Primebank customers (Iowa, USA): callers posing as the bank, sometimes showing its real number, ask about its new system and then for your mobile number to send a link to a fake login page - the bank never sends such links"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "Sioux County Sheriff (Iowa, USA): callers posing as deputies tell relatives of people just booked into jail that early release is possible and demand bail or ankle-monitor fees by Venmo, Apple Pay or Zelle"
   },
   {
    "d": "2026-12-17",
