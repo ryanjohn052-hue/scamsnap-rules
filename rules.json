@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-18T21:26",
+ "version": "2026-12-18T22:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1654,6 +1654,36 @@
  "recent": [
   {
    "d": "2026-12-18",
+   "c": "ua",
+   "t": "Pension Fund of Ukraine: emails posing as the fund tell pensioners to check their work history and insurance record through a link to a phishing or malware page - the fund sends no such emails; use only its official portal"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "it",
+   "t": "Frascati municipal police (Castelli Romani, Italy): callers posing as police or city staff cite an urgent summons, a fine, a court document to collect or a number plate to disown, to get personal data - hang up and call the official number"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "ca",
+   "t": "Windsor police (Ontario, Canada): gift cards on shop displays are tampered with or their details copied, then the money is spent as soon as you activate the card - check the packaging before buying"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "br",
+   "t": "Brazil (Portal Lupa1): blackmailers use AI to make fake photos or videos of well-known people from public pictures, threaten to claim contact with a minor and demand a Pix payment - do not pay, save the evidence and report"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "br",
+   "t": "Franca police (Sao Paulo, Brazil): fake car ads copied from Facebook Marketplace sellers, with the contact number replaced, lure buyers to pay an 'entrada' for financing, but they sign a consortium contract and get no car"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "za",
+   "t": "Gauteng human settlements department (South Africa): people posing as officials promise a government house, stand or faster application for money - nobody may demand payment for a government house"
+  },
+  {
+   "d": "2026-12-18",
    "c": "de",
    "t": "Lower Saxony state police (LKA Niedersachsen, Germany): callers posing as your bank cite irregularities on your account, want to replace your Girocard, ask for the PIN and send a 'Bank-Kurier' to collect the old card - hang up; banks never ask for a PIN"
   },
@@ -2179,6 +2209,11 @@
   },
   {
    "d": "2026-12-17",
+   "c": "at",
+   "t": "WKO (Austrian Economic Chamber, via Watchlist Internet): automated calls, mostly from German numbers, claim a fee or a reserved payment and tell you to press 1; a fake National Bank employee then asks for bank data or approvals"
+  },
+  {
+   "d": "2026-12-17",
    "c": "world",
    "t": "Fortinet via KnowBe4: emails to businesses in 46 countries complain about a defective product and attach a PDF receipt; it says the video proof is unavailable and links to a fake Google Drive page that downloads malware"
   },
@@ -2366,41 +2401,6 @@
    "d": "2026-12-17",
    "c": "us",
    "t": "Ocean County Sheriff (New Jersey, USA): callers using real officers' names say you missed jury duty and have two $25,000 warrants, and send you with cash to a 'federal kiosk' that is really a cryptocurrency ATM"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "es",
-   "t": "El Bierzo (Spain): a person posing as a social worker tries to get into the homes of older people living alone, possibly to rob them - check identity before opening and call the police"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "at",
-   "t": "bank99 (Austria): callers posing as the bank's security staff, possibly showing its real number, say suspicious transfers must be stopped and ask for PIN or TAN, or approval in the okay99 app to 'reverse' a payment - bank99 never asks for this"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "it",
-   "t": "Calcinaia and Villafranca municipalities (Italy): the 'Gentile cittadino... contatto tempestivo' SMS in the Comune's name has reached them with premium-rate 893 numbers - municipalities do not ask you to call by SMS, do not ring back"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "br",
-   "t": "Celesc (Santa Catarina power utility, Brazil): people posing as its contractors say your meter will be swapped for a digital one and promise a refund of overcharged bills, then ask for payment or bank details - Celesc makes no such contacts"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "World Insurance Associates (USA): Facebook and Instagram ads offer truck owners, often Spanish-speaking, cheap insurance in the broker's name, move to WhatsApp and ask for Zelle payment; the policies do not exist"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "ChatGPT users (Germany and worldwide, verbraucherschutz.com): emails posing as OpenAI say your payment failed or 'Ihr Chatgpt PLUS wird in 24 Stunden gesperrt'; the button leads via Google links or chatgpt-openai.one to a page that steals passwords and payment details"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "Iserlohn police (Germany): WhatsApp messages from your daughter's real but hijacked account ask for an instant transfer, here to Italy; accounts are taken over through links asking you to join a vote - check by phone and look at 'Verknüpfte Geräte'"
   }
  ],
  "safePhrases": [
