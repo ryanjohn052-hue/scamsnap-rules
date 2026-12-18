@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-18T10:27",
+ "version": "2026-12-18T10:51",
  "words": {
   "ORGS": [
    "abn amro",
@@ -754,6 +754,14 @@
  "phrases": [
   "gratis aan en voorkom blokkade",
   "en voorkom blokkade via",
+  "electricity power will be disconnected",
+  "your electricity will be disconnected",
+  "additional information to complete a cryptoassets declaration",
+  "bescheid über ihre steuerrerstattung für das jahr 2025",
+  "今すぐ税金の還付金を受け取る",
+  "家電製品の税金の還付手続きについて",
+  "ohne bestätigung wird ihre buchung nach ablauf der frist aus dem system entfernt",
+  "suspension of social security number due to criminal activities",
   "ご契約電話番号の利用制限予告・本人確認手続きについて",
   "זוהה שימוש בתמונות המוגנות בזכויות יוצרים",
   "צוות ניהול זכויות יוצרים",
@@ -768,7 +776,6 @@
   "su envío no tiene número de casa",
   "evita sanzione 291€ e perdita punti",
   "stammdatenbestätigung für ihr banking unerlässlich",
-  "additional information to complete a cryptoassets declaration",
   "יש לך דו\"ח תנועה באיחור",
   "dokumentenprüfung zur einhaltung der geldwäscheverordnung",
   "aktualisierung ihrer kundendaten zwingend erforderlich",
@@ -821,8 +828,6 @@
   "requested from an unknown ip address",
   "with the risk of losing assets",
   "your registered mobile number needs to be",
-  "electricity power will be disconnected",
-  "your electricity will be disconnected",
   "here's a little gift for you",
   "activar el nuevo sistema de seguridad",
   "nuevo sistema de seguridad web",
@@ -1048,7 +1053,6 @@
   "official regulatory verification stamp",
   "за самую талантливую балерину",
   "аккаунт на госуслугах взломан",
-  "suspension of social security number due to criminal activities",
   "alert: social security account issues detected",
   "crawford county process service division",
   "la anónima plus",
@@ -1122,7 +1126,6 @@
   "im rahmen der jährlichen aktualisierung 2026 bitten wir sie, ihre kontaktdaten bei der btv",
   "datenaktualisierung 2026 für ihr btv-konto",
   "es liegt ein zugunsten ihres kontos ausstehender betrag vor",
-  "bescheid über ihre steuerrerstattung für das jahr 2025",
   "他の人を追加せず、あなた一人だけが入っている状態にしてください",
   "担当者lineのqrコードを返信いただき、ご意向をお知らせください",
   "сейчас сверяем карточки, не хватает вашего роста и веса",
@@ -1151,7 +1154,6 @@
   "schließen sie die prüfung ihrer kontodaten ab, damit die zahlung angewiesen werden kann",
   "studio-eskalation bei maischberger",
   "sie bestehlen deutsche familien!",
-  "ohne bestätigung wird ihre buchung nach ablauf der frist aus dem system entfernt",
   "account verification status update notice",
   "kontakt- und kontodaten: bestätigung erforderlich",
   "l'amministrazione comunale richiede un contatto tempestivo",
@@ -1170,8 +1172,6 @@
   "ご利用中の動画コンテンツのご利用料金及びお引き落とし状況について重要なお知らせです",
   "大島まで050-6869-4607ご連絡ください",
   "traffic citation notice or parking violation linked to your account",
-  "家電製品の税金の還付手続きについて",
-  "今すぐ税金の還付金を受け取る",
   "目指せ！一攫千金！参加者全員特典あり",
   "【口座情報】を送って頂いても 無料申し込みの対応させていただきます",
   "שקל לחשבון שאני שולחת",
@@ -2617,14 +2617,60 @@
     "he": "נוכלים שולחים מייל שנראה כמו הודעה מחברת הדואר האלקטרוני, עם קישור לדף כניסה מזויף שגונב את הסיסמה. אל תלחצו. היכנסו לתיבת המייל רק בדרך הרגילה שלכם.",
     "en": "Scammers send emails that look like a notice from your email provider, with a link to a fake sign-in page that steals your password. Do not click. Open your mailbox only the way you normally do."
    }
+  },
+  {
+   "id": "x-bank-data-update",
+   "mode": "watch",
+   "points": 3,
+   "words": [
+    "datenaktualisierung 2026 für ihr",
+    "der jährlichen aktualisierung 2026 bitten wir sie",
+    "aktualisieren sie ihre n26 daten bis zum",
+    "kontakt- und kontodaten: bestätigung erforderlich",
+    "mobilfunknummer noch nicht bestätigt – handeln sie jetzt",
+    "ihre kontaktdaten bei der bks bank"
+   ],
+   "label": {
+    "he": "התחזות לבנק: 'עדכון פרטים שנתי' עם קישור לדף כניסה מזויף",
+    "en": "Fake bank: 'yearly data update' with a link to a fake sign-in page",
+    "ru": "Фальшивый банк: «ежегодное обновление данных» и ссылка на поддельный вход",
+    "ar": "انتحال صفة البنك: «تحديث البيانات السنوي» ورابط لصفحة دخول مزيفة"
+   },
+   "detail": {
+    "he": "נוכלים שולחים מייל בשם הבנק ומבקשים לאשר פרטים או מספר טלפון דרך קישור. הקישור מוביל לדף מזויף שגונב את הסיסמה. אל תלחצו. היכנסו לבנק רק דרך האפליקציה שלו או בהקלדת הכתובת.",
+    "en": "Scammers send emails in a bank's name asking you to confirm your details or phone number through a link. It opens a fake page that steals your password. Do not click. Open your bank only in its app or by typing its address."
+   }
+  },
+  {
+   "id": "x-jp-refund",
+   "mode": "watch",
+   "points": 3,
+   "words": [
+    "税金の還付金を受け取る",
+    "還付金が失効し、再支給ができなくなります",
+    "還付対象の金額が未請求のまま",
+    "医療費控除（最大200万円）"
+   ],
+   "label": {
+    "he": "הודעה מזויפת ביפנית: 'מגיע לך החזר מס או החזר רפואי'",
+    "en": "Fake Japanese notice: 'you are owed a tax or medical refund'",
+    "ru": "Поддельное японское уведомление: «вам положен возврат налога»",
+    "ar": "إشعار ياباني مزيف: «لك استرداد ضريبي أو طبي»"
+   },
+   "detail": {
+    "he": "נוכלים שולחים הודעה ביפנית על החזר מס או החזר הוצאות רפואיות, עם קישור ומועד אחרון. המטרה היא לגנוב פרטי בנק וכרטיס. אל תלחצו. בדקו רק באתר הרשמי של רשות המסים ביפן או של העירייה.",
+    "en": "Scammers send Japanese messages about a tax or medical refund with a link and a deadline, to steal bank and card details. Do not click. Check only on the official site of Japan's tax agency or your city office."
+   }
   }
  ],
  "offRules": [
+  "x-bank-data-update",
   "x-cash-courier",
   "x-comune-premium",
   "x-fake-police-burglary",
   "x-fake-warrant",
   "x-inmate-bail",
+  "x-jp-refund",
   "x-webmail-cutoff"
  ]
 }
