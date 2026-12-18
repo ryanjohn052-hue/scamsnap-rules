@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-18T09:23",
+ "version": "2026-12-18T09:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -752,17 +752,8 @@
   ]
  },
  "phrases": [
-  "הובא לידיעתנו כי צפית בחומרים",
-  "complete your paytm kyc",
-  "card points worth rs",
-  "betaalpas vervalt voor gebruik",
-  "geheel gratis aan en voorkom blokkade",
   "gratis aan en voorkom blokkade",
   "en voorkom blokkade via",
-  "in om uw toegang te verlengen en voorkom blokkade",
-  "bankkaart te blokkeren. verifieer jezelf",
-  "veuillez la récupérer sous peine de contravention",
-  "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember",
   "ご契約電話番号の利用制限予告・本人確認手続きについて",
   "זוהה שימוש בתמונות המוגנות בזכויות יוצרים",
   "צוות ניהול זכויות יוצרים",
@@ -1256,7 +1247,18 @@
   "返事いただければ自分の情報と一緒に削除をお願いすることができますが",
   "deposit it at the federal kiosk",
   "you have an outstanding gst/hst credit",
-  "daily by liking youtube videos"
+  "daily by liking youtube videos",
+  "chúc mừng bạn đã trúng thưởng 1 chiếc iphone 18 pro max",
+  "vui lòng thanh toán 8.979.000 đồng tiền thuế để nhận được máy",
+  "הובא לידיעתנו כי צפית בחומרים",
+  "complete your paytm kyc",
+  "card points worth rs",
+  "betaalpas vervalt voor gebruik",
+  "geheel gratis aan en voorkom blokkade",
+  "in om uw toegang te verlengen en voorkom blokkade",
+  "bankkaart te blokkeren. verifieer jezelf",
+  "veuillez la récupérer sous peine de contravention",
+  "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1610,9 +1612,45 @@
   "559293395778",
   "3989347585",
   "3989347680",
-  "3989349158"
+  "3989349158",
+  "6289691430147"
  ],
  "recent": [
+  {
+   "d": "2026-12-18",
+   "c": "vn",
+   "t": "Hanoi police (Vietnam): SMS, calls, Facebook or Zalo messages say you won an iPhone 18 Pro Max and must pay about 8.98 million dong in 'tax', or a small fee through a link, to receive it - the aim is money, bank details or OTP codes"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "vn",
+   "t": "Hung Yen (Vietnam): callers posing as commune officials say a new rule makes you link your land certificate to VNeID, press you to come the same day and give numbers to call for an appointment; risk of VNeID or bank account takeover"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "in",
+   "t": "Kerala police (India): emails with the logos of popular streaming (OTT) platforms say your subscription is nearing expiry and must be renewed at once; the link leads to a fake page asking for card number, CVV and OTP"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "id",
+   "t": "Berau police (East Kalimantan, Indonesia): WhatsApp messages and calls from unofficial numbers pose as police chief Triyanto, ask where you are and invite you to meet at the station, which may lead to demands for money or personal data"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "id",
+   "t": "Indonesia: a caller posing as the Attorney General's deputy for special crimes (Jampidsus) contacts governors and other regional officials and may ask for something; the real official denied the number is his"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "id",
+   "t": "Indonesia (OJK, Satgas PASTI): 'Planet Fitness Walk' app stopped as suspected illegal investment - it took deposits, promised pay for walking and commissions for recruits, and claimed ties to the US gym chain Planet Fitness"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "tw",
+   "t": "Taiwan Criminal Investigation Bureau: email, SMS or calls posing as online shops (MIHONG, i3Fresh and others) cite an order error, then a fake bank employee has you use an ATM or online banking or buy game points to 'cancel' it"
+  },
   {
    "d": "2026-12-18",
    "c": "jp",
@@ -2327,41 +2365,6 @@
    "d": "2026-12-17",
    "c": "kz",
    "t": "Kazakhstan police: emotional social media and city-group posts say a relative is in hospital after surgery in another city and ask you to bring food, send you money in advance, then say it is no longer needed and ask you to transfer it to another account - that makes you a money mule"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "it",
-   "t": "Bra and Fasano municipalities (Italy): fake SMS and chat messages in the Comune's name ask you to call a number urgently (in Fasano a premium-rate 893 number) - the numbers are not the municipality's, use only its official contacts"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "th",
-   "t": "Thailand police (CIB): SMS ahead of New Year says you received a New Year gift, prize or special privilege and links to a fake site asking for ID number, bank details, passwords or OTP codes, or a fee to claim the prize"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "ph",
-   "t": "MIMAROPA regional police (Philippines): someone using an unauthorised mobile number poses as the police regional director, using a familiar name, photo and rank to win trust and ask for money or confidential information"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "jp",
-   "t": "Japan (fraudnavi): callers posing as Tokyo, Nara, Saitama or Kyoto police say a case in another prefecture involves you and tell you to move to a room where you are alone, refusing speakerphone; others ask if you lost a wallet or pose as Sagawa courier"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "ru",
-   "t": "Russia (Public Chamber via TASS): people offering home or office visits by Ded Moroz and Snegurochka take prepayment, refuse a contract and disappear; messages with a link to a video or greeting-card app download malware"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "ru",
-   "t": "Novosibirsk (Russia): fake online Christmas tree shops with prices far below market send a link to 'confirm' the order and ask for bank card details, or want payment by QR code or transfer to a personal card, then stop replying"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "ru",
-   "t": "Russia (Gazeta): New Year lottery asks for a small payment to 'register', then callers posing as law enforcement accuse you of sending money abroad; others pose as couriers with gift cards or ask for a contest vote to get your SMS code and messenger account"
   }
  ],
  "safePhrases": [
