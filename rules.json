@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-18T14:41",
+ "version": "2026-12-18T15:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1261,7 +1261,15 @@
   "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember",
   "最近、詐欺被害が多発しています。資金の安全を守るため、",
   "đồng bộ hồ sơ gấp kẻo hết hạn ưu đãi",
-  "si no lo confirmás ahora, el envío vuelve a la sucursal"
+  "si no lo confirmás ahora, el envío vuelve a la sucursal",
+  "お客様の口座へ誤って送金が行われた可能性がございます",
+  "【経理】口座への誤入金についてのご確認",
+  "【デジタル庁】電子証明書のオンライン更新のご案内",
+  "【デジタル庁】電子証明書の有効期限に関するお知らせ",
+  "mandatory unlocking is needed in your account now",
+  "configuration to prevent your account from being terminated",
+  "we are upgrading the mail routing nodes on",
+  "sync webmail profile now"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1586,7 +1594,10 @@
   "wertixmarkets.com",
   "moible.online",
   "depositsecure.site",
-  "sip.refund.ac"
+  "sip.refund.ac",
+  "nuvxix.store",
+  "ijkzj.asia",
+  "webmail-microsofts.weebly.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1623,6 +1634,61 @@
   "6289691430147"
  ],
  "recent": [
+  {
+   "d": "2026-12-18",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email posing as View Card 'ご利用明細更新のお知らせ' says next month's card statement was updated; the link shows viewsnet.jp but opens nuvxix.store to steal card details - open the official app or site yourself"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email '【経理】口座への誤入金についてのご確認' says 4,980 yen was sent to your account by mistake and the refund is put on hold unless you open a link to check - do not click; look at your account in your bank's own app"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "jp",
+   "t": "Inami town (Hyogo, Japan): emails posing as the Digital Agency or Mynaportal say your My Number card certificate must be renewed online or your health insurance card may stop working - real expiry notices come on paper by post"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Esslingen (Germany): callers say your daughter was badly hurt in a traffic accident and is in hospital, and you must pay for the treatment in cash; a woman handed over money on Thursday - hang up and call your relative"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Karlsruhe police (Ettlingen, Germany): caller posing as a policewoman says burglars are watching your flat and will be punished more heavily if you hand cash to the police; a 92-year-old gave a five-figure sum to a man at her door"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "uk",
+   "t": "Suffolk police (UK): caller claims to run a police investigation and gets your bank details and PINs (about 20,000 pounds lost); others pose as a mobile provider citing a contract in your name linked to crime, then pass you to a fake Met officer"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "pl",
+   "t": "Tuchola police (Poland): hijacked social media accounts of friends urgently ask for money or a BLIK code and promise quick repayment; the code lets them withdraw your cash at an ATM - phone the friend first"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "pl",
+   "t": "Myslenice county (Poland): landline callers posing as relatives say they caused a car accident and need cash to avoid arrest, and send couriers to collect it (about 160,000 zloty in one stopped case) - hang up and call your family"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "world",
+   "t": "PCrisk: email 'Your Account has been Temporarily Locked' says you asked to terminate your account and must unlock it now; the button opens a fake Gmail-style login page that steals the password"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "world",
+   "t": "PCrisk: email 'Webmail Service Update: Please Review' says mail routing nodes are being upgraded and you must re-sync your webmail profile; the button opens a fake cPanel Webmail login page"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "world",
+   "t": "PCrisk: fake 'Email Security Center' notice says 15 messages about invoices and payments are on hold; the 'Resolve messages' button opens a fake Microsoft webmail login page that steals the password"
+  },
   {
    "d": "2026-12-18",
    "c": "de",
@@ -2317,61 +2383,6 @@
    "d": "2026-12-17",
    "c": "uk",
    "t": "Cumbria police (UK): friendly, convincing callers posing as your bank, the police or HMRC ask you to transfer or withdraw money or buy expensive items for collection, and may keep the landline open when you hang up"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "br",
-   "t": "Sao Carlos (Brazil): caller posing as a benefits card company says you won R$30,000 in a draw and guides you through steps in your Caixa banking app to 'release' the prize, which really sends your money to a stranger"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "at",
-   "t": "FMA (Austria) warned on 17 December about the WhatsApp group 'Gregor Hirt Kapitalzirkel - F8': investment tips from a provider with no licence - do not transfer money or send ID copies"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "at",
-   "t": "Vienna police (Austria): caller posing as a criminal police officer cites break-ins nearby and says your jewellery must be secured; a man collects it and even asks for the key to a second home - real police never ask for valuables"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "ch",
-   "t": "FINMA (Switzerland) put 'SwissChartered' (swisscharteredinfo.com) on its warning list: claims a Zurich address but is not in the commercial register - do not invest"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "ch",
-   "t": "Thurgau cantonal police (Switzerland): callers posing as support staff of well-known technology companies cite a problem, obtain contact and access data and empty the victim's crypto wallet"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "Marl police (Germany): caller posing as a bank employee says an unusual withdrawal is pending and asks for your PIN to 'stop' it, then a man posing as Sparkasse staff comes to collect the bank card"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "tr",
-   "t": "Turkey: fake copies of the MHRS hospital appointment site in search ads, or SMS, claim a fine of about 33-110 lira for a missed appointment and take card details; the Health Ministry charges no such fine"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "tr",
-   "t": "Turkey: Isiklar Enerji ve Yapi Holding says isiklarmenkul.com.tr misuses its name and that of Isiklar Holding for investment offers - do not pay or share personal data there"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "nl",
-   "t": "Katwijk police (Netherlands): callers pose as detectives, say a burglary is threatened at your home and ask you to hand over money, jewellery or bank cards; the number shown can be faked"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "nl",
-   "t": "VodafoneZiggo (Netherlands): names, emails and some phone and customer numbers of 148,000 customers and staff leaked via voucher partner FrontWave; be alert to messages and calls that use these details"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "world",
-   "t": "Ryanair, Jet2 and Virgin Atlantic customers: names, contacts and booking numbers leaked via payment provider APEXX Global; messages quoting your real booking can be fake - use only the airline's app or site"
   }
  ],
  "safePhrases": [
