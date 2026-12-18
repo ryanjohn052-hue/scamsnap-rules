@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-18T08:31",
+ "version": "2026-12-18T09:23",
  "words": {
   "ORGS": [
    "abn amro",
@@ -662,7 +662,10 @@
    "رقم صاحبي",
    "አዲሱ ቁጥሬ",
    "የጓደኛዬ ቁጥር",
-   "በአዲስ ቁጥር"
+   "በአዲስ ቁጥር",
+   "это мой временный номер",
+   "رقمي المؤقت",
+   "ጊዜያዊ ቁጥሬ ነው"
   ],
   "PRIZE": [
    "ваш номер выиграл",
@@ -749,6 +752,17 @@
   ]
  },
  "phrases": [
+  "הובא לידיעתנו כי צפית בחומרים",
+  "complete your paytm kyc",
+  "card points worth rs",
+  "betaalpas vervalt voor gebruik",
+  "geheel gratis aan en voorkom blokkade",
+  "gratis aan en voorkom blokkade",
+  "en voorkom blokkade via",
+  "in om uw toegang te verlengen en voorkom blokkade",
+  "bankkaart te blokkeren. verifieer jezelf",
+  "veuillez la récupérer sous peine de contravention",
+  "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember",
   "ご契約電話番号の利用制限予告・本人確認手続きについて",
   "זוהה שימוש בתמונות המוגנות בזכויות יוצרים",
   "צוות ניהול זכויות יוצרים",
@@ -785,7 +799,6 @@
   "得买黄金寄过去充值才能解封",
   "has been flagged as fraud on your card",
   "if this was not you reply back no",
-  "הובא לידיעתנו כי צפית בחומרים",
   "wa login lahmgelegt",
   "msf outage notification",
   "還付金（¥48,200）の手続きが未完了となっております",
@@ -798,7 +811,6 @@
   "dvla swansea have been trying to contact you",
   "have been trying to contact you click below",
   "will hold your paytm amount",
-  "complete your paytm kyc",
   "your paytm kyc",
   "paytm office ph",
   "kindly redeem your points",
@@ -807,7 +819,6 @@
   "convert your points into cash",
   "your points into cash by click",
   "points in cash by click here",
-  "card points worth rs",
   "card points worth inr",
   "points worth rs",
   "cash or voucher by click here",
@@ -847,14 +858,10 @@
   "el resultado de su ejercicio anterior ha resultado favorable",
   "el bono oficial de 200€",
   "uw huidige betaalpas vervalt",
-  "betaalpas vervalt voor gebruik",
   "vraag nu de vernieuwde betaalpas",
   "de vernieuwde betaalpas gratis",
   "vraag uw nieuwe betaalpas geheel gratis",
   "vraag uw nieuwe bankpas geheel gratis",
-  "geheel gratis aan en voorkom blokkade",
-  "gratis aan en voorkom blokkade",
-  "en voorkom blokkade via",
   "en voorkom blokkering van uw bankrekening",
   "voorkom blokkade en vraag gratis",
   "uw betaalpas is over 2 dagen",
@@ -863,11 +870,8 @@
   "rekening in de 'quarantaine zone'",
   "u dient uw apparaat voor",
   "de inlog van uw easybanking verloopt",
-  "in om uw toegang te verlengen en voorkom blokkade",
   "vraag nu kosteloos aan via",
-  "bankkaart te blokkeren. verifieer jezelf",
   "rabobank alert: is verouderd",
-  "veuillez la récupérer sous peine de contravention",
   "sous peine de contravention",
   "n'était pas muni de la vignette",
   "pas muni de la vignette réglementaire",
@@ -1094,7 +1098,6 @@
   "konfirmoni të dhënat e kartës",
   "wedding_invite.apk",
   "looking for 121 new staff members",
-  "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember",
   "בצפייה בחומרים אסורים",
   "צפייה בתכנים בלתי חוקיים",
   "чтобы её не посадили",
@@ -1250,7 +1253,10 @@
   "【受信者様限定】年の瀬の特別な運試し",
   "【ご案内限定】年の瀬の特別な運試し",
   "您的 apple id 偵測到一筆尚待確認的可疑消費",
-  "返事いただければ自分の情報と一緒に削除をお願いすることができますが"
+  "返事いただければ自分の情報と一緒に削除をお願いすることができますが",
+  "deposit it at the federal kiosk",
+  "you have an outstanding gst/hst credit",
+  "daily by liking youtube videos"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -2374,104 +2380,104 @@
  ],
  "qa": [
   {
-   "t": "ביטוח לאומי: אושרו לך 5 שעות סיעוד נוספות או 1,200 ש\"ח בחודש. כדי להפעיל את הזכאות שלח לנו שם וטלפון של איש הקשר הקרוב ומספר תעודת זהות",
+   "t": "This is the fraud team at Lloyds. Your account has been compromised by a member of branch staff. Please move your savings to the safe account we have opened for you and do not tell anyone.",
    "e": "scam",
-   "c": "IL"
+   "c": "gb"
   },
   {
-   "t": "Здравствуйте, это Битуах Леуми. Вам положено ещё пять часов ухода или 1200 шекелей. Сообщите имя и телефон вашего доверенного лица и номер теудат зеут, чтобы оформить",
+   "t": "CRA: you have an outstanding GST/HST credit of $348.10. Deposit it now by Interac e-Transfer: https://cra-gst-deposit.com",
    "e": "scam",
-   "c": "IL"
+   "c": "ca"
   },
   {
-   "t": "الشرطة الإسرائيلية: سُجلت باسمك مخالفة سير بقيمة 250 شيكل. ادفع الآن لتجنب الغرامة: https://shurta-mukhalafa.com",
+   "t": "You missed federal jury duty and two $25,000 warrants have been issued. Withdraw the cash and deposit it at the federal kiosk today or deputies will arrest you.",
    "e": "scam",
-   "c": "IL"
+   "c": "us"
   },
   {
-   "t": "እማ፣ ይህ አዲሱ ቁጥሬ ነው፣ ስልኬ ተሰበረ። ዛሬ በአስቸኳይ 1,800 ሰቅል በፔይቦክስ ላኪልኝ",
+   "t": "This is the FTC Chairman's office. There is a fraudulent charge on your bank account. To keep your savings safe, withdraw the cash, put it in a shoebox and mail it to our secure address.",
    "e": "scam",
-   "c": "IL"
+   "c": "us"
   },
   {
-   "t": "Commerzbank: Bitte aktualisieren Sie photoTan bis zum 17.12.2026. Das Sicherheitsupdate ist verpflichtend. Konto jetzt prüfen: https://commerz-phototan-update.com",
+   "t": "Restaurant Seeblick: Ihre Reservation für Samstag, 19.12. um 19 Uhr wird storniert, wenn Sie nicht innerhalb von 2 Stunden eine Anzahlung mit Ihrer Kreditkarte bestätigen: https://tisch-bestaetigung.com",
    "e": "scam",
-   "c": "DE"
+   "c": "ch"
   },
   {
-   "t": "This is Sergeant Brown with the police department. There is a warrant for your arrest for missed jury duty. Pay $1,500 today to clear it or a deputy will come to your home.",
+   "t": "Глобс приглашает вас в закрытую биржевую группу в WhatsApp. Каждый день рекомендация акции с прибылью до 40%. Вступить: https://chat.whatsapp.com/GlobsBirzha",
    "e": "scam",
-   "c": "US"
+   "c": "il"
   },
   {
-   "t": "Hi Mam, dropped my phone down the toilet, this is my new number. Can you text me back on WhatsApp? I need to pay a bill today",
+   "t": "بابا هذا رقمي المؤقت، تلفوني وقع بالمي. لازم أدفع اليوم 2100 شيكل لصاحب البيت، حوللي بالبيت وبرجعلك بكرا",
    "e": "scam",
-   "c": "IE"
+   "c": "il"
   },
   {
-   "t": "Manitoba Hydro: a refund payment of $142.75 is waiting for you. Fill in the form with your credit card details to receive it: https://mbhydro-refund.com",
+   "t": "גלובס: הצטרפו לקבוצת הבורסה הסגורה שלנו בוואטסאפ וקבלו בכל בוקר המלצה על מניה שתזנק. מספר המקומות מוגבל https://chat.whatsapp.com/Gl0bsBursa",
    "e": "scam",
-   "c": "CA"
+   "c": "il"
   },
   {
-   "t": "ישראכרט: אושרה עסקה בסך 318.50 ש\"ח בשופרסל דיל בתאריך 16.12. אם לא ביצעת את העסקה, פנה למספר שעל גב הכרטיס.",
+   "t": "HSBC: We've set up the new payee you added, J Patel. If this wasn't you, call the number on the back of your card.",
    "e": "legit",
-   "c": "IL"
+   "c": "gb"
   },
   {
-   "t": "Почта Израиля: посылка RU445566778IL ждёт вас в отделении Ашдод до 30.12. Возьмите с собой удостоверение личности.",
+   "t": "E-ZPass: your account was automatically replenished with $25.00 from your card ending 4410. No action is needed.",
    "e": "legit",
-   "c": "IL"
+   "c": "us"
   },
   {
-   "t": "التأمين الوطني: تم تحويل مخصصات الأولاد لشهر 12 إلى حسابك البنكي.",
+   "t": "Ihre TAN für die Überweisung über 85,00 EUR an Stadtwerke Köln lautet 660471. Geben Sie die TAN niemals telefonisch weiter.",
    "e": "legit",
-   "c": "IL"
+   "c": "de"
   },
   {
-   "t": "የቢት መግቢያ ኮድዎ 518302 ነው። ለማንም አያጋሩ።",
+   "t": "FNB: R1,250.00 paid from cheque acc..4471 @ Checkers Sandton. Avail R6,310. 17Dec 16:22",
    "e": "legit",
-   "c": "IL"
+   "c": "za"
   },
   {
-   "t": "Ihr PostFinance Code lautet 407715. Geben Sie ihn niemandem weiter, auch nicht unseren Mitarbeitenden.",
+   "t": "ባንክ ለኡሚ፡ ደመወዝዎ 8,900 ሰቅል ወደ ሂሳብዎ ገብቷል። ምንም እርምጃ አያስፈልግም።",
    "e": "legit",
-   "c": "CH"
+   "c": "il"
   },
   {
-   "t": "Your TD verification code is 715503. TD will never call or text you to ask for this code.",
+   "t": "דואר ישראל: פריט RR382917465IL ממתין לך בסוכנות הדואר ברחוב ביאליק 12 עד 3.1. יש להציג תעודה מזהה.",
    "e": "legit",
-   "c": "CA"
+   "c": "il"
   },
   {
-   "t": "Barclays: did you just try to spend £212.00 at CURRYS? Reply Y if this was you or N if not.",
+   "t": "Банк Апоалим: на ваш счёт поступила зарплата 9 850 шекелей. Никаких действий не требуется.",
    "e": "legit",
-   "c": "GB"
+   "c": "il"
   },
   {
-   "t": "קיבלת 120 ש\"ח מנועה בביט. הכסף כבר בחשבון הבנק שלך.",
+   "t": "رمز الدخول إلى حسابك في بنك لئومي هو 583019. لا تعطِ الرمز لأي شخص.",
    "e": "legit",
-   "c": "IL"
+   "c": "il"
+  },
+  {
+   "t": "Hi, is this still your number?",
+   "e": "unclear",
+   "c": "gb"
   },
   {
    "t": "אפשר לדבר רגע? זה חשוב",
    "e": "unclear",
-   "c": "IL"
+   "c": "il"
   },
   {
-   "t": "Können Sie mich bitte heute noch zurückrufen?",
+   "t": "Ruf mich bitte zurück, wenn du Zeit hast",
    "e": "unclear",
-   "c": "DE"
+   "c": "de"
   },
   {
-   "t": "Please call me back when you get this, thanks",
+   "t": "Are we still on for dinner tomorrow?",
    "e": "unclear",
-   "c": "AU"
-  },
-  {
-   "t": "مرحبا، ممكن تتصل فيي ضروري؟",
-   "e": "unclear",
-   "c": "IL"
+   "c": "us"
   }
  ],
  "extraRules": [
