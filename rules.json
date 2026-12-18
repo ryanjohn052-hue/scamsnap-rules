@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-18T22:27",
+ "version": "2026-12-18T23:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1615,7 +1615,8 @@
   "pinebridge-metlife.group",
   "pinebridgemetlife.com",
   "pinebridgemy.com",
-  "leinoelkraeuteroelessig.shop"
+  "leinoelkraeuteroelessig.shop",
+  "swisssecurityfoundation.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1652,6 +1653,31 @@
   "6289691430147"
  ],
  "recent": [
+  {
+   "d": "2026-12-18",
+   "c": "es",
+   "t": "LaLiga and Real Zaragoza season-ticket holders (Spain): after a data theft, emails, SMS, WhatsApp or calls may pose as the club or LaLiga about the incident, a purchase, a subscription or a refund - LaLiga says it never asks for bank data or payments or sends links about it"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "tn",
+   "t": "BIAT bank (Tunisia): fake social media pages use the bank's name for bogus offers, prize contests and opinion polls to get personal or banking data - use only the bank's official channels"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "at",
+   "t": "Reutte (Tyrol, Austria): someone posing as a buyer of your item on a sales platform writes by messenger and sends a link to confirm your data and approve a transfer; a woman lost several hundred euros - never confirm data through a buyer's link"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "ch",
+   "t": "Swiss Security Foundation (anwalt.de; listed as a suspicious platform by the Swiss cybercrime police): site offers to trace money lost to investment or crypto fraud; victims may be asked for fees, taxes or unlocking payments first - do not pay in advance"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "ru",
+   "t": "Buryatia (Russia, via News.ru): fraudster posing as a judge nearly got a woman and her daughter to withdraw over 3 million rubles, telling the bank it was for home repairs and a car - a real judge never asks you to withdraw or move money"
+  },
   {
    "d": "2026-12-18",
    "c": "ua",
@@ -2376,31 +2402,6 @@
    "d": "2026-12-17",
    "c": "de",
    "t": "Digistore24 users (Germany, via Mimikama): email says 'Sie haben eine ausstehende Rückerstattung von Digistore24' by PayPal; the link shows paypal.com but leads through redirects to the phishing site omaposti-service.com"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "br",
-   "t": "Magazine Luiza shoppers (Brazil, Agencia Lupa): a fake site registered on 12 December copies the store's look, asks for name, CPF and address, then takes a Pix payment for goods that never come - the official site is magazineluiza.com.br"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "br",
-   "t": "Pouso Alegre (Brazil): hijacked WhatsApp account tells your contacts you sold something for R$980 on Mercado Livre but your bank is under maintenance, and asks them to receive or move the money by Pix"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "it",
-   "t": "Trento (Italy): caller posing as the local police commander says your car's number plate was cloned and tells you to come to the police offices at once, to empty your home of people before a burglary or to get valuables"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "ru",
-   "t": "Sverdlovsk region FSB (Russia): before New Year, fake shops and country-house rentals, malicious files disguised as holiday cards and video greetings, and 'Secret Santa' gift swaps that ask for your account login or contacts"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "Ocean County Sheriff (New Jersey, USA): callers using real officers' names say you missed jury duty and have two $25,000 warrants, and send you with cash to a 'federal kiosk' that is really a cryptocurrency ATM"
   }
  ],
  "safePhrases": [
