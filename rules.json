@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-18T01:26",
+ "version": "2026-12-18T02:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1600,6 +1600,26 @@
  ],
  "recent": [
   {
+   "d": "2026-12-18",
+   "c": "ru",
+   "t": "Russian Interior Ministry: before New Year, callers and messages posing as local administration, social protection or support-fund staff promise large families a one-off payment or holiday aid, then ask for card number, expiry date, CVC and the SMS password"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "Springfield police (Ohio, USA): callers posing as officers, possibly with faked caller ID, claim an outstanding warrant or missed jury duty and demand fines or gift cards to avoid arrest - police never ask for money by phone"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "au",
+   "t": "Australia (ABC News): Facebook and Instagram ads reuse videos from a teenage cancer patient's real fundraiser and link to a fake donation site, about A$35,000 taken - donate only through the link published by the family or the known platform"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "Town of Belhaven (North Carolina, USA): callers ask residents, often older people, to wire money for supposed court appearances or utility bills - hang up and call the court or utility on its official number"
+  },
+  {
    "d": "2026-12-17",
    "c": "ca",
    "t": "Langley RCMP (British Columbia, Canada): after calls showing the detachment's number, scammers now send emails, some with links, from addresses made to look like those of its officers - neither the caller ID nor the address is proof"
@@ -2320,29 +2340,9 @@
    "t": "Platteville police (Wisconsin): callers posing as 'Officer Brown' or 'Sergeant Brown' demand payment to clear a warrant or judgment over child support or missed jury duty - hang up and call the police on their published number"
   },
   {
-   "d": "2026-12-16",
-   "c": "jo",
-   "t": "Jordan Post: fake SMS and emails with its logo, titled 'information about the shipment status', ask you to update the city in your parcel's delivery address through a link - Jordan Post does not send such messages"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "ru",
-   "t": "Russian police: messages posing as support of the Max messenger or other messengers say your account is about to be hacked and ask you to 'disable the code', confirm data or send the SMS code - real support never asks for it"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "mx",
-   "t": "Puebla security ministry (Mexico): WhatsApp messages offer a supposed Christmas bonus from the federal government or social programmes and link to fake pages or forms asking for bank details and passwords"
-  },
-  {
    "d": "2026-12-17",
    "c": "jp",
    "t": "Japan (fraudnavi): email posing as the Kyokai Kenpo health insurer says a dependant's insurance will be cancelled unless you confirm in time; sent from ynskxw.com, leads to cocoaeoran.com and carries an attachment - do not open it"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "il",
-   "t": "Israel (HaifaRu reader report): Russian-speaking caller posing as Bituach Leumi offers five extra care hours or about 1,200 shekels, then presses for the name and phone of your trusted contact or relative; a second caller repeats it - hang up and call the institute yourself"
   },
   {
    "d": "2026-12-17",
