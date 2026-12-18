@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-18T15:32",
+ "version": "2026-12-18T16:37",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1269,7 +1269,8 @@
   "mandatory unlocking is needed in your account now",
   "configuration to prevent your account from being terminated",
   "we are upgrading the mail routing nodes on",
-  "sync webmail profile now"
+  "sync webmail profile now",
+  "【お知らせ】重要書類発行のご案内（本人確認）"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1597,7 +1598,9 @@
   "sip.refund.ac",
   "nuvxix.store",
   "ijkzj.asia",
-  "webmail-microsofts.weebly.com"
+  "webmail-microsofts.weebly.com",
+  "xiabanjiayouzhan.com",
+  "cfotm2d6.s3.us-east-1.amazonaws.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1634,6 +1637,66 @@
   "6289691430147"
  ],
  "recent": [
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Konstanz police (Gosheim, Germany): callers say your money is no longer safe at your bank and tell you to withdraw it for supposed Bundesbank staff, then open a new account they can reach through your phone; a six-figure sum was lost - hang up and call your bank"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Lueneburg police (Germany): fake charity collectors with card readers in car parks ask for a small donation, but the reader charges far more than it shows; a 5-euro gift became 980 euros - do not pay strangers by card"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Neuwied police (Germany): callers pose as police officers, ask older people how they are and whether they have valuables; one person lost 2,000 euros - real police never ask you to hand over cash or valuables"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "nl",
+   "t": "NCSC (Netherlands): callers pose as bank staff, cite fraud such as a purchase in a foreign supermarket, send you to a copy of the ncsc.nl site one letter off and have you install an app as a 'security protocol' - hang up and install nothing"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "pl",
+   "t": "Poland (gp24.pl): SMS about a parcel that was held or could not be delivered asks you to complete data or pay 1.99 zl through a link; a fake courier or bank page then takes card data, bank login or SMS codes"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "pl",
+   "t": "Wroclaw police (Poland): caller posing as a bank employee says your savings are at risk and has you pay 20,000 zl into a bitcoin ATM, then hand another 40,000 zl in cash to a man in the market square - banks never ask for this"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email '【お知らせ】重要書類発行のご案内（本人確認）' says a payroll document was issued and you must verify your identity before a deadline through a link to a page on Amazon S3 - ask your employer's payroll staff directly"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "ru",
+   "t": "Russia (Public Chamber via News.ru): SMS or calls posing as a housing management company or utility say a recalculation left an overpayment to refund, and ask you to open a link and enter card details, birth date and address"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "za",
+   "t": "Capitec Bank (South Africa): more SMS and WhatsApp scams before the holidays - fake courier notices, job offers, investments and bank alerts asking you to 'verify' a transaction, then for login details or one-time codes"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "us",
+   "t": "US Postal Inspection Service (Houston, USA): before the holidays, texts claim a package has a delivery problem and link to pages that take personal and card data; also fake charities and counterfeit postage stamps"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "world",
+   "t": "PCrisk: email 'Please Confirm Your E-signature On The Rental Waiver', styled as Smartwaiver, has a 'Confirm Email Address' button that opens a fake email login page to steal your password"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "world",
+   "t": "PCrisk: email \"YOU'RE INVITED\" to an evening of dining and celebration tells you to open it on a computer; the 'View Invitation' button downloads a remote-control program (ScreenConnect) that gives criminals access to your PC"
+  },
   {
    "d": "2026-12-18",
    "c": "jp",
@@ -2323,66 +2386,6 @@
    "d": "2026-12-17",
    "c": "fr",
    "t": "AMF (France) warned about emails from @fivearrowsmanagers-rothschild.co: the address imitates the Rothschild asset manager Five Arrows and is not a genuine company domain"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "Rostock police (Germany): woman met on social media, supposedly living in France, builds a relationship, then sends 'hospital invoices' for her grandmother and asks for help with an inheritance; a man lost about 190,000 euros over months"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "Neuwied police (Germany): wave of calls in Irlich and Feldkirchen from fake police officers who ask about valuables and money kept at home - real police never ask this by phone, hang up"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "Menden police (Germany): SMS about supposed transactions on your account gives a number to call; the fake bank employee asks for several codes to 'cancel' fake payments, then money is debited and a loan is opened in your name"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "Menden police (Germany): emails to a work address that seem to come from your boss ask you to buy gift cards and send the codes - check with the boss in person or by a known number first"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "Bielefeld police (Germany): callers promise investment gains, phone every week to press for more and have you install remote-access software on your laptop; a 79-year-old transferred five-figure sums"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "Rottweil police (Germany): caller posing as an employee of the local court (Amtsgericht) says your daughter caused a fatal accident and demands several thousand euros to keep her out of prison; a collector takes valuables at the door"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "at",
-   "t": "Austria (finanz.at): fake 'FinanzOnline Mitteilung' email promises a 3,612-euro tax refund for 2025 and tells you to connect your bank account through a button to a look-alike site - log in only at finanzonline.bmf.gv.at"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "it",
-   "t": "CERT-AGID (Italy): email 'LETTERA UFFICIALE - RISPOSTA RICHIESTA' posing as Europol and the Polizia Postale accuses you of child-abuse material and threatens arrest unless you reply within 72 hours; reply address at ccprotezione-minori.com"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "it",
-   "t": "Vercelli and Dogliani municipalities (Italy): the fake 'contact the Comune urgently' SMS with a premium-rate 893 number has spread there too, some claiming an urgent payment - do not call, even waiting on the line costs money"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "world",
-   "t": "ESET: fake invitation-only trading platform AuroraEx tells victims a 'hacker attack' froze withdrawals and that an app outside the store (or the AuraTunnel VPN on iPhone) restores access; the apps take over the phone"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "Primebank customers (Iowa, USA): callers posing as the bank, sometimes showing its real number, ask about its new system and then for your mobile number to send a link to a fake login page - the bank never sends such links"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "uk",
-   "t": "Cumbria police (UK): friendly, convincing callers posing as your bank, the police or HMRC ask you to transfer or withdraw money or buy expensive items for collection, and may keep the landline open when you hang up"
   }
  ],
  "safePhrases": [
