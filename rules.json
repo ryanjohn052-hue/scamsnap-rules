@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-18T18:26",
+ "version": "2026-12-18T19:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1602,7 +1602,20 @@
   "webmail-microsofts.weebly.com",
   "xiabanjiayouzhan.com",
   "cfotm2d6.s3.us-east-1.amazonaws.com",
-  "hanenwine.com"
+  "hanenwine.com",
+  "arventrust.com",
+  "athexio.com",
+  "belmorax.com",
+  "coinsolvix.com",
+  "coinvestix.com",
+  "natrioxa.com",
+  "galvixline.com",
+  "pinebridgecapital.us",
+  "pinebridge-metlife.com",
+  "pinebridge-metlife.group",
+  "pinebridgemetlife.com",
+  "pinebridgemy.com",
+  "leinoelkraeuteroelessig.shop"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1639,6 +1652,26 @@
   "6289691430147"
  ],
  "recent": [
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Rhineland-Palatinate police (Rheinpfalz, Germany): caller posing as a DHL employee says a registered letter must be delivered and asks you to open a link sent by SMS - the link actually ordered an eSIM card in the victim's name"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Landau police (Bad Bergzabern, Germany): wave of calls to older people, suspected shock calls - give no personal or financial details by phone and hand no money or valuables to strangers"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "pl",
+   "t": "Swidnica (Poland): before the holidays, fake police say your savings are needed for a 'secret operation', fake bank staff want a transfer or BLIK to 'protect' them, and fake buyers on classifieds sites send a form supposedly needed to receive payment"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "ch",
+   "t": "Fribourg and Neuchatel police (Switzerland): callers posing as police or bank staff now also cite unpaid TV subscriptions or parcel payments, then a courier collects cash, jewellery or the bank card; cutting the card in two does not stop withdrawals"
+  },
   {
    "d": "2026-12-18",
    "c": "uk",
@@ -2368,26 +2401,6 @@
    "d": "2026-12-17",
    "c": "es",
    "t": "Diocese of Tui-Vigo (Spain): callers pose as Bishop Antonio Valin and ask members of brotherhoods and church groups for personal and bank details for 'donations' - the diocese never asks for money by phone"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "ar",
-   "t": "IPS pension institute (Buenos Aires province, Argentina): WhatsApp messages tell retirees they won a trip, to get personal data, bank details or security codes - the IPS gives no trips or gifts and its procedures are free"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "pl",
-   "t": "Krakow police (Poland): caller posing as a doctor says your daughter and granddaughter are seriously ill and need an expensive medicine; a 'courier' collects the cash in an envelope - hang up and call your relatives"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "jp",
-   "t": "Customers of Ehime, Miyazaki, Yamaguchi, Momiji and Kitakyushu banks (Japan): data may have leaked via SBI Neobanking System's app; the banks warn of fake emails and SMS in their name and never ask for PINs, passwords or one-time codes"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "world",
-   "t": "Malwarebytes and Resecurity: a wave of fake bank calls is expected around Christmas; caller ID shows the bank's real number and the caller cites a suspicious purchase, then wants codes, sign-in approval or a transfer to a 'safe' account"
   }
  ],
  "safePhrases": [
