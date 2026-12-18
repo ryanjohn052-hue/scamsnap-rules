@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-18T03:26",
+ "version": "2026-12-18T04:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1193,7 +1193,6 @@
   "በቢት ልትልኪልኝ ትችያለሽ? አስቸኳይ",
   "年金生活者支援給付金、月額15,000円。申請は2027年1月4日まで",
   "荷物が届いているが不在だったため再配達を希望の方は１を押してください",
-  "сейчас сверяем карточки, не хватает вашего роста и веса",
   "nicht mehr möglich sein wird, ihre kreditkarte zu benutzen",
   "ihr refund-antrag 2024 ist bearbeitet",
   "ihr spotify premium-abonnement wurde aufgrund eines zahlungsproblems gesperrt",
@@ -1248,7 +1247,8 @@
   "i broke my phone. this is my new number. can you save it? i need your help with something",
   "grandma, i'm in trouble and need money immediately. please don't tell anyone",
   "【受信者様限定】年の瀬の特別な運試し",
-  "【ご案内限定】年の瀬の特別な運試し"
+  "【ご案内限定】年の瀬の特別な運試し",
+  "您的 apple id 偵測到一筆尚待確認的可疑消費"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1567,7 +1567,8 @@
   "omaposti-service.com",
   "digitalasset-guard.com",
   "frdhealth.com",
-  "wztmn.com"
+  "wztmn.com",
+  "cmcmarketsinvast.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1603,6 +1604,41 @@
   "3989349158"
  ],
  "recent": [
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "Anderson County Sheriff (South Carolina, USA): texts and calls from a faked sheriff's number claim missed federal jury duty and send a flyer telling you to put thousands of dollars in a 'deposit box' with the sheriff's badge - the boxes are fake"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "to",
+   "t": "ANZ Tonga: after the recent banking disruptions in Australia, criminals may use leaked personal data to make emails, texts and calls about your account look genuine - do not use their links or numbers, contact the bank through its own site"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "Fanwood police (New Jersey, USA): scammers watch email accounts of businesses and home buyers and, just when a payment or closing is due, send changed wire instructions - call the sender on a number you already have before paying"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "New York State Police (USA): callers posing as law enforcement claim you face charges over child abuse material or money laundering, stay on the phone for hours, demand secrecy and want gift card numbers and PINs"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "FTC (USA): a call, text or pop-up about a fraudulent charge leads to someone posing as FTC Chairman Andrew Ferguson, who tells you to put your money in a shoebox and mail it to keep it safe - the FTC never asks for that"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email 'Microsoft アカウントの利用停止のお知らせ' says your account is suspended after failed sign-ins and asks for a code, approval or ID photo; the shown Microsoft address really leads to cmcmarketsinvast.com"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "tw",
+   "t": "Taiwan interior ministry: SMS posing as Apple reports a suspicious charge, often gift cards worth about NT$90,000, and tells you to add a 'customer service' LINE account to cancel it, then asks for a transfer - Apple never uses LINE for this"
+  },
   {
    "d": "2026-12-18",
    "c": "jp",
@@ -1792,11 +1828,6 @@
    "d": "2026-12-17",
    "c": "de",
    "t": "Digistore24 users (Germany, via Mimikama): email says 'Sie haben eine ausstehende Rückerstattung von Digistore24' by PayPal; the link shows paypal.com but leads through redirects to the phishing site omaposti-service.com"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "at",
-   "t": "DenizBank customers (Austria, via Mimikama): email 'Datenaktualisierung 2026 für Ihr DenizBank-Konto', then a threatening reminder, asks you to check your contact details; the link opens a fake login page on hilfe-at24.com"
   },
   {
    "d": "2026-12-17",
@@ -2084,16 +2115,6 @@
    "t": "Sao Carlos (Brazil): caller posing as a benefits card company says you won R$30,000 in a draw and guides you through steps in your Caixa banking app to 'release' the prize, which really sends your money to a stranger"
   },
   {
-   "d": "2026-12-16",
-   "c": "br",
-   "t": "Piaui police (Brazil): WhatsApp or email messages to Bolsa Familia families claim the bank account will be blocked within four days over a tax issue and send a link to a fake site imitating a court system to 'regularise' it"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "sx",
-   "t": "Sint Maarten police: someone using the police logo and what looks like a uniform phones and video-calls businesses, says their bank accounts are compromised and offers 'help' - do not click links or transfer money"
-  },
-  {
    "d": "2026-12-17",
    "c": "at",
    "t": "FMA (Austria) warned on 17 December about the WhatsApp group 'Gregor Hirt Kapitalzirkel - F8': investment tips from a provider with no licence - do not transfer money or send ID copies"
@@ -2332,26 +2353,6 @@
    "d": "2026-12-17",
    "c": "jp",
    "t": "Japan (fraudnavi): SMS about a 'special living support payment' ('とくべつ生活応援金') says you are the 4th of 5 eligible recipients; reported as a lure to register on LINE and hand over personal data or fees"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "ru",
-   "t": "Russia (Moshelovka platform via TASS): strangers on social media tell a child they won a New Year prize, then have them 'confirm identity' in a parent's banking app, sending or approving a transfer - and ask the child to hurry and hide the chat from parents"
-  },
-  {
-   "d": "2026-12-16",
-   "c": "ck",
-   "t": "Bank South Pacific (BSP, Cook Islands): callers on WhatsApp and other messaging apps pose as the bank, use your real name or card details and mention a fraudulent Amazon transaction - BSP never uses WhatsApp or calling apps and never asks for PIN or one-time codes"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "tw",
-   "t": "Taiwan digital ministry and financial regulator: 'watch full episodes free' offers push short-drama app APK files from outside the store; the app asks for accessibility permission, reads bank logins and SMS codes, then moves money at night behind a black screen"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "id",
-   "t": "North Sumatra police (Indonesia): WhatsApp account with the ASABRI pension fund logo says your app must be updated to keep receiving your pension, has you install AnyDesk and pay a Rp10,000 stamp duty by mobile banking, then changes the amount and asks for your PIN"
   }
  ],
  "safePhrases": [
