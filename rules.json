@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-18T19:27",
+ "version": "2026-12-18T20:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1655,6 +1655,31 @@
   {
    "d": "2026-12-18",
    "c": "de",
+   "t": "Guetersloh police (Harsewinkel, Germany): callers posing as police say your daughter seriously injured a child and money is needed at once for a life-saving operation; a collector then comes for the cash - hang up and call 110"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "us",
+   "t": "Las Vegas police (USA): 'pickup scam' - a caller posing as your bank cites fraud or an 'inside job' at the branch, has you withdraw cash, put it in an envelope and hand it to a courier - a bank or police never ask for this"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "us",
+   "t": "Norfolk County Sheriff (Massachusetts, USA): callers say you missed jury duty and face arrest unless a fine is paid; in Plainville one sent forged documents and sent the victim to a Bitcoin kiosk - hang up, sheriffs do not make such calls"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "us",
+   "t": "Vineland (New Jersey, USA): callers posing as police, with real officers' names, badge numbers and faked warrants, say immediate Bitcoin payment avoids arrest, send you to a Bitcoin ATM and tell you to stay on the phone"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "us",
+   "t": "Phoenixville police (Pennsylvania, USA): callers posing as officers cite outstanding warrants and threaten arrest unless you pay - the department never calls to demand payment"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
    "t": "Rhineland-Palatinate police (Rheinpfalz, Germany): caller posing as a DHL employee says a registered letter must be delivered and asks you to open a link sent by SMS - the link actually ordered an eSIM card in the victim's name"
   },
   {
@@ -2376,31 +2401,6 @@
    "d": "2026-12-17",
    "c": "se",
    "t": "Sweden (Stenungsund): second victim, about 90,000 kronor, of SMS posing as OKQ8 about a rental car you never booked; the person answering the number gets you to use your BankID - do not call the number in the SMS"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "at",
-   "t": "Oberbank customers (Austria, via Mimikama): 'Letzte Erinnerung' email asks you to confirm updated privacy rules in the 'Kundenportal' before 31 December; the button leads to a fake login page on multinfo.shop, not the bank"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "at",
-   "t": "PayLife cardholders (Austria, via Mimikama): email 'Neue Mitteilung – bitte zeitnah prüfen' says a message is waiting in your account; the 'Serviceportal aufrufen' button leads to a fake page on service-authsys.com"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "at",
-   "t": "easybank customers (Austria): email 'easybank: Bitte bestätigen Sie Ihre Mobilfunknummer' threatens restricted account and online banking access and links to a fake confirmation page"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "Goettingen police (Germany): caller posing as staff of a Frankfurt clinic says your sister urgently needs 10 to 15 newly developed injections at 10,000 euros each; similar shock calls are increasing - hang up and call the relative yourself"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "es",
-   "t": "Diocese of Tui-Vigo (Spain): callers pose as Bishop Antonio Valin and ask members of brotherhoods and church groups for personal and bank details for 'donations' - the diocese never asks for money by phone"
   }
  ],
  "safePhrases": [
