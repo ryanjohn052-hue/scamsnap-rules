@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-18T09:27",
+ "version": "2026-12-18T10:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1618,6 +1618,21 @@
  "recent": [
   {
    "d": "2026-12-18",
+   "c": "de",
+   "t": "Karlsruhe police (Germany): emails posing as ELSTER (with a tax refund) or the SecureGo banking app say it is about to expire; days later a fake bank employee calls showing your bank's real number and wants remote access to online banking for 'test transfers'"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "tw",
+   "t": "Taipei police (Taiwan): social media posts by supposed religious-goods sellers or devotees offer free 2027 Mazu calendars or trinkets, move you to LINE and cite 'real-name' or 'payment verification' to have you use online banking or enable cardless withdrawal"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "tw",
+   "t": "Taitung police (Taiwan): fake loan agents in group chats, texts or ads, and strangers who have you send cash, gold or bank cards by convenience-store parcel delivery - never mail money, valuables or cards to someone you do not know"
+  },
+  {
+   "d": "2026-12-18",
    "c": "vn",
    "t": "Hanoi police (Vietnam): SMS, calls, Facebook or Zalo messages say you won an iPhone 18 Pro Max and must pay about 8.98 million dong in 'tax', or a small fee through a link, to receive it - the aim is money, bank details or OTP codes"
   },
@@ -1657,24 +1672,54 @@
    "t": "Japan (fraudnavi): email posing as NTT docomo's fraud prevention centre says Tokyo police reported your number for criminal use and gives 48 hours before SMS and calls are cut off; the identity check link leads to bcee3.hk, not docomo"
   },
   {
-   "d": "2026-12-17",
-   "c": "pk",
-   "t": "Pakistan's tax authority FBR: fake SMS says your tax return is overdue and a penalty must be paid within 12 hours or your bank account will be frozen; the link opens a copy of the FBR site - FBR never sends payment links by SMS"
-  },
-  {
    "d": "2026-12-18",
    "c": "jp",
    "t": "Japan (fraudnavi): email posing as Snow Man actor Ren Meguro says his address leaked and yours is publicly exposed too, offers to have both deleted if you reply and calls it his 'last message' - replying opens contact that may lead to demands for fees"
   },
   {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "Anderson County Sheriff (South Carolina, USA): texts and calls from a faked sheriff's number claim missed federal jury duty and send a flyer telling you to put thousands of dollars in a 'deposit box' with the sheriff's badge - the boxes are fake"
-  },
-  {
    "d": "2026-12-18",
    "c": "to",
    "t": "ANZ Tonga: after the recent banking disruptions in Australia, criminals may use leaked personal data to make emails, texts and calls about your account look genuine - do not use their links or numbers, contact the bank through its own site"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "jp",
+   "t": "Japan (fraudnavi): emails posing as Rakuten offer a '年末大感謝ジャンボ' year-end roulette with a 16-character exchange code and a 72-hour deadline; links lead to frdhealth.com or wztmn.com, not Rakuten - do not enter login or card details"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email styled as an Apple invoice says a 150 yen iCloud+ 50GB payment failed and the plan may be cancelled by the next day, and links to a 'payment information' update - check only in the device's own Apple settings"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "ru",
+   "t": "Russia (Moshelovka platform via TASS): messages posing as a bank or state agency offer a New Year bonus of a named sum, e.g. 15,000 rubles; the link asks for card details or an SMS code, or a 'tax' or 'commission' must be paid first"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "vn",
+   "t": "Vietnam (Noi Bai airport border police): Facebook and TikTok 'international doctor' with a peacekeeping force promises to move to Vietnam, then claims visa and customs trouble and a frozen account and presses for 46 million dong to a stranger's account"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "ru",
+   "t": "Russian Interior Ministry: before New Year, callers and messages posing as local administration, social protection or support-fund staff promise large families a one-off payment or holiday aid, then ask for card number, expiry date, CVC and the SMS password"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "au",
+   "t": "Australia (ABC News): Facebook and Instagram ads reuse videos from a teenage cancer patient's real fundraiser and link to a fake donation site, about A$35,000 taken - donate only through the link published by the family or the known platform"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "pk",
+   "t": "Pakistan's tax authority FBR: fake SMS says your tax return is overdue and a penalty must be paid within 12 hours or your bank account will be frozen; the link opens a copy of the FBR site - FBR never sends payment links by SMS"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "us",
+   "t": "Anderson County Sheriff (South Carolina, USA): texts and calls from a faked sheriff's number claim missed federal jury duty and send a flyer telling you to put thousands of dollars in a 'deposit box' with the sheriff's badge - the boxes are fake"
   },
   {
    "d": "2026-12-17",
@@ -1702,44 +1747,14 @@
    "t": "Taiwan interior ministry: SMS posing as Apple reports a suspicious charge, often gift cards worth about NT$90,000, and tells you to add a 'customer service' LINE account to cancel it, then asks for a transfer - Apple never uses LINE for this"
   },
   {
-   "d": "2026-12-18",
-   "c": "jp",
-   "t": "Japan (fraudnavi): emails posing as Rakuten offer a '年末大感謝ジャンボ' year-end roulette with a 16-character exchange code and a 72-hour deadline; links lead to frdhealth.com or wztmn.com, not Rakuten - do not enter login or card details"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email styled as an Apple invoice says a 150 yen iCloud+ 50GB payment failed and the plan may be cancelled by the next day, and links to a 'payment information' update - check only in the device's own Apple settings"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "ru",
-   "t": "Russia (Moshelovka platform via TASS): messages posing as a bank or state agency offer a New Year bonus of a named sum, e.g. 15,000 rubles; the link asks for card details or an SMS code, or a 'tax' or 'commission' must be paid first"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "vn",
-   "t": "Vietnam (Noi Bai airport border police): Facebook and TikTok 'international doctor' with a peacekeeping force promises to move to Vietnam, then claims visa and customs trouble and a frozen account and presses for 46 million dong to a stranger's account"
-  },
-  {
    "d": "2026-12-17",
    "c": "ky",
    "t": "Cayman Islands police (RCIPS): SMS, iMessage and emails sent from iCloud accounts pose as FedEx and say a payment is needed to complete a delivery; the links lead to fake sites that collect personal and card details"
   },
   {
-   "d": "2026-12-18",
-   "c": "ru",
-   "t": "Russian Interior Ministry: before New Year, callers and messages posing as local administration, social protection or support-fund staff promise large families a one-off payment or holiday aid, then ask for card number, expiry date, CVC and the SMS password"
-  },
-  {
    "d": "2026-12-17",
    "c": "us",
    "t": "Springfield police (Ohio, USA): callers posing as officers, possibly with faked caller ID, claim an outstanding warrant or missed jury duty and demand fines or gift cards to avoid arrest - police never ask for money by phone"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "au",
-   "t": "Australia (ABC News): Facebook and Instagram ads reuse videos from a teenage cancer patient's real fundraiser and link to a fake donation site, about A$35,000 taken - donate only through the link published by the family or the known platform"
   },
   {
    "d": "2026-12-17",
@@ -2350,21 +2365,6 @@
    "d": "2026-12-17",
    "c": "at",
    "t": "BKS Bank customers (Austria, via Mimikama): email 'Datenaktualisierung 2026 für Ihr BKS-Konto' asks you to confirm your contact details; its button opens a fake bank login page - open your bank only by typing its address or in its app"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "vn",
-   "t": "Vietnam cybersecurity department: repeated missed calls ('nhay may') from prefixes 022, 024 or 059 hang up after seconds or stay silent to find active numbers; calling back may cost money or expose your data - do not call back or share an OTP"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "mx",
-   "t": "Nayarit cyber police (Mexico): fake online shops with very low prices copy well-known stores such as Liverpool with small changes in the name, for example zeros instead of the letter o - check the address before entering card details"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "kz",
-   "t": "Kazakhstan police: emotional social media and city-group posts say a relative is in hospital after surgery in another city and ask you to bring food, send you money in advance, then say it is no longer needed and ask you to transfer it to another account - that makes you a money mule"
   }
  ],
  "safePhrases": [
