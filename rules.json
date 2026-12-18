@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-18T04:32",
+ "version": "2026-12-18T05:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1605,6 +1605,11 @@
  ],
  "recent": [
   {
+   "d": "2026-12-18",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email posing as Snow Man actor Ren Meguro says his address leaked and yours is publicly exposed too, offers to have both deleted if you reply and calls it his 'last message' - replying opens contact that may lead to demands for fees"
+  },
+  {
    "d": "2026-12-17",
    "c": "us",
    "t": "Anderson County Sheriff (South Carolina, USA): texts and calls from a faked sheriff's number claim missed federal jury duty and send a flyer telling you to put thousands of dollars in a 'deposit box' with the sheriff's badge - the boxes are fake"
@@ -2348,11 +2353,6 @@
    "d": "2026-12-17",
    "c": "jp",
    "t": "Chigasaki city and police (Japan): many calls today posing as police officers or post office staff claim your bank account is being used fraudulently - hang up and call the police yourself"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "jp",
-   "t": "Japan (fraudnavi): SMS about a 'special living support payment' ('とくべつ生活応援金') says you are the 4th of 5 eligible recipients; reported as a lure to register on LINE and hand over personal data or fees"
   }
  ],
  "safePhrases": [
