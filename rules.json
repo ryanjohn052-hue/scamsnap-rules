@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-18T05:26",
+ "version": "2026-12-18T08:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -749,6 +749,7 @@
   ]
  },
  "phrases": [
+  "ご契約電話番号の利用制限予告・本人確認手続きについて",
   "זוהה שימוש בתמונות המוגנות בזכויות יוצרים",
   "צוות ניהול זכויות יוצרים",
   "אירעה שגיאת תצוגה בעמוד",
@@ -1569,7 +1570,8 @@
   "digitalasset-guard.com",
   "frdhealth.com",
   "wztmn.com",
-  "cmcmarketsinvast.com"
+  "cmcmarketsinvast.com",
+  "bcee3.hk"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1605,6 +1607,16 @@
   "3989349158"
  ],
  "recent": [
+  {
+   "d": "2026-12-18",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email posing as NTT docomo's fraud prevention centre says Tokyo police reported your number for criminal use and gives 48 hours before SMS and calls are cut off; the identity check link leads to bcee3.hk, not docomo"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "pk",
+   "t": "Pakistan's tax authority FBR: fake SMS says your tax return is overdue and a penalty must be paid within 12 hours or your bank account will be frozen; the link opens a copy of the FBR site - FBR never sends payment links by SMS"
+  },
   {
    "d": "2026-12-18",
    "c": "jp",
@@ -2344,16 +2356,6 @@
    "d": "2026-12-17",
    "c": "ru",
    "t": "Russia (Gazeta): New Year lottery asks for a small payment to 'register', then callers posing as law enforcement accuse you of sending money abroad; others pose as couriers with gift cards or ask for a contest vote to get your SMS code and messenger account"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "bo",
-   "t": "Bolivia consumer-rights vice-ministry: TikTok and Facebook posts of Turkish or Korean soap operas lead to a message to install an app 'to keep watching', which gives access to your phone; others offer loans or investments to borrow your bank QR code for moving fraud money"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "jp",
-   "t": "Chigasaki city and police (Japan): many calls today posing as police officers or post office staff claim your bank account is being used fraudulently - hang up and call the police yourself"
   }
  ],
  "safePhrases": [
