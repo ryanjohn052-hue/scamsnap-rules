@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-19T00:27",
+ "version": "2026-12-19T01:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1272,7 +1272,8 @@
   "bankkaart te blokkeren. verifieer jezelf",
   "veuillez la récupérer sous peine de contravention",
   "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember",
-  "genehmigung zur ausübung von mikrokredit- und finanzberatungstätigkeiten"
+  "genehmigung zur ausübung von mikrokredit- und finanzberatungstätigkeiten",
+  "si no lo confirmás ahora, el envío vuelve a la sucursal"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1660,6 +1661,26 @@
   "6289691430147"
  ],
  "recent": [
+  {
+   "d": "2026-12-18",
+   "c": "at",
+   "t": "Mraz & Sohn restaurant (Vienna, Austria): fake emails and WhatsApp messages offer to move you up the waiting list for a table if you pay - the restaurant says no payment ever secures a table"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "apoBank customers (Germany, heise online): forged letters, some by registered mail, also with Volksbank and Raiffeisenbank logos, ask you to verify your online banking access by scanning a QR code that leads to a fake bank site"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "world",
+   "t": "TikTok, Instagram, Facebook and YouTube creators (anwalt.de): your account is banned after mass false reports, then a 'TikTok expert' on Telegram, WhatsApp or Discord demands a four-figure sum to restore it or to protect you 'forever'"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "ar",
+   "t": "Argentina (Infobae): 'six-digit scam' - a caller posing as a courier confirms your name and address, says a Christmas parcel is waiting and asks you to read out an SMS code; it is the WhatsApp code, so your account is taken over"
+  },
   {
    "d": "2026-12-18",
    "c": "cl",
@@ -2389,26 +2410,6 @@
    "d": "2026-12-17",
    "c": "ch",
    "t": "Aleno restaurant booking system hack (Switzerland, Germany, Austria; Zurich cantonal police): emails or WhatsApp messages in your restaurant's name quote your real booking, say it must be confirmed or a deposit paid, and link to a fake page asking for card details"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "br",
-   "t": "Gol airline passengers (Brazil): after a data leak, a WhatsApp business account with the Gol logo quotes your real booking, claims an unpaid boarding fee and links to a fake Gol site ending in .site to take a Pix payment"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "br",
-   "t": "Piauiprev (Piaui state pension fund, Brazil): callers and WhatsApp messages posing as foundation staff cite retirement or pension procedures and ask for personal data, documents and bank details"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "it",
-   "t": "Rieti municipal police (Italy): the fake 'Gentile Cittadino... contatto tempestivo' SMS in the Comune's name has reached the city and asks you to call back a number; do not call it"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "ie",
-   "t": "Gardai (Ireland): a fake social media advert posing as the Garda National Cyber Crime Bureau claims it can recover money lost in cryptocurrency scams - Gardai never run compensation programmes"
   }
  ],
  "safePhrases": [
