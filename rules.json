@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-18T12:33",
+ "version": "2026-12-18T13:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1621,6 +1621,51 @@
  "recent": [
   {
    "d": "2026-12-18",
+   "c": "de",
+   "t": "Emden police (Germany): Russian-speaking caller posing as a police officer says your daughter caused a crash in which a pregnant woman lost her baby and demands cash as compensation; a man collects it at your door - hang up and call your daughter"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Viersen police (Brueggen, Germany): a crying voice, then a fake police officer says your son caused a fatal accident and 35,000 euros bail is needed; if you have no cash they take gold jewellery, handed to a stranger late at night"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Lippe police (Detmold, Germany): woman posing as a bank employee says a loan is being finalised in your name, keeps you on the phone for hours and has you hand cash to a man in the street - hang up and call your bank"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Maerkischer Kreis police (Meinerzhagen, Germany): caller posing as police cites burglaries nearby and offers to take your valuables 'in sichere Verwahrung' (safekeeping), turning to threats when doubted - hang up and dial 110"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Goettingen police (Germany): phishing wave posing as banks, parcel services, authorities and online shops cites a blocked account, waiting parcel or data update; some victims' WhatsApp accounts were linked to a stranger's phone"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Leer police (Germany): supposed investment company shows a growing balance online, but refuses the payout when you try to withdraw; an 88-year-old lost a four-digit sum - the balances shown may not exist"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "es",
+   "t": "Spanish Tax Agency (Agencia Tributaria): names and tax numbers (NIF) were looked up illegally on 4-9 December; expect messages quoting your real NIF that offer a refund or a 'check if your data leaked' link - it never asks for card or bank data by email"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "in",
+   "t": "Ahmedabad (India): WhatsApp caller offers to raise your RBL Bank credit card limit to 5 lakh rupees, sends an APK 'bank app' and asks for card number, expiry and CVV; 1.75 lakh rupees was then spent - call the bank's own helpline"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "vn",
+   "t": "Hanoi (Vietnam): callers and Zalo contacts in police uniform say you are linked to a drug and money-laundering case, demand secrecy and tell you to withdraw savings, sell gold and transfer it all to 'prove your innocence'"
+  },
+  {
+   "d": "2026-12-18",
    "c": "ch",
    "t": "Obwalden cantonal police (Switzerland): callers pose as Swiss National Bank (SNB) staff, say you are involved in money laundering and must hand cash to a courier 'for checking' to prove your innocence, then press for more payments"
   },
@@ -2318,51 +2363,6 @@
    "d": "2026-12-17",
    "c": "de",
    "t": "Recklinghausen police (Germany): caller posing as a bank employee says the cash you keep at home is probably counterfeit; a man comes to 'check' it and takes the money, bank card and PIN"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "Greven police (Germany): caller posing as a bank employee says he stopped several scheduled transfers from your account, then has you make transfers yourself to an unknown account - hang up and call your bank"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "Reutlingen and Wittlich police (Germany): shock calls from a fake police officer and 'judge' say a relative caused a fatal accident and demand cash or gold as bail, collected at your door - hang up and call the relative"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "at",
-   "t": "Austrian police before Christmas: SMS, emails and calls pose as booking platforms, parcel services or banks and ask for a small payment or data through a link to a fake site - never enter card details or TANs there"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "pl",
-   "t": "CERT Polska (Poland): SMS, email and messenger messages posing as DHL, InPost, DPD or Poczta Polska say the parcel address is incomplete and give about three hours to fix it; the form then asks for a redelivery fee and card details"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "world",
-   "t": "Silent Push ('Pointe Fisher'): a WhatsApp message from someone you know asks you to vote for a friend's daughter in a ballet contest; the 'vote verification' asks for your phone number and a pairing code that links the attacker to your WhatsApp"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "world",
-   "t": "Phishing links that start at the genuine Microsoft sign-in page, also planted in customer support cases, redirect to a malicious page or ask you to enter a device code, which gives the attacker your account - never enter a code you did not request"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "at",
-   "t": "Watchlist Internet (Austria): automated calls from German numbers pose as the Wirtschaftskammer (WKO), say a payment was reserved and 'Ihr Firmenkonto wurde mit Ihrem neuen Betrieb verknüpft', and tell you to press 1 for the 'Nationalbank' - hang up, press nothing"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "Paderborn police (Germany): Russian-speaking callers pose as a bank employee, then a Bundesbank official, then a federal police officer; they cite a loan in your name and tell you to withdraw cash for a courier to check its serial numbers, and to tell nobody or face a fine"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "Hagen, Paderborn and Euskirchen police (Germany): wave of calls (about 120 in Hagen) from fake police citing burglaries nearby or fake bank staff citing unauthorised transfers; a collector takes cash, valuables or your bank card and PIN - hang up and dial 110 yourself"
   },
   {
    "d": "2026-12-17",
