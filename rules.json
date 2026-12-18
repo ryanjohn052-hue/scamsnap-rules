@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-18T11:32",
+ "version": "2026-12-18T12:33",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1258,7 +1258,9 @@
   "in om uw toegang te verlengen en voorkom blokkade",
   "bankkaart te blokkeren. verifieer jezelf",
   "veuillez la récupérer sous peine de contravention",
-  "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember"
+  "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember",
+  "最近、詐欺被害が多発しています。資金の安全を守るため、",
+  "đồng bộ hồ sơ gấp kẻo hết hạn ưu đãi"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1579,7 +1581,8 @@
   "frdhealth.com",
   "wztmn.com",
   "cmcmarketsinvast.com",
-  "bcee3.hk"
+  "bcee3.hk",
+  "wertixmarkets.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1616,6 +1619,46 @@
   "6289691430147"
  ],
  "recent": [
+  {
+   "d": "2026-12-18",
+   "c": "ch",
+   "t": "Obwalden cantonal police (Switzerland): callers pose as Swiss National Bank (SNB) staff, say you are involved in money laundering and must hand cash to a courier 'for checking' to prove your innocence, then press for more payments"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Wuppertal police (Germany): caller says your daughter caused a fatal accident and 100,000 euros bail is needed to keep her out of prison; a fake police officer then comes to the door and takes jewellery"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Hagen (Germany): fake detective cites a robbery in your street, tells you to pack cash and jewellery into a cooking pot sealed with foil and agrees a password; a 'colleague' with the password comes and steals the contents"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Leipzig police (Borna, Germany): callers posing as police cite burglaries nearby and say valuables must be secured; a woman then collects a bag of cash at the door - real police never do this"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "vn",
+   "t": "Gia Lai police (Vietnam): callers and fake Zalo or Facebook accounts posing as police offer to add documents to VNeID 'under Resolution 66.22', press you with a deadline and send a link or .apk file, then ask for OTP codes and bank passwords"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "id",
+   "t": "Cirebon police (Indonesia): offer of a loan or fund of up to Rp10 billion asks for 6% 'insurance' up front; at a meeting victims were given a drugged 'susu macan' drink and robbed of cash and phones"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "jp",
+   "t": "Japan (INTERNET Watch): SMS posing as the National Police Agency tells you to download an 'anti-fraud app' from a link; the fake police page installs an Android app that asks for a VPN or full device control and can take over the phone"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "jp",
+   "t": "Yamagata police (Japan): men posing as police officers tell the victim to hand over cryptocurrency 'for an investigation'; about 11.5 million yen lost - police never ask for crypto"
+  },
   {
    "d": "2026-12-18",
    "c": "at",
@@ -2325,46 +2368,6 @@
    "d": "2026-12-17",
    "c": "il",
    "t": "Israel: emails posing as the Israel Tax Authority claim a formal investigation against you or your business and push you to a copied site or an attachment to get ID, passwords or card details - type the official address yourself, do not open the mail's link"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "il",
-   "t": "Israel (BrandShield): SMS posing as the Israel Police demand immediate payment of a traffic fine; last week fakes also appeared inside the real GOV.IL message thread - do not use the link, check fines by opening gov.il yourself"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "nl",
-   "t": "Netherlands: over 1,400 linked websites pose as local roofers, electricians and plumbers with invented names, AI photos and copied reviews; an unmarked van comes and the bill is far above the quote - check the KvK number and address before booking"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "za",
-   "t": "Phoenix police (Durban, South Africa): people at shopping centres offer older residents grocery vouchers for signing up to a funeral policy; premiums are then deducted from social grants - never hand over ID, a SASSA or bank card, PIN or OTP"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "in",
-   "t": "India home affairs ministry: 'Evil Twin' Wi-Fi - a fake hotspot copies the name of a public network to capture logins and bank data; do not bank or enter passwords on public Wi-Fi"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "Saalfeld police (Bad Lobenstein, Tanna, Wurzbach, Germany): wave of calls on 16 December from fake police officers who cite break-ins nearby and say they must secure an older person's cash and valuables; one victim handed over 2,000 euros and a credit card - hang up"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "at",
-   "t": "Wattens (Tyrol, Austria): caller says your son is seriously ill and needs an expensive medicine, then puts on a fake doctor and a 'son'; a courier collects cash and gold jewellery - hang up and call your son on his usual number"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "ch",
-   "t": "Bern cantonal police (Switzerland): ongoing wave of callers posing as bank security, police or Fedpol staff cite suspicious transactions and tell you to withdraw cash for a 'counterfeit check', use a 'Sicherheitskonto', buy vouchers or pay into a crypto ATM"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "at",
-   "t": "BKS Bank customers (Austria, via Mimikama): email 'Datenaktualisierung 2026 für Ihr BKS-Konto' asks you to confirm your contact details; its button opens a fake bank login page - open your bank only by typing its address or in its app"
   }
  ],
  "safePhrases": [
