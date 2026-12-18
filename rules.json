@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-18T13:27",
+ "version": "2026-12-18T14:41",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1260,7 +1260,8 @@
   "veuillez la récupérer sous peine de contravention",
   "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember",
   "最近、詐欺被害が多発しています。資金の安全を守るため、",
-  "đồng bộ hồ sơ gấp kẻo hết hạn ưu đãi"
+  "đồng bộ hồ sơ gấp kẻo hết hạn ưu đãi",
+  "si no lo confirmás ahora, el envío vuelve a la sucursal"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1582,7 +1583,10 @@
   "wztmn.com",
   "cmcmarketsinvast.com",
   "bcee3.hk",
-  "wertixmarkets.com"
+  "wertixmarkets.com",
+  "moible.online",
+  "depositsecure.site",
+  "sip.refund.ac"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1619,6 +1623,46 @@
   "6289691430147"
  ],
  "recent": [
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Unna district police (Bergkamen, Werne, Germany): caller posing as a doctor says your daughter is seriously ill and needs an expensive medicine, 35,000 euros handed over at the door; fake Sparkasse staff also collected an 88-year-old's bank card and PIN - hang up, call your daughter"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Halle (Saale, Germany): caller posing as 'Dr. Berthold' says your daughter has colon cancer and needs a 70,000-euro treatment in Switzerland, puts a crying woman on the line and sends someone for cash - ask a personal control question, hang up, call 110"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Germany (Mimikama): SMS in the name of 'KOP United' says you won in a 500-euro LEGO competition and must call a number - do not call back or give personal data"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Germany (Mimikama): email posing as the Finanzamt promises a tax refund of 1,247.50 euros - do not click or enter bank details; check only in your own ELSTER account"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Germany (Mimikama): email posing as the Deutsche Rentenversicherung offers a current pension notice with a payout through a link - do not click; contact the pension insurer directly"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Germany (Mimikama): fake McAfee reminder email says your subscription is expiring and pushes you to renew - do not click; check your subscription only in the app or on the real site"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "world",
+   "t": "Help Net Security: phishing kit imitates about 40 US and UK banks; a caller guides you live through a fake bank page that asks for login, one-time code and card data, then shows a 'Confirmation Reference' - hang up and call the number on your card"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "jp",
+   "t": "Kagoshima police (Japan): callers posing as police officers say you are under investigation; two women in their 70s lost over 40 million yen in total - police never ask for money by phone, hang up"
+  },
   {
    "d": "2026-12-18",
    "c": "de",
@@ -2328,46 +2372,6 @@
    "d": "2026-12-17",
    "c": "world",
    "t": "Ryanair, Jet2 and Virgin Atlantic customers: names, contacts and booking numbers leaked via payment provider APEXX Global; messages quoting your real booking can be fake - use only the airline's app or site"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "ru",
-   "t": "Russian Interior Ministry: besides the 'safe account', phone scammers now tell victims to move money to a 'crypto', 'declaration', 'secret', 'reserve', 'special' or 'transport' account - all belong to the criminals"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "BaFin (Germany) warned on 17 December about loan offers on primuskred.de, prkred.de, primskred.de and priemuskred.de: the 'Kreditlizenz' shown there, supposedly issued by the Bundesbank, is a forgery - do not apply or pay anything"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "BaFin (Germany) warned on 17 December about 'Schaffner & Partner A.G.' (schaffner-partner.com and emails from info@ that domain): overnight and fixed-term deposits offered without a licence - do not transfer money"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "BaFin (Germany) warned on 17 December about leinegroup.org: unlicensed financial services misusing the identity of the real Leine Leasing Service GmbH (Elztal), which has no connection to the site"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "BaFin (Germany) warned on 17 December about 'Finoa FX' (Frankfurt address, site finoafx.com): unlicensed crypto, forex and CFD trading misusing the name of the real Finoa GmbH; asking for tax or fees before a payout is a red flag"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "Germany (law firm warning, 17 December): fake trading platform 'Evo-Finance' (evo-finance.net, evo-finance.com, evo-finances.com) lures through social media ads and calls, shows invented profits and pushes for more transfers"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "Recklinghausen police (Germany): caller posing as a bank employee says the cash you keep at home is probably counterfeit; a man comes to 'check' it and takes the money, bank card and PIN"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "il",
-   "t": "Israel: emails posing as the Israel Tax Authority claim a formal investigation against you or your business and push you to a copied site or an attachment to get ID, passwords or card details - type the official address yourself, do not open the mail's link"
   }
  ],
  "safePhrases": [
