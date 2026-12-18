@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-18T23:26",
+ "version": "2026-12-19T00:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1271,7 +1271,8 @@
   "in om uw toegang te verlengen en voorkom blokkade",
   "bankkaart te blokkeren. verifieer jezelf",
   "veuillez la récupérer sous peine de contravention",
-  "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember"
+  "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember",
+  "genehmigung zur ausübung von mikrokredit- und finanzberatungstätigkeiten"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1616,7 +1617,13 @@
   "pinebridgemetlife.com",
   "pinebridgemy.com",
   "leinoelkraeuteroelessig.shop",
-  "swisssecurityfoundation.com"
+  "swisssecurityfoundation.com",
+  "xiuzwvk.com",
+  "sparveon.com",
+  "rydepost.com",
+  "stellarbridgeinv.net",
+  "orbianfinancial.com",
+  "suddeutschefinanz.de"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1653,6 +1660,41 @@
   "6289691430147"
  ],
  "recent": [
+  {
+   "d": "2026-12-18",
+   "c": "cl",
+   "t": "Unimarc supermarket (Chile): WhatsApp messages link to a fake site promising a $200,000 Christmas gift card for answering four questions and sharing the promotion with contacts - the chain says it is not its contest"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "BaFin (Germany): websites sparveon and rydepost offer a loan at a fixed 3.8% rate, show a forged approval from BaFin and the Bundesbank, charge fees and never pay out the loan"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "ch",
+   "t": "FINMA (Switzerland) put 'Stellar Bridge' (stellarbridgeinv.net) on its warning list of unauthorised financial providers - do not send money"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "mx",
+   "t": "Mexico federal government: WhatsApp messages using President Sheinbaum's name promise a 2,000-peso Christmas bonus through a link that can steal CURP, voter ID and bank data - the welfare ministry says it does not exist"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "mx",
+   "t": "Mexico cyber police ('fraude del soldado'): a Facebook Marketplace buyer says her soldier husband will contact you on WhatsApp; he sends a fake ID and a fake transfer receipt, and a ride-app driver comes to collect the item"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "ar",
+   "t": "Santa Cruz police (Argentina): fake job ads in Facebook groups move you to WhatsApp, ask for a CV and ID photos, then 35,000-50,000 pesos for paperwork, courses or certificates"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "us",
+   "t": "New York police (USA): a man answering Facebook Marketplace ads for phones and consoles pays sellers in person with counterfeit cash and flees with the item"
+  },
   {
    "d": "2026-12-18",
    "c": "es",
@@ -2367,41 +2409,6 @@
    "d": "2026-12-17",
    "c": "ie",
    "t": "Gardai (Ireland): a fake social media advert posing as the Garda National Cyber Crime Bureau claims it can recover money lost in cryptocurrency scams - Gardai never run compensation programmes"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "ru",
-   "t": "Russia: fake messenger accounts with a real colleague's, manager's or accountant's name and photo write about a 'New Year bonus' and ask for your card CVC, online banking login or SMS codes"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "world",
-   "t": "Ski school guests (Austria, Switzerland and others): after a hack of an Austrian ski-school booking software provider, WhatsApp messages with your real course booking ask you to confirm, cancel or pay via a link - do not click; check with the ski school on its known number"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "Indian River County Sheriff (Florida): callers posing as bank staff, possibly showing the bank's real number, say your account is compromised; one victim was told to withdraw cash, box it and hand it to an Uber driver - banks never send a driver for money"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "FBI (USA): callers posing as police show a real department's number (in some cases the New York Police Department's), claim missed jury duty or an outstanding warrant and demand payment - police never ask for payment by phone to prevent an arrest"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "ca",
-   "t": "Nanaimo RCMP (British Columbia, Canada): caller says your personal and bank data were compromised and that police and your bank need your help to catch the culprits by buying gift cards and reading out the numbers; one man lost $6,500"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "ar",
-   "t": "Argentina (Contexto Tucuman): caller or WhatsApp message posing as a courier says a parcel is pending and asks for a 'security code' to confirm delivery - it is really your WhatsApp registration code and hands over your account"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "Digistore24 users (Germany, via Mimikama): email says 'Sie haben eine ausstehende Rückerstattung von Digistore24' by PayPal; the link shows paypal.com but leads through redirects to the phishing site omaposti-service.com"
   }
  ],
  "safePhrases": [
