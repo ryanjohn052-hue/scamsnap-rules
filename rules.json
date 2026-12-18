@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-18T20:31",
+ "version": "2026-12-18T21:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1655,6 +1655,51 @@
   {
    "d": "2026-12-18",
    "c": "de",
+   "t": "Lower Saxony state police (LKA Niedersachsen, Germany): callers posing as your bank cite irregularities on your account, want to replace your Girocard, ask for the PIN and send a 'Bank-Kurier' to collect the old card - hang up; banks never ask for a PIN"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "nl",
+   "t": "Katwijk and Noordwijk area police (Netherlands): peak in reports of fake officers at the door and callers after your bank details - real police never take money, jewellery or bank cards as 'evidence' or for safekeeping"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "be",
+   "t": "Belgian finance ministry (FOD Financien) data theft: names, postal codes and some old addresses and account numbers were stolen; expect convincing messages or calls posing as the tax service - do not click or share bank details"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "uk",
+   "t": "North Wales Police (UK): someone calling himself 'PC John Farmer' asks people and businesses to pay for supposed police-led campaigns - no such officer exists and police did not authorise it; do not pay"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "uk",
+   "t": "Cheshire police (Knutsford, UK): courier fraud - callers posing as police or bank staff tell you to withdraw cash, buy gold or hand over bank cards, then send someone to collect them - hang up and verify"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "ng",
+   "t": "Nigeria Police cybercrime centre: online investment offers promoted on social media promise 30% to 100% returns within 30 days - treat as fraud and use only regulated institutions"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "br",
+   "t": "Brazilian courts (TJSC, CNJ): people posing as CNJ or PDPJ-Br technical support contact court staff on WhatsApp and ask for passwords and access codes - the real support does not work through WhatsApp"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "ar",
+   "t": "Chaco police (Argentina): the 'KCD' platform offers remote phone jobs such as rating products, pays a small first amount, then pushes 'investments' with big daily gains and referral commissions - a pyramid-style scam"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "tw",
+   "t": "Shopee users (Taiwan): SMS claims an unauthorised purchase of 30 cards for NT$90,000 and gives you until 23:59 to add a fake 'Shopee support' LINE account - Shopee never asks you to add LINE"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
    "t": "Guetersloh police (Harsewinkel, Germany): callers posing as police say your daughter seriously injured a child and money is needed at once for a life-saving operation; a collector then comes for the cash - hang up and call 110"
   },
   {
@@ -2356,51 +2401,6 @@
    "d": "2026-12-17",
    "c": "de",
    "t": "Iserlohn police (Germany): WhatsApp messages from your daughter's real but hijacked account ask for an instant transfer, here to Italy; accounts are taken over through links asking you to join a vote - check by phone and look at 'Verknüpfte Geräte'"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "North Hesse police (Neukirchen, Homberg, Melsungen, Germany): callers or visitors posing as bank staff say unauthorised transactions must be stopped and your bank card checked, then take the card and PIN; one collector claimed to be a plainclothes policeman"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "de",
-   "t": "Osnabrueck police (Germany): Russian-speaking 'lawyer' says your daughter badly injured a child and needs cash; days later fake bank employees call the same victim about a loan in his name and demand more cash to 'reverse' it"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "kz",
-   "t": "Kazakhstan: message 'Ха-ха-ха, посмотри, как тебя записали' links to a fake service showing how others saved your number; the link hijacks your account, which is then used to ask your contacts for urgent loans"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "Randolph County (North Carolina, USA): 'reply trap' texts from unknown numbers look sent to the wrong person (e.g. asking if dinner tomorrow is still on); any reply confirms your number is active and brings more scams - do not answer, block"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "uk",
-   "t": "Derry and Strabane police (Northern Ireland): fake texts and emails say a fee must be paid before your parcel can be delivered; the link steals personal and bank details - check in the delivery company's own app or site"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "sk",
-   "t": "Slovak police: emails and messages before Christmas ask for a few euros for a domain, service, parcel delivery or gift voucher; the link opens a fake payment gateway that takes your card details and the SMS or banking-app code"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "vn",
-   "t": "Nghe An police (Vietnam): fake Zalo account with a friend's name and photo has you call the real friend on speaker about a loan, under a false pretext, so the request sounds genuine, then diverts the money to another account"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email posing as the JCB campaign office says you won a pair of Universal Studios Japan tickets and must enter a code by 20 December 23:59 to collect them via Lawson Ticket - check on JCB's own site, not through the button"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "se",
-   "t": "Sweden (Stenungsund): second victim, about 90,000 kronor, of SMS posing as OKQ8 about a rental car you never booked; the person answering the number gets you to use your BankID - do not call the number in the SMS"
   }
  ],
  "safePhrases": [
