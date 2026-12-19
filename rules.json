@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-19T23:26",
+ "version": "2026-12-20T00:37",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1292,7 +1292,9 @@
   "veuillez la récupérer sous peine de contravention",
   "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember",
   "traffic police officer electronic government system traffic violation notice",
-  "хахах, посмотри, как тебя записали"
+  "хахах, посмотри, как тебя записали",
+  "please review the details to avoid court referral",
+  "twoje dane profilu m0bywatel wkrotce wygasna"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1680,7 +1682,9 @@
   "lysfbg.com",
   "fines-go.eu.cc",
   "verify.abeiba.com",
-  "finanzamt-service.de"
+  "finanzamt-service.de",
+  "kecitizen.autos",
+  "pl-mobywatel.online"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1718,6 +1722,16 @@
   "3989349150"
  ],
  "recent": [
+  {
+   "d": "2026-12-19",
+   "c": "ke",
+   "t": "NTSA (Kenya), new wave: SMS, one from sender 'Pcarwash', says a traffic offence is recorded for your vehicle and to review the details to avoid court; the link (kecitizen.autos) copies the eCitizen portal to take payment - the real sender is 22847_NTSA"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "it",
+   "t": "BRT courier (Imperia, Italy): fake SMS says your parcel is on hold and the shipping address must be completed; the linked page asks for 1.50 euros to unlock delivery and then your full card details with security code - do not pay"
+  },
   {
    "d": "2026-12-19",
    "c": "lk",
@@ -2457,16 +2471,6 @@
    "d": "2026-12-18",
    "c": "za",
    "t": "Capitec Bank (South Africa): more SMS and WhatsApp scams before the holidays - fake courier notices, job offers, investments and bank alerts asking you to 'verify' a transaction, then for login details or one-time codes"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "us",
-   "t": "US Postal Inspection Service (Houston, USA): before the holidays, texts claim a package has a delivery problem and link to pages that take personal and card data; also fake charities and counterfeit postage stamps"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "world",
-   "t": "PCrisk: email 'Please Confirm Your E-signature On The Rental Waiver', styled as Smartwaiver, has a 'Confirm Email Address' button that opens a fake email login page to steal your password"
   }
  ],
  "safePhrases": [
