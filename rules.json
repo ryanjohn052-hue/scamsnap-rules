@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-19T09:30",
+ "version": "2026-12-19T10:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1703,6 +1703,21 @@
  "recent": [
   {
    "d": "2026-12-19",
+   "c": "de",
+   "t": "Leer police (Germany): shock call claims your partner caused a serious crash with several deaths and demands 45,000 to 85,000 euros in cash as bail - police never make such calls; hang up and ring your partner or 110"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "it",
+   "t": "Ancona municipal police (Italy): callers with invented officer names say you must come to the station to collect unspecified paperwork, apparently to empty the home for a burglary - ask for name and office, hang up and call the real command"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): one 070 mobile number posed as Kanagawa, Kyoto and Nara prefectural police within about 35 minutes, citing a 'request for support' (応援要請), and hung up when recorded or asked for a callback number - call the police yourself"
+  },
+  {
+   "d": "2026-12-19",
    "c": "ru",
    "t": "Russia (senator Sheikin via RIA): fake rental ads with an attractive price, extra photos and video; the 'landlord' cites many other applicants, asks for a small booking payment to take the ad down, then blocks you - never pay before viewing"
   },
@@ -2435,21 +2450,6 @@
    "d": "2026-12-18",
    "c": "tw",
    "t": "Taitung police (Taiwan): fake loan agents in group chats, texts or ads, and strangers who have you send cash, gold or bank cards by convenience-store parcel delivery - never mail money, valuables or cards to someone you do not know"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "vn",
-   "t": "Hanoi police (Vietnam): SMS, calls, Facebook or Zalo messages say you won an iPhone 18 Pro Max and must pay about 8.98 million dong in 'tax', or a small fee through a link, to receive it - the aim is money, bank details or OTP codes"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "vn",
-   "t": "Hung Yen (Vietnam): callers posing as commune officials say a new rule makes you link your land certificate to VNeID, press you to come the same day and give numbers to call for an appointment; risk of VNeID or bank account takeover"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "in",
-   "t": "Kerala police (India): emails with the logos of popular streaming (OTT) platforms say your subscription is nearing expiry and must be renewed at once; the link leads to a fake page asking for card number, CVV and OTP"
   }
  ],
  "safePhrases": [
