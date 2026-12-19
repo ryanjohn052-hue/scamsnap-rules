@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-19T12:32",
+ "version": "2026-12-19T13:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1286,7 +1286,8 @@
   "至急 050-6870-8525松永",
   "專屬app抽中10張新股",
   "freigabe in der app jetzt frei, damit wir sie stoppen",
-  "購入完了のご案内 one piece バウンティラッシュ"
+  "購入完了のご案内 one piece バウンティラッシュ",
+  "bitte bestätigen sie ihre daten und die tan für securego"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1703,6 +1704,21 @@
   "6289691430147"
  ],
  "recent": [
+  {
+   "d": "2026-12-19",
+   "c": "de",
+   "t": "Volksbank customers (Germany, severint.net): email 'Ihr Online-Banking bei der Volksbank' with a 'secureGo Sicherheitsupdate' heading says your online banking is blocked and asks you to confirm your data and a secureGo TAN by a same-day deadline - never enter a TAN from an email link"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "de",
+   "t": "Mainz police (Germany): 'ghost pairing' - a chat message or Instagram story from a hacked contact asks you to vote for someone; the fake site wants your phone number or a QR code scan for 'Identitätsbestätigung', links the scammer's device to your messenger and then asks your contacts for money"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "vn",
+   "t": "Ung Hoa police (Hanoi, Vietnam): warning about fake investment trading platforms that demand more deposits before you can withdraw, offers to place 'guaranteed win' online bets, hijacked accounts of relatives asking for loans, and links that collect bank passwords and OTP codes"
+  },
   {
    "d": "2026-12-19",
    "c": "gr",
@@ -2437,21 +2453,6 @@
    "d": "2026-12-18",
    "c": "de",
    "t": "Darmstadt police (Gross-Gerau, Moerfelden-Walldorf, Germany): callers posing as bank employees cite unauthorised withdrawals and send a 'colleague' to your door to collect your bank card and PIN to 'reverse' them - no bank does this"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "ch",
-   "t": "Fribourg cantonal police (Switzerland): callers pose as police, bank, telecom or postal staff and cite suspicious transactions, break-ins nearby, TV subscriptions or parcel fees; a courier collects cash or your card and PIN - even a card cut in two still works if the chip is intact"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Maerkischer Kreis police (Luedenscheid, Germany): a hijacked WhatsApp account asks contacts to vote in a poll; the link asks for login data and links the attacker's computer to your WhatsApp, which then asks your family for transfers"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Steinfurt district police (Lengerich, Germany): man in a supermarket car park collects for a 'sheltered workshop', holds out a card reader, says the payment failed, and several large debits follow - do not enter your PIN on a stranger's reader"
   }
  ],
  "safePhrases": [
