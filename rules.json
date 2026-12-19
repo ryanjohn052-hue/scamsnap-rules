@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-19T10:50",
+ "version": "2026-12-19T11:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1703,6 +1703,21 @@
  "recent": [
   {
    "d": "2026-12-19",
+   "c": "ru",
+   "t": "Krasnodar police (Russia): before New Year, fake sellers advertise red caviar and seafood at suspiciously low prices in messaging apps, demand prepayment and then stop replying"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "in",
+   "t": "State Bank of India (SBI): fake messages promise large reward points, such as 'one lakh points', and link to an APK file; the installed app can read messages and make unauthorised payments"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "in",
+   "t": "Rajasthan police (India): look-alike sites of IRCTC, temple trusts and travel agencies, pushed by sponsored search ads, Facebook pages and WhatsApp, take QR or UPI payments for fake helicopter, hotel, taxi and train food bookings"
+  },
+  {
+   "d": "2026-12-19",
    "c": "de",
    "t": "Leer police (Germany): shock call claims your partner caused a serious crash with several deaths and demands 45,000 to 85,000 euros in cash as bail - police never make such calls; hang up and ring your partner or 110"
   },
@@ -2435,21 +2450,6 @@
    "d": "2026-12-18",
    "c": "world",
    "t": "Hotel guests (Avast, over 600 fake booking pages in 10 languages): WhatsApp, email or chat messages quote your real hotel, dates and confirmation code and demand you confirm within 24 hours by entering card details, claiming no charge will be made"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Karlsruhe police (Germany): emails posing as ELSTER (with a tax refund) or the SecureGo banking app say it is about to expire; days later a fake bank employee calls showing your bank's real number and wants remote access to online banking for 'test transfers'"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "tw",
-   "t": "Taipei police (Taiwan): social media posts by supposed religious-goods sellers or devotees offer free 2027 Mazu calendars or trinkets, move you to LINE and cite 'real-name' or 'payment verification' to have you use online banking or enable cardless withdrawal"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "tw",
-   "t": "Taitung police (Taiwan): fake loan agents in group chats, texts or ads, and strangers who have you send cash, gold or bank cards by convenience-store parcel delivery - never mail money, valuables or cards to someone you do not know"
   }
  ],
  "safePhrases": [
