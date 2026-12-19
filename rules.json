@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-19T11:26",
+ "version": "2026-12-19T12:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1285,7 +1285,8 @@
   "nei nostri uffici perché le hanno clonato la targa dell'auto",
   "至急 050-6870-8525松永",
   "專屬app抽中10張新股",
-  "freigabe in der app jetzt frei, damit wir sie stoppen"
+  "freigabe in der app jetzt frei, damit wir sie stoppen",
+  "購入完了のご案内 one piece バウンティラッシュ"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1664,7 +1665,8 @@
   "ka9.cam",
   "slv-secure-information-lp.com",
   "gld-information-lp.com",
-  "dia-information-lp.com"
+  "dia-information-lp.com",
+  "bhpwvul.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1701,6 +1703,36 @@
   "6289691430147"
  ],
  "recent": [
+  {
+   "d": "2026-12-19",
+   "c": "gr",
+   "t": "Greece: callers posing as police cybercrime officers already know your name, father's name and tax number, say your stolen details were used to buy bitcoin and that you made a profit of 0.9615 bitcoin - hang up and report it"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "eg",
+   "t": "Egypt (security expert via Cairo Mubasher): WhatsApp and social media messages posing as InstaPay tell pensioners they won a 200-pound gift or had money withdrawn; the link opens a fake app page that takes their details and empties the account"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "vn",
+   "t": "Son La police (Vietnam): callers pose as the delivery driver who really brought you an earlier parcel, then talk you through steps involving your bank account and empty it; 29 suspects held, thousands of victims"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email posing as Amazon says 'お荷物の配達が完了しておりません' (your parcel was not delivered) and sends you to bhpwvul.com to arrange redelivery - check orders only in the Amazon app"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email posing as Apple, '購入完了のご案内 ONE PIECE バウンティラッシュ', shows a fake 54,000 yen purchase - do not use its links; check purchases in your Apple account"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): caller from a 070 mobile number poses as the Chiba prefectural police investigation headquarters - hang up and call the police station yourself on its official number"
+  },
   {
    "d": "2026-12-19",
    "c": "ru",
@@ -2420,36 +2452,6 @@
    "d": "2026-12-18",
    "c": "de",
    "t": "Steinfurt district police (Lengerich, Germany): man in a supermarket car park collects for a 'sheltered workshop', holds out a card reader, says the payment failed, and several large debits follow - do not enter your PIN on a stranger's reader"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Gotha police (Thuringia, Germany): shock call says relatives caused a serious traffic accident and money must be paid to prevent a prison sentence, then the cash is handed over - about 78,000 euros lost; hang up and call your relatives"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "at",
-   "t": "Gift voucher buyers and restaurant guests (Watchlist Internet, teltarif.de; Austria, Germany): WhatsApp messages quote your real order or booking and ask you to confirm payment data through a link to avoid cancellation, or to prepay 200 euros within 24 hours for a table"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Amazon customers (Germany, produktwarnung.eu): fake recall email says a product you bought was recalled for safety reasons and asks you to confirm a refund through a link, to steal login and payment data - check recalls only inside your Amazon account"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "kz",
-   "t": "Abai region police (Kazakhstan): online ads ask you to bring food to a lonely patient in hospital, send you money for it, then say help is no longer needed and ask you to send the sum to a different account - the money may be stolen; contact your bank instead"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "vn",
-   "t": "Can Tho police (Vietnam): callers and Zalo or Facebook messages posing as social insurance, commune or police staff offer a free 'safe zone' (An toan khu) health insurance card or a 2026 premium refund, then ask for ID photos, OTP codes or an app that controls your screen"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "world",
-   "t": "Hotel guests (Avast, over 600 fake booking pages in 10 languages): WhatsApp, email or chat messages quote your real hotel, dates and confirmation code and demand you confirm within 24 hours by entering card details, claiming no charge will be made"
   }
  ],
  "safePhrases": [
