@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-19T17:32",
+ "version": "2026-12-19T18:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1707,9 +1707,20 @@
   "3989347585",
   "3989347680",
   "3989349158",
-  "6289691430147"
+  "6289691430147",
+  "3989349150"
  ],
  "recent": [
+  {
+   "d": "2026-12-19",
+   "c": "it",
+   "t": "Civo (Sondrio, Italy): SMS posing as the town council urgently asks you to call back a number starting +39 893; the mayor says it is not the council's number - do not call, delete the message"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): caller from a 090 mobile number poses as a police station and asks if you can come in by 18:00; another report says the same number posed as the communications ministry - hang up and call the police station yourself"
+  },
   {
    "d": "2026-12-19",
    "c": "us",
@@ -2449,16 +2460,6 @@
    "d": "2026-12-18",
    "c": "world",
    "t": "Help Net Security: phishing kit imitates about 40 US and UK banks; a caller guides you live through a fake bank page that asks for login, one-time code and card data, then shows a 'Confirmation Reference' - hang up and call the number on your card"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "jp",
-   "t": "Kagoshima police (Japan): callers posing as police officers say you are under investigation; two women in their 70s lost over 40 million yen in total - police never ask for money by phone, hang up"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Emden police (Germany): Russian-speaking caller posing as a police officer says your daughter caused a crash in which a pregnant woman lost her baby and demands cash as compensation; a man collects it at your door - hang up and call your daughter"
   }
  ],
  "safePhrases": [
