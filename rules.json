@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-19T06:31",
+ "version": "2026-12-19T07:36",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1653,7 +1653,11 @@
   "westernaitraders.com",
   "essenceinvest.com",
   "capitalrisefinancelimited.com",
-  "citiprimecorporate.com"
+  "citiprimecorporate.com",
+  "ka9.cam",
+  "slv-secure-information-lp.com",
+  "gld-information-lp.com",
+  "dia-information-lp.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1690,6 +1694,21 @@
   "6289691430147"
  ],
  "recent": [
+  {
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): SMS from a mobile number says please collect your dividend; the link (ka9.cam) opens a page for a 'Japan rebuilding project' (日本再建プロジェクト) claiming you won 93 million yen and pushes you to add a LINE account - do not open or reply"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "in",
+   "t": "Jammu cyber police (India): fake Spotify website with a fake customer care number says your app must be updated and talks you into an online money transfer - use only the support inside the official app"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "ru",
+   "t": "Russia (Rambler, citing lawyers): caller posing as a supermarket or delivery service says a large grocery order was made in your name and asks for an SMS code to cancel it; then fake bank staff or police push you to move savings to a 'safe account' - hang up"
+  },
   {
    "d": "2026-12-19",
    "c": "ru",
@@ -2424,21 +2443,6 @@
    "d": "2026-12-18",
    "c": "jp",
    "t": "Japan (fraudnavi): email posing as Snow Man actor Ren Meguro says his address leaked and yours is publicly exposed too, offers to have both deleted if you reply and calls it his 'last message' - replying opens contact that may lead to demands for fees"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "to",
-   "t": "ANZ Tonga: after the recent banking disruptions in Australia, criminals may use leaked personal data to make emails, texts and calls about your account look genuine - do not use their links or numbers, contact the bank through its own site"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "jp",
-   "t": "Japan (fraudnavi): emails posing as Rakuten offer a '年末大感謝ジャンボ' year-end roulette with a 16-character exchange code and a 72-hour deadline; links lead to frdhealth.com or wztmn.com, not Rakuten - do not enter login or card details"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "it",
-   "t": "Trento (Italy): caller posing as the local police commander says your car's number plate was cloned and you must come to the station at once, a trick that can leave the home empty for burglars - hang up and call the police yourself"
   }
  ],
  "safePhrases": [
