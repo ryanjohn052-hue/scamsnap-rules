@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-19T13:31",
+ "version": "2026-12-19T14:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1667,7 +1667,9 @@
   "slv-secure-information-lp.com",
   "gld-information-lp.com",
   "dia-information-lp.com",
-  "bhpwvul.com"
+  "bhpwvul.com",
+  "wfclqb.store",
+  "ltgbnh.asia"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1704,6 +1706,36 @@
   "6289691430147"
  ],
  "recent": [
+  {
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email posing as eOrico, '【eオリコ】銀行振込支払い内容確認のご案内', asks you to check a bank transfer payment; the link shows orico.co.jp but opens bridge.wfclqb.store - do not enter card or login data"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "de",
+   "t": "Plochingen (Esslingen, Germany): callers posing as police phone repeatedly, say burglars are active nearby and valuables must be secured; a fake officer then comes into the home for the cash - hang up and dial 110"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "it",
+   "t": "Rieti municipal police (Italy): SMS in the town council's name claims an urgent communication and asks you to call back a number that is not the council's - do not call, use only the contacts on its official website"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "it",
+   "t": "Rome (Italy): caller posing as a carabiniere says your jewellery must be checked over a jewellery-shop robbery and has you prepare cash and valuables for a man who comes to your home - hang up and call 112"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "in",
+   "t": "Uttarakhand (India): callers posing as Department of Telecommunications officials hold you under 'digital arrest' for days and make you transfer money to several accounts; Rs 1.2 crore lost - no agency arrests anyone by video call"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "br",
+   "t": "Picui police (Paraiba, Brazil): a buyer pays shops with fake or only scheduled Pix receipts and promises to settle later - check that the money is in your own bank statement before handing over goods"
+  },
   {
    "d": "2026-12-19",
    "c": "de",
@@ -2423,36 +2455,6 @@
    "d": "2026-12-18",
    "c": "de",
    "t": "Leipzig police (Borna, Germany): callers posing as police cite burglaries nearby and say valuables must be secured; a woman then collects a bag of cash at the door - real police never do this"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "vn",
-   "t": "Gia Lai police (Vietnam): callers and fake Zalo or Facebook accounts posing as police offer to add documents to VNeID 'under Resolution 66.22', press you with a deadline and send a link or .apk file, then ask for OTP codes and bank passwords"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "id",
-   "t": "Cirebon police (Indonesia): offer of a loan or fund of up to Rp10 billion asks for 6% 'insurance' up front; at a meeting victims were given a drugged 'susu macan' drink and robbed of cash and phones"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "jp",
-   "t": "Japan (INTERNET Watch): SMS posing as the National Police Agency tells you to download an 'anti-fraud app' from a link; the fake police page installs an Android app that asks for a VPN or full device control and can take over the phone"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "jp",
-   "t": "Yamagata police (Japan): men posing as police officers tell the victim to hand over cryptocurrency 'for an investigation'; about 11.5 million yen lost - police never ask for crypto"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "at",
-   "t": "HYPO bank customers (Austria, Watchlist Internet): email says new online banking terms of use must be accepted within 1-2 days or new transfers are blocked; the link opens a copied HYPO site that has you pick your bank and asks for username, password and personal data"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Darmstadt police (Gross-Gerau, Moerfelden-Walldorf, Germany): callers posing as bank employees cite unauthorised withdrawals and send a 'colleague' to your door to collect your bank card and PIN to 'reverse' them - no bank does this"
   }
  ],
  "safePhrases": [
