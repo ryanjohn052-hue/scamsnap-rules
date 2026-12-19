@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-19T02:26",
+ "version": "2026-12-19T03:37",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1273,7 +1273,9 @@
   "veuillez la récupérer sous peine de contravention",
   "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember",
   "genehmigung zur ausübung von mikrokredit- und finanzberatungstätigkeiten",
-  "si no lo confirmás ahora, el envío vuelve a la sucursal"
+  "si no lo confirmás ahora, el envío vuelve a la sucursal",
+  "宝くじご購入者限定「大抽選会」開催のご案内",
+  "今だけ参加者全員に 【jcb】giftカード(3000)"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1624,7 +1626,12 @@
   "rydepost.com",
   "stellarbridgeinv.net",
   "orbianfinancial.com",
-  "suddeutschefinanz.de"
+  "suddeutschefinanz.de",
+  "egmstudios.com",
+  "efficientyard.com",
+  "roisoftprotect.com",
+  "inoutbuilder.cfd",
+  "yp3.wtf"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1661,6 +1668,41 @@
   "6289691430147"
  ],
  "recent": [
+  {
+   "d": "2026-12-19",
+   "c": "in",
+   "t": "Bengaluru cyber police (India): social media ads promise easy high-return investments or heavy shopping discounts, then pop-ups posing as a system update or security alert get you to install an app (APK) that reads bank details and OTP codes"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "in",
+   "t": "Pune (India): a WhatsApp video caller posing as a Bank of India employee offers help getting a senior citizen card, sends an APK file and asks you to share your screen, then takes over the phone; 14.27 lakh rupees lost"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email '宝くじご購入者限定「大抽選会」開催のご案内' posing as the official lottery site offers a roulette with prizes or up to 10,000 yen in gift cards through a link (egmstudios.com, efficientyard.com)"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email from 'Apple News' titled 'Apple ID のセキュリティに関する重要なお知らせ' asks you to sign in, change your password and turn on two-step login; the link shows appleid.apple.com but opens roisoftprotect.com"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email '送金完了の件についてのご通知' says a promised money transfer was made today, gives no amount and attaches a ZIP file that is suspected malware - do not open it"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): suspicious calls from 070 mobile numbers pose as Kyoto prefectural police or Tokyo police - hang up and call the police station yourself on its official number"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "jp",
+   "t": "Japan (fraudnavi): SMS '第3回大抽選会' promises every participant a 3,000 yen JCB gift card; the link (yp3.wtf) shows a 700 million yen top prize and pushes you to add a LINE 'support' account"
+  },
   {
    "d": "2026-12-19",
    "c": "ru",
@@ -2375,41 +2417,6 @@
    "d": "2026-12-17",
    "c": "ca",
    "t": "Langley RCMP (British Columbia, Canada): after calls showing the detachment's number, scammers now send emails, some with links, from addresses made to look like those of its officers - neither the caller ID nor the address is proof"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "pa",
-   "t": "Panama foreign ministry: people posing as officials of the Ministry of the Presidency contact embassies and diplomats by messaging app, phone or unofficial email and ask for 'humanitarian aid', donations or money"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "ch",
-   "t": "Swiss cyber police (cybercrimepolice.ch) put the online platform digitalasset-guard.com on its warning list of suspicious platforms on 17 December after user reports - do not pay in or send personal data"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "State police (USA, via WBNG): callers posing as police or government agents falsely accuse you of child-abuse material or money laundering, keep you on the phone for hours, order secrecy and have you buy gift cards and read out the numbers and PINs - police never take gift cards"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "ru",
-   "t": "Russia (lawyer via RIA Novosti): email or messenger message posing as the 'ГАС' court notification system says you missed a court hearing and must explain why; the link 'документация' starts a fake Gosuslugi hack and calls from fake law enforcement officers"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "BBB (USA): holiday texts from unknown numbers pose as your child, grandchild or friend ('Hi Mom, I broke my phone. This is my new number'), cite an accident, lost wallet or being stranded and ask for gift cards, a wire or Zelle, Cash App or Venmo - call the person on the old number"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "mx",
-   "t": "Ciudad Juarez (Mexico): WhatsApp and SMS messages posing as the city government ask you to pay the property tax (predial) through outside links - the city says it does not use these channels to send payment notices or request payment"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "Xcel Energy customers (USA): callers pose as the utility, possibly with faked caller ID, threaten immediate shutoff and demand gift cards, prepaid cards, crypto or a wire transfer - the company sends disconnection warnings in writing"
   }
  ],
  "safePhrases": [
