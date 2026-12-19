@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-19T15:32",
+ "version": "2026-12-19T16:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1672,7 +1672,8 @@
   "wfclqb.store",
   "ltgbnh.asia",
   "baixakifilmes.org",
-  "sci-pro-velo.com"
+  "sci-pro-velo.com",
+  "lysfbg.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1709,6 +1710,31 @@
   "6289691430147"
  ],
  "recent": [
+  {
+   "d": "2026-12-19",
+   "c": "de",
+   "t": "Tuttlingen (Germany): a sobbing caller, then a fake police officer who knows your family's names, says your daughter hit a girl with her car and fled, the girl died and bail must be paid to free her - hang up and call your daughter"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email posing as Panasonic, '【パナソニック公式】冬のスクラッチ抽選会', offers a free prize draw for a robot vacuum or coins; the button opens lysfbg.com and an odd file is attached - do not open either"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email posing as JR East's Ekinet says new terms must be accepted by 25 December or services stop, and lists a real ANA phone number to look genuine - do not use its button; sign in only through the official site"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "it",
+   "t": "Trieste/Udine carabinieri (Italy): caller posing as a carabiniere says your car is part of an investigation, has you set aside cash and jewellery, then sends a 'colleague' to collect them - hang up and call 112"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "ru",
+   "t": "Ryazan police (Russia): before New Year, fraudsters pose as staff of shops, utilities and banks and offer discounts, free gifts, holiday payments or compensation to get you to open a link or share SMS codes and card details"
+  },
   {
    "d": "2026-12-19",
    "c": "de",
@@ -2433,31 +2459,6 @@
    "d": "2026-12-18",
    "c": "de",
    "t": "Goettingen police (Germany): phishing wave posing as banks, parcel services, authorities and online shops cites a blocked account, waiting parcel or data update; some victims' WhatsApp accounts were linked to a stranger's phone"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Leer police (Germany): supposed investment company shows a growing balance online, but refuses the payout when you try to withdraw; an 88-year-old lost a four-digit sum - the balances shown may not exist"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "es",
-   "t": "Spanish Tax Agency (Agencia Tributaria): names and tax numbers (NIF) were looked up illegally on 4-9 December; expect messages quoting your real NIF that offer a refund or a 'check if your data leaked' link - it never asks for card or bank data by email"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "in",
-   "t": "Ahmedabad (India): WhatsApp caller offers to raise your RBL Bank credit card limit to 5 lakh rupees, sends an APK 'bank app' and asks for card number, expiry and CVV; 1.75 lakh rupees was then spent - call the bank's own helpline"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "vn",
-   "t": "Hanoi (Vietnam): callers and Zalo contacts in police uniform say you are linked to a drug and money-laundering case, demand secrecy and tell you to withdraw savings, sell gold and transfer it all to 'prove your innocence'"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "ch",
-   "t": "Obwalden cantonal police (Switzerland): callers pose as Swiss National Bank (SNB) staff, say you are involved in money laundering and must hand cash to a courier 'for checking' to prove your innocence, then press for more payments"
   }
  ],
  "safePhrases": [
