@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-19T16:31",
+ "version": "2026-12-19T17:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1712,6 +1712,26 @@
  "recent": [
   {
    "d": "2026-12-19",
+   "c": "us",
+   "t": "Caldwell County Sheriff (North Carolina, USA): call shows your husband's real number (spoofed); the caller says a gun is held to his head and demands money at once - never pay, hang up and call your relative yourself"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "us",
+   "t": "Chambersburg police (Pennsylvania, USA): caller posing as your bank cites a charge and offers to remove it by remote access to your computer, fakes a refund that is too large, says they may lose their job and begs you to return it, then drains the account"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "vn",
+   "t": "Dien Bien police (Vietnam): fake social media accounts befriend you, lead you into video calls or sending private photos, then threaten to send them to family and colleagues unless you pay - paying does not stop the demands"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "tr",
+   "t": "Konya Governorate (Turkey): callers pose as Governor Ibrahim Akin, his deputies or secretary and ask businesspeople and donors for donations - the governorate never collects donations by phone or message; call 112"
+  },
+  {
+   "d": "2026-12-19",
    "c": "de",
    "t": "Tuttlingen (Germany): a sobbing caller, then a fake police officer who knows your family's names, says your daughter hit a girl with her car and fled, the girl died and bail must be paid to free her - hang up and call your daughter"
   },
@@ -2439,26 +2459,6 @@
    "d": "2026-12-18",
    "c": "de",
    "t": "Emden police (Germany): Russian-speaking caller posing as a police officer says your daughter caused a crash in which a pregnant woman lost her baby and demands cash as compensation; a man collects it at your door - hang up and call your daughter"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Viersen police (Brueggen, Germany): a crying voice, then a fake police officer says your son caused a fatal accident and 35,000 euros bail is needed; if you have no cash they take gold jewellery, handed to a stranger late at night"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Lippe police (Detmold, Germany): woman posing as a bank employee says a loan is being finalised in your name, keeps you on the phone for hours and has you hand cash to a man in the street - hang up and call your bank"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Maerkischer Kreis police (Meinerzhagen, Germany): caller posing as police cites burglaries nearby and offers to take your valuables 'in sichere Verwahrung' (safekeeping), turning to threats when doubted - hang up and dial 110"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Goettingen police (Germany): phishing wave posing as banks, parcel services, authorities and online shops cites a blocked account, waiting parcel or data update; some victims' WhatsApp accounts were linked to a stranger's phone"
   }
  ],
  "safePhrases": [
