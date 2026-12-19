@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-19T09:23",
+ "version": "2026-12-19T09:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1703,6 +1703,16 @@
  "recent": [
   {
    "d": "2026-12-19",
+   "c": "ru",
+   "t": "Russia (senator Sheikin via RIA): fake rental ads with an attractive price, extra photos and video; the 'landlord' cites many other applicants, asks for a small booking payment to take the ad down, then blocks you - never pay before viewing"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "ru",
+   "t": "Russia (RIA, quoting a Yandex security expert): fake invitations to children's New Year parties 'from the school' with a form that takes personal data, fake HR messages about a bonus or pay rise, and holiday greetings carrying an Android installer"
+  },
+  {
+   "d": "2026-12-19",
    "c": "it",
    "t": "Gerenzano and Castiglione Olona (Varese, Italy): SMS posing as the town council says it urgently needs to speak to you and tells you to call a number - the councils say they did not send it; do not call, use the council's official number"
   },
@@ -2440,16 +2450,6 @@
    "d": "2026-12-18",
    "c": "in",
    "t": "Kerala police (India): emails with the logos of popular streaming (OTT) platforms say your subscription is nearing expiry and must be renewed at once; the link leads to a fake page asking for card number, CVV and OTP"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "id",
-   "t": "Berau police (East Kalimantan, Indonesia): WhatsApp messages and calls from unofficial numbers pose as police chief Triyanto, ask where you are and invite you to meet at the station, which may lead to demands for money or personal data"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "id",
-   "t": "Indonesia: a caller posing as the Attorney General's deputy for special crimes (Jampidsus) contacts governors and other regional officials and may ask for something; the real official denied the number is his"
   }
  ],
  "safePhrases": [
