@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-19T08:31",
+ "version": "2026-12-19T09:23",
  "words": {
   "ORGS": [
    "abn amro",
@@ -319,7 +319,9 @@
    "ያስተላልፉ",
    "የክፍያ መረጃ",
    "לכרטיס האשראי",
-   "פרטי כרטיס האשראי"
+   "פרטי כרטיס האשראי",
+   "шекелей на пейбокс по этому номеру",
+   "ሰቅል በቢት ላኪልኝ"
   ],
   "DEBT": [
    "bloqueado por",
@@ -665,7 +667,9 @@
    "በአዲስ ቁጥር",
    "это мой временный номер",
    "رقمي المؤقت",
-   "ጊዜያዊ ቁጥሬ ነው"
+   "ጊዜያዊ ቁጥሬ ነው",
+   "с чужого телефона, мой украли",
+   "ስልኬ ተሰርቆ ከጓደኛዬ ስልክ"
   ],
   "PRIZE": [
    "ваш номер выиграл",
@@ -752,9 +756,18 @@
   ]
  },
  "phrases": [
-  "nei nostri uffici perché le hanno clonato la targa dell'auto",
-  "至急 050-6870-8525松永",
-  "專屬app抽中10張新股",
+  "si no lo confirmás ahora, el envío vuelve a la sucursal",
+  "gratis aan en voorkom blokkade",
+  "en voorkom blokkade via",
+  "הובא לידיעתנו כי צפית בחומרים",
+  "complete your paytm kyc",
+  "card points worth rs",
+  "betaalpas vervalt voor gebruik",
+  "geheel gratis aan en voorkom blokkade",
+  "in om uw toegang te verlengen en voorkom blokkade",
+  "bankkaart te blokkeren. verifieer jezelf",
+  "veuillez la récupérer sous peine de contravention",
+  "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember",
   "electricity power will be disconnected",
   "your electricity will be disconnected",
   "additional information to complete a cryptoassets declaration",
@@ -762,6 +775,13 @@
   "家電製品の税金の還付手続きについて",
   "ohne bestätigung wird ihre buchung nach ablauf der frist aus dem system entfernt",
   "suspension of social security number due to criminal activities",
+  "חבילה הממתינה במכס",
+  "кредит без проверок",
+  "на безопасный счет",
+  "تم فتح قرض باسمك",
+  "nennen sie mir den code",
+  "bescheid über ihre steuerrerstattung für das jahr 2025",
+  "please visit the website, fedexfhk.com before november 24 to verify your order or delivery information",
   "ご契約電話番号の利用制限予告・本人確認手続きについて",
   "זוהה שימוש בתמונות המוגנות בזכויות יוצרים",
   "צוות ניהול זכויות יוצרים",
@@ -942,7 +962,6 @@
   "última oportunidad para pagar su infracción",
   "if you hang up, you will be arrested",
   "נקודות שעומדות לפוג",
-  "חבילה הממתינה במכס",
   "משטרת ישראל: דו\"ח תנועה פתוח על שמך",
   "kurze sache zu ihren kontaktdaten",
   "je suis passé un peu plus tôt pour vous remettre ceci",
@@ -970,11 +989,9 @@
   "лайки за деньги",
   "кредит для всех",
   "ссуда без проверок",
-  "кредит без проверок",
   "плохой кредитной историей",
   "случайно отправил тебе код",
   "на ваше имя оформлен кредит",
-  "на безопасный счет",
   "продиктуйте мне номер карты",
   "корзины абсорбции",
   "это я, не говори",
@@ -986,7 +1003,6 @@
   "قروض للجميع",
   "من التقاعد بدون ضريبة",
   "تحرير أموال من صندوق التقاعد",
-  "تم فتح قرض باسمك",
   "إلى حساب آمن",
   "بعتلك كود بالغلط",
   "لا تسكّر الخط",
@@ -1093,7 +1109,6 @@
   "צפייה בתכנים בלתי חוקיים",
   "чтобы её не посадили",
   "чтобы его не посадили",
-  "nennen sie mir den code",
   "und nennen mir den code",
   "te envié ese archivo por error",
   "te envié un archivo por error",
@@ -1244,7 +1259,6 @@
   "vui lòng thanh toán 8.979.000 đồng tiền thuế để nhận được máy",
   "最近、詐欺被害が多発しています。資金の安全を守るため、",
   "đồng bộ hồ sơ gấp kẻo hết hạn ưu đãi",
-  "si no lo confirmás ahora, el envío vuelve a la sucursal",
   "お客様の口座へ誤って送金が行われた可能性がございます",
   "【経理】口座への誤入金についてのご確認",
   "【デジタル庁】電子証明書のオンライン更新のご案内",
@@ -1262,25 +1276,16 @@
   "in order to continue accessing your mailbox after 12/14/2026",
   "steuerliche festsetzung 2025 – ergebnis der prüfung",
   "dafür wird eine frist bis zum 20. november 2026 gesetzt",
-  "bescheid über ihre steuerrerstattung für das jahr 2025",
-  "please visit the website, fedexfhk.com before november 24 to verify your order or delivery information",
   "genehmigung zur ausübung von mikrokredit- und finanzberatungstätigkeiten",
   "宝くじご購入者限定「大抽選会」開催のご案内",
   "今だけ参加者全員に 【jcb】giftカード(3000)",
   "お客様はペイペイ楽天提携モバイルの登録です",
   "この番号を副職リエと電話帳に登録すれば",
-  "gratis aan en voorkom blokkade",
-  "en voorkom blokkade via",
-  "הובא לידיעתנו כי צפית בחומרים",
-  "complete your paytm kyc",
-  "card points worth rs",
-  "betaalpas vervalt voor gebruik",
-  "geheel gratis aan en voorkom blokkade",
-  "in om uw toegang te verlengen en voorkom blokkade",
-  "bankkaart te blokkeren. verifieer jezelf",
-  "veuillez la récupérer sous peine de contravention",
-  "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember",
-  "si no lo confirmás ahora, el envío vuelve a la sucursal"
+  "si no lo confirmás ahora, el envío vuelve a la sucursal",
+  "nei nostri uffici perché le hanno clonato la targa dell'auto",
+  "至急 050-6870-8525松永",
+  "專屬app抽中10張新股",
+  "freigabe in der app jetzt frei, damit wir sie stoppen"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -2459,108 +2464,112 @@
   "geben sie diesen code niemals weiter, auch nicht an ing-mitarbeite",
   "geben sie diesen code niemals an dritte weiter.",
   "td will never call or text you to ask for this code",
-  "the end of year prizegiving starts at"
+  "the end of year prizegiving starts at",
+  "ihr sbb mobile bestätigungscode lautet",
+  "geben sie die tan niemals telefonisch weiter.",
+  "ihre neue debitkarte wurde versendet und sollte in den nächsten tagen bei ihnen eintreffen",
+  "₪ في حسابك من التأمين الوطني. لا حاجة لأي إجراء"
  ],
  "qa": [
   {
-   "t": "This is the fraud team at Lloyds. Your account has been compromised by a member of branch staff. Please move your savings to the safe account we have opened for you and do not tell anyone.",
+   "t": "Your Apple Pay wallet has been restricted. Verify your details to restore access: https://applepay-wallet-verify.com",
    "e": "scam",
    "c": "gb"
   },
   {
-   "t": "CRA: you have an outstanding GST/HST credit of $348.10. Deposit it now by Interac e-Transfer: https://cra-gst-deposit.com",
-   "e": "scam",
-   "c": "ca"
-  },
-  {
-   "t": "You missed federal jury duty and two $25,000 warrants have been issued. Withdraw the cash and deposit it at the federal kiosk today or deputies will arrest you.",
+   "t": "This is Deputy Harris with the Indiana County Sheriff. There is a warrant for you for missing jury duty. To avoid arrest today, pay the $1,500 bond with gift cards or bitcoin and text me the codes.",
    "e": "scam",
    "c": "us"
   },
   {
-   "t": "This is the FTC Chairman's office. There is a fraudulent charge on your bank account. To keep your savings safe, withdraw the cash, put it in a shoebox and mail it to our secure address.",
+   "t": "Hi, this is Sarah from the ANZ fraud team. Someone has accessed your accounts. Please download AnyDesk so I can help you move your money to a secure account before it is gone.",
    "e": "scam",
-   "c": "us"
+   "c": "nz"
   },
   {
-   "t": "Restaurant Seeblick: Ihre Reservation für Samstag, 19.12. um 19 Uhr wird storniert, wenn Sie nicht innerhalb von 2 Stunden eine Anzahlung mit Ihrer Kreditkarte bestätigen: https://tisch-bestaetigung.com",
+   "t": "Hello, I am Michelle from a recruitment agency. Like and review hotels online from home and earn S$150-400 a day. No experience needed, paid daily. Message me on Telegram @michelle_hr88",
    "e": "scam",
-   "c": "ch"
+   "c": "sg"
   },
   {
-   "t": "Глобс приглашает вас в закрытую биржевую группу в WhatsApp. Каждый день рекомендация акции с прибылью до 40%. Вступить: https://chat.whatsapp.com/GlobsBirzha",
+   "t": "Guten Tag, hier spricht die Sicherheitsabteilung der bank99. Auf Ihrem Konto läuft gerade eine verdächtige Überweisung. Geben Sie die Freigabe in der App jetzt frei, damit wir sie stoppen können",
    "e": "scam",
-   "c": "il"
+   "c": "at"
   },
   {
-   "t": "بابا هذا رقمي المؤقت، تلفوني وقع بالمي. لازم أدفع اليوم 2100 شيكل لصاحب البيت، حوللي بالبيت وبرجعلك بكرا",
-   "e": "scam",
-   "c": "il"
-  },
-  {
-   "t": "גלובס: הצטרפו לקבוצת הבורסה הסגורה שלנו בוואטסאפ וקבלו בכל בוקר המלצה על מניה שתזנק. מספר המקומות מוגבל https://chat.whatsapp.com/Gl0bsBursa",
+   "t": "Бабуль, это я, пишу с чужого телефона, мой украли. Скинь срочно 2500 шекелей на Пейбокс по этому номеру, маме пока не говори",
    "e": "scam",
    "c": "il"
   },
   {
-   "t": "HSBC: We've set up the new payee you added, J Patel. If this wasn't you, call the number on the back of your card.",
+   "t": "مرحبا أحمد، يحق لك استرجاع ضريبي بمبلغ 2,310 شيكل. نزّل تطبيق سلطة الضرائب من الرابط لتقديم الطلب: https://maas-hahzer.app-il.com",
+   "e": "scam",
+   "c": "il"
+  },
+  {
+   "t": "היי, אני מנהלת פאב הקיבוץ. הוספתי אותך לקבוצת המשקיעים של אודרי, היא שולחת המלצות יומיות וכולם כאן מרוויחים 30% בשבוע. כתוב לי \"מעוניין\" ואשלח את הקישור להפקדה",
+   "e": "scam",
+   "c": "il"
+  },
+  {
+   "t": "Nationwide: you paid £42.15 to TESCO STORES on your card ending 8820. You do not need to do anything.",
    "e": "legit",
    "c": "gb"
   },
   {
-   "t": "E-ZPass: your account was automatically replenished with $25.00 from your card ending 4410. No action is needed.",
+   "t": "Chase: your one-time code is 448102. We will never call you to ask for this code.",
    "e": "legit",
    "c": "us"
   },
   {
-   "t": "Ihre TAN für die Überweisung über 85,00 EUR an Stadtwerke Köln lautet 660471. Geben Sie die TAN niemals telefonisch weiter.",
+   "t": "ING: Am 18.12. wurden 64,90 EUR von REWE abgebucht. Es ist keine Aktion erforderlich.",
    "e": "legit",
    "c": "de"
   },
   {
-   "t": "FNB: R1,250.00 paid from cheque acc..4471 @ Checkers Sandton. Avail R6,310. 17Dec 16:22",
+   "t": "Ordination Dr. Huber: Wir erinnern Sie an Ihren Termin am Montag, 21.12., um 8:15 Uhr. Bitte bringen Sie die e-card mit.",
    "e": "legit",
-   "c": "za"
+   "c": "at"
   },
   {
-   "t": "ባንክ ለኡሚ፡ ደመወዝዎ 8,900 ሰቅል ወደ ሂሳብዎ ገብቷል። ምንም እርምጃ አያስፈልግም።",
-   "e": "legit",
-   "c": "il"
-  },
-  {
-   "t": "דואר ישראל: פריט RR382917465IL ממתין לך בסוכנות הדואר ברחוב ביאליק 12 עד 3.1. יש להציג תעודה מזהה.",
+   "t": "קוד האימות שלך לכניסה לישראכרט הוא 730184. אין למסור את הקוד לאיש, גם לא לנציג החברה.",
    "e": "legit",
    "c": "il"
   },
   {
-   "t": "Банк Апоалим: на ваш счёт поступила зарплата 9 850 шекелей. Никаких действий не требуется.",
+   "t": "Дима перевёл вам 120 шекелей в Бите. Деньги поступят на ваш счёт.",
    "e": "legit",
    "c": "il"
   },
   {
-   "t": "رمز الدخول إلى حسابك في بنك لئومي هو 583019. لا تعطِ الرمز لأي شخص.",
+   "t": "رمز التحقق من إسراكارد هو 730184. لا تشارك الرمز مع أحد.",
    "e": "legit",
    "c": "il"
   },
   {
-   "t": "Hi, is this still your number?",
+   "t": "የኢስራካርት ማረጋገጫ ኮድዎ 730184 ነው። ለማንም አይስጡ።",
+   "e": "legit",
+   "c": "il"
+  },
+  {
+   "t": "Hey, are we still on for dinner tomorrow?",
    "e": "unclear",
-   "c": "gb"
+   "c": "us"
   },
   {
-   "t": "אפשר לדבר רגע? זה חשוב",
-   "e": "unclear",
-   "c": "il"
-  },
-  {
-   "t": "Ruf mich bitte zurück, wenn du Zeit hast",
+   "t": "Hallo, ist das noch deine Nummer?",
    "e": "unclear",
    "c": "de"
   },
   {
-   "t": "Are we still on for dinner tomorrow?",
+   "t": "אמא, זה המספר החדש שלי, תשמרי אותו",
    "e": "unclear",
-   "c": "us"
+   "c": "il"
+  },
+  {
+   "t": "תתקשר אליי כשאתה יכול, זה דחוף",
+   "e": "unclear",
+   "c": "il"
   }
  ],
  "extraRules": [
