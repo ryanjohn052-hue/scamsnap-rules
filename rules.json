@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-19T03:37",
+ "version": "2026-12-19T04:37",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1631,7 +1631,8 @@
   "efficientyard.com",
   "roisoftprotect.com",
   "inoutbuilder.cfd",
-  "yp3.wtf"
+  "yp3.wtf",
+  "roznddj.bjmingweb.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1668,6 +1669,26 @@
   "6289691430147"
  ],
  "recent": [
+  {
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): new wave of emails posing as Yodobashi Camera about Gold Points that are about to expire, sent from an unrelated address (roznddj.bjmingweb.com) - check points only in the official app or by typing the shop's address"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "vn",
+   "t": "Phu Tho police (Vietnam): fake social media accounts, look-alike booking sites and supposed bus company staff offer cheap or 'last' train, bus and plane tickets for Tet 2027, take a deposit, then block you"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "vn",
+   "t": "Hung Yen police (Vietnam): supposed finance experts sell 'get rich' and investment courses, push costlier packages, pay for recruiting relatives and then ask for investments with guaranteed profit; refunds are refused"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "tw",
+   "t": "Changhua police (Taiwan): after an online cabbage order, a caller posing as the delivery company says your account is abnormal and frozen, and tells you to open online banking and hand over account details and your bank card"
+  },
   {
    "d": "2026-12-19",
    "c": "in",
@@ -2397,26 +2418,6 @@
    "d": "2026-12-17",
    "c": "jp",
    "t": "Japan (fraudnavi): email 'Microsoft アカウントの利用停止のお知らせ' says your account is suspended after failed sign-ins and asks for a code, approval or ID photo; the shown Microsoft address really leads to cmcmarketsinvast.com"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "tw",
-   "t": "Taiwan interior ministry: SMS posing as Apple reports a suspicious charge, often gift cards worth about NT$90,000, and tells you to add a 'customer service' LINE account to cancel it, then asks for a transfer - Apple never uses LINE for this"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "ky",
-   "t": "Cayman Islands police (RCIPS): SMS, iMessage and emails sent from iCloud accounts pose as FedEx and say a payment is needed to complete a delivery; the links lead to fake sites that collect personal and card details"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "Town of Belhaven (North Carolina, USA): callers ask residents, often older people, to wire money for supposed court appearances or utility bills - hang up and call the court or utility on its official number"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "ca",
-   "t": "Langley RCMP (British Columbia, Canada): after calls showing the detachment's number, scammers now send emails, some with links, from addresses made to look like those of its officers - neither the caller ID nor the address is proof"
   }
  ],
  "safePhrases": [
