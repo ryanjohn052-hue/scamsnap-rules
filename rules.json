@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-19T07:36",
+ "version": "2026-12-19T08:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -752,6 +752,9 @@
   ]
  },
  "phrases": [
+  "nei nostri uffici perché le hanno clonato la targa dell'auto",
+  "至急 050-6870-8525松永",
+  "專屬app抽中10張新股",
   "electricity power will be disconnected",
   "your electricity will be disconnected",
   "additional information to complete a cryptoassets declaration",
@@ -1261,6 +1264,11 @@
   "dafür wird eine frist bis zum 20. november 2026 gesetzt",
   "bescheid über ihre steuerrerstattung für das jahr 2025",
   "please visit the website, fedexfhk.com before november 24 to verify your order or delivery information",
+  "genehmigung zur ausübung von mikrokredit- und finanzberatungstätigkeiten",
+  "宝くじご購入者限定「大抽選会」開催のご案内",
+  "今だけ参加者全員に 【jcb】giftカード(3000)",
+  "お客様はペイペイ楽天提携モバイルの登録です",
+  "この番号を副職リエと電話帳に登録すれば",
   "gratis aan en voorkom blokkade",
   "en voorkom blokkade via",
   "הובא לידיעתנו כי צפית בחומרים",
@@ -1272,13 +1280,7 @@
   "bankkaart te blokkeren. verifieer jezelf",
   "veuillez la récupérer sous peine de contravention",
   "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember",
-  "genehmigung zur ausübung von mikrokredit- und finanzberatungstätigkeiten",
-  "si no lo confirmás ahora, el envío vuelve a la sucursal",
-  "宝くじご購入者限定「大抽選会」開催のご案内",
-  "今だけ参加者全員に 【jcb】giftカード(3000)",
-  "お客様はペイペイ楽天提携モバイルの登録です",
-  "この番号を副職リエと電話帳に登録すれば",
-  "nei nostri uffici perché le hanno clonato la targa dell'auto"
+  "si no lo confirmás ahora, el envío vuelve a la sucursal"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1694,6 +1696,26 @@
   "6289691430147"
  ],
  "recent": [
+  {
+   "d": "2026-12-19",
+   "c": "it",
+   "t": "Gerenzano and Castiglione Olona (Varese, Italy): SMS posing as the town council says it urgently needs to speak to you and tells you to call a number - the councils say they did not send it; do not call, use the council's official number"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): SMS from senders with random letters and digits says there is something you must be told and to call an 050 number urgently, asking for 'Matsunaga', 'Kawata' or similar, with no company name - do not call back"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "tw",
+   "t": "Taitung police (Taiwan): investment groups on social media or chat use a fake trading app that says you won 10 newly listed shares and must quickly pay the subscription amount - real share draws never ask this in a private app; call 165"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "za",
+   "t": "SAFPS (South Africa): Facebook ads, WhatsApp, SMS and email offer guaranteed bursaries, scholarships or university places, even ones never applied for, and ask for an admin fee or ID data - check directly with the institution"
+  },
   {
    "d": "2026-12-19",
    "c": "jp",
@@ -2423,26 +2445,6 @@
    "d": "2026-12-18",
    "c": "id",
    "t": "Indonesia: a caller posing as the Attorney General's deputy for special crimes (Jampidsus) contacts governors and other regional officials and may ask for something; the real official denied the number is his"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "id",
-   "t": "Indonesia (OJK, Satgas PASTI): 'Planet Fitness Walk' app stopped as suspected illegal investment - it took deposits, promised pay for walking and commissions for recruits, and claimed ties to the US gym chain Planet Fitness"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "tw",
-   "t": "Taiwan Criminal Investigation Bureau: email, SMS or calls posing as online shops (MIHONG, i3Fresh and others) cite an order error, then a fake bank employee has you use an ATM or online banking or buy game points to 'cancel' it"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email posing as NTT docomo's fraud prevention centre says Tokyo police reported your number for criminal use and gives 48 hours before SMS and calls are cut off; the identity check link leads to bcee3.hk, not docomo"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email posing as Snow Man actor Ren Meguro says his address leaked and yours is publicly exposed too, offers to have both deleted if you reply and calls it his 'last message' - replying opens contact that may lead to demands for fees"
   }
  ],
  "safePhrases": [
