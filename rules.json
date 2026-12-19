@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-19T04:37",
+ "version": "2026-12-19T05:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1275,7 +1275,9 @@
   "genehmigung zur ausübung von mikrokredit- und finanzberatungstätigkeiten",
   "si no lo confirmás ahora, el envío vuelve a la sucursal",
   "宝くじご購入者限定「大抽選会」開催のご案内",
-  "今だけ参加者全員に 【jcb】giftカード(3000)"
+  "今だけ参加者全員に 【jcb】giftカード(3000)",
+  "お客様はペイペイ楽天提携モバイルの登録です",
+  "この番号を副職リエと電話帳に登録すれば"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1632,7 +1634,10 @@
   "roisoftprotect.com",
   "inoutbuilder.cfd",
   "yp3.wtf",
-  "roznddj.bjmingweb.com"
+  "roznddj.bjmingweb.com",
+  "vul-kp.biz",
+  "k7-mov.fun",
+  "t6-nox.fun"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1669,6 +1674,16 @@
   "6289691430147"
  ],
  "recent": [
+  {
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): SMS claims a transfer is waiting because you registered for a 'PayPay Rakuten partner mobile', or that you have a new message; links (t6-nox.fun, k7-mov.fun) open the site 'uco' (vul-kp.biz) promising 50 million yen and asking you to save the number and reply - do not"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "us",
+   "t": "Erie County Sheriff (Pennsylvania, USA): callers posing as deputies, with a faked caller ID and your address or spouse's name, also ring people at work and threaten arrest over missed jury duty, a fine or a warrant unless they pay - the office never calls about warrants"
+  },
   {
    "d": "2026-12-19",
    "c": "jp",
@@ -2408,16 +2423,6 @@
    "d": "2026-12-17",
    "c": "us",
    "t": "New York State Police (USA): callers posing as law enforcement claim you face charges over child abuse material or money laundering, stay on the phone for hours, demand secrecy and want gift card numbers and PINs"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "FTC (USA): a call, text or pop-up about a fraudulent charge leads to someone posing as FTC Chairman Andrew Ferguson, who tells you to put your money in a shoebox and mail it to keep it safe - the FTC never asks for that"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email 'Microsoft アカウントの利用停止のお知らせ' says your account is suspended after failed sign-ins and asks for a code, approval or ID photo; the shown Microsoft address really leads to cmcmarketsinvast.com"
   }
  ],
  "safePhrases": [
