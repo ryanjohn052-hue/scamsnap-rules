@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-19T05:31",
+ "version": "2026-12-19T06:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1277,7 +1277,8 @@
   "宝くじご購入者限定「大抽選会」開催のご案内",
   "今だけ参加者全員に 【jcb】giftカード(3000)",
   "お客様はペイペイ楽天提携モバイルの登録です",
-  "この番号を副職リエと電話帳に登録すれば"
+  "この番号を副職リエと電話帳に登録すれば",
+  "nei nostri uffici perché le hanno clonato la targa dell'auto"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1637,7 +1638,22 @@
   "roznddj.bjmingweb.com",
   "vul-kp.biz",
   "k7-mov.fun",
-  "t6-nox.fun"
+  "t6-nox.fun",
+  "karaavests.com",
+  "cpttradingex.org",
+  "cptfxmarkets.uk",
+  "cpttrades.com",
+  "cptmarketsig.com",
+  "pamcptmarket.com",
+  "cpttradingex.vip",
+  "fidelxpay.com",
+  "cloudpro24.live",
+  "easynexmarkets.com",
+  "westernaitrades.com",
+  "westernaitraders.com",
+  "essenceinvest.com",
+  "capitalrisefinancelimited.com",
+  "citiprimecorporate.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1676,13 +1692,28 @@
  "recent": [
   {
    "d": "2026-12-19",
-   "c": "jp",
-   "t": "Japan (fraudnavi): SMS claims a transfer is waiting because you registered for a 'PayPay Rakuten partner mobile', or that you have a new message; links (t6-nox.fun, k7-mov.fun) open the site 'uco' (vul-kp.biz) promising 50 million yen and asking you to save the number and reply - do not"
+   "c": "ru",
+   "t": "Russian Interior Ministry (via TASS): in peer-to-peer crypto trades a 'buyer' or 'seller' with an attractive rate presses you to confirm the deal before the money or coins arrive; phishing links also empty wallets - confirm only after you see the funds yourself"
   },
   {
-   "d": "2026-12-18",
+   "d": "2026-12-19",
+   "c": "de",
+   "t": "Suedosthessen police (Germany): over 50 hijacked WhatsApp accounts in two weeks - a contact's message links to a fake contest or vote that wants your phone number and code or a QR scan, then the thieves ask your family for money, e.g. 1,200 euros to a foreign account"
+  },
+  {
+   "d": "2026-12-19",
    "c": "us",
-   "t": "Erie County Sheriff (Pennsylvania, USA): callers posing as deputies, with a faked caller ID and your address or spouse's name, also ring people at work and threaten arrest over missed jury duty, a fine or a warrant unless they pay - the office never calls about warrants"
+   "t": "Tipp City police (Ohio, USA): fake texts and emails about holiday parcels claim a delivery problem and ask for an extra fee or a click on a link to reschedule - check only on the shop's or carrier's official site"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "in",
+   "t": "Delhi police (India): a fake social media page offered helicopter bookings for Ayodhya and Gulmarg and took advance payments for trips that did not exist (Rs 5.88 lakh lost)"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): SMS claims a transfer is waiting because you registered for a 'PayPay Rakuten partner mobile', or that you have a new message; links (t6-nox.fun, k7-mov.fun) open the site 'uco' (vul-kp.biz) promising 50 million yen and asking you to save the number and reply - do not"
   },
   {
    "d": "2026-12-19",
@@ -1735,14 +1766,49 @@
    "t": "Japan (fraudnavi): suspicious calls from 070 mobile numbers pose as Kyoto prefectural police or Tokyo police - hang up and call the police station yourself on its official number"
   },
   {
-   "d": "2026-12-18",
-   "c": "jp",
-   "t": "Japan (fraudnavi): SMS '第3回大抽選会' promises every participant a 3,000 yen JCB gift card; the link (yp3.wtf) shows a 700 million yen top prize and pushes you to add a LINE 'support' account"
-  },
-  {
    "d": "2026-12-19",
    "c": "ru",
    "t": "Russia (RIA Novosti, quoting the head of Vyberu.ru): fraudsters plant phishing pages, fake reviews and articles so that AI chatbots later repeat false information - check links, phone numbers and offers given by an AI on the company's official site"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "ar",
+   "t": "IPS pension institute (Buenos Aires province, Argentina): WhatsApp messages tell retirees they won a trip or prize to get personal data, bank details or security codes - IPS gives no trips or gifts and its procedures are free"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "it",
+   "t": "Como (Italy): landline caller posing as a carabiniere asks how many people are at home and whether there is gold, jewellery or cash, which the victims nearly showed on a video call - real police never ask this, call 112"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "Volksbank customers (Germany, Verbraucherzentrale): email says a required check of your contact and account data is overdue, names 18 December as the last day and threatens limits on your account - do not use the link"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "uk",
+   "t": "FCA (UK) put 'Karaavests Company Limited' (karaavests.com) on its warning list of unauthorised investment firms - do not deposit money"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "uk",
+   "t": "FCA (UK): clone sites copy the authorised broker CPT Markets UK (cpttradingex.org, cptfxmarkets.uk and others) to take trading deposits - do not deposit"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "uk",
+   "t": "FCA (UK) warnings on linked trading sites FidelXPay, CloudPro24, EasyNex Markets and Western AI Trades (fidelxpay.com, cloudpro24.live, easynexmarkets.com, westernaitrades.com) - unauthorised, do not deposit"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "us",
+   "t": "Erie County Sheriff (Pennsylvania, USA): callers posing as deputies, with a faked caller ID and your address or spouse's name, also ring people at work and threaten arrest over missed jury duty, a fine or a warrant unless they pay - the office never calls about warrants"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "jp",
+   "t": "Japan (fraudnavi): SMS '第3回大抽選会' promises every participant a 3,000 yen JCB gift card; the link (yp3.wtf) shows a 700 million yen top prize and pushes you to add a LINE 'support' account"
   },
   {
    "d": "2026-12-18",
@@ -2370,59 +2436,9 @@
    "t": "Japan (fraudnavi): emails posing as Rakuten offer a '年末大感謝ジャンボ' year-end roulette with a 16-character exchange code and a 72-hour deadline; links lead to frdhealth.com or wztmn.com, not Rakuten - do not enter login or card details"
   },
   {
-   "d": "2026-12-18",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email styled as an Apple invoice says a 150 yen iCloud+ 50GB payment failed and the plan may be cancelled by the next day, and links to a 'payment information' update - check only in the device's own Apple settings"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "ru",
-   "t": "Russia (Moshelovka platform via TASS): messages posing as a bank or state agency offer a New Year bonus of a named sum, e.g. 15,000 rubles; the link asks for card details or an SMS code, or a 'tax' or 'commission' must be paid first"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "vn",
-   "t": "Vietnam (Noi Bai airport border police): Facebook and TikTok 'international doctor' with a peacekeeping force promises to move to Vietnam, then claims visa and customs trouble and a frozen account and presses for 46 million dong to a stranger's account"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "ru",
-   "t": "Russian Interior Ministry: before New Year, callers and messages posing as local administration, social protection or support-fund staff promise large families a one-off payment or holiday aid, then ask for card number, expiry date, CVC and the SMS password"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "au",
-   "t": "Australia (ABC News): Facebook and Instagram ads reuse videos from a teenage cancer patient's real fundraiser and link to a fake donation site, about A$35,000 taken - donate only through the link published by the family or the known platform"
-  },
-  {
    "d": "2026-12-17",
-   "c": "at",
-   "t": "WKO (Austrian Economic Chamber, via Watchlist Internet): automated calls, mostly from German numbers, claim a fee or a reserved payment and tell you to press 1; a fake National Bank employee then asks for bank data or approvals"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "world",
-   "t": "Fortinet via KnowBe4: emails to businesses in 46 countries complain about a defective product and attach a PDF receipt; it says the video proof is unavailable and links to a fake Google Drive page that downloads malware"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "pk",
-   "t": "Pakistan's tax authority FBR: fake SMS says your tax return is overdue and a penalty must be paid within 12 hours or your bank account will be frozen; the link opens a copy of the FBR site - FBR never sends payment links by SMS"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "Anderson County Sheriff (South Carolina, USA): texts and calls from a faked sheriff's number claim missed federal jury duty and send a flyer telling you to put thousands of dollars in a 'deposit box' with the sheriff's badge - the boxes are fake"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "Fanwood police (New Jersey, USA): scammers watch email accounts of businesses and home buyers and, just when a payment or closing is due, send changed wire instructions - call the sender on a number you already have before paying"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "New York State Police (USA): callers posing as law enforcement claim you face charges over child abuse material or money laundering, stay on the phone for hours, demand secrecy and want gift card numbers and PINs"
+   "c": "it",
+   "t": "Trento (Italy): caller posing as the local police commander says your car's number plate was cloned and you must come to the station at once, a trick that can leave the home empty for burglars - hang up and call the police yourself"
   }
  ],
  "safePhrases": [
