@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-19T22:31",
+ "version": "2026-12-19T23:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1290,7 +1290,9 @@
   "in om uw toegang te verlengen en voorkom blokkade",
   "bankkaart te blokkeren. verifieer jezelf",
   "veuillez la récupérer sous peine de contravention",
-  "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember"
+  "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember",
+  "traffic police officer electronic government system traffic violation notice",
+  "хахах, посмотри, как тебя записали"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1716,6 +1718,31 @@
   "3989349150"
  ],
  "recent": [
+  {
+   "d": "2026-12-19",
+   "c": "lk",
+   "t": "Sri Lanka police: fake SMS titled 'Traffic Police Officer Electronic Government System Traffic Violation Notice' threatens a Rs. 60,000 fine unless you pay within 24 hours and links to a copy of the GovPay portal that takes bank details - do not pay; ask a police station or call 119"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "us",
+   "t": "Abington police (Massachusetts, USA): caller posing as detective 'Alexander Graham', showing the department's real number (spoofed), asks about cryptocurrency and requests money - police never ask for payment by phone, hang up"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "be",
+   "t": "Chinese embassy in Belgium: callers posing as embassy staff tell Chinese nationals they are suspected of crimes in China and must come to 'sign documents' or cooperate - the embassy does not handle cases by phone, hang up"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "es",
+   "t": "Renfe rail customers (Spain): after a cyberattack exposed emails, phone numbers and loyalty card numbers, emails, texts or calls may pose as Renfe to get bank details or verification codes - do not answer; change your password on the official site"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "us",
+   "t": "Maryland (Baltimore County Sheriff, USA): callers posing as deputies or court officials, some possibly using AI voices, say you missed jury duty and face arrest unless you pay by prepaid card, crypto or payment app - hang up and call the jury office"
+  },
   {
    "d": "2026-12-19",
    "c": "mx",
@@ -2440,31 +2467,6 @@
    "d": "2026-12-18",
    "c": "world",
    "t": "PCrisk: email 'Please Confirm Your E-signature On The Rental Waiver', styled as Smartwaiver, has a 'Confirm Email Address' button that opens a fake email login page to steal your password"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "world",
-   "t": "PCrisk: email \"YOU'RE INVITED\" to an evening of dining and celebration tells you to open it on a computer; the 'View Invitation' button downloads a remote-control program (ScreenConnect) that gives criminals access to your PC"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email posing as View Card 'ご利用明細更新のお知らせ' says next month's card statement was updated; the link shows viewsnet.jp but opens nuvxix.store to steal card details - open the official app or site yourself"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email '【経理】口座への誤入金についてのご確認' says 4,980 yen was sent to your account by mistake and the refund is put on hold unless you open a link to check - do not click; look at your account in your bank's own app"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "jp",
-   "t": "Inami town (Hyogo, Japan): emails posing as the Digital Agency or Mynaportal say your My Number card certificate must be renewed online or your health insurance card may stop working - real expiry notices come on paper by post"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Esslingen (Germany): callers say your daughter was badly hurt in a traffic accident and is in hospital, and you must pay for the treatment in cash; a woman handed over money on Thursday - hang up and call your relative"
   }
  ],
  "safePhrases": [
