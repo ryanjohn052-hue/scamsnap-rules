@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-19T21:31",
+ "version": "2026-12-19T22:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1718,6 +1718,16 @@
  "recent": [
   {
    "d": "2026-12-19",
+   "c": "mx",
+   "t": "Scotiabank (Mexico, also sent in other banks' names): fake SMS asks whether you recognise a login from a new device and tells you to reply, call a number or open a link - do not answer, check in your bank's own app or call the number on your card"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "mx",
+   "t": "Chihuahua cyber police (Mexico): callers posing as your bank report unrecognised charges on your account - hang up and call the number on your card yourself"
+  },
+  {
+   "d": "2026-12-19",
    "c": "it",
    "t": "Carinola (Caserta, Italy): people posing as carabinieri, at the door or by phone, win your trust and ask for money, jewellery or valuables - hand over nothing and call 112"
   },
@@ -2455,16 +2465,6 @@
    "d": "2026-12-18",
    "c": "de",
    "t": "Esslingen (Germany): callers say your daughter was badly hurt in a traffic accident and is in hospital, and you must pay for the treatment in cash; a woman handed over money on Thursday - hang up and call your relative"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Karlsruhe police (Ettlingen, Germany): caller posing as a policewoman says burglars are watching your flat and will be punished more heavily if you hand cash to the police; a 92-year-old gave a five-figure sum to a man at her door"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "uk",
-   "t": "Suffolk police (UK): caller claims to run a police investigation and gets your bank details and PINs (about 20,000 pounds lost); others pose as a mobile provider citing a contract in your name linked to crime, then pass you to a fake Met officer"
   }
  ],
  "safePhrases": [
