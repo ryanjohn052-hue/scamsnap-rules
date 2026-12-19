@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-19T14:31",
+ "version": "2026-12-19T15:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1287,7 +1287,8 @@
   "專屬app抽中10張新股",
   "freigabe in der app jetzt frei, damit wir sie stoppen",
   "購入完了のご案内 one piece バウンティラッシュ",
-  "bitte bestätigen sie ihre daten und die tan für securego"
+  "bitte bestätigen sie ihre daten und die tan für securego",
+  "zone 3 umfasst zuteilungen, die bis zum"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1669,7 +1670,9 @@
   "dia-information-lp.com",
   "bhpwvul.com",
   "wfclqb.store",
-  "ltgbnh.asia"
+  "ltgbnh.asia",
+  "baixakifilmes.org",
+  "sci-pro-velo.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1706,6 +1709,21 @@
   "6289691430147"
  ],
  "recent": [
+  {
+   "d": "2026-12-19",
+   "c": "de",
+   "t": "Wuerzburg criminal police (Germany): caller posing as a doctor says your daughter has serious cancer and needs expensive medicine; a man then collects gold jewellery at your door - hang up and dial 110"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "ELSTER / tax office (Germany, Verbraucherzentrale): email 'Ihre Steuererstattung ist in Bearbeitung' says personal data is missing and must be confirmed through a link by 24 December - do not click, log in to ELSTER yourself"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "de",
+   "t": "Germany (severint.net): email from 'Reinhard Funkel' says 'Zone 3' covers allocations recorded by a deadline and pushes you to click 'Hauptaktion', without saying what is allocated; links go to baixakifilmes.org"
+  },
   {
    "d": "2026-12-19",
    "c": "jp",
@@ -2440,21 +2458,6 @@
    "d": "2026-12-18",
    "c": "ch",
    "t": "Obwalden cantonal police (Switzerland): callers pose as Swiss National Bank (SNB) staff, say you are involved in money laundering and must hand cash to a courier 'for checking' to prove your innocence, then press for more payments"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Wuppertal police (Germany): caller says your daughter caused a fatal accident and 100,000 euros bail is needed to keep her out of prison; a fake police officer then comes to the door and takes jewellery"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Hagen (Germany): fake detective cites a robbery in your street, tells you to pack cash and jewellery into a cooking pot sealed with foil and agrees a password; a 'colleague' with the password comes and steals the contents"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Leipzig police (Borna, Germany): callers posing as police cite burglaries nearby and say valuables must be secured; a woman then collects a bag of cash at the door - real police never do this"
   }
  ],
  "safePhrases": [
