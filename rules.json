@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-20T00:37",
+ "version": "2026-12-20T01:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1723,6 +1723,21 @@
  ],
  "recent": [
   {
+   "d": "2026-12-20",
+   "c": "ru",
+   "t": "Russia (RIA via VladNews): fake account of a shop or marketplace offers a New Year gift draw of up to 3,000 rubles; the 'prize amount' you must send back is really a Gosuslugi login code, then fake Central Bank or FSB callers follow"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "de",
+   "t": "Rheingau-Taunus police (Kiedrich, Germany): callers posing as officers of the Ruedesheim police station ring very old people repeatedly, then a fake officer comes to the door, searches the rooms and takes valuables - call the police yourself"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "ru",
+   "t": "St. Petersburg police (Russia): on one-off job platforms a fake client offers an advance, moves you to a messenger and links to a copy of the service asking for card details and SMS codes; fake support then asks you to top up the card"
+  },
+  {
    "d": "2026-12-19",
    "c": "ke",
    "t": "NTSA (Kenya), new wave: SMS, one from sender 'Pcarwash', says a traffic offence is recorded for your vehicle and to review the details to avoid court; the link (kecitizen.autos) copies the eCitizen portal to take payment - the real sender is 22847_NTSA"
@@ -2456,21 +2471,6 @@
    "d": "2026-12-18",
    "c": "pl",
    "t": "Wroclaw police (Poland): caller posing as a bank employee says your savings are at risk and has you pay 20,000 zl into a bitcoin ATM, then hand another 40,000 zl in cash to a man in the market square - banks never ask for this"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email '【お知らせ】重要書類発行のご案内（本人確認）' says a payroll document was issued and you must verify your identity before a deadline through a link to a page on Amazon S3 - ask your employer's payroll staff directly"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "ru",
-   "t": "Russia (Public Chamber via News.ru): SMS or calls posing as a housing management company or utility say a recalculation left an overpayment to refund, and ask you to open a link and enter card details, birth date and address"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "za",
-   "t": "Capitec Bank (South Africa): more SMS and WhatsApp scams before the holidays - fake courier notices, job offers, investments and bank alerts asking you to 'verify' a transaction, then for login details or one-time codes"
   }
  ],
  "safePhrases": [
