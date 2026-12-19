@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-19T01:32",
+ "version": "2026-12-19T02:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1662,6 +1662,26 @@
  ],
  "recent": [
   {
+   "d": "2026-12-19",
+   "c": "ru",
+   "t": "Russia (RIA Novosti, quoting the head of Vyberu.ru): fraudsters plant phishing pages, fake reviews and articles so that AI chatbots later repeat false information - check links, phone numbers and offers given by an AI on the company's official site"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "ca",
+   "t": "Nanaimo RCMP (British Columbia, Canada): caller 'Steve Martin' says he works with your bank and police and your bank details are compromised, stays on the line for hours while you buy gift cards in many shops and asks for the numbers on them; 6,500 dollars lost"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "ar",
+   "t": "Rauch rural police (Buenos Aires province, Argentina): callers from 011 numbers pose as police, with fake police profile photos and audio messages, mention raids or arrest warrants and in some cases ask for money to stop them - hang up and report it"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "mx",
+   "t": "Mexico (Heraldo Binario): SMS, WhatsApp, social media messages or calls posing as Banco del Bienestar staff promise a 6,000-peso holiday support payment, mainly to older adults, if you 'update your data' or pay a small fee to release it"
+  },
+  {
    "d": "2026-12-18",
    "c": "at",
    "t": "Mraz & Sohn restaurant (Vienna, Austria): fake emails and WhatsApp messages offer to move you up the waiting list for a table if you pay - the restaurant says no payment ever secures a table"
@@ -2390,26 +2410,6 @@
    "d": "2026-12-17",
    "c": "us",
    "t": "Xcel Energy customers (USA): callers pose as the utility, possibly with faked caller ID, threaten immediate shutoff and demand gift cards, prepaid cards, crypto or a wire transfer - the company sends disconnection warnings in writing"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "vn",
-   "t": "Dien Bien police (Vietnam): callers and texts posing as social insurance (BHXH) staff say you are owed a health insurance (BHYT) refund, then ask for bank details, passwords or OTP codes or send a link or fake app that takes over the phone"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "Worthington police (Minnesota): call showing the Rock County Sheriff's real number tells the family of someone just jailed to pay court and ignition-interlock fees before release; one family lost several thousand dollars"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "us",
-   "t": "Las Vegas area (KTNV, USA): strangers start a FaceTime call, record your image, doctor the footage to look as if you were viewing illegal material and threaten to send it to police unless you pay - do not pay, stop contact and report it"
-  },
-  {
-   "d": "2026-12-17",
-   "c": "ch",
-   "t": "Aleno restaurant booking system hack (Switzerland, Germany, Austria; Zurich cantonal police): emails or WhatsApp messages in your restaurant's name quote your real booking, say it must be confirmed or a deposit paid, and link to a fake page asking for card details"
   }
  ],
  "safePhrases": [
