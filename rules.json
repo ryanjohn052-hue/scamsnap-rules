@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-19T18:32",
+ "version": "2026-12-19T19:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1713,6 +1713,31 @@
  "recent": [
   {
    "d": "2026-12-19",
+   "c": "at",
+   "t": "Tyrol police (Austria): fake SMS says your FinanzOnline-ID is expiring and links to a page to extend it; two days later a caller posing as a bank employee asks for help finishing the registration and has you approve debits in your banking app - approve nothing, hang up and call your bank yourself"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "de",
+   "t": "Ilmenau (Thuringia, Germany): a phone and headphones you never ordered arrive from your mobile provider, then a caller posing as the provider says it was a misdelivery and sends someone to collect the parcel - hand nothing over, call the provider yourself"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "br",
+   "t": "Bolsa Familia (Brazil, police in Piaui): WhatsApp messages say your benefit will be blocked over tax or registration problems, often within 48 hours, and link to a fake site that steals personal and bank data; some victims are told to share their phone screen"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "pl",
+   "t": "OLX sellers (CERT Polska, Poland): fake SMS says there is a problem with your listing and it may be removed, and has you download an 'update' that is malware able to take control of your phone - install updates only from official stores"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "ph",
+   "t": "Baguio police (Philippines): holiday romance scams - an online partner claims a broken camera to avoid video calls, moves you to another messaging app, then invents emergencies and asks for money"
+  },
+  {
+   "d": "2026-12-19",
    "c": "it",
    "t": "Civo (Sondrio, Italy): SMS posing as the town council urgently asks you to call back a number starting +39 893; the mayor says it is not the council's number - do not call, delete the message"
   },
@@ -2435,31 +2460,6 @@
    "d": "2026-12-18",
    "c": "de",
    "t": "Halle (Saale, Germany): caller posing as 'Dr. Berthold' says your daughter has colon cancer and needs a 70,000-euro treatment in Switzerland, puts a crying woman on the line and sends someone for cash - ask a personal control question, hang up, call 110"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Germany (Mimikama): SMS in the name of 'KOP United' says you won in a 500-euro LEGO competition and must call a number - do not call back or give personal data"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Germany (Mimikama): email posing as the Finanzamt promises a tax refund of 1,247.50 euros - do not click or enter bank details; check only in your own ELSTER account"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Germany (Mimikama): email posing as the Deutsche Rentenversicherung offers a current pension notice with a payout through a link - do not click; contact the pension insurer directly"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Germany (Mimikama): fake McAfee reminder email says your subscription is expiring and pushes you to renew - do not click; check your subscription only in the app or on the real site"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "world",
-   "t": "Help Net Security: phishing kit imitates about 40 US and UK banks; a caller guides you live through a fake bank page that asks for login, one-time code and card data, then shows a 'Confirmation Reference' - hang up and call the number on your card"
   }
  ],
  "safePhrases": [
