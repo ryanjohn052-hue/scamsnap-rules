@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-19T20:26",
+ "version": "2026-12-19T21:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -800,17 +800,6 @@
   "tinyurl.com/avast-2026-free",
   "bit.ly/2026police",
   "si no lo confirmás ahora, el envío vuelve a la sucursal",
-  "gratis aan en voorkom blokkade",
-  "en voorkom blokkade via",
-  "הובא לידיעתנו כי צפית בחומרים",
-  "complete your paytm kyc",
-  "card points worth rs",
-  "betaalpas vervalt voor gebruik",
-  "geheel gratis aan en voorkom blokkade",
-  "in om uw toegang te verlengen en voorkom blokkade",
-  "bankkaart te blokkeren. verifieer jezelf",
-  "veuillez la récupérer sous peine de contravention",
-  "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember",
   "ご契約電話番号の利用制限予告・本人確認手続きについて",
   "זוהה שימוש בתמונות המוגנות בזכויות יוצרים",
   "צוות ניהול זכויות יוצרים",
@@ -1256,6 +1245,17 @@
   "您的 apple id 偵測到一筆尚待確認的可疑消費",
   "返事いただければ自分の情報と一緒に削除をお願いすることができますが",
   "deposit it at the federal kiosk",
+  "お客様はペイペイ楽天提携モバイルの登録です",
+  "この番号を副職リエと電話帳に登録すれば",
+  "nei nostri uffici perché le hanno clonato la targa dell'auto",
+  "至急 050-6870-8525松永",
+  "專屬app抽中10張新股",
+  "freigabe in der app jetzt frei, damit wir sie stoppen",
+  "購入完了のご案内 one piece バウンティラッシュ",
+  "bitte bestätigen sie ihre daten und die tan für securego",
+  "zone 3 umfasst zuteilungen, die bis zum",
+  "termin für ein kurzes telefonat zur stammdatenpflege",
+  "ihr gewinn aus dem 500 euro lego-gutschein gewinnspiel",
   "you have an outstanding gst/hst credit",
   "daily by liking youtube videos",
   "vui lòng thanh toán 8.979.000 đồng tiền thuế để nhận được máy",
@@ -1279,17 +1279,18 @@
   "genehmigung zur ausübung von mikrokredit- und finanzberatungstätigkeiten",
   "宝くじご購入者限定「大抽選会」開催のご案内",
   "今だけ参加者全員に 【jcb】giftカード(3000)",
-  "お客様はペイペイ楽天提携モバイルの登録です",
-  "この番号を副職リエと電話帳に登録すれば",
   "si no lo confirmás ahora, el envío vuelve a la sucursal",
-  "nei nostri uffici perché le hanno clonato la targa dell'auto",
-  "至急 050-6870-8525松永",
-  "專屬app抽中10張新股",
-  "freigabe in der app jetzt frei, damit wir sie stoppen",
-  "購入完了のご案内 one piece バウンティラッシュ",
-  "bitte bestätigen sie ihre daten und die tan für securego",
-  "zone 3 umfasst zuteilungen, die bis zum",
-  "termin für ein kurzes telefonat zur stammdatenpflege"
+  "gratis aan en voorkom blokkade",
+  "en voorkom blokkade via",
+  "הובא לידיעתנו כי צפית בחומרים",
+  "complete your paytm kyc",
+  "card points worth rs",
+  "betaalpas vervalt voor gebruik",
+  "geheel gratis aan en voorkom blokkade",
+  "in om uw toegang te verlengen en voorkom blokkade",
+  "bankkaart te blokkeren. verifieer jezelf",
+  "veuillez la récupérer sous peine de contravention",
+  "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1675,7 +1676,9 @@
   "baixakifilmes.org",
   "sci-pro-velo.com",
   "lysfbg.com",
-  "fines-go.eu.cc"
+  "fines-go.eu.cc",
+  "verify.abeiba.com",
+  "finanzamt-service.de"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1713,6 +1716,11 @@
   "3989349150"
  ],
  "recent": [
+  {
+   "d": "2026-12-19",
+   "c": "it",
+   "t": "Carinola (Caserta, Italy): people posing as carabinieri, at the door or by phone, win your trust and ask for money, jewellery or valuables - hand over nothing and call 112"
+  },
   {
    "d": "2026-12-19",
    "c": "ke",
@@ -1784,11 +1792,6 @@
    "t": "Dien Bien police (Vietnam): fake social media accounts befriend you, lead you into video calls or sending private photos, then threaten to send them to family and colleagues unless you pay - paying does not stop the demands"
   },
   {
-   "d": "2026-12-18",
-   "c": "tr",
-   "t": "Konya Governorate (Turkey): callers pose as Governor Ibrahim Akin, his deputies or secretary and ask businesspeople and donors for donations - the governorate never collects donations by phone or message; call 112"
-  },
-  {
    "d": "2026-12-19",
    "c": "de",
    "t": "Tuttlingen (Germany): a sobbing caller, then a fake police officer who knows your family's names, says your daughter hit a girl with her car and fled, the girl died and bail must be paid to free her - hang up and call your daughter"
@@ -1817,11 +1820,6 @@
    "d": "2026-12-19",
    "c": "de",
    "t": "Wuerzburg criminal police (Germany): caller posing as a doctor says your daughter has serious cancer and needs expensive medicine; a man then collects gold jewellery at your door - hang up and dial 110"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "ELSTER / tax office (Germany, Verbraucherzentrale): email 'Ihre Steuererstattung ist in Bearbeitung' says personal data is missing and must be confirmed through a link by 24 December - do not click, log in to ELSTER yourself"
   },
   {
    "d": "2026-12-19",
@@ -2057,6 +2055,26 @@
    "d": "2026-12-19",
    "c": "ru",
    "t": "Russia (RIA Novosti, quoting the head of Vyberu.ru): fraudsters plant phishing pages, fake reviews and articles so that AI chatbots later repeat false information - check links, phone numbers and offers given by an AI on the company's official site"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "us",
+   "t": "Winneshiek County Sheriff (Iowa, USA): callers posing as Sheriff Dan Marx or deputies, using real staff names, cite fraudulent bond-money claims and ask for banking details or payment - hang up and call the office yourself"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "nl",
+   "t": "Southeast Friesland police (Netherlands): people at supermarkets ask for a small charity donation on a mobile card terminal, then a much larger amount is debited - do not pay unknown collectors by card"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "tr",
+   "t": "Konya Governorate (Turkey): callers pose as Governor Ibrahim Akin, his deputies or secretary and ask businesspeople and donors for donations - the governorate never collects donations by phone or message; call 112"
+  },
+  {
+   "d": "2026-12-18",
+   "c": "de",
+   "t": "ELSTER / tax office (Germany, Verbraucherzentrale): email 'Ihre Steuererstattung ist in Bearbeitung' says personal data is missing and must be confirmed through a link by 24 December - do not click, log in to ELSTER yourself"
   },
   {
    "d": "2026-12-18",
@@ -2447,21 +2465,6 @@
    "d": "2026-12-18",
    "c": "uk",
    "t": "Suffolk police (UK): caller claims to run a police investigation and gets your bank details and PINs (about 20,000 pounds lost); others pose as a mobile provider citing a contract in your name linked to crime, then pass you to a fake Met officer"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "pl",
-   "t": "Tuchola police (Poland): hijacked social media accounts of friends urgently ask for money or a BLIK code and promise quick repayment; the code lets them withdraw your cash at an ATM - phone the friend first"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "pl",
-   "t": "Myslenice county (Poland): landline callers posing as relatives say they caused a car accident and need cash to avoid arrest, and send couriers to collect it (about 160,000 zloty in one stopped case) - hang up and call your family"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "world",
-   "t": "PCrisk: email 'Your Account has been Temporarily Locked' says you asked to terminate your account and must unlock it now; the button opens a fake Gmail-style login page that steals the password"
   }
  ],
  "safePhrases": [
