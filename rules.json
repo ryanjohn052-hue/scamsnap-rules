@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-20T12:30",
+ "version": "2026-12-20T13:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1302,7 +1302,8 @@
   "richiede un contatto tempestivo per comunicazioni di carattere urgente",
   "overgaan tot conservatoir beslag op uw inboedel",
   "ご契約電話番号の利用制限予告・本人確認手続きについて",
-  "זוהה שימוש בתמונות המוגנות בזכויות יוצרים"
+  "זוהה שימוש בתמונות המוגנות בזכויות יוצרים",
+  "job offer #a081142"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1774,6 +1775,41 @@
   "15797071918"
  ],
  "recent": [
+  {
+   "d": "2026-12-20",
+   "c": "it",
+   "t": "Pesaro (Italy): callers posing as the municipal police ask residents, often elderly, to come to the police headquarters so that their home is empty for a burglary - the local police do not make such calls; verify with the station yourself or call 112"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "de",
+   "t": "Eisenach (Thuringia, Germany): callers posing as police officers phone residents and say criminal gangs are planning to break into their homes - hang up and call 110 yourself"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "ar",
+   "t": "Chaco police (Argentina): 'KCD', presented as a multinational advertising agency, promises a $1,200 sign-up bonus and pay for rating products, then pushes deposits with 1.9%-9.8% daily returns and referral commissions, and collects ID photos, selfies and bank details - a possible Ponzi scheme"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "jp",
+   "t": "Japan (fraudnavi): English email 'Job Offer #A081142' to 'Dear Candidate', signed 'Gracie Thomas', says you were selected without naming the company and attaches a password-protected zip with the password in the email - do not open it"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "ru",
+   "t": "Yamal (Russia, AiF): hacked accounts send contacts New Year cards, videos or animations that are really malicious files - do not download an archive or install an app to see a greeting"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "pl",
+   "t": "Parcel SMS (Poland, gp24): 'Twoja paczka została wstrzymana. Uzupełnij dane.' or 'Dopłać 1,99 zł za ponowną dostawę.' link to fake courier or bank pages that take card details, bank logins and SMS codes, or install a malicious app"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "au",
+   "t": "Sunshine Coast Council (Australia): a caller posing as the organisation's own IT help desk persuaded an employee to allow access and viewed about 3,000 files - staff should hang up and call IT back on the known internal number"
+  },
   {
    "d": "2026-12-20",
    "c": "vn",
@@ -2488,41 +2524,6 @@
    "d": "2026-12-18",
    "c": "br",
    "t": "Brazil (Portal Lupa1): blackmailers use AI to make fake photos or videos of well-known people from public pictures, threaten to claim contact with a minor and demand a Pix payment - do not pay, save the evidence and report"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "br",
-   "t": "Franca police (Sao Paulo, Brazil): fake car ads copied from Facebook Marketplace sellers, with the contact number replaced, lure buyers to pay an 'entrada' for financing, but they sign a consortium contract and get no car"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "za",
-   "t": "Gauteng human settlements department (South Africa): people posing as officials promise a government house, stand or faster application for money - nobody may demand payment for a government house"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Lower Saxony state police (LKA Niedersachsen, Germany): callers posing as your bank cite irregularities on your account, want to replace your Girocard, ask for the PIN and send a 'Bank-Kurier' to collect the old card - hang up; banks never ask for a PIN"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "nl",
-   "t": "Katwijk and Noordwijk area police (Netherlands): peak in reports of fake officers at the door and callers after your bank details - real police never take money, jewellery or bank cards as 'evidence' or for safekeeping"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "be",
-   "t": "Belgian finance ministry (FOD Financien) data theft: names, postal codes and some old addresses and account numbers were stolen; expect convincing messages or calls posing as the tax service - do not click or share bank details"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "uk",
-   "t": "North Wales Police (UK): someone calling himself 'PC John Farmer' asks people and businesses to pay for supposed police-led campaigns - no such officer exists and police did not authorise it; do not pay"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "uk",
-   "t": "Cheshire police (Knutsford, UK): courier fraud - callers posing as police or bank staff tell you to withdraw cash, buy gold or hand over bank cards, then send someone to collect them - hang up and verify"
   }
  ],
  "safePhrases": [
