@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-20T01:31",
+ "version": "2026-12-20T02:36",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1684,7 +1684,9 @@
   "verify.abeiba.com",
   "finanzamt-service.de",
   "kecitizen.autos",
-  "pl-mobywatel.online"
+  "pl-mobywatel.online",
+  "dmvkcw.com",
+  "dmvkhq.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1724,8 +1726,18 @@
  "recent": [
   {
    "d": "2026-12-20",
+   "c": "us",
+   "t": "California DMV and other state DMVs (USA, onlinethreatalerts): texts and calls say your 'traffic citation requires prompt attention' and send you to dmvkcw.com or dmvkhq.com to pay by a same-day deadline - real state DMV sites end in .gov"
+  },
+  {
+   "d": "2026-12-20",
    "c": "ru",
    "t": "Russia (RIA via VladNews): fake account of a shop or marketplace offers a New Year gift draw of up to 3,000 rubles; the 'prize amount' you must send back is really a Gosuslugi login code, then fake Central Bank or FSB callers follow"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "ar",
+   "t": "IOMA health insurer (La Plata, Argentina): a Facebook post offers computers for older adults and moves you to WhatsApp, where fake IOMA staff on a long video call ask for codes, ID photos and face recognition, then empty accounts and take loans"
   },
   {
    "d": "2026-12-19",
@@ -2461,16 +2473,6 @@
    "d": "2026-12-18",
    "c": "nl",
    "t": "NCSC (Netherlands): callers pose as bank staff, cite fraud such as a purchase in a foreign supermarket, send you to a copy of the ncsc.nl site one letter off and have you install an app as a 'security protocol' - hang up and install nothing"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "pl",
-   "t": "Poland (gp24.pl): SMS about a parcel that was held or could not be delivered asks you to complete data or pay 1.99 zl through a link; a fake courier or bank page then takes card data, bank login or SMS codes"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "pl",
-   "t": "Wroclaw police (Poland): caller posing as a bank employee says your savings are at risk and has you pay 20,000 zl into a bitcoin ATM, then hand another 40,000 zl in cash to a man in the market square - banks never ask for this"
   }
  ],
  "safePhrases": [
