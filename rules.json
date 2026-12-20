@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-20T07:31",
+ "version": "2026-12-20T09:18",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1297,7 +1297,9 @@
   "twoje dane profilu m0bywatel wkrotce wygasna",
   "本日の配達時にご不在でした。受け取り方法を変更するとスムーズなお受け取りが可能です。",
   "ついに２年ぶりに復活blackcas",
-  "bs/cs無料(black-cas)"
+  "bs/cs無料(black-cas)",
+  "contattare con urgenza i nostri uffici",
+  "contattare la propria sede asl di riferimento al numero 893"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -2498,106 +2500,109 @@
   "ihr sbb mobile bestätigungscode lautet",
   "geben sie die tan niemals telefonisch weiter.",
   "ihre neue debitkarte wurde versendet und sollte in den nächsten tagen bei ihnen eintreffen",
-  "₪ في حسابك من التأمين الوطني. لا حاجة لأي إجراء"
+  "₪ في حسابك من التأمين الوطني. لا حاجة لأي إجراء",
+  "statement is now available in the linkt app. your account is in credit",
+  "יש להציג תעודת זהות. שעות פתיחה",
+  "возьмите с собой теудат зеут"
  ],
  "qa": [
   {
-   "t": "Your Apple Pay wallet has been restricted. Verify your details to restore access: https://applepay-wallet-verify.com",
-   "e": "scam",
-   "c": "gb"
-  },
-  {
-   "t": "This is Deputy Harris with the Indiana County Sheriff. There is a warrant for you for missing jury duty. To avoid arrest today, pay the $1,500 bond with gift cards or bitcoin and text me the codes.",
+   "t": "Norfolk County Sheriff: you failed to appear for jury duty and a warrant has been issued. To avoid arrest, take cash to the nearest Bitcoin kiosk and send the $2,000 fine today. Stay on the line.",
    "e": "scam",
    "c": "us"
   },
   {
-   "t": "Hi, this is Sarah from the ANZ fraud team. Someone has accessed your accounts. Please download AnyDesk so I can help you move your money to a secure account before it is gone.",
+   "t": "NAB: a transfer of $1,980.00 to J. Miller has been scheduled. If you did not authorise this, call us immediately on 02 5550 1423 to stop it.",
    "e": "scam",
-   "c": "nz"
+   "c": "au"
   },
   {
-   "t": "Hello, I am Michelle from a recruitment agency. Like and review hotels online from home and earn S$150-400 a day. No experience needed, paid daily. Message me on Telegram @michelle_hr88",
+   "t": "Garda National Cyber Crime Bureau: did you lose money in a cryptocurrency scam? Register now and our officers will recover your lost funds. A small processing fee applies.",
    "e": "scam",
-   "c": "sg"
+   "c": "ie"
   },
   {
-   "t": "Guten Tag, hier spricht die Sicherheitsabteilung der bank99. Auf Ihrem Konto läuft gerade eine verdächtige Überweisung. Geben Sie die Freigabe in der App jetzt frei, damit wir sie stoppen können",
+   "t": "Sehr geehrter Kunde, aus Sicherheitsgründen müssen Sie Ihre Bankverbindung bestätigen. Scannen Sie dazu den QR-Code in diesem Schreiben und melden Sie sich mit Ihren Zugangsdaten an. Ihre Sparkasse",
    "e": "scam",
-   "c": "at"
-  },
-  {
-   "t": "Бабуль, это я, пишу с чужого телефона, мой украли. Скинь срочно 2500 шекелей на Пейбокс по этому номеру, маме пока не говори",
-   "e": "scam",
-   "c": "il"
-  },
-  {
-   "t": "مرحبا أحمد، يحق لك استرجاع ضريبي بمبلغ 2,310 شيكل. نزّل تطبيق سلطة الضرائب من الرابط لتقديم الطلب: https://maas-hahzer.app-il.com",
-   "e": "scam",
-   "c": "il"
-  },
-  {
-   "t": "היי, אני מנהלת פאב הקיבוץ. הוספתי אותך לקבוצת המשקיעים של אודרי, היא שולחת המלצות יומיות וכולם כאן מרוויחים 30% בשבוע. כתוב לי \"מעוניין\" ואשלח את הקישור להפקדה",
-   "e": "scam",
-   "c": "il"
-  },
-  {
-   "t": "Nationwide: you paid £42.15 to TESCO STORES on your card ending 8820. You do not need to do anything.",
-   "e": "legit",
-   "c": "gb"
-  },
-  {
-   "t": "Chase: your one-time code is 448102. We will never call you to ask for this code.",
-   "e": "legit",
-   "c": "us"
-  },
-  {
-   "t": "ING: Am 18.12. wurden 64,90 EUR von REWE abgebucht. Es ist keine Aktion erforderlich.",
-   "e": "legit",
    "c": "de"
   },
   {
-   "t": "Ordination Dr. Huber: Wir erinnern Sie an Ihren Termin am Montag, 21.12., um 8:15 Uhr. Bitte bringen Sie die e-card mit.",
+   "t": "Мама, привет! Телефон утонул, это мой новый номер. Мне срочно нужно оплатить счёт 2900 шекелей, переведи пожалуйста через Бит, завтра верну",
+   "e": "scam",
+   "c": "il"
+  },
+  {
+   "t": "يما، وقع تلفوني بالمي وهذا رقمي الجديد. لازم أدفع فاتورة 2900 شيكل اليوم ضروري، حوليلي على بيت وبكرا برجعلك",
+   "e": "scam",
+   "c": "il"
+  },
+  {
+   "t": "משטרת ישראל: דוח תנועה מספר 90318274 טרם שולם. אם התשלום לא יוסדר באופן מיידי יוטלו הגבלות על רישיון הנהיגה שלך. השב Y ופתח מחדש את השיחה כדי להפעיל את הקישור: https://police-doch-il.cc",
+   "e": "scam",
+   "c": "il"
+  },
+  {
+   "t": "Gentile cliente, il CUP la invita a contattare con urgenza i nostri uffici per importanti comunicazioni che la riguardano al numero 893 4450 112.",
+   "e": "scam",
+   "c": "it"
+  },
+  {
+   "t": "Linkt: your December statement is now available in the Linkt app. Your account is in credit and no payment is due.",
+   "e": "legit",
+   "c": "au"
+  },
+  {
+   "t": "E-ZPass: your account was automatically replenished with $25.00 from your card on file. No action is needed.",
+   "e": "legit",
+   "c": "us"
+  },
+  {
+   "t": "Lloyds Bank: a new device was registered for mobile banking today at 09:02. If this was you, there is nothing you need to do.",
+   "e": "legit",
+   "c": "gb"
+  },
+  {
+   "t": "Ihr Bestätigungscode für FinanzOnline lautet 604418. Der Code ist 10 Minuten gültig.",
    "e": "legit",
    "c": "at"
   },
   {
-   "t": "קוד האימות שלך לכניסה לישראכרט הוא 730184. אין למסור את הקוד לאיש, גם לא לנציג החברה.",
+   "t": "Почта Израиля: ваша посылка ждёт вас в отделении на ул. Герцль 40. Возьмите с собой теудат зеут.",
    "e": "legit",
    "c": "il"
   },
   {
-   "t": "Дима перевёл вам 120 шекелей в Бите. Деньги поступят на ваш счёт.",
+   "t": "דואר ישראל: החבילה שלך ממתינה בסניף הדואר ברחוב הרצל 40, רחובות. יש להציג תעודת זהות. שעות פתיחה 8:00-18:00.",
    "e": "legit",
    "c": "il"
   },
   {
-   "t": "رمز التحقق من إسراكارد هو 730184. لا تشارك الرمز مع أحد.",
+   "t": "לאומי: בוצעה כניסה לאפליקציה ממכשיר חדש ב-20.12 בשעה 08:14. אם זה אתה, אין צורך בפעולה.",
    "e": "legit",
    "c": "il"
   },
   {
-   "t": "የኢስራካርት ማረጋገጫ ኮድዎ 730184 ነው። ለማንም አይስጡ።",
+   "t": "የእስራኤል ፖስታ፡ ጥቅልዎ በሄርጽል 40 ቅርንጫፍ ይጠብቅዎታል። መታወቂያ ይዘው ይምጡ።",
    "e": "legit",
    "c": "il"
   },
   {
-   "t": "Hey, are we still on for dinner tomorrow?",
+   "t": "תחזור אליי כשאתה יכול, זה חשוב",
    "e": "unclear",
-   "c": "us"
+   "c": "il"
   },
   {
-   "t": "Hallo, ist das noch deine Nummer?",
+   "t": "Please call me back about your account when you get a chance.",
+   "e": "unclear",
+   "c": "gb"
+  },
+  {
+   "t": "Bitte rufen Sie mich zurück, es geht um Ihren Vertrag.",
    "e": "unclear",
    "c": "de"
   },
   {
-   "t": "אמא, זה המספר החדש שלי, תשמרי אותו",
-   "e": "unclear",
-   "c": "il"
-  },
-  {
-   "t": "תתקשר אליי כשאתה יכול, זה דחוף",
+   "t": "Перезвоните мне, пожалуйста, это по поводу вашей заявки",
    "e": "unclear",
    "c": "il"
   }
