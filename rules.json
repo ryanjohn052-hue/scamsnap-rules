@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-20T21:32",
+ "version": "2026-12-20T22:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1794,6 +1794,16 @@
  "recent": [
   {
    "d": "2026-12-20",
+   "c": "us",
+   "t": "Troy police (Alabama, USA): a hijacked Facebook account posts several vehicles for sale and asks buyers to call a listed number for details or to pay a deposit - do not call, send money or give personal data; verify the seller first"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "it",
+   "t": "Cingoli (Macerata, Italy): SMS warns of an unusual transfer request on your bank account and gives a number to block it; then calls, one spoofing the local carabinieri station number, push 'safety' instant transfers (88,500 euros lost) - call your bank only on its official number"
+  },
+  {
+   "d": "2026-12-20",
    "c": "tr",
    "t": "Konya (Turkey): a text says the approval deadline for your 'settlement file' (uzlaşma dosyası) is today and to call a number to avoid prosecution; fake settlement lawyers cite illegal betting sites, show your data on a fake 'EGM UYAP' website and demand bank transfers - check only in UYAP that you open yourself"
   },
@@ -1821,11 +1831,6 @@
    "d": "2026-12-20",
    "c": "ar",
    "t": "Rancul (La Pampa, Argentina): a 'buyer' of items listed on Facebook Marketplace says by WhatsApp that the transfer is frozen ('congelado') and has the seller send Mercado Pago transfers or share the screen, then takes the money or a loan - a seller never has to send money to get paid"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "us",
-   "t": "FDIC (USA, Morehead City police): calls, texts or emails pose as the FDIC or its Inspector General, say your bank is under investigation or your money is not insured, and tell you to move it to a 'secure FDIC account', by wire, crypto or gift cards, or to a 'federal courier' - the FDIC never does this"
   },
   {
    "d": "2026-12-20",
@@ -2063,11 +2068,6 @@
    "t": "Taiwan (SETN via Aboluowang): fake customer service, police or prosecutors, or investment offers, get you to install an unofficial app with screen sharing and remote control, then tell you not to touch the phone while they empty your online bank - call 165"
   },
   {
-   "d": "2026-12-19",
-   "c": "ar",
-   "t": "Argentina and Chile (La Union, Lomas de Zamora): people who already lost money to online investments are contacted by a fake lawyer using a real lawyer's name and forged papers, or by 'Inversion Clara Pro', offering to recover it for advance transfers"
-  },
-  {
    "d": "2026-12-20",
    "c": "ru",
    "t": "Russian Interior Ministry (via Komsomolskaya Pravda/Mail.ru): offers of quick income from investing in AI companies, training neural networks or remote work ask you to pay for an 'exclusive' platform, subscription, course or 'insurance deposit', then ask for more or vanish"
@@ -2128,11 +2128,6 @@
    "t": "Norman police (Oklahoma, USA): callers or texters posing as police, a jail or a bail-bond agency tell relatives of a person just arrested that the only way to free them is to send money at once - no legitimate agency keeps calling or texting for bond money; hang up and call the jail yourself"
   },
   {
-   "d": "2026-12-19",
-   "c": "de",
-   "t": "Karlsruhe police (Germany, via Netz-Trends): fake emails in the name of ELSTER (tax refund) or the SecureGo banking app (data update before expiry) are followed by a call from 'your bank', even showing a familiar number, asking you to confirm an order or give access to your device - hang up and dial your bank yourself"
-  },
-  {
    "d": "2026-12-20",
    "c": "us",
    "t": "California DMV and other state DMVs (USA, onlinethreatalerts): texts and calls say your 'traffic citation requires prompt attention' and send you to dmvkcw.com or dmvkhq.com to pay by a same-day deadline - real state DMV sites end in .gov"
@@ -2141,6 +2136,21 @@
    "d": "2026-12-20",
    "c": "ru",
    "t": "Russia (RIA via VladNews): fake account of a shop or marketplace offers a New Year gift draw of up to 3,000 rubles; the 'prize amount' you must send back is really a Gosuslugi login code, then fake Central Bank or FSB callers follow"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "us",
+   "t": "FDIC (USA, Morehead City police): calls, texts or emails pose as the FDIC or its Inspector General, say your bank is under investigation or your money is not insured, and tell you to move it to a 'secure FDIC account', by wire, crypto or gift cards, or to a 'federal courier' - the FDIC never does this"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "ar",
+   "t": "Argentina and Chile (La Union, Lomas de Zamora): people who already lost money to online investments are contacted by a fake lawyer using a real lawyer's name and forged papers, or by 'Inversion Clara Pro', offering to recover it for advance transfers"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "de",
+   "t": "Karlsruhe police (Germany, via Netz-Trends): fake emails in the name of ELSTER (tax refund) or the SecureGo banking app (data update before expiry) are followed by a call from 'your bank', even showing a familiar number, asking you to confirm an order or give access to your device - hang up and dial your bank yourself"
   },
   {
    "d": "2026-12-19",
@@ -2531,16 +2541,6 @@
    "d": "2026-12-19",
    "c": "jp",
    "t": "Japan (fraudnavi): email '送金完了の件についてのご通知' says a promised money transfer was made today, gives no amount and attaches a ZIP file that is suspected malware - do not open it"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "jp",
-   "t": "Japan (fraudnavi): suspicious calls from 070 mobile numbers pose as Kyoto prefectural police or Tokyo police - hang up and call the police station yourself on its official number"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "ru",
-   "t": "Russia (RIA Novosti, quoting the head of Vyberu.ru): fraudsters plant phishing pages, fake reviews and articles so that AI chatbots later repeat false information - check links, phone numbers and offers given by an AI on the company's official site"
   }
  ],
  "safePhrases": [
