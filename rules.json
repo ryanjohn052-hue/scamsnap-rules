@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-20T18:26",
+ "version": "2026-12-20T19:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1306,7 +1306,11 @@
   "job offer #a081142",
   "お伝えが必要な内容がございます。支給05065702819",
   "ya tengo el décimo de este año. os toca a 5 euros, pasadme el bizum a este número",
-  "regalo navideño de 2.000 pesos para todos los mexicanos"
+  "regalo navideño de 2.000 pesos para todos los mexicanos",
+  "by december 21 to verify your order or delivery information",
+  "visit amzkdq.com and contact us to arrange a full refund",
+  "easybank mobilfunknummer noch nicht bestätigt – handeln sie jetzt",
+  "easybank ii handlungsbedarf: ihr kontozugang wird bald eingeschränkt"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1709,7 +1713,13 @@
   "juliusbaer-nine.vercel.app",
   "bocomhk.com",
   "duesdezx.us.cc",
-  "qxhvm.buzz"
+  "qxhvm.buzz",
+  "fedexphl.com",
+  "fedexkhr.com",
+  "fedexdkq.com",
+  "fedexdkw.com",
+  "fedexwfc.com",
+  "amzkdq.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1779,6 +1789,36 @@
   "15797071918"
  ],
  "recent": [
+  {
+   "d": "2026-12-20",
+   "c": "il",
+   "t": "Israel (N12, newsru, Hotel Association, 20 December): a booking system used by most large hotel chains in Israel and abroad was hacked; expect SMS, emails, WhatsApp or calls posing as your hotel, with your real booking details and a link to 'verify' your card or pay - do not use the link, call the hotel yourself. Hotels are also sending genuine breach notices that ask for no card or payment"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "ch",
+   "t": "Winterthur city police (Switzerland): fake restaurant or hotel reservation confirmations by email or WhatsApp, using real booking details from hacked reservation systems, threaten cancellation and ask for a deposit or card 'Zahlungsverifizierung' through a link - call the restaurant or hotel on its official number"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "us",
+   "t": "FedEx (USA, onlinethreatalerts): texts, calls and voicemails about an unsuccessful delivery attempt tell you to visit fedexphl.com, fedexkhr.com, fedexdkq.com or fedexdkw.com by a deadline to 'verify your order or delivery information' - the real site is fedex.com"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "us",
+   "t": "Amazon (USA, onlinethreatalerts): a message from the 'Amazon safety team' says an item you bought is recalled over safety concerns and offers a full refund at amzkdq.com - check recalls only in your Amazon account"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "in",
+   "t": "Nagaland (India, The Open Press): a caller posing as a parcel courier got the state police chief to use a code, then took over his WhatsApp, diverted his calls and SMS and asked his contacts for money - never dial or enter a code given by a courier caller"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "it",
+   "t": "Bologna area (Italy): a caller posing as a judge told an 82-year-old woman her son had caused a road accident and sent her to a church to hand over cash to clear him - hang up, call your relative and 112"
+  },
   {
    "d": "2026-12-20",
    "c": "mx",
@@ -2498,36 +2538,6 @@
    "d": "2026-12-18",
    "c": "de",
    "t": "Volksbank customers (Germany, Verbraucherzentrale): email says a required check of your contact and account data is overdue, names 18 December as the last day and threatens limits on your account - do not use the link"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "uk",
-   "t": "FCA (UK) put 'Karaavests Company Limited' (karaavests.com) on its warning list of unauthorised investment firms - do not deposit money"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "uk",
-   "t": "FCA (UK): clone sites copy the authorised broker CPT Markets UK (cpttradingex.org, cptfxmarkets.uk and others) to take trading deposits - do not deposit"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "uk",
-   "t": "FCA (UK) warnings on linked trading sites FidelXPay, CloudPro24, EasyNex Markets and Western AI Trades (fidelxpay.com, cloudpro24.live, easynexmarkets.com, westernaitrades.com) - unauthorised, do not deposit"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "us",
-   "t": "Erie County Sheriff (Pennsylvania, USA): callers posing as deputies, with a faked caller ID and your address or spouse's name, also ring people at work and threaten arrest over missed jury duty, a fine or a warrant unless they pay - the office never calls about warrants"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "jp",
-   "t": "Japan (fraudnavi): SMS '第3回大抽選会' promises every participant a 3,000 yen JCB gift card; the link (yp3.wtf) shows a 700 million yen top prize and pushes you to add a LINE 'support' account"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "ca",
-   "t": "Nanaimo RCMP (British Columbia, Canada): caller 'Steve Martin' says he works with your bank and police and your bank details are compromised, stays on the line for hours while you buy gift cards in many shops and asks for the numbers on them; 6,500 dollars lost"
   }
  ],
  "safePhrases": [
