@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-20T17:31",
+ "version": "2026-12-20T18:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1305,7 +1305,8 @@
   "זוהה שימוש בתמונות המוגנות בזכויות יוצרים",
   "job offer #a081142",
   "お伝えが必要な内容がございます。支給05065702819",
-  "ya tengo el décimo de este año. os toca a 5 euros, pasadme el bizum a este número"
+  "ya tengo el décimo de este año. os toca a 5 euros, pasadme el bizum a este número",
+  "regalo navideño de 2.000 pesos para todos los mexicanos"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1707,7 +1708,8 @@
   "jmone.net",
   "juliusbaer-nine.vercel.app",
   "bocomhk.com",
-  "duesdezx.us.cc"
+  "duesdezx.us.cc",
+  "qxhvm.buzz"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1777,6 +1779,26 @@
   "15797071918"
  ],
  "recent": [
+  {
+   "d": "2026-12-20",
+   "c": "mx",
+   "t": "Mexico (Infobae; Aguascalientes cyber police): WhatsApp messages using President Sheinbaum's name, still circulating, promise a 2,000-peso Christmas gift for all Mexicans and say 'Yo ya recibi el mio'; the link (qxhvm.buzz) steals personal data, codes and bank details - do not open or forward it"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "ar",
+   "t": "WhatsApp (Argentina, Diario Neuquino): posts on TikTok and Facebook offer exclusive sticker packs with sound, then a fake support person asks for the six-digit SMS code to take over your account, or a link installs an APK - never share the code"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "np",
+   "t": "Kathmandu police (Nepal): a seller advertising very cheap goods takes an advance payment, says the money never arrived and asks you to share your screen on WhatsApp, then reads the one-time code and enters your account - never share your screen or a code"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "us",
+   "t": "FBI (USA): people who lost money in a holiday scam are contacted again by a 'recovery' service that promises to get it back for an upfront fee - never pay to recover lost money, call your bank and report at ic3.gov"
+  },
   {
    "d": "2026-12-20",
    "c": "es",
@@ -2506,26 +2528,6 @@
    "d": "2026-12-18",
    "c": "ca",
    "t": "Nanaimo RCMP (British Columbia, Canada): caller 'Steve Martin' says he works with your bank and police and your bank details are compromised, stays on the line for hours while you buy gift cards in many shops and asks for the numbers on them; 6,500 dollars lost"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "ar",
-   "t": "Rauch rural police (Buenos Aires province, Argentina): callers from 011 numbers pose as police, with fake police profile photos and audio messages, mention raids or arrest warrants and in some cases ask for money to stop them - hang up and report it"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "mx",
-   "t": "Mexico (Heraldo Binario): SMS, WhatsApp, social media messages or calls posing as Banco del Bienestar staff promise a 6,000-peso holiday support payment, mainly to older adults, if you 'update your data' or pay a small fee to release it"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "at",
-   "t": "Mraz & Sohn restaurant (Vienna, Austria): fake emails and WhatsApp messages offer to move you up the waiting list for a table if you pay - the restaurant says no payment ever secures a table"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "apoBank customers (Germany, heise online): forged letters, some by registered mail, also with Volksbank and Raiffeisenbank logos, ask you to verify your online banking access by scanning a QR code that leads to a fake bank site"
   }
  ],
  "safePhrases": [
