@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-20T14:36",
+ "version": "2026-12-20T15:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1777,6 +1777,26 @@
  "recent": [
   {
    "d": "2026-12-20",
+   "c": "tr",
+   "t": "Turkish National Police (EGM): in a car sale, someone posing as a notary sends a payment link or IBAN for a 'Güvenli Kapora' or 'Teminat Kaporası' deposit - notaries have no such system; do not pay, call 112"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "de",
+   "t": "Frankfurt police (Germany): two men posing as tradesmen said they had to do a check in the flat, were let in and stole jewellery from a resident aged over 80 - let in only tradesmen you or your landlord ordered"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "ar",
+   "t": "Neuquen police (Argentina, via El Dia): fake holiday rentals on social media, far below normal prices with photos of real homes; the 'owner' says others want the same dates and presses for a deposit by transfer, then vanishes"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "jp",
+   "t": "Japan (fraudnavi): caller from a 070 mobile number poses as Toyama prefectural police, confirms your full name and says another officer will call and you must answer - hang up and call the police station yourself on its official number"
+  },
+  {
+   "d": "2026-12-20",
    "c": "de",
    "t": "Radebeul (Saxony, Germany, t-online): a message from a friend's taken-over WhatsApp account asks you to pay a bill for her; the same message goes to her other contacts and a woman lost 1,400 euros - phone the friend before paying"
   },
@@ -2504,26 +2524,6 @@
    "d": "2026-12-18",
    "c": "es",
    "t": "LaLiga and Real Zaragoza season-ticket holders (Spain): after a data theft, emails, SMS, WhatsApp or calls may pose as the club or LaLiga about the incident, a purchase, a subscription or a refund - LaLiga says it never asks for bank data or payments or sends links about it"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "tn",
-   "t": "BIAT bank (Tunisia): fake social media pages use the bank's name for bogus offers, prize contests and opinion polls to get personal or banking data - use only the bank's official channels"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "at",
-   "t": "Reutte (Tyrol, Austria): someone posing as a buyer of your item on a sales platform writes by messenger and sends a link to confirm your data and approve a transfer; a woman lost several hundred euros - never confirm data through a buyer's link"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "ch",
-   "t": "Swiss Security Foundation (anwalt.de; listed as a suspicious platform by the Swiss cybercrime police): site offers to trace money lost to investment or crypto fraud; victims may be asked for fees, taxes or unlocking payments first - do not pay in advance"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "ru",
-   "t": "Buryatia (Russia, via News.ru): fraudster posing as a judge nearly got a woman and her daughter to withdraw over 3 million rubles, telling the bank it was for home repairs and a car - a real judge never asks you to withdraw or move money"
   }
  ],
  "safePhrases": [
