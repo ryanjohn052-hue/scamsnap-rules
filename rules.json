@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-20T10:31",
+ "version": "2026-12-20T10:55",
  "words": {
   "ORGS": [
    "abn amro",
@@ -799,9 +799,18 @@
   "chúc mừng bạn đã trúng thưởng 1 chiếc iphone 18 pro max",
   "tinyurl.com/avast-2026-free",
   "bit.ly/2026police",
+  "gratis aan en voorkom blokkade",
+  "en voorkom blokkade via",
+  "הובא לידיעתנו כי צפית בחומרים",
+  "complete your paytm kyc",
+  "card points worth rs",
+  "betaalpas vervalt voor gebruik",
+  "geheel gratis aan en voorkom blokkade",
+  "in om uw toegang te verlengen en voorkom blokkade",
+  "bankkaart te blokkeren. verifieer jezelf",
+  "veuillez la récupérer sous peine de contravention",
+  "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember",
   "si no lo confirmás ahora, el envío vuelve a la sucursal",
-  "ご契約電話番号の利用制限予告・本人確認手続きについて",
-  "זוהה שימוש בתמונות המוגנות בזכויות יוצרים",
   "צוות ניהול זכויות יוצרים",
   "אירעה שגיאת תצוגה בעמוד",
   "please review your recent image activity",
@@ -1280,17 +1289,6 @@
   "宝くじご購入者限定「大抽選会」開催のご案内",
   "今だけ参加者全員に 【jcb】giftカード(3000)",
   "si no lo confirmás ahora, el envío vuelve a la sucursal",
-  "gratis aan en voorkom blokkade",
-  "en voorkom blokkade via",
-  "הובא לידיעתנו כי צפית בחומרים",
-  "complete your paytm kyc",
-  "card points worth rs",
-  "betaalpas vervalt voor gebruik",
-  "geheel gratis aan en voorkom blokkade",
-  "in om uw toegang te verlengen en voorkom blokkade",
-  "bankkaart te blokkeren. verifieer jezelf",
-  "veuillez la récupérer sous peine de contravention",
-  "handlungsbedarf: aktualisieren sie ihre n26 daten bis zum 10. dezember",
   "traffic police officer electronic government system traffic violation notice",
   "хахах, посмотри, как тебя записали",
   "please review the details to avoid court referral",
@@ -1302,7 +1300,9 @@
   "contattare la propria sede asl di riferimento al numero 893",
   "lettera ufficiale - risposta richiesta",
   "richiede un contatto tempestivo per comunicazioni di carattere urgente",
-  "overgaan tot conservatoir beslag op uw inboedel"
+  "overgaan tot conservatoir beslag op uw inboedel",
+  "ご契約電話番号の利用制限予告・本人確認手続きについて",
+  "זוהה שימוש בתמונות המוגנות בזכויות יוצרים"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -2849,6 +2849,27 @@
     "he": "נוכלים מתחזים לשוטר, לשופט או לקרוב משפחה, אומרים שבן או בת גרמו לתאונה קשה ודורשים מזומן או תכשיטים כערבות. משטרה ובתי משפט לא גובים כסף כך. נתקו והתקשרו בעצמכם לקרוב המשפחה.",
     "en": "Scammers pose as police, a judge or a relative, say your son or daughter caused a serious crash and demand cash or jewellery as bail. Police and courts never collect money this way. Hang up and call your relative yourself."
    }
+  },
+  {
+   "id": "x-traffic-citation",
+   "mode": "watch",
+   "points": 3,
+   "words": [
+    "traffic citation requires prompt attention",
+    "traffic citation notice or parking violation",
+    "electronic government system traffic violation",
+    "review the details to avoid court referral"
+   ],
+   "label": {
+    "he": "דוח תנועה מזויף: דרישה לשלם קנס מהר דרך קישור",
+    "en": "Fake traffic ticket: pay a fine quickly through a link",
+    "ru": "Фальшивый штраф ГАИ: срочно оплатить по ссылке",
+    "ar": "مخالفة مرور مزيفة: طلب دفع الغرامة بسرعة عبر رابط"
+   },
+   "detail": {
+    "he": "נוכלים מתחזים למשטרה או לרשות הרישוי ומבקשים לשלם קנס דרך קישור. אל תלחצו ואל תמסרו פרטי כרטיס. בדקו את הדוח רק באתר הרשמי שהקלדתם בעצמכם.",
+    "en": "Scammers pose as the police or the DMV and ask you to pay a fine through a link. Do not click or enter card details. Check the ticket only on the official website you typed in yourself."
+   }
   }
  ],
  "offRules": [
@@ -2860,6 +2881,7 @@
   "x-inmate-bail",
   "x-jp-refund",
   "x-shock-call",
-  "x-webmail-cutoff"
+  "x-webmail-cutoff",
+  "x-traffic-citation"
  ]
 }
