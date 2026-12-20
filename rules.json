@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-20T05:31",
+ "version": "2026-12-20T06:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1729,6 +1729,21 @@
   {
    "d": "2026-12-20",
    "c": "ru",
+   "t": "Russian Interior Ministry (via Komsomolskaya Pravda/Mail.ru): offers of quick income from investing in AI companies, training neural networks or remote work ask you to pay for an 'exclusive' platform, subscription, course or 'insurance deposit', then ask for more or vanish"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "jp",
+   "t": "Japan (JFC fact-check; Gifu, Mino and Kure cities warned in December): emails in a mayor's name call it a work matter and ask you to create a LINE group, add nobody else and reply with its QR code - do not reply, check with the city hall by phone"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "ar",
+   "t": "Mar del Plata (Argentina, Bacap): before Christmas, fake Mercado Pago staff or bank messages cite an unauthorised purchase or a promotion and ask for security codes, and hijacked or copied WhatsApp profiles of contacts ask for transfers - call the person first"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "ru",
    "t": "Russia (Financial University expert via NEWS.ru): a 'beginner photographer' on social media offers a free barter photo shoot but says you must pay for the studio hall (4,500-10,000 rubles) through his link or bank details, then cancels and disappears"
   },
   {
@@ -2460,21 +2475,6 @@
    "d": "2026-12-18",
    "c": "ch",
    "t": "Fribourg and Neuchatel police (Switzerland): callers posing as police or bank staff now also cite unpaid TV subscriptions or parcel payments, then a courier collects cash, jewellery or the bank card; cutting the card in two does not stop withdrawals"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "uk",
-   "t": "Vinted app users (UK, Guardian): a scam ad with a gift icon and notification badge inside the app inbox looked like an offer from Vinted; it opened an outside site that used false urgency to collect personal data"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "ru",
-   "t": "Moscow education department (Russia): messages posing as a school's director or deputy send parents a link to a 'video' of their child supposedly breaking the rules; the link is malicious - do not open it, ask the teacher"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Steinfurt district police (Germany): 'ghost pairing' - a fake poll or prize draw asks for your phone number or a QR scan, then a code; this links the attacker's device to your WhatsApp, and your contacts get urgent requests for money"
   }
  ],
  "safePhrases": [
