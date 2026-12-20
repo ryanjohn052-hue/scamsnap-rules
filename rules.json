@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-20T02:36",
+ "version": "2026-12-20T03:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1727,6 +1727,16 @@
   {
    "d": "2026-12-20",
    "c": "us",
+   "t": "Norman police (Oklahoma, USA): callers or texters posing as police, a jail or a bail-bond agency tell relatives of a person just arrested that the only way to free them is to send money at once - no legitimate agency keeps calling or texting for bond money; hang up and call the jail yourself"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "de",
+   "t": "Karlsruhe police (Germany, via Netz-Trends): fake emails in the name of ELSTER (tax refund) or the SecureGo banking app (data update before expiry) are followed by a call from 'your bank', even showing a familiar number, asking you to confirm an order or give access to your device - hang up and dial your bank yourself"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "us",
    "t": "California DMV and other state DMVs (USA, onlinethreatalerts): texts and calls say your 'traffic citation requires prompt attention' and send you to dmvkcw.com or dmvkhq.com to pay by a same-day deadline - real state DMV sites end in .gov"
   },
   {
@@ -2463,16 +2473,6 @@
    "d": "2026-12-18",
    "c": "de",
    "t": "Lueneburg police (Germany): fake charity collectors with card readers in car parks ask for a small donation, but the reader charges far more than it shows; a 5-euro gift became 980 euros - do not pay strangers by card"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Neuwied police (Germany): callers pose as police officers, ask older people how they are and whether they have valuables; one person lost 2,000 euros - real police never ask you to hand over cash or valuables"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "nl",
-   "t": "NCSC (Netherlands): callers pose as bank staff, cite fraud such as a purchase in a foreign supermarket, send you to a copy of the ncsc.nl site one letter off and have you install an app as a 'security protocol' - hang up and install nothing"
   }
  ],
  "safePhrases": [
