@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-20T11:31",
+ "version": "2026-12-20T12:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1776,6 +1776,21 @@
  "recent": [
   {
    "d": "2026-12-20",
+   "c": "vn",
+   "t": "Hung Yen police (Vietnam): job posts or people posing as companies or banks pay you to rent, lend or sell your bank account, or to receive and forward money for a commission; the account moves stolen money and its owner can be investigated - never hand over your account, password or OTP"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "tw",
+   "t": "Guanshan police (Taiwan): fake Apple SMS claims your account bought 30 gift cards for NT$90,000, cites a failed payment or account freeze and tells you to add a LINE 'customer service' account before 23:59 the same day, then asks for card details, SMS codes or screen sharing - call 165"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "jp",
+   "t": "Japan (fraudnavi): caller from a Tokyo 03 landline poses as NTT Finance and cites fees and direct debits for video content you supposedly use; NTT Finance says it makes no automated voice calls about unpaid fees or legal action - hang up"
+  },
+  {
+   "d": "2026-12-20",
    "c": "it",
    "t": "Trentola Ducenta (Caserta, Italy): callers posing as carabinieri know your name, say a homeowner is linked to a robbery and that a patrol is coming to search the house, in order to get inside - do not open the door, hang up and call 112"
   },
@@ -2508,21 +2523,6 @@
    "d": "2026-12-18",
    "c": "uk",
    "t": "Cheshire police (Knutsford, UK): courier fraud - callers posing as police or bank staff tell you to withdraw cash, buy gold or hand over bank cards, then send someone to collect them - hang up and verify"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "ng",
-   "t": "Nigeria Police cybercrime centre: online investment offers promoted on social media promise 30% to 100% returns within 30 days - treat as fraud and use only regulated institutions"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "br",
-   "t": "Brazilian courts (TJSC, CNJ): people posing as CNJ or PDPJ-Br technical support contact court staff on WhatsApp and ask for passwords and access codes - the real support does not work through WhatsApp"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "ar",
-   "t": "Chaco police (Argentina): the 'KCD' platform offers remote phone jobs such as rating products, pays a small first amount, then pushes 'investments' with big daily gains and referral commissions - a pyramid-style scam"
   }
  ],
  "safePhrases": [
