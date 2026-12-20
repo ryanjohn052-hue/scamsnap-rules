@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-21T00:40",
+ "version": "2026-12-21T01:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1722,7 +1722,9 @@
   "fedexwfc.com",
   "amzkdq.com",
   "85750.eu.cc",
-  "deltaoutlet-il.com"
+  "deltaoutlet-il.com",
+  "fedexkht.com",
+  "fedexpfr.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -2159,26 +2161,6 @@
   },
   {
    "d": "2026-12-19",
-   "c": "us",
-   "t": "FDIC (USA, Morehead City police): calls, texts or emails pose as the FDIC or its Inspector General, say your bank is under investigation or your money is not insured, and tell you to move it to a 'secure FDIC account', by wire, crypto or gift cards, or to a 'federal courier' - the FDIC never does this"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "ar",
-   "t": "Argentina and Chile (La Union, Lomas de Zamora): people who already lost money to online investments are contacted by a fake lawyer using a real lawyer's name and forged papers, or by 'Inversion Clara Pro', offering to recover it for advance transfers"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "de",
-   "t": "Karlsruhe police (Germany, via Netz-Trends): fake emails in the name of ELSTER (tax refund) or the SecureGo banking app (data update before expiry) are followed by a call from 'your bank', even showing a familiar number, asking you to confirm an order or give access to your device - hang up and dial your bank yourself"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "ar",
-   "t": "IOMA health insurer (La Plata, Argentina): a Facebook post offers computers for older adults and moves you to WhatsApp, where fake IOMA staff on a long video call ask for codes, ID photos and face recognition, then empty accounts and take loans"
-  },
-  {
-   "d": "2026-12-19",
    "c": "de",
    "t": "Rheingau-Taunus police (Kiedrich, Germany): callers posing as officers of the Ruedesheim police station ring very old people repeatedly, then a fake officer comes to the door, searches the rooms and takes valuables - call the police yourself"
   },
@@ -2541,6 +2523,26 @@
    "d": "2026-12-19",
    "c": "in",
    "t": "Bengaluru cyber police (India): social media ads promise easy high-return investments or heavy shopping discounts, then pop-ups posing as a system update or security alert get you to install an app (APK) that reads bank details and OTP codes"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "us",
+   "t": "FedEx (USA, onlinethreatalerts): new texts and voicemails about an 'unsuccessful delivery attempt' say to visit fedexkht.com or fedexpfr.com to verify order or delivery details or the package goes back to the sender - use only fedex.com"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "gb",
+   "t": "Monzo (UK, onlinethreatalerts): TikTok and Facebook ads with Monzo branding promise about 500 pounds in free cash for a quick quiz or survey, then a phishing site asks for personal and bank details - Monzo says these quizzes are not theirs"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "de",
+   "t": "LKA Rheinland-Pfalz and Verbraucherzentrale (Mainz, Germany): dubious emergency locksmith and heating services found online, often from far away, overcharge on weekends and holidays and demand immediate cash - agree prices first and use a local firm"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "ne",
+   "t": "Niger judicial police cyber unit: messages posing as an 'urgent update' (تحديث عاجل) install spyware that reaches mobile-money apps, and fake prize or free-data offers ask for personal data and forwarding to contacts 'to unlock the prize'"
   }
  ],
  "safePhrases": [
