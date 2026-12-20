@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-20T06:31",
+ "version": "2026-12-20T07:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1295,7 +1295,9 @@
   "хахах, посмотри, как тебя записали",
   "please review the details to avoid court referral",
   "twoje dane profilu m0bywatel wkrotce wygasna",
-  "本日の配達時にご不在でした。受け取り方法を変更するとスムーズなお受け取りが可能です。"
+  "本日の配達時にご不在でした。受け取り方法を変更するとスムーズなお受け取りが可能です。",
+  "ついに２年ぶりに復活blackcas",
+  "bs/cs無料(black-cas)"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1688,7 +1690,10 @@
   "pl-mobywatel.online",
   "dmvkcw.com",
   "dmvkhq.com",
-  "ths8ov.wixsite.com"
+  "ths8ov.wixsite.com",
+  "szhgsm.com",
+  "tztthy.com",
+  "szjcyc.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1726,6 +1731,31 @@
   "3989349150"
  ],
  "recent": [
+  {
+   "d": "2026-12-20",
+   "c": "jp",
+   "t": "Japan (fraudnavi): emails posing as 7-Eleven / 7NOW, '【重要】当たったポイントはお支払いに使えます', promise points from a year-end roulette; links go to szhgsm.com or tztthy.com to get a login or personal data - check campaigns only in the official app"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email 'ついに２年ぶりに復活BLACKCAS', with a fake au.com sender name, advertises illegal cards for free BS/CS pay-TV through a shortened lil.ge link - do not open, buy or reply"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "ru",
+   "t": "Russian Interior Ministry (via TASS/Mail.ru): fraudsters combine passport, tax and SNILS numbers and card details to apply for a loan in your name, then push you to read out the SMS code that signs it - never share the code"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "tw",
+   "t": "Taiwan (SETN via Aboluowang): fake customer service, police or prosecutors, or investment offers, get you to install an unofficial app with screen sharing and remote control, then tell you not to touch the phone while they empty your online bank - call 165"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "ar",
+   "t": "Argentina and Chile (La Union, Lomas de Zamora): people who already lost money to online investments are contacted by a fake lawyer using a real lawyer's name and forged papers, or by 'Inversion Clara Pro', offering to recover it for advance transfers"
+  },
   {
    "d": "2026-12-20",
    "c": "ru",
@@ -2450,31 +2480,6 @@
    "d": "2026-12-18",
    "c": "us",
    "t": "Vineland (New Jersey, USA): callers posing as police, with real officers' names, badge numbers and faked warrants, say immediate Bitcoin payment avoids arrest, send you to a Bitcoin ATM and tell you to stay on the phone"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "us",
-   "t": "Phoenixville police (Pennsylvania, USA): callers posing as officers cite outstanding warrants and threaten arrest unless you pay - the department never calls to demand payment"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Rhineland-Palatinate police (Rheinpfalz, Germany): caller posing as a DHL employee says a registered letter must be delivered and asks you to open a link sent by SMS - the link actually ordered an eSIM card in the victim's name"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Landau police (Bad Bergzabern, Germany): wave of calls to older people, suspected shock calls - give no personal or financial details by phone and hand no money or valuables to strangers"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "pl",
-   "t": "Swidnica (Poland): before the holidays, fake police say your savings are needed for a 'secret operation', fake bank staff want a transfer or BLIK to 'protect' them, and fake buyers on classifieds sites send a form supposedly needed to receive payment"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "ch",
-   "t": "Fribourg and Neuchatel police (Switzerland): callers posing as police or bank staff now also cite unpaid TV subscriptions or parcel payments, then a courier collects cash, jewellery or the bank card; cutting the card in two does not stop withdrawals"
   }
  ],
  "safePhrases": [
