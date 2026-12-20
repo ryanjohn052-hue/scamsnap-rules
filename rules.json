@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-20T16:31",
+ "version": "2026-12-20T17:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1304,7 +1304,8 @@
   "ご契約電話番号の利用制限予告・本人確認手続きについて",
   "זוהה שימוש בתמונות המוגנות בזכויות יוצרים",
   "job offer #a081142",
-  "お伝えが必要な内容がございます。支給05065702819"
+  "お伝えが必要な内容がございます。支給05065702819",
+  "ya tengo el décimo de este año. os toca a 5 euros, pasadme el bizum a este número"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1776,6 +1777,16 @@
   "15797071918"
  ],
  "recent": [
+  {
+   "d": "2026-12-20",
+   "c": "es",
+   "t": "Spain (Atalayar, law firm warning before the 22 December draw): 'participacion fantasma' - a hijacked WhatsApp account of a friend, relative or colleague says they already have the Christmas lottery ticket and asks for about 5 euros by Bizum to 'this number' - phone the person before you pay"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "it",
+   "t": "Grottaferrata (Rome, Italy): a caller posing as a carabiniere tells an elderly couple their car was used in a jewellery-shop robbery, their gold must be checked at once and a 'delegate' will collect all valuables - hang up and call 112 yourself"
+  },
   {
    "d": "2026-12-20",
    "c": "il",
@@ -2515,16 +2526,6 @@
    "d": "2026-12-18",
    "c": "de",
    "t": "apoBank customers (Germany, heise online): forged letters, some by registered mail, also with Volksbank and Raiffeisenbank logos, ask you to verify your online banking access by scanning a QR code that leads to a fake bank site"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "world",
-   "t": "TikTok, Instagram, Facebook and YouTube creators (anwalt.de): your account is banned after mass false reports, then a 'TikTok expert' on Telegram, WhatsApp or Discord demands a four-figure sum to restore it or to protect you 'forever'"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "ar",
-   "t": "Argentina (Infobae): 'six-digit scam' - a caller posing as a courier confirms your name and address, says a Christmas parcel is waiting and asks you to read out an SMS code; it is the WhatsApp code, so your account is taken over"
   }
  ],
  "safePhrases": [
