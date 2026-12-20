@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-20T13:31",
+ "version": "2026-12-20T14:36",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1777,6 +1777,26 @@
  "recent": [
   {
    "d": "2026-12-20",
+   "c": "de",
+   "t": "Radebeul (Saxony, Germany, t-online): a message from a friend's taken-over WhatsApp account asks you to pay a bill for her; the same message goes to her other contacts and a woman lost 1,400 euros - phone the friend before paying"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "br",
+   "t": "Praia Grande (Brazil, city government via A Tribuna): people posing as staff of Hospital Irma Dulce ask for money for exams, surgery or hospital stays; all care there is free - do not pay, call the hospital yourself"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "es",
+   "t": "Salamanca (Spain, El Debate): a call showing the bank's real customer-service number (spoofed) reports account access from an OPPO phone in Cantabria, asks for part of your online banking key and says calling back means a 53-minute wait - hang up and call the bank yourself"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "jp",
+   "t": "Japan (fraudnavi): an adult site called 'エロリスト' (Erolist) shows a one-click 'registration' bill and a phone number to call - do not call or pay"
+  },
+  {
+   "d": "2026-12-20",
    "c": "it",
    "t": "Pesaro (Italy): callers posing as the municipal police ask residents, often elderly, to come to the police headquarters so that their home is empty for a burglary - the local police do not make such calls; verify with the station yourself or call 112"
   },
@@ -2504,26 +2524,6 @@
    "d": "2026-12-18",
    "c": "ru",
    "t": "Buryatia (Russia, via News.ru): fraudster posing as a judge nearly got a woman and her daughter to withdraw over 3 million rubles, telling the bank it was for home repairs and a car - a real judge never asks you to withdraw or move money"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "ua",
-   "t": "Pension Fund of Ukraine: emails posing as the fund tell pensioners to check their work history and insurance record through a link to a phishing or malware page - the fund sends no such emails; use only its official portal"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "it",
-   "t": "Frascati municipal police (Castelli Romani, Italy): callers posing as police or city staff cite an urgent summons, a fine, a court document to collect or a number plate to disown, to get personal data - hang up and call the official number"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "ca",
-   "t": "Windsor police (Ontario, Canada): gift cards on shop displays are tampered with or their details copied, then the money is spent as soon as you activate the card - check the packaging before buying"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "br",
-   "t": "Brazil (Portal Lupa1): blackmailers use AI to make fake photos or videos of well-known people from public pictures, threaten to claim contact with a minor and demand a Pix payment - do not pay, save the evidence and report"
   }
  ],
  "safePhrases": [
