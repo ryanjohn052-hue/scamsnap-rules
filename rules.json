@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-20T23:30",
+ "version": "2026-12-21T00:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1794,6 +1794,16 @@
  "recent": [
   {
    "d": "2026-12-20",
+   "c": "il",
+   "t": "Israel (ynet, 20 December): subscriber data of the National Library and the autism nonprofit ALUT leaked via email provider ActiveTrail (names, emails, some phones and addresses) - expect convincing phishing that uses your real details; do not click links, contact the organisation directly"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "us",
+   "t": "Brookford police (North Carolina, USA): after you post about a missing dog or cat, a stranger claims to have found it, sometimes with an AI-made photo, and demands upfront payment by Cash App, Venmo or Zelle before returning it - never pay before seeing the pet in person"
+  },
+  {
+   "d": "2026-12-20",
    "c": "at",
    "t": "Salzburg police (Austria, via ORF): callers posing as criminal investigators, with a possibly spoofed number, say a burglar gang is active nearby and a break-in is imminent, and ask you to hand over cash, gold and jewellery for 'safekeeping' - hang up and call the police on 059133"
   },
@@ -2531,16 +2541,6 @@
    "d": "2026-12-19",
    "c": "in",
    "t": "Bengaluru cyber police (India): social media ads promise easy high-return investments or heavy shopping discounts, then pop-ups posing as a system update or security alert get you to install an app (APK) that reads bank details and OTP codes"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "in",
-   "t": "Pune (India): a WhatsApp video caller posing as a Bank of India employee offers help getting a senior citizen card, sends an APK file and asks you to share your screen, then takes over the phone; 14.27 lakh rupees lost"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email '宝くじご購入者限定「大抽選会」開催のご案内' posing as the official lottery site offers a roulette with prizes or up to 10,000 yen in gift cards through a link (egmstudios.com, efficientyard.com)"
   }
  ],
  "safePhrases": [
