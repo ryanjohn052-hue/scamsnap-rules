@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-20T15:26",
+ "version": "2026-12-20T16:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1303,7 +1303,8 @@
   "overgaan tot conservatoir beslag op uw inboedel",
   "ご契約電話番号の利用制限予告・本人確認手続きについて",
   "זוהה שימוש בתמונות המוגנות בזכויות יוצרים",
-  "job offer #a081142"
+  "job offer #a081142",
+  "お伝えが必要な内容がございます。支給05065702819"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1775,6 +1776,46 @@
   "15797071918"
  ],
  "recent": [
+  {
+   "d": "2026-12-20",
+   "c": "il",
+   "t": "Israel (br7news, National Cyber Directorate warning, first issued 7 December and still circulating): SMS under the sender name 'GOV IL', landing in the same thread as real login codes, demands 250 shekels for an unpaid traffic fine; the link copies the government portal and asks for ID, car number, card with CVV and a one-time code - check fines only by typing gov.il yourself"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "at",
+   "t": "Salzburg police (Austria): callers posing as criminal investigators, often showing a local or official number, say a burglary gang is targeting your home and ask you to hand over cash, gold or valuables for 'safekeeping' and tell no one - hang up, real police never ask about your assets"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "de",
+   "t": "Wuelfrath (Mettmann police, Germany), 'Klemmbrettmasche': two men claiming to be deaf ask for donations with a clipboard in a supermarket car park and take cash from an 83-year-old - do not sign or hand over cash"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "my",
+   "t": "Kemaman (Terengganu, Malaysia, The Star): a WhatsApp message posing as the employer told an accounts clerk to check the company balance and transfer money; RM300,000 was lost - call your boss on a known number before paying"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "tw",
+   "t": "Tainan police (Taiwan): a son's LINE account, apparently hijacked, told his mother he urgently needed money and she nearly wired NT$1 million - call your relative by phone before sending money"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "in",
+   "t": "IndusInd Bank (Hyderabad, India): caller from the 'credit card department' says a Rs 2,000 card protection service was activated and offers to cancel it through a WhatsApp link that installs the app 'IndusInd Credit-Card' (APK), which steals card details - never install an app from a chat link"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "in",
+   "t": "Delhi police (India): a malicious APK sent as a link or attachment gave fraudsters remote access to a phone and Rs 19 lakh was moved out by UPI - do not install app files received in messages"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "jp",
+   "t": "Japan (fraudnavi): SMS from a 050 number signed 'Tominaga' (富永) says there is something you must be told and to call urgently, with no company name or purpose - do not call back"
+  },
   {
    "d": "2026-12-20",
    "c": "tr",
@@ -2484,46 +2525,6 @@
    "d": "2026-12-18",
    "c": "ar",
    "t": "Argentina (Infobae): 'six-digit scam' - a caller posing as a courier confirms your name and address, says a Christmas parcel is waiting and asks you to read out an SMS code; it is the WhatsApp code, so your account is taken over"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "cl",
-   "t": "Unimarc supermarket (Chile): WhatsApp messages link to a fake site promising a $200,000 Christmas gift card for answering four questions and sharing the promotion with contacts - the chain says it is not its contest"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "BaFin (Germany): websites sparveon and rydepost offer a loan at a fixed 3.8% rate, show a forged approval from BaFin and the Bundesbank, charge fees and never pay out the loan"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "ch",
-   "t": "FINMA (Switzerland) put 'Stellar Bridge' (stellarbridgeinv.net) on its warning list of unauthorised financial providers - do not send money"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "mx",
-   "t": "Mexico federal government: WhatsApp messages using President Sheinbaum's name promise a 2,000-peso Christmas bonus through a link that can steal CURP, voter ID and bank data - the welfare ministry says it does not exist"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "mx",
-   "t": "Mexico cyber police ('fraude del soldado'): a Facebook Marketplace buyer says her soldier husband will contact you on WhatsApp; he sends a fake ID and a fake transfer receipt, and a ride-app driver comes to collect the item"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "ar",
-   "t": "Santa Cruz police (Argentina): fake job ads in Facebook groups move you to WhatsApp, ask for a CV and ID photos, then 35,000-50,000 pesos for paperwork, courses or certificates"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "us",
-   "t": "New York police (USA): a man answering Facebook Marketplace ads for phones and consoles pays sellers in person with counterfeit cash and flees with the item"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "es",
-   "t": "LaLiga and Real Zaragoza season-ticket holders (Spain): after a data theft, emails, SMS, WhatsApp or calls may pose as the club or LaLiga about the incident, a purchase, a subscription or a refund - LaLiga says it never asks for bank data or payments or sends links about it"
   }
  ],
  "safePhrases": [
