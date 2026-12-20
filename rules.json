@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-20T03:31",
+ "version": "2026-12-20T04:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1726,6 +1726,21 @@
  "recent": [
   {
    "d": "2026-12-20",
+   "c": "br",
+   "t": "MPDFT prosecutors (Brasilia, Brazil): WhatsApp messages, emails, calls or video calls posing as a 'Promotor de Justica' cite real case data, say money or a benefit is waiting or a deadline is ending, and demand a fee or Pix at once - the prosecutors' office never charges fees or asks for transfers"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "ru",
+   "t": "Russian Interior Ministry (via TASS/Gazeta.ru): attractive remote jobs on popular job sites move you to a messenger, offer free training, show supposedly successful deals while posing as bank or investment staff, then ask you to invest your own money - a real employer never needs your money"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "it",
+   "t": "Caraffa di Catanzaro (Italy): SMS posing as the town council urges you to contact the offices about an urgent matter; the council did not send them - do not reply, call the number or open links"
+  },
+  {
+   "d": "2026-12-20",
    "c": "us",
    "t": "Norman police (Oklahoma, USA): callers or texters posing as police, a jail or a bail-bond agency tell relatives of a person just arrested that the only way to free them is to send money at once - no legitimate agency keeps calling or texting for bond money; hang up and call the jail yourself"
   },
@@ -2458,21 +2473,6 @@
    "d": "2026-12-18",
    "c": "jp",
    "t": "Japan (fraudnavi): email posing as Pokemon and Amazon invites you to a free 'daily Pokemon gacha' draw if you log in with your Amazon account; the button opens hanenwine.com, not Amazon - do not enter your password"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "GMX users (Germany): emails posing as GMX support claim you may receive only 5,000 messages a year and will be blocked unless you upgrade; the link opens a fake ProMail order page asking for full card details and CVV - GMX has no such limit"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Konstanz police (Gosheim, Germany): callers say your money is no longer safe at your bank and tell you to withdraw it for supposed Bundesbank staff, then open a new account they can reach through your phone; a six-figure sum was lost - hang up and call your bank"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Lueneburg police (Germany): fake charity collectors with card readers in car parks ask for a small donation, but the reader charges far more than it shows; a 5-euro gift became 980 euros - do not pay strangers by card"
   }
  ],
  "safePhrases": [
