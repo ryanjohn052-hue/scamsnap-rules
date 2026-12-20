@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-20T20:26",
+ "version": "2026-12-20T21:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1794,6 +1794,16 @@
  "recent": [
   {
    "d": "2026-12-20",
+   "c": "tr",
+   "t": "Konya (Turkey): a text says the approval deadline for your 'settlement file' (uzlaşma dosyası) is today and to call a number to avoid prosecution; fake settlement lawyers cite illegal betting sites, show your data on a fake 'EGM UYAP' website and demand bank transfers - check only in UYAP that you open yourself"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "br",
+   "t": "Sao Jose do Rio Preto (Brazil): a WhatsApp account with the photo of your former lawyer says court compensation is due, then a fake judge in a video 'hearing' says your accounts are restricted and has you send Pix transfers or use a relative's bank account - call the lawyer on the number you already have"
+  },
+  {
+   "d": "2026-12-20",
    "c": "au",
    "t": "Team Global Express (Australia/New Zealand, onlinethreatalerts): SMS says a courier could not deliver because the label has no house number and the parcel goes back by 12pm tomorrow unless you open a link on an eu.cc address or reply 'Y' - do not reply or tap, use teamglobalexp.com that you type yourself"
   },
@@ -2531,16 +2541,6 @@
    "d": "2026-12-19",
    "c": "ru",
    "t": "Russia (RIA Novosti, quoting the head of Vyberu.ru): fraudsters plant phishing pages, fake reviews and articles so that AI chatbots later repeat false information - check links, phone numbers and offers given by an AI on the company's official site"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "us",
-   "t": "Winneshiek County Sheriff (Iowa, USA): callers posing as Sheriff Dan Marx or deputies, using real staff names, cite fraudulent bond-money claims and ask for banking details or payment - hang up and call the office yourself"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "nl",
-   "t": "Southeast Friesland police (Netherlands): people at supermarkets ask for a small charity donation on a mobile card terminal, then a much larger amount is debited - do not pay unknown collectors by card"
   }
  ],
  "safePhrases": [
