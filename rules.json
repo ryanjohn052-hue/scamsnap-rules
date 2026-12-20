@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-20T10:55",
+ "version": "2026-12-20T11:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1776,6 +1776,16 @@
  "recent": [
   {
    "d": "2026-12-20",
+   "c": "it",
+   "t": "Trentola Ducenta (Caserta, Italy): callers posing as carabinieri know your name, say a homeowner is linked to a robbery and that a patrol is coming to search the house, in order to get inside - do not open the door, hang up and call 112"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "it",
+   "t": "Montebello Ionico (Calabria, Italy): callers posing as carabinieri or other officers invent an accident or the arrest of a relative and ask for money or jewellery as bail - hang up and call 112"
+  },
+  {
+   "d": "2026-12-20",
    "c": "tw",
    "t": "Taiwan Criminal Investigation Bureau: warning ahead of the universal cash handout (普發現金, not yet being paid) - SMS, LINE or social posts posing as the government may say '普發現金登記通知', '領取資格確認', '帳戶資料補登' or '逾期未領取' with a link to a fake official site asking for personal and bank details; no cases reported yet - check only official announcements or call 165"
   },
@@ -2513,16 +2523,6 @@
    "d": "2026-12-18",
    "c": "ar",
    "t": "Chaco police (Argentina): the 'KCD' platform offers remote phone jobs such as rating products, pays a small first amount, then pushes 'investments' with big daily gains and referral commissions - a pyramid-style scam"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "tw",
-   "t": "Shopee users (Taiwan): SMS claims an unauthorised purchase of 30 cards for NT$90,000 and gives you until 23:59 to add a fake 'Shopee support' LINE account - Shopee never asks you to add LINE"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Guetersloh police (Harsewinkel, Germany): callers posing as police say your daughter seriously injured a child and money is needed at once for a life-saving operation; a collector then comes for the cash - hang up and call 110"
   }
  ],
  "safePhrases": [
