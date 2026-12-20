@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-20T19:32",
+ "version": "2026-12-20T20:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1310,7 +1310,8 @@
   "by december 21 to verify your order or delivery information",
   "visit amzkdq.com and contact us to arrange a full refund",
   "easybank mobilfunknummer noch nicht bestätigt – handeln sie jetzt",
-  "easybank ii handlungsbedarf: ihr kontozugang wird bald eingeschränkt"
+  "easybank ii handlungsbedarf: ihr kontozugang wird bald eingeschränkt",
+  "goes back to sender of the number by 12pm tomorrow"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1719,7 +1720,9 @@
   "fedexdkq.com",
   "fedexdkw.com",
   "fedexwfc.com",
-  "amzkdq.com"
+  "amzkdq.com",
+  "85750.eu.cc",
+  "deltaoutlet-il.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1789,6 +1792,31 @@
   "15797071918"
  ],
  "recent": [
+  {
+   "d": "2026-12-20",
+   "c": "au",
+   "t": "Team Global Express (Australia/New Zealand, onlinethreatalerts): SMS says a courier could not deliver because the label has no house number and the parcel goes back by 12pm tomorrow unless you open a link on an eu.cc address or reply 'Y' - do not reply or tap, use teamglobalexp.com that you type yourself"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "us",
+   "t": "Palm Beach police (Florida, USA): emails, invoices and payment requests falsely claim to come from the town's Planning, Zoning & Building department - check the sender's full address, not just the display name, and contact the department through the town website before paying"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "it",
+   "t": "Brenna (Como, Italy): callers using voices like a grandson and daughter-in-law, possibly AI-cloned, say a relative is tied to a robbery; the husband is sent to wait at a station while a fake carabiniere collects gold and cash from the wife - hang up and call 112 and your relative"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "ar",
+   "t": "Rancul (La Pampa, Argentina): a 'buyer' of items listed on Facebook Marketplace says by WhatsApp that the transfer is frozen ('congelado') and has the seller send Mercado Pago transfers or share the screen, then takes the money or a loan - a seller never has to send money to get paid"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "us",
+   "t": "FDIC (USA, Morehead City police): calls, texts or emails pose as the FDIC or its Inspector General, say your bank is under investigation or your money is not insured, and tell you to move it to a 'secure FDIC account', by wire, crypto or gift cards, or to a 'federal courier' - the FDIC never does this"
+  },
   {
    "d": "2026-12-20",
    "c": "il",
@@ -2513,31 +2541,6 @@
    "d": "2026-12-18",
    "c": "nl",
    "t": "Southeast Friesland police (Netherlands): people at supermarkets ask for a small charity donation on a mobile card terminal, then a much larger amount is debited - do not pay unknown collectors by card"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "tr",
-   "t": "Konya Governorate (Turkey): callers pose as Governor Ibrahim Akin, his deputies or secretary and ask businesspeople and donors for donations - the governorate never collects donations by phone or message; call 112"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "ELSTER / tax office (Germany, Verbraucherzentrale): email 'Ihre Steuererstattung ist in Bearbeitung' says personal data is missing and must be confirmed through a link by 24 December - do not click, log in to ELSTER yourself"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "ar",
-   "t": "IPS pension institute (Buenos Aires province, Argentina): WhatsApp messages tell retirees they won a trip or prize to get personal data, bank details or security codes - IPS gives no trips or gifts and its procedures are free"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "it",
-   "t": "Como (Italy): landline caller posing as a carabiniere asks how many people are at home and whether there is gold, jewellery or cash, which the victims nearly showed on a video call - real police never ask this, call 112"
-  },
-  {
-   "d": "2026-12-18",
-   "c": "de",
-   "t": "Volksbank customers (Germany, Verbraucherzentrale): email says a required check of your contact and account data is overdue, names 18 December as the last day and threatens limits on your account - do not use the link"
   }
  ],
  "safePhrases": [
