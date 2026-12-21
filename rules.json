@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-21T08:26",
+ "version": "2026-12-21T09:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1726,7 +1726,8 @@
   "85750.eu.cc",
   "deltaoutlet-il.com",
   "fedexkht.com",
-  "fedexpfr.com"
+  "fedexpfr.com",
+  "fedexyfw.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1796,6 +1797,31 @@
   "15797071918"
  ],
  "recent": [
+  {
+   "d": "2026-12-21",
+   "c": "us",
+   "t": "FedEx (USA, onlinethreatalerts, 21 December): new calls and voicemails say to 'visit fedexyfw.com' by a deadline to verify your order or delivery information - the real site is fedex.com"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "my",
+   "t": "Malaysia Education Ministry (via The Rakyat Post, 21 December): a second fake poster with the ministry logo and the minister's signature advertises 20,000 teaching jobs (applications to 20 January 2027) and asks you to scan a QR code - it is fake; use only the ministry's or the Education Service Commission's official channels"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "jp",
+   "t": "Japan (fraudnavi, 21 December): a caller from a 070 mobile number poses as 'Kimura Hajime' of the Shizuoka prefectural police investigation division 2, tells you to report to the Tokyo Metropolitan Police and, if you refuse, demands 'cooperation' by phone - hang up and call the police yourself"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "ru",
+   "t": "Russia (lawyer via RIA, 21 December): you get a short message from a fake 'investigator' asking if your registered address is current so you can sign for a summons, while a relative gets a formal message with your full name and birth date saying you must appear as a suspect; calling back the number starts the theft - check with the real police yourself"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "il",
+   "t": "Israel Police (via sonara, Arabic, renewed warning 21 December): emails and SMS posing as the Lahav 433 cyber unit falsely accuse you of viewing child sexual abuse material and tell you to reply to an attached email address within a deadline; later they demand money or documents - do not reply, click or download, block the sender"
+  },
   {
    "d": "2026-12-21",
    "c": "in",
@@ -2520,31 +2546,6 @@
    "d": "2026-12-19",
    "c": "za",
    "t": "SAFPS (South Africa): Facebook ads, WhatsApp, SMS and email offer guaranteed bursaries, scholarships or university places, even ones never applied for, and ask for an admin fee or ID data - check directly with the institution"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "jp",
-   "t": "Japan (fraudnavi): SMS from a mobile number says please collect your dividend; the link (ka9.cam) opens a page for a 'Japan rebuilding project' (日本再建プロジェクト) claiming you won 93 million yen and pushes you to add a LINE account - do not open or reply"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "in",
-   "t": "Jammu cyber police (India): fake Spotify website with a fake customer care number says your app must be updated and talks you into an online money transfer - use only the support inside the official app"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "ru",
-   "t": "Russia (Rambler, citing lawyers): caller posing as a supermarket or delivery service says a large grocery order was made in your name and asks for an SMS code to cancel it; then fake bank staff or police push you to move savings to a 'safe account' - hang up"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "ru",
-   "t": "Russian Interior Ministry (via TASS): in peer-to-peer crypto trades a 'buyer' or 'seller' with an attractive rate presses you to confirm the deal before the money or coins arrive; phishing links also empty wallets - confirm only after you see the funds yourself"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "de",
-   "t": "Suedosthessen police (Germany): over 50 hijacked WhatsApp accounts in two weeks - a contact's message links to a fake contest or vote that wants your phone number and code or a QR scan, then the thieves ask your family for money, e.g. 1,200 euros to a foreign account"
   }
  ],
  "safePhrases": [
