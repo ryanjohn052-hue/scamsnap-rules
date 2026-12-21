@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-21T15:30",
+ "version": "2026-12-21T16:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1808,21 +1808,6 @@
  "recent": [
   {
    "d": "2026-12-21",
-   "c": "de",
-   "t": "Göttingen police (Osterode, Germany, 21 December): a 'security specialist' and a 'bank employee' phone saying your bank card must be checked, then a courier collects the card and PIN at your home, or they guide you to approve 'refunds' in online banking that are really transfers - hang up, block cards on 116 116"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "in",
-   "t": "Telangana police (India): social media ads for New Year 'strangers' parties' promise singles aged 25-40 a life partner, take registration or entry fees, send links that steal banking logins, and misuse the photos and details collected for blackmail - report on 1930"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "Geretsried (Bavaria, Germany, Radio Oberland): a woman phoning as an insurance company employee tries to get your bank account details - police advise never giving bank data on such calls; hang up and call your insurer yourself"
-  },
-  {
-   "d": "2026-12-21",
    "c": "my",
    "t": "Kuala Terengganu (Malaysia, The Star): a caller posing as an insurance officer says your details were used for fraudulent medical insurance claims, then a fake police officer accuses you of money laundering and says you must transfer money to clear your name - police never ask for transfers"
   },
@@ -2555,6 +2540,21 @@
    "d": "2026-12-21",
    "c": "de",
    "t": "Maerkischer Kreis police (Balve, Germany, 21 December): fake firewood shop uses the name of a real firewood dealer on a convincing website, takes prepayment and never delivers - check the Impressum and look for warnings from other buyers before paying"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Goettingen police (Osterode, Germany, 21 December): a caller posing as the bank's 'Spezialistin fuer Sicherheitsfragen' claims suspicious account activity, then either sends a courier to collect your debit card and PIN or talks you into approving transfers in online banking - end the call, block the card on 116 116 and call 110"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Pforzheim police (Enzkreis, Germany, 21 December): a letter looking like it is from the company's house bank asks to update master data via a QR code to a fake bank site; days later a fake bank employee says a suspicious debit is pending and has you confirm a push message in the bank's secure app 'to cancel it' - about 200,000 euros lost"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "at",
+   "t": "Upper Austria police (Ried, 21 December): fake buyers answer farmers' hay and straw ads on online sales platforms, inspect the goods and promise cash on pickup, but only a transport company comes and most of the money is never paid - hand over goods only after full payment"
   }
  ],
  "safePhrases": [
