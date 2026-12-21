@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-21T12:36",
+ "version": "2026-12-21T13:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1803,6 +1803,16 @@
  "recent": [
   {
    "d": "2026-12-21",
+   "c": "de",
+   "t": "Pforzheim/Enzkreis police (Germany, 21 December): 'quishing' - a letter that looks like it is from your house bank asks you to update your master data via a QR code that opens a fake bank site; later a caller posing as the bank has you confirm a push notification in the bank app to 'cancel' a debit - a company lost about 200,000 euros"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Göttingen police (Osterode, Germany, 21 December): a 'security specialist' and a 'bank employee' phone saying your bank card must be checked, then a courier collects the card and PIN at your home, or they guide you to approve 'refunds' in online banking that are really transfers - hang up, block cards on 116 116"
+  },
+  {
+   "d": "2026-12-21",
    "c": "in",
    "t": "Telangana police (India): social media ads for New Year 'strangers' parties' promise singles aged 25-40 a life partner, take registration or entry fees, send links that steal banking logins, and misuse the photos and details collected for blackmail - report on 1930"
   },
@@ -2540,16 +2550,6 @@
    "d": "2026-12-21",
    "c": "in",
    "t": "PIB Fact Check (India, 21 December): WhatsApp wedding invitations from unknown numbers or hacked contacts carry an Android installer such as 'Wedding Invitation.apk' or 'Marriage Card.apk' that steals messages, contacts, passwords and banking details - never install an APK from a chat; report on 1930"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "au",
-   "t": "Rolex Australia (21 December): after a breach at Rolex SA systems exposed customers' names, phone numbers, postal and email addresses, expect messages posing as Rolex about the breach asking you to click a link or give passwords, card details or one-time codes - verify only via the official website"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "Rheine police (Germany, 21 December): a caller posing as a bank employee says a pending online-shop debit on your account was stopped, then a second 'bank employee' comes to your home to collect your debit cards and PINs - banks never collect cards or ask for PINs; hang up and call your bank yourself"
   }
  ],
  "safePhrases": [
