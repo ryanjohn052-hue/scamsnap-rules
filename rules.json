@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-21T13:25",
+ "version": "2026-12-21T14:36",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1731,7 +1731,12 @@
   "fedexkht.com",
   "fedexpfr.com",
   "fedexyfw.com",
-  "fedexkhy.com"
+  "fedexkhy.com",
+  "amzkpk.com",
+  "amazonwc.com",
+  "frostchill.net",
+  "frostchillair.au",
+  "frostchill-air.store"
  ],
  "shorteners": [],
  "badPhones": [
@@ -2233,31 +2238,6 @@
   },
   {
    "d": "2026-12-19",
-   "c": "ru",
-   "t": "St. Petersburg police (Russia): on one-off job platforms a fake client offers an advance, moves you to a messenger and links to a copy of the service asking for card details and SMS codes; fake support then asks you to top up the card"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "ke",
-   "t": "NTSA (Kenya), new wave: SMS, one from sender 'Pcarwash', says a traffic offence is recorded for your vehicle and to review the details to avoid court; the link (kecitizen.autos) copies the eCitizen portal to take payment - the real sender is 22847_NTSA"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "it",
-   "t": "BRT courier (Imperia, Italy): fake SMS says your parcel is on hold and the shipping address must be completed; the linked page asks for 1.50 euros to unlock delivery and then your full card details with security code - do not pay"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "lk",
-   "t": "Sri Lanka police: fake SMS titled 'Traffic Police Officer Electronic Government System Traffic Violation Notice' threatens a Rs. 60,000 fine unless you pay within 24 hours and links to a copy of the GovPay portal that takes bank details - do not pay; ask a police station or call 119"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "us",
-   "t": "Abington police (Massachusetts, USA): caller posing as detective 'Alexander Graham', showing the department's real number (spoofed), asks about cryptocurrency and requests money - police never ask for payment by phone, hang up"
-  },
-  {
-   "d": "2026-12-19",
    "c": "be",
    "t": "Chinese embassy in Belgium: callers posing as embassy staff tell Chinese nationals they are suspected of crimes in China and must come to 'sign documents' or cooperate - the embassy does not handle cases by phone, hang up"
   },
@@ -2550,6 +2530,31 @@
    "d": "2026-12-21",
    "c": "in",
    "t": "PIB Fact Check (India, 21 December): WhatsApp wedding invitations from unknown numbers or hacked contacts carry an Android installer such as 'Wedding Invitation.apk' or 'Marriage Card.apk' that steals messages, contacts, passwords and banking details - never install an APK from a chat; report on 1930"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Rheine police (Steinfurt, Germany, 21 December): a fake bank employee says an online-shop debit is pending on your joint account and he stopped it, then a second 'bank employee' comes to collect your debit cards and PINs 'to check for more debits' - hang up and call your bank yourself; banks never collect cards or PINs"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Moenchengladbach police (Germany, 21 December): pairs posing as city staff reading heating meters or as water-utility workers get into older people's homes; one keeps you talking or runs the water while the other searches cupboards - do not let unannounced strangers in, check ID by calling the utility, call 110"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Maerkischer Kreis police (Kierspe, Germany, 21 December): a man met on a dating platform chats intensively, says he is stuck in Africa and needs money to get out of trouble, and keeps asking for transfers instead of meeting - never send money to someone you have not met"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "us",
+   "t": "Amazon (USA, onlinethreatalerts, 21 December): robocalls or live callers say an item you bought was recalled for safety reasons and offer a refund on a lookalike site such as amzkpk.com or amazonwc.com to steal your login, bank details or device access - check recalls only in your Amazon account"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "au",
+   "t": "Frost Chill Air (Australia/world, onlinethreatalerts, 21 December): ads for a 'zero-installation air conditioner and heater' on frostchill.net, frostchillair.au or frostchill-air.store sell a plain fan heater, bill in USD and ignore refunds - a rebrand of earlier dropshipping shops"
   }
  ],
  "safePhrases": [
