@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-21T02:25",
+ "version": "2026-12-21T03:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1798,8 +1798,18 @@
  "recent": [
   {
    "d": "2026-12-21",
+   "c": "nz",
+   "t": "New Zealand police: callers posing as a bank's fraud team got about 40 victims' internet banking logins and moved roughly 237,000 dollars to money-mule accounts (14 arrests) - banks never ask for your login; hang up and call the number on your card"
+  },
+  {
+   "d": "2026-12-21",
    "c": "ru",
    "t": "Russian Interior Ministry (via RIA/MK): messages posing as Gosuslugi promise a New Year one-off payment for pensioners, families or a December heating recalculation; the link opens a fake portal that takes login, password and SMS code, sometimes a 'fee' and card data - log in only via the official app"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "de",
+   "t": "LKA Niedersachsen (Germany, via web.de): callers posing as your bank claim irregularities on your account, say the Girocard must be replaced, ask for the PIN by phone and send a 'Bank-Kurier' to collect the card - hang up; banks never ask for the PIN or collect cards"
   },
   {
    "d": "2026-12-20",
@@ -2167,6 +2177,31 @@
    "t": "Russia (RIA via VladNews): fake account of a shop or marketplace offers a New Year gift draw of up to 3,000 rubles; the 'prize amount' you must send back is really a Gosuslugi login code, then fake Central Bank or FSB callers follow"
   },
   {
+   "d": "2026-12-20",
+   "c": "us",
+   "t": "FedEx (USA, onlinethreatalerts): new texts and voicemails about an 'unsuccessful delivery attempt' say to visit fedexkht.com or fedexpfr.com to verify order or delivery details or the package goes back to the sender - use only fedex.com"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "gb",
+   "t": "Monzo (UK, onlinethreatalerts): TikTok and Facebook ads with Monzo branding promise about 500 pounds in free cash for a quick quiz or survey, then a phishing site asks for personal and bank details - Monzo says these quizzes are not theirs"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "de",
+   "t": "LKA Rheinland-Pfalz and Verbraucherzentrale (Mainz, Germany): dubious emergency locksmith and heating services found online, often from far away, overcharge on weekends and holidays and demand immediate cash - agree prices first and use a local firm"
+  },
+  {
+   "d": "2026-12-20",
+   "c": "ne",
+   "t": "Niger judicial police cyber unit: messages posing as an 'urgent update' (تحديث عاجل) install spyware that reaches mobile-money apps, and fake prize or free-data offers ask for personal data and forwarding to contacts 'to unlock the prize'"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "us",
+   "t": "Wisconsin consumer protection (USA): hacked pastors' email accounts ask church members to buy gift cards and send the barcodes, or to give via 'charity' links, for someone in need, saying the pastor can't be reached - confirm by phone or in person, not by reply"
+  },
+  {
    "d": "2026-12-19",
    "c": "de",
    "t": "Rheingau-Taunus police (Kiedrich, Germany): callers posing as officers of the Ruedesheim police station ring very old people repeatedly, then a fake officer comes to the door, searches the rooms and takes valuables - call the police yourself"
@@ -2510,41 +2545,6 @@
    "d": "2026-12-19",
    "c": "jp",
    "t": "Japan (fraudnavi): new wave of emails posing as Yodobashi Camera about Gold Points that are about to expire, sent from an unrelated address (roznddj.bjmingweb.com) - check points only in the official app or by typing the shop's address"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "vn",
-   "t": "Phu Tho police (Vietnam): fake social media accounts, look-alike booking sites and supposed bus company staff offer cheap or 'last' train, bus and plane tickets for Tet 2027, take a deposit, then block you"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "vn",
-   "t": "Hung Yen police (Vietnam): supposed finance experts sell 'get rich' and investment courses, push costlier packages, pay for recruiting relatives and then ask for investments with guaranteed profit; refunds are refused"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "tw",
-   "t": "Changhua police (Taiwan): after an online cabbage order, a caller posing as the delivery company says your account is abnormal and frozen, and tells you to open online banking and hand over account details and your bank card"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "us",
-   "t": "FedEx (USA, onlinethreatalerts): new texts and voicemails about an 'unsuccessful delivery attempt' say to visit fedexkht.com or fedexpfr.com to verify order or delivery details or the package goes back to the sender - use only fedex.com"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "gb",
-   "t": "Monzo (UK, onlinethreatalerts): TikTok and Facebook ads with Monzo branding promise about 500 pounds in free cash for a quick quiz or survey, then a phishing site asks for personal and bank details - Monzo says these quizzes are not theirs"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "de",
-   "t": "LKA Rheinland-Pfalz and Verbraucherzentrale (Mainz, Germany): dubious emergency locksmith and heating services found online, often from far away, overcharge on weekends and holidays and demand immediate cash - agree prices first and use a local firm"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "ne",
-   "t": "Niger judicial police cyber unit: messages posing as an 'urgent update' (تحديث عاجل) install spyware that reaches mobile-money apps, and fake prize or free-data offers ask for personal data and forwarding to contacts 'to unlock the prize'"
   }
  ],
  "safePhrases": [
