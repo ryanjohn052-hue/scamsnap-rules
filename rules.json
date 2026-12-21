@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-21T17:31",
+ "version": "2026-12-21T18:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1807,16 +1807,6 @@
  ],
  "recent": [
   {
-   "d": "2026-12-21",
-   "c": "ru",
-   "t": "Russian Interior Ministry (via RIA/MK): messages posing as Gosuslugi promise a New Year one-off payment for pensioners, families or a December heating recalculation; the link opens a fake portal that takes login, password and SMS code, sometimes a 'fee' and card data - log in only via the official app"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "de",
-   "t": "LKA Niedersachsen (Germany, via web.de): callers posing as your bank claim irregularities on your account, say the Girocard must be replaced, ask for the PIN by phone and send a 'Bank-Kurier' to collect the card - hang up; banks never ask for the PIN or collect cards"
-  },
-  {
    "d": "2026-12-20",
    "c": "il",
    "t": "Israel (ynet, 20 December): subscriber data of the National Library and the autism nonprofit ALUT leaked via email provider ActiveTrail (names, emails, some phones and addresses) - expect convincing phishing that uses your real details; do not click links, contact the organisation directly"
@@ -2555,6 +2545,16 @@
    "d": "2026-12-21",
    "c": "us",
    "t": "Franklin police (Ohio, USA, 21 December): doorknob hangers left at homes advertise medical alert buttons to collect personal information from older residents - use a reputable company and never give personal details to unsolicited sellers"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "at",
+   "t": "Austrian Finance Ministry (BMF, 21 December): rising SMS, email, messenger, phone and social-media messages and fake FinanzOnline sites pose as Austrian authorities with tax refunds, family benefits or climate-bonus payments and ask you to 'update your data' via a link, give passwords or bank details - log in only by typing finanzonline.bmf.gv.at yourself"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "at",
+   "t": "Upper Austria LKA (Wels and Wels-Land, 21 December): callers posing as police officers, doctors or prosecutors invent an emergency (a relative seriously ill, a traffic accident needing bail, burglars nearby), sometimes with a spoofed number, and send a courier for cash, gold or jewellery; SMS and calls also pose as the Finanzamt, a bank or the OeGK - hang up and check on 059133"
   }
  ],
  "safePhrases": [
