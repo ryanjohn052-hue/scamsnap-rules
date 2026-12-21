@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-21T09:26",
+ "version": "2026-12-21T09:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -756,6 +756,8 @@
   ]
  },
  "phrases": [
+  "easybank mobilfunknummer noch nicht bestätigt – handeln sie jetzt",
+  "easybank ii handlungsbedarf: ihr kontozugang wird bald eingeschränkt",
   "electricity power will be disconnected",
   "your electricity will be disconnected",
   "additional information to complete a cryptoassets declaration",
@@ -1309,11 +1311,11 @@
   "regalo navideño de 2.000 pesos para todos los mexicanos",
   "by december 21 to verify your order or delivery information",
   "visit amzkdq.com and contact us to arrange a full refund",
-  "easybank mobilfunknummer noch nicht bestätigt – handeln sie jetzt",
-  "easybank ii handlungsbedarf: ihr kontozugang wird bald eingeschränkt",
   "goes back to sender of the number by 12pm tomorrow",
   "к новому году положена единовременная выплата всем пенсионерам",
-  "перерасчет за отопление в декабре, подтвердите заявление на портале"
+  "перерасчет за отопление в декабре, подтвердите заявление на портале",
+  "einen antrag auf eine neue kreditkarte in ihrem namen erhalten",
+  "put it in a shoebox and send it"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -2571,102 +2573,102 @@
  ],
  "qa": [
   {
-   "t": "Norfolk County Sheriff: you failed to appear for jury duty and a warrant has been issued. To avoid arrest, take cash to the nearest Bitcoin kiosk and send the $2,000 fine today. Stay on the line.",
+   "t": "This is the office of FTC Chairman Andrew Ferguson. Your identity was used in a fraud case. To clear your name and secure your money, withdraw your savings in cash, put it in a shoebox and send it to the address we give you.",
    "e": "scam",
    "c": "us"
   },
   {
-   "t": "NAB: a transfer of $1,980.00 to J. Miller has been scheduled. If you did not authorise this, call us immediately on 02 5550 1423 to stop it.",
+   "t": "E-ZPass NY: You have an unpaid toll balance of $6.85. Pay by Dec 23 to avoid a $50 late fee and a DMV registration hold: ezpassny-tolls.info",
    "e": "scam",
-   "c": "au"
+   "c": "us"
   },
   {
-   "t": "Garda National Cyber Crime Bureau: did you lose money in a cryptocurrency scam? Register now and our officers will recover your lost funds. A small processing fee applies.",
+   "t": "An Post: Your parcel is being held. A customs charge of €2.99 is due. Pay now to release it: anpost-customs.ie-pay.com",
    "e": "scam",
    "c": "ie"
   },
   {
-   "t": "Sehr geehrter Kunde, aus Sicherheitsgründen müssen Sie Ihre Bankverbindung bestätigen. Scannen Sie dazu den QR-Code in diesem Schreiben und melden Sie sich mit Ihren Zugangsdaten an. Ihre Sparkasse",
+   "t": "myGov: Your account has been suspended due to unusual activity. Please verify your identity to restore access: mygov-au-verify.com",
+   "e": "scam",
+   "c": "au"
+  },
+  {
+   "t": "ELSTER: Ihre Steuererstattung ist in Bearbeitung. Um die Auszahlung von 418,60 € abzuschließen, bestätigen Sie bitte Ihre Bankverbindung bis 23.12.: elster-erstattung.info",
    "e": "scam",
    "c": "de"
   },
   {
-   "t": "Мама, привет! Телефон утонул, это мой новый номер. Мне срочно нужно оплатить счёт 2900 шекелей, переведи пожалуйста через Бит, завтра верну",
+   "t": "Битуах Леуми: Вам начислено пособие 1 920 шек. Для получения подтвердите реквизиты до 24.12 по ссылке: btl-gov.co/ru",
    "e": "scam",
    "c": "il"
   },
   {
-   "t": "يما، وقع تلفوني بالمي وهذا رقمي الجديد. لازم أدفع فاتورة 2900 شيكل اليوم ضروري، حوليلي على بيت وبكرا برجعلك",
+   "t": "التأمين الوطني: تم إيداع منحة بقيمة 2,150 شيكل باسمك. لاستلامها يرجى تأكيد بيانات الحساب البنكي خلال 48 ساعة عبر الرابط: btl-gov.cc/ar",
    "e": "scam",
    "c": "il"
   },
   {
-   "t": "משטרת ישראל: דוח תנועה מספר 90318274 טרם שולם. אם התשלום לא יוסדר באופן מיידי יוטלו הגבלות על רישיון הנהיגה שלך. השב Y ופתח מחדש את השיחה כדי להפעיל את הקישור: https://police-doch-il.cc",
+   "t": "שלום, מדבר רס\"ב אלון ממשטרת ישראל, יחידת הונאות. נפתח תיק על חשבון הבנק שלך. אל תספר לבנק, ונעביר יחד את הכסף לחשבון מאובטח שנמסור לך.",
    "e": "scam",
    "c": "il"
   },
   {
-   "t": "Gentile cliente, il CUP la invita a contattare con urgenza i nostri uffici per importanti comunicazioni che la riguardano al numero 893 4450 112.",
-   "e": "scam",
-   "c": "it"
-  },
-  {
-   "t": "Linkt: your December statement is now available in the Linkt app. Your account is in credit and no payment is due.",
+   "t": "Barclays: A payment of £42.99 to Tesco was made with your card ending 7719. No action needed if this was you.",
    "e": "legit",
-   "c": "au"
+   "c": "gb"
   },
   {
-   "t": "E-ZPass: your account was automatically replenished with $25.00 from your card on file. No action is needed.",
+   "t": "Your Wells Fargo direct deposit of $1,842.16 has posted to your checking account ending 0931.",
    "e": "legit",
    "c": "us"
   },
   {
-   "t": "Lloyds Bank: a new device was registered for mobile banking today at 09:02. If this was you, there is nothing you need to do.",
+   "t": "Sparkasse: Für Ihr Konto wurde eine Überweisung über 54,90 € freigegeben. Sie müssen nichts weiter tun.",
    "e": "legit",
-   "c": "gb"
+   "c": "de"
   },
   {
-   "t": "Ihr Bestätigungscode für FinanzOnline lautet 604418. Der Code ist 10 Minuten gültig.",
+   "t": "Ihr Swisscom Bestätigungscode lautet 662013. Geben Sie ihn an niemanden weiter.",
    "e": "legit",
-   "c": "at"
+   "c": "ch"
   },
   {
-   "t": "Почта Израиля: ваша посылка ждёт вас в отделении на ул. Герцль 40. Возьмите с собой теудат зеут.",
-   "e": "legit",
-   "c": "il"
-  },
-  {
-   "t": "דואר ישראל: החבילה שלך ממתינה בסניף הדואר ברחוב הרצל 40, רחובות. יש להציג תעודת זהות. שעות פתיחה 8:00-18:00.",
+   "t": "בנק הפועלים: בוצעה עסקה בכרטיס המסתיים ב-4421 בסך 189.90 ₪ בשופרסל. אם ביצעת את העסקה, אין צורך בפעולה.",
    "e": "legit",
    "c": "il"
   },
   {
-   "t": "לאומי: בוצעה כניסה לאפליקציה ממכשיר חדש ב-20.12 בשעה 08:14. אם זה אתה, אין צורך בפעולה.",
+   "t": "Банк Дисконт: на ваш счёт поступил перевод 3 200 ₪ от «Битуах Леуми». Никаких действий не требуется.",
    "e": "legit",
    "c": "il"
   },
   {
-   "t": "የእስራኤል ፖስታ፡ ጥቅልዎ በሄርጽል 40 ቅርንጫፍ ይጠብቅዎታል። መታወቂያ ይዘው ይምጡ።",
+   "t": "رمز التحقق الخاص بك في بنك لئومي هو 553018. لا تشارك هذا الرمز مع أي شخص.",
    "e": "legit",
    "c": "il"
   },
   {
-   "t": "תחזור אליי כשאתה יכול, זה חשוב",
-   "e": "unclear",
+   "t": "ክላሊት፡ በ24.12 ከቀኑ 11:00 የሐኪም ቀጠሮ አለዎት። ለመሰረዝ 1 ብለው ይመልሱ።",
+   "e": "legit",
    "c": "il"
   },
   {
-   "t": "Please call me back about your account when you get a chance.",
-   "e": "unclear",
-   "c": "gb"
-  },
-  {
-   "t": "Bitte rufen Sie mich zurück, es geht um Ihren Vertrag.",
+   "t": "Ruf mich bitte zurück, ist wichtig.",
    "e": "unclear",
    "c": "de"
   },
   {
-   "t": "Перезвоните мне, пожалуйста, это по поводу вашей заявки",
+   "t": "who is this? you called me earlier",
+   "e": "unclear",
+   "c": "us"
+  },
+  {
+   "t": "https://bit.ly/3xQ9kLm",
+   "e": "unclear",
+   "c": "xx"
+  },
+  {
+   "t": "תתקשר אליי דחוף",
    "e": "unclear",
    "c": "il"
   }
@@ -2906,5 +2908,14 @@
   "x-shock-call",
   "x-webmail-cutoff",
   "x-traffic-citation"
+ ],
+ "brands": {
+  "nzpost": [
+   "nzpost.co.nz",
+   "nzp.st"
+  ]
+ },
+ "tenantHosts": [
+  "esaas.inmoment.com.au"
  ]
 }
