@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-21T18:26",
+ "version": "2026-12-21T19:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1808,16 +1808,6 @@
  "recent": [
   {
    "d": "2026-12-20",
-   "c": "il",
-   "t": "Israel (ynet, 20 December): subscriber data of the National Library and the autism nonprofit ALUT leaked via email provider ActiveTrail (names, emails, some phones and addresses) - expect convincing phishing that uses your real details; do not click links, contact the organisation directly"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "us",
-   "t": "Brookford police (North Carolina, USA): after you post about a missing dog or cat, a stranger claims to have found it, sometimes with an AI-made photo, and demands upfront payment by Cash App, Venmo or Zelle before returning it - never pay before seeing the pet in person"
-  },
-  {
-   "d": "2026-12-20",
    "c": "at",
    "t": "Salzburg police (Austria, via ORF): callers posing as criminal investigators, with a possibly spoofed number, say a burglar gang is active nearby and a break-in is imminent, and ask you to hand over cash, gold and jewellery for 'safekeeping' - hang up and call the police on 059133"
   },
@@ -2555,6 +2545,16 @@
    "d": "2026-12-21",
    "c": "at",
    "t": "Upper Austria LKA (Wels and Wels-Land, 21 December): callers posing as police officers, doctors or prosecutors invent an emergency (a relative seriously ill, a traffic accident needing bail, burglars nearby), sometimes with a spoofed number, and send a courier for cash, gold or jewellery; SMS and calls also pose as the Finanzamt, a bank or the OeGK - hang up and check on 059133"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "gb",
+   "t": "Social Security Scotland (21 December): during Winter Heating Payment, Child and Pension Age Winter Heating Payment season, calls, texts and emails pose as officials and ask for personal or bank details or a payment - the agency never asks for these by text or email and never phones to take a payment; payments are automatic"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "at",
+   "t": "Salzburg police (Austria, 21 December): fake online ads show a well-known celebrity supposedly profiting with a trading platform or trading software; after a 250-euro deposit the victim is pushed into further transfers to a German account - check platforms at fma.gv.at before investing"
   }
  ],
  "safePhrases": [
