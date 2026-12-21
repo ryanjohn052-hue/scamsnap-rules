@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-21T09:30",
+ "version": "2026-12-21T10:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1801,26 +1801,6 @@
  "recent": [
   {
    "d": "2026-12-21",
-   "c": "us",
-   "t": "FedEx (USA, onlinethreatalerts, 21 December): new calls and voicemails say to 'visit fedexyfw.com' by a deadline to verify your order or delivery information - the real site is fedex.com"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "my",
-   "t": "Malaysia Education Ministry (via The Rakyat Post, 21 December): a second fake poster with the ministry logo and the minister's signature advertises 20,000 teaching jobs (applications to 20 January 2027) and asks you to scan a QR code - it is fake; use only the ministry's or the Education Service Commission's official channels"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "jp",
-   "t": "Japan (fraudnavi, 21 December): a caller from a 070 mobile number poses as 'Kimura Hajime' of the Shizuoka prefectural police investigation division 2, tells you to report to the Tokyo Metropolitan Police and, if you refuse, demands 'cooperation' by phone - hang up and call the police yourself"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "ru",
-   "t": "Russia (lawyer via RIA, 21 December): you get a short message from a fake 'investigator' asking if your registered address is current so you can sign for a summons, while a relative gets a formal message with your full name and birth date saying you must appear as a suspect; calling back the number starts the theft - check with the real police yourself"
-  },
-  {
-   "d": "2026-12-21",
    "c": "il",
    "t": "Israel Police (via sonara, Arabic, renewed warning 21 December): emails and SMS posing as the Lahav 433 cyber unit falsely accuse you of viewing child sexual abuse material and tell you to reply to an attached email address within a deadline; later they demand money or documents - do not reply, click or download, block the sender"
   },
@@ -2548,6 +2528,26 @@
    "d": "2026-12-19",
    "c": "za",
    "t": "SAFPS (South Africa): Facebook ads, WhatsApp, SMS and email offer guaranteed bursaries, scholarships or university places, even ones never applied for, and ask for an admin fee or ID data - check directly with the institution"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "gb",
+   "t": "Eurostar (UK/Europe, 21 December): after a breach at a third-party supplier app exposed names, emails, travel details and booking references, expect convincing emails, texts or calls about your journey asking for payment, passwords or personal details - do not click links or open attachments; contact Eurostar yourself"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "lk",
+   "t": "Sri Lanka Police (21 December): fake trading apps and websites, often aimed at the elderly, promise attractive returns and show fabricated balances; when you try to withdraw they demand more deposits or fees and never release the money - do not invest via apps from unverified links"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Coesfeld police (Luedinghausen, Germany, 21 December): a WhatsApp message from your child's apparently hacked account says they cannot pay right now and asks you to transfer money to a Spanish account, then asks for more - call your child on the known number before paying"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "ru",
+   "t": "Yekaterinburg (Russia, Uralweb, 21 December): a woman posing as the mother of your child's classmate, knowing your name and your son's name, says he posts dubious videos and sends a link to a fake TikTok video - do not open the link; check with the school or the parent yourself"
   }
  ],
  "safePhrases": [
