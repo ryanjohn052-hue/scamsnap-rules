@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-21T10:40",
+ "version": "2026-12-21T11:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1315,7 +1315,8 @@
   "к новому году положена единовременная выплата всем пенсионерам",
   "перерасчет за отопление в декабре, подтвердите заявление на портале",
   "einen antrag auf eine neue kreditkarte in ihrem namen erhalten",
-  "put it in a shoebox and send it"
+  "put it in a shoebox and send it",
+  "marriage card.apk"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1729,7 +1730,8 @@
   "deltaoutlet-il.com",
   "fedexkht.com",
   "fedexpfr.com",
-  "fedexyfw.com"
+  "fedexyfw.com",
+  "fedexkhy.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -2226,16 +2228,6 @@
   },
   {
    "d": "2026-12-19",
-   "c": "us",
-   "t": "Wisconsin consumer protection (USA): hacked pastors' email accounts ask church members to buy gift cards and send the barcodes, or to give via 'charity' links, for someone in need, saying the pastor can't be reached - confirm by phone or in person, not by reply"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "de",
-   "t": "Rheingau-Taunus police (Kiedrich, Germany): callers posing as officers of the Ruedesheim police station ring very old people repeatedly, then a fake officer comes to the door, searches the rooms and takes valuables - call the police yourself"
-  },
-  {
-   "d": "2026-12-19",
    "c": "ru",
    "t": "St. Petersburg police (Russia): on one-off job platforms a fake client offers an advance, moves you to a messenger and links to a copy of the service asking for card details and SMS codes; fake support then asks you to top up the card"
   },
@@ -2548,6 +2540,16 @@
    "d": "2026-12-21",
    "c": "ru",
    "t": "Yekaterinburg (Russia, Uralweb, 21 December): a woman posing as the mother of your child's classmate, knowing your name and your son's name, says he posts dubious videos and sends a link to a fake TikTok video - do not open the link; check with the school or the parent yourself"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "in",
+   "t": "PIB Fact Check (India, 21 December): WhatsApp wedding invitations from unknown numbers or hacked contacts carry an Android installer such as 'Wedding Invitation.apk' or 'Marriage Card.apk' that steals messages, contacts, passwords and banking details - never install an APK from a chat; report on 1930"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "au",
+   "t": "Rolex Australia (21 December): after a breach at Rolex SA systems exposed customers' names, phone numbers, postal and email addresses, expect messages posing as Rolex about the breach asking you to click a link or give passwords, card details or one-time codes - verify only via the official website"
   }
  ],
  "safePhrases": [
