@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-21T22:30",
+ "version": "2026-12-21T23:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1809,144 +1809,254 @@
  ],
  "recent": [
   {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "Rostock police (Teterow, Germany, 21 December): over 32 calls from anonymous numbers by a man 'acting on behalf of the police' who says your name was on a phone list found with a foreign theft gang, then asks about cash, valuables and personal circumstances - hang up and call 110 yourself"
-  },
-  {
-   "d": "2026-12-21",
+   "d": "2026-12-19",
    "c": "us",
-   "t": "Hopkinsville (Kentucky, USA, 21 December): callers posing as police, government officials or your bank use real-sounding names, badge numbers and spoofed caller ID to demand payment to avoid arrest, or tell you to withdraw or transfer money or hand cash to a courier, often by gift card, crypto or wire - hang up and call the agency yourself"
+   "t": "Maryland (Baltimore County Sheriff, USA): callers posing as deputies or court officials, some possibly using AI voices, say you missed jury duty and face arrest unless you pay by prepaid card, crypto or payment app - hang up and call the jury office"
   },
   {
-   "d": "2026-12-21",
-   "c": "gb",
-   "t": "Eurostar (UK/Europe, 21 December): after a breach at a third-party supplier app exposed names, emails, travel details and booking references, expect convincing emails, texts or calls about your journey asking for payment, passwords or personal details - do not click links or open attachments; contact Eurostar yourself"
+   "d": "2026-12-19",
+   "c": "mx",
+   "t": "Scotiabank (Mexico, also sent in other banks' names): fake SMS asks whether you recognise a login from a new device and tells you to reply, call a number or open a link - do not answer, check in your bank's own app or call the number on your card"
   },
   {
-   "d": "2026-12-21",
-   "c": "lk",
-   "t": "Sri Lanka Police (21 December): fake trading apps and websites, often aimed at the elderly, promise attractive returns and show fabricated balances; when you try to withdraw they demand more deposits or fees and never release the money - do not invest via apps from unverified links"
+   "d": "2026-12-19",
+   "c": "mx",
+   "t": "Chihuahua cyber police (Mexico): callers posing as your bank report unrecognised charges on your account - hang up and call the number on your card yourself"
   },
   {
-   "d": "2026-12-21",
+   "d": "2026-12-19",
+   "c": "it",
+   "t": "Carinola (Caserta, Italy): people posing as carabinieri, at the door or by phone, win your trust and ask for money, jewellery or valuables - hand over nothing and call 112"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "ke",
+   "t": "NTSA (Kenya): fake texts about traffic violations link to a copycat site (fines-go.eu.cc) that asks for vehicle, personal and payment details - real notices come only from the sender NTSA and fines are paid at KCB bank branches or agents"
+  },
+  {
+   "d": "2026-12-19",
    "c": "de",
-   "t": "Coesfeld police (Luedinghausen, Germany, 21 December): a WhatsApp message from your child's apparently hacked account says they cannot pay right now and asks you to transfer money to a Spanish account, then asks for more - call your child on the known number before paying"
+   "t": "Volksbank Raiffeisenbank customers (Germany, severint.net): email from a 'VR Compliance Team' cites the money-laundering law and asks you to book a 10-15 minute 'Stammdatenpflege' call through a button - it sets up a fraud call; contact your bank yourself"
   },
   {
-   "d": "2026-12-21",
+   "d": "2026-12-19",
+   "c": "pl",
+   "t": "Nidzica police (Poland): phone calls, often from foreign numbers such as +49, offer easy well-paid work, move you to a messaging app, then send links, ask for personal data or demand a fee to start the job - never pay to get work"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "es",
+   "t": "National Police (Jerez, Spain): callers with a faked bank number cite a security problem or unauthorised access, then ask for passwords or SMS codes, a transfer to a 'safe' account or a remote-access app - hang up and call your bank"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "at",
+   "t": "Tyrol police (Austria): fake SMS says your FinanzOnline-ID is expiring and links to a page to extend it; two days later a caller posing as a bank employee asks for help finishing the registration and has you approve debits in your banking app - approve nothing, hang up and call your bank yourself"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "de",
+   "t": "Ilmenau (Thuringia, Germany): a phone and headphones you never ordered arrive from your mobile provider, then a caller posing as the provider says it was a misdelivery and sends someone to collect the parcel - hand nothing over, call the provider yourself"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "br",
+   "t": "Bolsa Familia (Brazil, police in Piaui): WhatsApp messages say your benefit will be blocked over tax or registration problems, often within 48 hours, and link to a fake site that steals personal and bank data; some victims are told to share their phone screen"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "pl",
+   "t": "OLX sellers (CERT Polska, Poland): fake SMS says there is a problem with your listing and it may be removed, and has you download an 'update' that is malware able to take control of your phone - install updates only from official stores"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "ph",
+   "t": "Baguio police (Philippines): holiday romance scams - an online partner claims a broken camera to avoid video calls, moves you to another messaging app, then invents emergencies and asks for money"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "it",
+   "t": "Civo (Sondrio, Italy): SMS posing as the town council urgently asks you to call back a number starting +39 893; the mayor says it is not the council's number - do not call, delete the message"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): caller from a 090 mobile number poses as a police station and asks if you can come in by 18:00; another report says the same number posed as the communications ministry - hang up and call the police station yourself"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "us",
+   "t": "Caldwell County Sheriff (North Carolina, USA): call shows your husband's real number (spoofed); the caller says a gun is held to his head and demands money at once - never pay, hang up and call your relative yourself"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "us",
+   "t": "Chambersburg police (Pennsylvania, USA): caller posing as your bank cites a charge and offers to remove it by remote access to your computer, fakes a refund that is too large, says they may lose their job and begs you to return it, then drains the account"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "vn",
+   "t": "Dien Bien police (Vietnam): fake social media accounts befriend you, lead you into video calls or sending private photos, then threaten to send them to family and colleagues unless you pay - paying does not stop the demands"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "de",
+   "t": "Tuttlingen (Germany): a sobbing caller, then a fake police officer who knows your family's names, says your daughter hit a girl with her car and fled, the girl died and bail must be paid to free her - hang up and call your daughter"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email posing as Panasonic, '【パナソニック公式】冬のスクラッチ抽選会', offers a free prize draw for a robot vacuum or coins; the button opens lysfbg.com and an odd file is attached - do not open either"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email posing as JR East's Ekinet says new terms must be accepted by 25 December or services stop, and lists a real ANA phone number to look genuine - do not use its button; sign in only through the official site"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "it",
+   "t": "Trieste/Udine carabinieri (Italy): caller posing as a carabiniere says your car is part of an investigation, has you set aside cash and jewellery, then sends a 'colleague' to collect them - hang up and call 112"
+  },
+  {
+   "d": "2026-12-19",
    "c": "ru",
-   "t": "Yekaterinburg (Russia, Uralweb, 21 December): a woman posing as the mother of your child's classmate, knowing your name and your son's name, says he posts dubious videos and sends a link to a fake TikTok video - do not open the link; check with the school or the parent yourself"
+   "t": "Ryazan police (Russia): before New Year, fraudsters pose as staff of shops, utilities and banks and offer discounts, free gifts, holiday payments or compensation to get you to open a link or share SMS codes and card details"
   },
   {
-   "d": "2026-12-21",
+   "d": "2026-12-19",
+   "c": "de",
+   "t": "Wuerzburg criminal police (Germany): caller posing as a doctor says your daughter has serious cancer and needs expensive medicine; a man then collects gold jewellery at your door - hang up and dial 110"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "de",
+   "t": "Germany (severint.net): email from 'Reinhard Funkel' says 'Zone 3' covers allocations recorded by a deadline and pushes you to click 'Hauptaktion', without saying what is allocated; links go to baixakifilmes.org"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email posing as eOrico, '【eオリコ】銀行振込支払い内容確認のご案内', asks you to check a bank transfer payment; the link shows orico.co.jp but opens bridge.wfclqb.store - do not enter card or login data"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "de",
+   "t": "Plochingen (Esslingen, Germany): callers posing as police phone repeatedly, say burglars are active nearby and valuables must be secured; a fake officer then comes into the home for the cash - hang up and dial 110"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "it",
+   "t": "Rieti municipal police (Italy): SMS in the town council's name claims an urgent communication and asks you to call back a number that is not the council's - do not call, use only the contacts on its official website"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "it",
+   "t": "Rome (Italy): caller posing as a carabiniere says your jewellery must be checked over a jewellery-shop robbery and has you prepare cash and valuables for a man who comes to your home - hang up and call 112"
+  },
+  {
+   "d": "2026-12-19",
    "c": "in",
-   "t": "PIB Fact Check (India, 21 December): WhatsApp wedding invitations from unknown numbers or hacked contacts carry an Android installer such as 'Wedding Invitation.apk' or 'Marriage Card.apk' that steals messages, contacts, passwords and banking details - never install an APK from a chat; report on 1930"
+   "t": "Uttarakhand (India): callers posing as Department of Telecommunications officials hold you under 'digital arrest' for days and make you transfer money to several accounts; Rs 1.2 crore lost - no agency arrests anyone by video call"
   },
   {
-   "d": "2026-12-21",
+   "d": "2026-12-19",
+   "c": "br",
+   "t": "Picui police (Paraiba, Brazil): a buyer pays shops with fake or only scheduled Pix receipts and promises to settle later - check that the money is in your own bank statement before handing over goods"
+  },
+  {
+   "d": "2026-12-19",
    "c": "de",
-   "t": "Rheine police (Steinfurt, Germany, 21 December): a fake bank employee says an online-shop debit is pending on your joint account and he stopped it, then a second 'bank employee' comes to collect your debit cards and PINs 'to check for more debits' - hang up and call your bank yourself; banks never collect cards or PINs"
+   "t": "Volksbank customers (Germany, severint.net): email 'Ihr Online-Banking bei der Volksbank' with a 'secureGo Sicherheitsupdate' heading says your online banking is blocked and asks you to confirm your data and a secureGo TAN by a same-day deadline - never enter a TAN from an email link"
   },
   {
-   "d": "2026-12-21",
+   "d": "2026-12-19",
    "c": "de",
-   "t": "Moenchengladbach police (Germany, 21 December): pairs posing as city staff reading heating meters or as water-utility workers get into older people's homes; one keeps you talking or runs the water while the other searches cupboards - do not let unannounced strangers in, check ID by calling the utility, call 110"
+   "t": "Mainz police (Germany): 'ghost pairing' - a chat message or Instagram story from a hacked contact asks you to vote for someone; the fake site wants your phone number or a QR code scan for 'Identitätsbestätigung', links the scammer's device to your messenger and then asks your contacts for money"
   },
   {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "Maerkischer Kreis police (Kierspe, Germany, 21 December): a man met on a dating platform chats intensively, says he is stuck in Africa and needs money to get out of trouble, and keeps asking for transfers instead of meeting - never send money to someone you have not met"
+   "d": "2026-12-19",
+   "c": "vn",
+   "t": "Ung Hoa police (Hanoi, Vietnam): warning about fake investment trading platforms that demand more deposits before you can withdraw, offers to place 'guaranteed win' online bets, hijacked accounts of relatives asking for loans, and links that collect bank passwords and OTP codes"
   },
   {
-   "d": "2026-12-21",
-   "c": "us",
-   "t": "Amazon (USA, onlinethreatalerts, 21 December): robocalls or live callers say an item you bought was recalled for safety reasons and offer a refund on a lookalike site such as amzkpk.com or amazonwc.com to steal your login, bank details or device access - check recalls only in your Amazon account"
+   "d": "2026-12-19",
+   "c": "gr",
+   "t": "Greece: callers posing as police cybercrime officers already know your name, father's name and tax number, say your stolen details were used to buy bitcoin and that you made a profit of 0.9615 bitcoin - hang up and report it"
   },
   {
-   "d": "2026-12-21",
-   "c": "au",
-   "t": "Frost Chill Air (Australia/world, onlinethreatalerts, 21 December): ads for a 'zero-installation air conditioner and heater' on frostchill.net, frostchillair.au or frostchill-air.store sell a plain fan heater, bill in USD and ignore refunds - a rebrand of earlier dropshipping shops"
+   "d": "2026-12-19",
+   "c": "eg",
+   "t": "Egypt (security expert via Cairo Mubasher): WhatsApp and social media messages posing as InstaPay tell pensioners they won a 200-pound gift or had money withdrawn; the link opens a fake app page that takes their details and empties the account"
   },
   {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "Maerkischer Kreis police (Balve, Germany, 21 December): fake firewood shop uses the name of a real firewood dealer on a convincing website, takes prepayment and never delivers - check the Impressum and look for warnings from other buyers before paying"
+   "d": "2026-12-19",
+   "c": "vn",
+   "t": "Son La police (Vietnam): callers pose as the delivery driver who really brought you an earlier parcel, then talk you through steps involving your bank account and empty it; 29 suspects held, thousands of victims"
   },
   {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "Goettingen police (Osterode, Germany, 21 December): a caller posing as the bank's 'Spezialistin fuer Sicherheitsfragen' claims suspicious account activity, then either sends a courier to collect your debit card and PIN or talks you into approving transfers in online banking - end the call, block the card on 116 116 and call 110"
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email posing as Amazon says 'お荷物の配達が完了しておりません' (your parcel was not delivered) and sends you to bhpwvul.com to arrange redelivery - check orders only in the Amazon app"
   },
   {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "Pforzheim police (Enzkreis, Germany, 21 December): a letter looking like it is from the company's house bank asks to update master data via a QR code to a fake bank site; days later a fake bank employee says a suspicious debit is pending and has you confirm a push message in the bank's secure app 'to cancel it' - about 200,000 euros lost"
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): email posing as Apple, '購入完了のご案内 ONE PIECE バウンティラッシュ', shows a fake 54,000 yen purchase - do not use its links; check purchases in your Apple account"
   },
   {
-   "d": "2026-12-21",
-   "c": "at",
-   "t": "Upper Austria police (Ried, 21 December): fake buyers answer farmers' hay and straw ads on online sales platforms, inspect the goods and promise cash on pickup, but only a transport company comes and most of the money is never paid - hand over goods only after full payment"
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): caller from a 070 mobile number poses as the Chiba prefectural police investigation headquarters - hang up and call the police station yourself on its official number"
   },
   {
-   "d": "2026-12-21",
-   "c": "il",
-   "t": "Israel National Cyber Directorate (21 December, after a cyber incident at hotel systems; Dan, Fattal and Atlas guests): WhatsApp messages with your real hotel name, dates and booking number ask you to confirm the booking, pay or verify card details, threatening cancellation within 24 hours - contact the hotel yourself; report to 119"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "ae",
-   "t": "Abu Dhabi Police (21 December): social-media ads offer bike rentals and winter camps at attractive prices for Liwa International Festival visitors and ask for advance payment to confirm the reservation to unknown bank accounts, or for bank details - book only through official channels"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "us",
-   "t": "Franklin police (Ohio, USA, 21 December): doorknob hangers left at homes advertise medical alert buttons to collect personal information from older residents - use a reputable company and never give personal details to unsolicited sellers"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "at",
-   "t": "Austrian Finance Ministry (BMF, 21 December): rising SMS, email, messenger, phone and social-media messages and fake FinanzOnline sites pose as Austrian authorities with tax refunds, family benefits or climate-bonus payments and ask you to 'update your data' via a link, give passwords or bank details - log in only by typing finanzonline.bmf.gv.at yourself"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "at",
-   "t": "Upper Austria LKA (Wels and Wels-Land, 21 December): callers posing as police officers, doctors or prosecutors invent an emergency (a relative seriously ill, a traffic accident needing bail, burglars nearby), sometimes with a spoofed number, and send a courier for cash, gold or jewellery; SMS and calls also pose as the Finanzamt, a bank or the OeGK - hang up and check on 059133"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "gb",
-   "t": "Social Security Scotland (21 December): during Winter Heating Payment, Child and Pension Age Winter Heating Payment season, calls, texts and emails pose as officials and ask for personal or bank details or a payment - the agency never asks for these by text or email and never phones to take a payment; payments are automatic"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "at",
-   "t": "Salzburg police (Austria, 21 December): fake online ads show a well-known celebrity supposedly profiting with a trading platform or trading software; after a 250-euro deposit the victim is pushed into further transfers to a German account - check platforms at fma.gv.at before investing"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "in",
-   "t": "Telangana police (India, 21 December): social-media ads for 'strangers' parties' promise singles aged 25-40 a life partner, collect registration and entry fees, send malicious links that drain bank accounts and may misuse photos for blackmail - avoid unverified organisers; report on 1930"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "Maerkischer Kreis police (Menden, Germany, 21 December): a crying caller posing as your daughter says she injured a young woman in a car crash and must go to prison, then a man demands bail in cash, collected at the door - hang up and call your relative on the known number"
-  },
-  {
-   "d": "2026-12-21",
+   "d": "2026-12-19",
    "c": "ru",
-   "t": "Moscow Region prosecutor's office (Russia, 21 December): messenger messages to parents say 'your child performed at the party, here is the recording' with a link disguised as a New Year matinee video that steals personal data - do not open it; check with the school or kindergarten"
+   "t": "Krasnodar police (Russia): before New Year, fake sellers advertise red caviar and seafood at suspiciously low prices in messaging apps, demand prepayment and then stop replying"
   },
   {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "North Hesse police (Frielendorf, Germany, 21 December): a caller posing as a bank employee says your bank card must be replaced and announces a pickup person, who comes to the door during the call and takes the card and PIN - banks never collect cards; hang up and call 110"
+   "d": "2026-12-19",
+   "c": "in",
+   "t": "State Bank of India (SBI): fake messages promise large reward points, such as 'one lakh points', and link to an APK file; the installed app can read messages and make unauthorised payments"
   },
   {
-   "d": "2026-12-21",
+   "d": "2026-12-19",
+   "c": "in",
+   "t": "Rajasthan police (India): look-alike sites of IRCTC, temple trusts and travel agencies, pushed by sponsored search ads, Facebook pages and WhatsApp, take QR or UPI payments for fake helicopter, hotel, taxi and train food bookings"
+  },
+  {
+   "d": "2026-12-19",
    "c": "de",
-   "t": "Saalfeld police (Thuringia, Germany, 21 December): a man met on social media builds a romance over months, says he works on an oil rig and needs money, and takes tens of thousands of euros by transfer, cash and gift card codes while the promised meeting never happens"
+   "t": "Leer police (Germany): shock call claims your partner caused a serious crash with several deaths and demands 45,000 to 85,000 euros in cash as bail - police never make such calls; hang up and ring your partner or 110"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "it",
+   "t": "Ancona municipal police (Italy): callers with invented officer names say you must come to the station to collect unspecified paperwork, apparently to empty the home for a burglary - ask for name and office, hang up and call the real command"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): one 070 mobile number posed as Kanagawa, Kyoto and Nara prefectural police within about 35 minutes, citing a 'request for support' (応援要請), and hung up when recorded or asked for a callback number - call the police yourself"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "ru",
+   "t": "Russia (senator Sheikin via RIA): fake rental ads with an attractive price, extra photos and video; the 'landlord' cites many other applicants, asks for a small booking payment to take the ad down, then blocks you - never pay before viewing"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "ru",
+   "t": "Russia (RIA, quoting a Yandex security expert): fake invitations to children's New Year parties 'from the school' with a form that takes personal data, fake HR messages about a bonus or pay rise, and holiday greetings carrying an Android installer"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "it",
+   "t": "Gerenzano and Castiglione Olona (Varese, Italy): SMS posing as the town council says it urgently needs to speak to you and tells you to call a number - the councils say they did not send it; do not call, use the council's official number"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "jp",
+   "t": "Japan (fraudnavi): SMS from senders with random letters and digits says there is something you must be told and to call an 050 number urgently, asking for 'Matsunaga', 'Kawata' or similar, with no company name - do not call back"
   },
   {
    "d": "2026-12-20",
@@ -2299,264 +2409,154 @@
    "t": "Niger judicial police cyber unit: messages posing as an 'urgent update' (تحديث عاجل) install spyware that reaches mobile-money apps, and fake prize or free-data offers ask for personal data and forwarding to contacts 'to unlock the prize'"
   },
   {
-   "d": "2026-12-19",
-   "c": "be",
-   "t": "Chinese embassy in Belgium: callers posing as embassy staff tell Chinese nationals they are suspected of crimes in China and must come to 'sign documents' or cooperate - the embassy does not handle cases by phone, hang up"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "es",
-   "t": "Renfe rail customers (Spain): after a cyberattack exposed emails, phone numbers and loyalty card numbers, emails, texts or calls may pose as Renfe to get bank details or verification codes - do not answer; change your password on the official site"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "us",
-   "t": "Maryland (Baltimore County Sheriff, USA): callers posing as deputies or court officials, some possibly using AI voices, say you missed jury duty and face arrest unless you pay by prepaid card, crypto or payment app - hang up and call the jury office"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "mx",
-   "t": "Scotiabank (Mexico, also sent in other banks' names): fake SMS asks whether you recognise a login from a new device and tells you to reply, call a number or open a link - do not answer, check in your bank's own app or call the number on your card"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "mx",
-   "t": "Chihuahua cyber police (Mexico): callers posing as your bank report unrecognised charges on your account - hang up and call the number on your card yourself"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "it",
-   "t": "Carinola (Caserta, Italy): people posing as carabinieri, at the door or by phone, win your trust and ask for money, jewellery or valuables - hand over nothing and call 112"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "ke",
-   "t": "NTSA (Kenya): fake texts about traffic violations link to a copycat site (fines-go.eu.cc) that asks for vehicle, personal and payment details - real notices come only from the sender NTSA and fines are paid at KCB bank branches or agents"
-  },
-  {
-   "d": "2026-12-19",
+   "d": "2026-12-21",
    "c": "de",
-   "t": "Volksbank Raiffeisenbank customers (Germany, severint.net): email from a 'VR Compliance Team' cites the money-laundering law and asks you to book a 10-15 minute 'Stammdatenpflege' call through a button - it sets up a fraud call; contact your bank yourself"
+   "t": "Rostock police (Teterow, Germany, 21 December): over 32 calls from anonymous numbers by a man 'acting on behalf of the police' who says your name was on a phone list found with a foreign theft gang, then asks about cash, valuables and personal circumstances - hang up and call 110 yourself"
   },
   {
-   "d": "2026-12-19",
-   "c": "pl",
-   "t": "Nidzica police (Poland): phone calls, often from foreign numbers such as +49, offer easy well-paid work, move you to a messaging app, then send links, ask for personal data or demand a fee to start the job - never pay to get work"
+   "d": "2026-12-21",
+   "c": "us",
+   "t": "Hopkinsville (Kentucky, USA, 21 December): callers posing as police, government officials or your bank use real-sounding names, badge numbers and spoofed caller ID to demand payment to avoid arrest, or tell you to withdraw or transfer money or hand cash to a courier, often by gift card, crypto or wire - hang up and call the agency yourself"
   },
   {
-   "d": "2026-12-19",
-   "c": "es",
-   "t": "National Police (Jerez, Spain): callers with a faked bank number cite a security problem or unauthorised access, then ask for passwords or SMS codes, a transfer to a 'safe' account or a remote-access app - hang up and call your bank"
+   "d": "2026-12-21",
+   "c": "gb",
+   "t": "Eurostar (UK/Europe, 21 December): after a breach at a third-party supplier app exposed names, emails, travel details and booking references, expect convincing emails, texts or calls about your journey asking for payment, passwords or personal details - do not click links or open attachments; contact Eurostar yourself"
   },
   {
-   "d": "2026-12-19",
+   "d": "2026-12-21",
+   "c": "lk",
+   "t": "Sri Lanka Police (21 December): fake trading apps and websites, often aimed at the elderly, promise attractive returns and show fabricated balances; when you try to withdraw they demand more deposits or fees and never release the money - do not invest via apps from unverified links"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Coesfeld police (Luedinghausen, Germany, 21 December): a WhatsApp message from your child's apparently hacked account says they cannot pay right now and asks you to transfer money to a Spanish account, then asks for more - call your child on the known number before paying"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "ru",
+   "t": "Yekaterinburg (Russia, Uralweb, 21 December): a woman posing as the mother of your child's classmate, knowing your name and your son's name, says he posts dubious videos and sends a link to a fake TikTok video - do not open the link; check with the school or the parent yourself"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "in",
+   "t": "PIB Fact Check (India, 21 December): WhatsApp wedding invitations from unknown numbers or hacked contacts carry an Android installer such as 'Wedding Invitation.apk' or 'Marriage Card.apk' that steals messages, contacts, passwords and banking details - never install an APK from a chat; report on 1930"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Rheine police (Steinfurt, Germany, 21 December): a fake bank employee says an online-shop debit is pending on your joint account and he stopped it, then a second 'bank employee' comes to collect your debit cards and PINs 'to check for more debits' - hang up and call your bank yourself; banks never collect cards or PINs"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Moenchengladbach police (Germany, 21 December): pairs posing as city staff reading heating meters or as water-utility workers get into older people's homes; one keeps you talking or runs the water while the other searches cupboards - do not let unannounced strangers in, check ID by calling the utility, call 110"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Maerkischer Kreis police (Kierspe, Germany, 21 December): a man met on a dating platform chats intensively, says he is stuck in Africa and needs money to get out of trouble, and keeps asking for transfers instead of meeting - never send money to someone you have not met"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "us",
+   "t": "Amazon (USA, onlinethreatalerts, 21 December): robocalls or live callers say an item you bought was recalled for safety reasons and offer a refund on a lookalike site such as amzkpk.com or amazonwc.com to steal your login, bank details or device access - check recalls only in your Amazon account"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "au",
+   "t": "Frost Chill Air (Australia/world, onlinethreatalerts, 21 December): ads for a 'zero-installation air conditioner and heater' on frostchill.net, frostchillair.au or frostchill-air.store sell a plain fan heater, bill in USD and ignore refunds - a rebrand of earlier dropshipping shops"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Maerkischer Kreis police (Balve, Germany, 21 December): fake firewood shop uses the name of a real firewood dealer on a convincing website, takes prepayment and never delivers - check the Impressum and look for warnings from other buyers before paying"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Goettingen police (Osterode, Germany, 21 December): a caller posing as the bank's 'Spezialistin fuer Sicherheitsfragen' claims suspicious account activity, then either sends a courier to collect your debit card and PIN or talks you into approving transfers in online banking - end the call, block the card on 116 116 and call 110"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Pforzheim police (Enzkreis, Germany, 21 December): a letter looking like it is from the company's house bank asks to update master data via a QR code to a fake bank site; days later a fake bank employee says a suspicious debit is pending and has you confirm a push message in the bank's secure app 'to cancel it' - about 200,000 euros lost"
+  },
+  {
+   "d": "2026-12-21",
    "c": "at",
-   "t": "Tyrol police (Austria): fake SMS says your FinanzOnline-ID is expiring and links to a page to extend it; two days later a caller posing as a bank employee asks for help finishing the registration and has you approve debits in your banking app - approve nothing, hang up and call your bank yourself"
+   "t": "Upper Austria police (Ried, 21 December): fake buyers answer farmers' hay and straw ads on online sales platforms, inspect the goods and promise cash on pickup, but only a transport company comes and most of the money is never paid - hand over goods only after full payment"
   },
   {
-   "d": "2026-12-19",
+   "d": "2026-12-21",
+   "c": "il",
+   "t": "Israel National Cyber Directorate (21 December, after a cyber incident at hotel systems; Dan, Fattal and Atlas guests): WhatsApp messages with your real hotel name, dates and booking number ask you to confirm the booking, pay or verify card details, threatening cancellation within 24 hours - contact the hotel yourself; report to 119"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "ae",
+   "t": "Abu Dhabi Police (21 December): social-media ads offer bike rentals and winter camps at attractive prices for Liwa International Festival visitors and ask for advance payment to confirm the reservation to unknown bank accounts, or for bank details - book only through official channels"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "us",
+   "t": "Franklin police (Ohio, USA, 21 December): doorknob hangers left at homes advertise medical alert buttons to collect personal information from older residents - use a reputable company and never give personal details to unsolicited sellers"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "at",
+   "t": "Austrian Finance Ministry (BMF, 21 December): rising SMS, email, messenger, phone and social-media messages and fake FinanzOnline sites pose as Austrian authorities with tax refunds, family benefits or climate-bonus payments and ask you to 'update your data' via a link, give passwords or bank details - log in only by typing finanzonline.bmf.gv.at yourself"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "at",
+   "t": "Upper Austria LKA (Wels and Wels-Land, 21 December): callers posing as police officers, doctors or prosecutors invent an emergency (a relative seriously ill, a traffic accident needing bail, burglars nearby), sometimes with a spoofed number, and send a courier for cash, gold or jewellery; SMS and calls also pose as the Finanzamt, a bank or the OeGK - hang up and check on 059133"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "gb",
+   "t": "Social Security Scotland (21 December): during Winter Heating Payment, Child and Pension Age Winter Heating Payment season, calls, texts and emails pose as officials and ask for personal or bank details or a payment - the agency never asks for these by text or email and never phones to take a payment; payments are automatic"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "at",
+   "t": "Salzburg police (Austria, 21 December): fake online ads show a well-known celebrity supposedly profiting with a trading platform or trading software; after a 250-euro deposit the victim is pushed into further transfers to a German account - check platforms at fma.gv.at before investing"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "in",
+   "t": "Telangana police (India, 21 December): social-media ads for 'strangers' parties' promise singles aged 25-40 a life partner, collect registration and entry fees, send malicious links that drain bank accounts and may misuse photos for blackmail - avoid unverified organisers; report on 1930"
+  },
+  {
+   "d": "2026-12-21",
    "c": "de",
-   "t": "Ilmenau (Thuringia, Germany): a phone and headphones you never ordered arrive from your mobile provider, then a caller posing as the provider says it was a misdelivery and sends someone to collect the parcel - hand nothing over, call the provider yourself"
+   "t": "Maerkischer Kreis police (Menden, Germany, 21 December): a crying caller posing as your daughter says she injured a young woman in a car crash and must go to prison, then a man demands bail in cash, collected at the door - hang up and call your relative on the known number"
   },
   {
-   "d": "2026-12-19",
-   "c": "br",
-   "t": "Bolsa Familia (Brazil, police in Piaui): WhatsApp messages say your benefit will be blocked over tax or registration problems, often within 48 hours, and link to a fake site that steals personal and bank data; some victims are told to share their phone screen"
+   "d": "2026-12-21",
+   "c": "ru",
+   "t": "Moscow Region prosecutor's office (Russia, 21 December): messenger messages to parents say 'your child performed at the party, here is the recording' with a link disguised as a New Year matinee video that steals personal data - do not open it; check with the school or kindergarten"
   },
   {
-   "d": "2026-12-19",
-   "c": "pl",
-   "t": "OLX sellers (CERT Polska, Poland): fake SMS says there is a problem with your listing and it may be removed, and has you download an 'update' that is malware able to take control of your phone - install updates only from official stores"
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "North Hesse police (Frielendorf, Germany, 21 December): a caller posing as a bank employee says your bank card must be replaced and announces a pickup person, who comes to the door during the call and takes the card and PIN - banks never collect cards; hang up and call 110"
   },
   {
-   "d": "2026-12-19",
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Saalfeld police (Thuringia, Germany, 21 December): a man met on social media builds a romance over months, says he works on an oil rig and needs money, and takes tens of thousands of euros by transfer, cash and gift card codes while the promised meeting never happens"
+  },
+  {
+   "d": "2026-12-21",
    "c": "ph",
-   "t": "Baguio police (Philippines): holiday romance scams - an online partner claims a broken camera to avoid video calls, moves you to another messaging app, then invents emergencies and asks for money"
+   "t": "Baguio City police (Philippines, 21 December): fake Facebook pages posing as hotels, resorts or transient houses use stolen photos and very low rates, take a down payment or reservation fee and then go silent - confirm directly with the establishment before paying"
   },
   {
-   "d": "2026-12-19",
-   "c": "it",
-   "t": "Civo (Sondrio, Italy): SMS posing as the town council urgently asks you to call back a number starting +39 893; the mayor says it is not the council's number - do not call, delete the message"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "jp",
-   "t": "Japan (fraudnavi): caller from a 090 mobile number poses as a police station and asks if you can come in by 18:00; another report says the same number posed as the communications ministry - hang up and call the police station yourself"
-  },
-  {
-   "d": "2026-12-19",
+   "d": "2026-12-21",
    "c": "us",
-   "t": "Caldwell County Sheriff (North Carolina, USA): call shows your husband's real number (spoofed); the caller says a gun is held to his head and demands money at once - never pay, hang up and call your relative yourself"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "us",
-   "t": "Chambersburg police (Pennsylvania, USA): caller posing as your bank cites a charge and offers to remove it by remote access to your computer, fakes a refund that is too large, says they may lose their job and begs you to return it, then drains the account"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "vn",
-   "t": "Dien Bien police (Vietnam): fake social media accounts befriend you, lead you into video calls or sending private photos, then threaten to send them to family and colleagues unless you pay - paying does not stop the demands"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "de",
-   "t": "Tuttlingen (Germany): a sobbing caller, then a fake police officer who knows your family's names, says your daughter hit a girl with her car and fled, the girl died and bail must be paid to free her - hang up and call your daughter"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email posing as Panasonic, '【パナソニック公式】冬のスクラッチ抽選会', offers a free prize draw for a robot vacuum or coins; the button opens lysfbg.com and an odd file is attached - do not open either"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email posing as JR East's Ekinet says new terms must be accepted by 25 December or services stop, and lists a real ANA phone number to look genuine - do not use its button; sign in only through the official site"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "it",
-   "t": "Trieste/Udine carabinieri (Italy): caller posing as a carabiniere says your car is part of an investigation, has you set aside cash and jewellery, then sends a 'colleague' to collect them - hang up and call 112"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "ru",
-   "t": "Ryazan police (Russia): before New Year, fraudsters pose as staff of shops, utilities and banks and offer discounts, free gifts, holiday payments or compensation to get you to open a link or share SMS codes and card details"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "de",
-   "t": "Wuerzburg criminal police (Germany): caller posing as a doctor says your daughter has serious cancer and needs expensive medicine; a man then collects gold jewellery at your door - hang up and dial 110"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "de",
-   "t": "Germany (severint.net): email from 'Reinhard Funkel' says 'Zone 3' covers allocations recorded by a deadline and pushes you to click 'Hauptaktion', without saying what is allocated; links go to baixakifilmes.org"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email posing as eOrico, '【eオリコ】銀行振込支払い内容確認のご案内', asks you to check a bank transfer payment; the link shows orico.co.jp but opens bridge.wfclqb.store - do not enter card or login data"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "de",
-   "t": "Plochingen (Esslingen, Germany): callers posing as police phone repeatedly, say burglars are active nearby and valuables must be secured; a fake officer then comes into the home for the cash - hang up and dial 110"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "it",
-   "t": "Rieti municipal police (Italy): SMS in the town council's name claims an urgent communication and asks you to call back a number that is not the council's - do not call, use only the contacts on its official website"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "it",
-   "t": "Rome (Italy): caller posing as a carabiniere says your jewellery must be checked over a jewellery-shop robbery and has you prepare cash and valuables for a man who comes to your home - hang up and call 112"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "in",
-   "t": "Uttarakhand (India): callers posing as Department of Telecommunications officials hold you under 'digital arrest' for days and make you transfer money to several accounts; Rs 1.2 crore lost - no agency arrests anyone by video call"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "br",
-   "t": "Picui police (Paraiba, Brazil): a buyer pays shops with fake or only scheduled Pix receipts and promises to settle later - check that the money is in your own bank statement before handing over goods"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "de",
-   "t": "Volksbank customers (Germany, severint.net): email 'Ihr Online-Banking bei der Volksbank' with a 'secureGo Sicherheitsupdate' heading says your online banking is blocked and asks you to confirm your data and a secureGo TAN by a same-day deadline - never enter a TAN from an email link"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "de",
-   "t": "Mainz police (Germany): 'ghost pairing' - a chat message or Instagram story from a hacked contact asks you to vote for someone; the fake site wants your phone number or a QR code scan for 'Identitätsbestätigung', links the scammer's device to your messenger and then asks your contacts for money"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "vn",
-   "t": "Ung Hoa police (Hanoi, Vietnam): warning about fake investment trading platforms that demand more deposits before you can withdraw, offers to place 'guaranteed win' online bets, hijacked accounts of relatives asking for loans, and links that collect bank passwords and OTP codes"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "gr",
-   "t": "Greece: callers posing as police cybercrime officers already know your name, father's name and tax number, say your stolen details were used to buy bitcoin and that you made a profit of 0.9615 bitcoin - hang up and report it"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "eg",
-   "t": "Egypt (security expert via Cairo Mubasher): WhatsApp and social media messages posing as InstaPay tell pensioners they won a 200-pound gift or had money withdrawn; the link opens a fake app page that takes their details and empties the account"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "vn",
-   "t": "Son La police (Vietnam): callers pose as the delivery driver who really brought you an earlier parcel, then talk you through steps involving your bank account and empty it; 29 suspects held, thousands of victims"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email posing as Amazon says 'お荷物の配達が完了しておりません' (your parcel was not delivered) and sends you to bhpwvul.com to arrange redelivery - check orders only in the Amazon app"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email posing as Apple, '購入完了のご案内 ONE PIECE バウンティラッシュ', shows a fake 54,000 yen purchase - do not use its links; check purchases in your Apple account"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "jp",
-   "t": "Japan (fraudnavi): caller from a 070 mobile number poses as the Chiba prefectural police investigation headquarters - hang up and call the police station yourself on its official number"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "ru",
-   "t": "Krasnodar police (Russia): before New Year, fake sellers advertise red caviar and seafood at suspiciously low prices in messaging apps, demand prepayment and then stop replying"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "in",
-   "t": "State Bank of India (SBI): fake messages promise large reward points, such as 'one lakh points', and link to an APK file; the installed app can read messages and make unauthorised payments"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "in",
-   "t": "Rajasthan police (India): look-alike sites of IRCTC, temple trusts and travel agencies, pushed by sponsored search ads, Facebook pages and WhatsApp, take QR or UPI payments for fake helicopter, hotel, taxi and train food bookings"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "de",
-   "t": "Leer police (Germany): shock call claims your partner caused a serious crash with several deaths and demands 45,000 to 85,000 euros in cash as bail - police never make such calls; hang up and ring your partner or 110"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "it",
-   "t": "Ancona municipal police (Italy): callers with invented officer names say you must come to the station to collect unspecified paperwork, apparently to empty the home for a burglary - ask for name and office, hang up and call the real command"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "jp",
-   "t": "Japan (fraudnavi): one 070 mobile number posed as Kanagawa, Kyoto and Nara prefectural police within about 35 minutes, citing a 'request for support' (応援要請), and hung up when recorded or asked for a callback number - call the police yourself"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "ru",
-   "t": "Russia (senator Sheikin via RIA): fake rental ads with an attractive price, extra photos and video; the 'landlord' cites many other applicants, asks for a small booking payment to take the ad down, then blocks you - never pay before viewing"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "ru",
-   "t": "Russia (RIA, quoting a Yandex security expert): fake invitations to children's New Year parties 'from the school' with a form that takes personal data, fake HR messages about a bonus or pay rise, and holiday greetings carrying an Android installer"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "it",
-   "t": "Gerenzano and Castiglione Olona (Varese, Italy): SMS posing as the town council says it urgently needs to speak to you and tells you to call a number - the councils say they did not send it; do not call, use the council's official number"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "jp",
-   "t": "Japan (fraudnavi): SMS from senders with random letters and digits says there is something you must be told and to call an 050 number urgently, asking for 'Matsunaga', 'Kawata' or similar, with no company name - do not call back"
+   "t": "New York State Police (USA, 21 December): callers posing as police or government officials threaten arrest on child-pornography or money-laundering charges and make you withdraw thousands of dollars to buy gift cards, then take the card details - police never ask for money to resolve charges"
   }
  ],
  "safePhrases": [
