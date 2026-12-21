@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-21T14:36",
+ "version": "2026-12-21T15:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1809,11 +1809,6 @@
   {
    "d": "2026-12-21",
    "c": "de",
-   "t": "Pforzheim/Enzkreis police (Germany, 21 December): 'quishing' - a letter that looks like it is from your house bank asks you to update your master data via a QR code that opens a fake bank site; later a caller posing as the bank has you confirm a push notification in the bank app to 'cancel' a debit - a company lost about 200,000 euros"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "de",
    "t": "Göttingen police (Osterode, Germany, 21 December): a 'security specialist' and a 'bank employee' phone saying your bank card must be checked, then a courier collects the card and PIN at your home, or they guide you to approve 'refunds' in online banking that are really transfers - hang up, block cards on 116 116"
   },
   {
@@ -2555,6 +2550,11 @@
    "d": "2026-12-21",
    "c": "au",
    "t": "Frost Chill Air (Australia/world, onlinethreatalerts, 21 December): ads for a 'zero-installation air conditioner and heater' on frostchill.net, frostchillair.au or frostchill-air.store sell a plain fan heater, bill in USD and ignore refunds - a rebrand of earlier dropshipping shops"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Maerkischer Kreis police (Balve, Germany, 21 December): fake firewood shop uses the name of a real firewood dealer on a convincing website, takes prepayment and never delivers - check the Impressum and look for warnings from other buyers before paying"
   }
  ],
  "safePhrases": [
