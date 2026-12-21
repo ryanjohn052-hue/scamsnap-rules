@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-21T19:30",
+ "version": "2026-12-21T20:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1808,16 +1808,6 @@
  "recent": [
   {
    "d": "2026-12-20",
-   "c": "at",
-   "t": "Salzburg police (Austria, via ORF): callers posing as criminal investigators, with a possibly spoofed number, say a burglar gang is active nearby and a break-in is imminent, and ask you to hand over cash, gold and jewellery for 'safekeeping' - hang up and call the police on 059133"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "ch",
-   "t": "Kantonspolizei Zurich / Cybercrimepolice (Switzerland, via Blick): fake Microsoft emails say you must accept new Exchange / Office Online terms or lose access to mail, contacts and calendar; the link uses a lookalike domain ('rnicrosoft') or a subdomain like microsoft.com.<other-domain> to steal your password"
-  },
-  {
-   "d": "2026-12-20",
    "c": "us",
    "t": "Troy police (Alabama, USA): a hijacked Facebook account posts several vehicles for sale and asks buyers to call a listed number for details or to pay a deposit - do not call, send money or give personal data; verify the seller first"
   },
@@ -2555,6 +2545,16 @@
    "d": "2026-12-21",
    "c": "at",
    "t": "Salzburg police (Austria, 21 December): fake online ads show a well-known celebrity supposedly profiting with a trading platform or trading software; after a 250-euro deposit the victim is pushed into further transfers to a German account - check platforms at fma.gv.at before investing"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "in",
+   "t": "Telangana police (India, 21 December): social-media ads for 'strangers' parties' promise singles aged 25-40 a life partner, collect registration and entry fees, send malicious links that drain bank accounts and may misuse photos for blackmail - avoid unverified organisers; report on 1930"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Maerkischer Kreis police (Menden, Germany, 21 December): a crying caller posing as your daughter says she injured a young woman in a car crash and must go to prison, then a man demands bail in cash, collected at the door - hang up and call your relative on the known number"
   }
  ],
  "safePhrases": [
