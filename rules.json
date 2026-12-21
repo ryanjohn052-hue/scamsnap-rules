@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-21T21:30",
+ "version": "2026-12-21T22:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1317,7 +1317,8 @@
   "einen antrag auf eine neue kreditkarte in ihrem namen erhalten",
   "put it in a shoebox and send it",
   "marriage card.apk",
-  "ваш ребенок выступал на празднике. вот запись"
+  "ваш ребенок выступал на празднике. вот запись",
+  "bei einer ausländischen diebesbande aufgefunden"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1807,6 +1808,146 @@
   "15797071918"
  ],
  "recent": [
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Rostock police (Teterow, Germany, 21 December): over 32 calls from anonymous numbers by a man 'acting on behalf of the police' who says your name was on a phone list found with a foreign theft gang, then asks about cash, valuables and personal circumstances - hang up and call 110 yourself"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "us",
+   "t": "Hopkinsville (Kentucky, USA, 21 December): callers posing as police, government officials or your bank use real-sounding names, badge numbers and spoofed caller ID to demand payment to avoid arrest, or tell you to withdraw or transfer money or hand cash to a courier, often by gift card, crypto or wire - hang up and call the agency yourself"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "gb",
+   "t": "Eurostar (UK/Europe, 21 December): after a breach at a third-party supplier app exposed names, emails, travel details and booking references, expect convincing emails, texts or calls about your journey asking for payment, passwords or personal details - do not click links or open attachments; contact Eurostar yourself"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "lk",
+   "t": "Sri Lanka Police (21 December): fake trading apps and websites, often aimed at the elderly, promise attractive returns and show fabricated balances; when you try to withdraw they demand more deposits or fees and never release the money - do not invest via apps from unverified links"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Coesfeld police (Luedinghausen, Germany, 21 December): a WhatsApp message from your child's apparently hacked account says they cannot pay right now and asks you to transfer money to a Spanish account, then asks for more - call your child on the known number before paying"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "ru",
+   "t": "Yekaterinburg (Russia, Uralweb, 21 December): a woman posing as the mother of your child's classmate, knowing your name and your son's name, says he posts dubious videos and sends a link to a fake TikTok video - do not open the link; check with the school or the parent yourself"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "in",
+   "t": "PIB Fact Check (India, 21 December): WhatsApp wedding invitations from unknown numbers or hacked contacts carry an Android installer such as 'Wedding Invitation.apk' or 'Marriage Card.apk' that steals messages, contacts, passwords and banking details - never install an APK from a chat; report on 1930"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Rheine police (Steinfurt, Germany, 21 December): a fake bank employee says an online-shop debit is pending on your joint account and he stopped it, then a second 'bank employee' comes to collect your debit cards and PINs 'to check for more debits' - hang up and call your bank yourself; banks never collect cards or PINs"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Moenchengladbach police (Germany, 21 December): pairs posing as city staff reading heating meters or as water-utility workers get into older people's homes; one keeps you talking or runs the water while the other searches cupboards - do not let unannounced strangers in, check ID by calling the utility, call 110"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Maerkischer Kreis police (Kierspe, Germany, 21 December): a man met on a dating platform chats intensively, says he is stuck in Africa and needs money to get out of trouble, and keeps asking for transfers instead of meeting - never send money to someone you have not met"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "us",
+   "t": "Amazon (USA, onlinethreatalerts, 21 December): robocalls or live callers say an item you bought was recalled for safety reasons and offer a refund on a lookalike site such as amzkpk.com or amazonwc.com to steal your login, bank details or device access - check recalls only in your Amazon account"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "au",
+   "t": "Frost Chill Air (Australia/world, onlinethreatalerts, 21 December): ads for a 'zero-installation air conditioner and heater' on frostchill.net, frostchillair.au or frostchill-air.store sell a plain fan heater, bill in USD and ignore refunds - a rebrand of earlier dropshipping shops"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Maerkischer Kreis police (Balve, Germany, 21 December): fake firewood shop uses the name of a real firewood dealer on a convincing website, takes prepayment and never delivers - check the Impressum and look for warnings from other buyers before paying"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Goettingen police (Osterode, Germany, 21 December): a caller posing as the bank's 'Spezialistin fuer Sicherheitsfragen' claims suspicious account activity, then either sends a courier to collect your debit card and PIN or talks you into approving transfers in online banking - end the call, block the card on 116 116 and call 110"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Pforzheim police (Enzkreis, Germany, 21 December): a letter looking like it is from the company's house bank asks to update master data via a QR code to a fake bank site; days later a fake bank employee says a suspicious debit is pending and has you confirm a push message in the bank's secure app 'to cancel it' - about 200,000 euros lost"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "at",
+   "t": "Upper Austria police (Ried, 21 December): fake buyers answer farmers' hay and straw ads on online sales platforms, inspect the goods and promise cash on pickup, but only a transport company comes and most of the money is never paid - hand over goods only after full payment"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "il",
+   "t": "Israel National Cyber Directorate (21 December, after a cyber incident at hotel systems; Dan, Fattal and Atlas guests): WhatsApp messages with your real hotel name, dates and booking number ask you to confirm the booking, pay or verify card details, threatening cancellation within 24 hours - contact the hotel yourself; report to 119"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "ae",
+   "t": "Abu Dhabi Police (21 December): social-media ads offer bike rentals and winter camps at attractive prices for Liwa International Festival visitors and ask for advance payment to confirm the reservation to unknown bank accounts, or for bank details - book only through official channels"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "us",
+   "t": "Franklin police (Ohio, USA, 21 December): doorknob hangers left at homes advertise medical alert buttons to collect personal information from older residents - use a reputable company and never give personal details to unsolicited sellers"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "at",
+   "t": "Austrian Finance Ministry (BMF, 21 December): rising SMS, email, messenger, phone and social-media messages and fake FinanzOnline sites pose as Austrian authorities with tax refunds, family benefits or climate-bonus payments and ask you to 'update your data' via a link, give passwords or bank details - log in only by typing finanzonline.bmf.gv.at yourself"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "at",
+   "t": "Upper Austria LKA (Wels and Wels-Land, 21 December): callers posing as police officers, doctors or prosecutors invent an emergency (a relative seriously ill, a traffic accident needing bail, burglars nearby), sometimes with a spoofed number, and send a courier for cash, gold or jewellery; SMS and calls also pose as the Finanzamt, a bank or the OeGK - hang up and check on 059133"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "gb",
+   "t": "Social Security Scotland (21 December): during Winter Heating Payment, Child and Pension Age Winter Heating Payment season, calls, texts and emails pose as officials and ask for personal or bank details or a payment - the agency never asks for these by text or email and never phones to take a payment; payments are automatic"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "at",
+   "t": "Salzburg police (Austria, 21 December): fake online ads show a well-known celebrity supposedly profiting with a trading platform or trading software; after a 250-euro deposit the victim is pushed into further transfers to a German account - check platforms at fma.gv.at before investing"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "in",
+   "t": "Telangana police (India, 21 December): social-media ads for 'strangers' parties' promise singles aged 25-40 a life partner, collect registration and entry fees, send malicious links that drain bank accounts and may misuse photos for blackmail - avoid unverified organisers; report on 1930"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Maerkischer Kreis police (Menden, Germany, 21 December): a crying caller posing as your daughter says she injured a young woman in a car crash and must go to prison, then a man demands bail in cash, collected at the door - hang up and call your relative on the known number"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "ru",
+   "t": "Moscow Region prosecutor's office (Russia, 21 December): messenger messages to parents say 'your child performed at the party, here is the recording' with a link disguised as a New Year matinee video that steals personal data - do not open it; check with the school or kindergarten"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "North Hesse police (Frielendorf, Germany, 21 December): a caller posing as a bank employee says your bank card must be replaced and announces a pickup person, who comes to the door during the call and takes the card and PIN - banks never collect cards; hang up and call 110"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Saalfeld police (Thuringia, Germany, 21 December): a man met on social media builds a romance over months, says he works on an oil rig and needs money, and takes tens of thousands of euros by transfer, cash and gift card codes while the promised meeting never happens"
+  },
   {
    "d": "2026-12-20",
    "c": "br",
@@ -2416,146 +2557,6 @@
    "d": "2026-12-19",
    "c": "jp",
    "t": "Japan (fraudnavi): SMS from senders with random letters and digits says there is something you must be told and to call an 050 number urgently, asking for 'Matsunaga', 'Kawata' or similar, with no company name - do not call back"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "tw",
-   "t": "Taitung police (Taiwan): investment groups on social media or chat use a fake trading app that says you won 10 newly listed shares and must quickly pay the subscription amount - real share draws never ask this in a private app; call 165"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "za",
-   "t": "SAFPS (South Africa): Facebook ads, WhatsApp, SMS and email offer guaranteed bursaries, scholarships or university places, even ones never applied for, and ask for an admin fee or ID data - check directly with the institution"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "gb",
-   "t": "Eurostar (UK/Europe, 21 December): after a breach at a third-party supplier app exposed names, emails, travel details and booking references, expect convincing emails, texts or calls about your journey asking for payment, passwords or personal details - do not click links or open attachments; contact Eurostar yourself"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "lk",
-   "t": "Sri Lanka Police (21 December): fake trading apps and websites, often aimed at the elderly, promise attractive returns and show fabricated balances; when you try to withdraw they demand more deposits or fees and never release the money - do not invest via apps from unverified links"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "Coesfeld police (Luedinghausen, Germany, 21 December): a WhatsApp message from your child's apparently hacked account says they cannot pay right now and asks you to transfer money to a Spanish account, then asks for more - call your child on the known number before paying"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "ru",
-   "t": "Yekaterinburg (Russia, Uralweb, 21 December): a woman posing as the mother of your child's classmate, knowing your name and your son's name, says he posts dubious videos and sends a link to a fake TikTok video - do not open the link; check with the school or the parent yourself"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "in",
-   "t": "PIB Fact Check (India, 21 December): WhatsApp wedding invitations from unknown numbers or hacked contacts carry an Android installer such as 'Wedding Invitation.apk' or 'Marriage Card.apk' that steals messages, contacts, passwords and banking details - never install an APK from a chat; report on 1930"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "Rheine police (Steinfurt, Germany, 21 December): a fake bank employee says an online-shop debit is pending on your joint account and he stopped it, then a second 'bank employee' comes to collect your debit cards and PINs 'to check for more debits' - hang up and call your bank yourself; banks never collect cards or PINs"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "Moenchengladbach police (Germany, 21 December): pairs posing as city staff reading heating meters or as water-utility workers get into older people's homes; one keeps you talking or runs the water while the other searches cupboards - do not let unannounced strangers in, check ID by calling the utility, call 110"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "Maerkischer Kreis police (Kierspe, Germany, 21 December): a man met on a dating platform chats intensively, says he is stuck in Africa and needs money to get out of trouble, and keeps asking for transfers instead of meeting - never send money to someone you have not met"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "us",
-   "t": "Amazon (USA, onlinethreatalerts, 21 December): robocalls or live callers say an item you bought was recalled for safety reasons and offer a refund on a lookalike site such as amzkpk.com or amazonwc.com to steal your login, bank details or device access - check recalls only in your Amazon account"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "au",
-   "t": "Frost Chill Air (Australia/world, onlinethreatalerts, 21 December): ads for a 'zero-installation air conditioner and heater' on frostchill.net, frostchillair.au or frostchill-air.store sell a plain fan heater, bill in USD and ignore refunds - a rebrand of earlier dropshipping shops"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "Maerkischer Kreis police (Balve, Germany, 21 December): fake firewood shop uses the name of a real firewood dealer on a convincing website, takes prepayment and never delivers - check the Impressum and look for warnings from other buyers before paying"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "Goettingen police (Osterode, Germany, 21 December): a caller posing as the bank's 'Spezialistin fuer Sicherheitsfragen' claims suspicious account activity, then either sends a courier to collect your debit card and PIN or talks you into approving transfers in online banking - end the call, block the card on 116 116 and call 110"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "Pforzheim police (Enzkreis, Germany, 21 December): a letter looking like it is from the company's house bank asks to update master data via a QR code to a fake bank site; days later a fake bank employee says a suspicious debit is pending and has you confirm a push message in the bank's secure app 'to cancel it' - about 200,000 euros lost"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "at",
-   "t": "Upper Austria police (Ried, 21 December): fake buyers answer farmers' hay and straw ads on online sales platforms, inspect the goods and promise cash on pickup, but only a transport company comes and most of the money is never paid - hand over goods only after full payment"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "il",
-   "t": "Israel National Cyber Directorate (21 December, after a cyber incident at hotel systems; Dan, Fattal and Atlas guests): WhatsApp messages with your real hotel name, dates and booking number ask you to confirm the booking, pay or verify card details, threatening cancellation within 24 hours - contact the hotel yourself; report to 119"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "ae",
-   "t": "Abu Dhabi Police (21 December): social-media ads offer bike rentals and winter camps at attractive prices for Liwa International Festival visitors and ask for advance payment to confirm the reservation to unknown bank accounts, or for bank details - book only through official channels"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "us",
-   "t": "Franklin police (Ohio, USA, 21 December): doorknob hangers left at homes advertise medical alert buttons to collect personal information from older residents - use a reputable company and never give personal details to unsolicited sellers"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "at",
-   "t": "Austrian Finance Ministry (BMF, 21 December): rising SMS, email, messenger, phone and social-media messages and fake FinanzOnline sites pose as Austrian authorities with tax refunds, family benefits or climate-bonus payments and ask you to 'update your data' via a link, give passwords or bank details - log in only by typing finanzonline.bmf.gv.at yourself"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "at",
-   "t": "Upper Austria LKA (Wels and Wels-Land, 21 December): callers posing as police officers, doctors or prosecutors invent an emergency (a relative seriously ill, a traffic accident needing bail, burglars nearby), sometimes with a spoofed number, and send a courier for cash, gold or jewellery; SMS and calls also pose as the Finanzamt, a bank or the OeGK - hang up and check on 059133"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "gb",
-   "t": "Social Security Scotland (21 December): during Winter Heating Payment, Child and Pension Age Winter Heating Payment season, calls, texts and emails pose as officials and ask for personal or bank details or a payment - the agency never asks for these by text or email and never phones to take a payment; payments are automatic"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "at",
-   "t": "Salzburg police (Austria, 21 December): fake online ads show a well-known celebrity supposedly profiting with a trading platform or trading software; after a 250-euro deposit the victim is pushed into further transfers to a German account - check platforms at fma.gv.at before investing"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "in",
-   "t": "Telangana police (India, 21 December): social-media ads for 'strangers' parties' promise singles aged 25-40 a life partner, collect registration and entry fees, send malicious links that drain bank accounts and may misuse photos for blackmail - avoid unverified organisers; report on 1930"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "Maerkischer Kreis police (Menden, Germany, 21 December): a crying caller posing as your daughter says she injured a young woman in a car crash and must go to prison, then a man demands bail in cash, collected at the door - hang up and call your relative on the known number"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "ru",
-   "t": "Moscow Region prosecutor's office (Russia, 21 December): messenger messages to parents say 'your child performed at the party, here is the recording' with a link disguised as a New Year matinee video that steals personal data - do not open it; check with the school or kindergarten"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "North Hesse police (Frielendorf, Germany, 21 December): a caller posing as a bank employee says your bank card must be replaced and announces a pickup person, who comes to the door during the call and takes the card and PIN - banks never collect cards; hang up and call 110"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "Saalfeld police (Thuringia, Germany, 21 December): a man met on social media builds a romance over months, says he works on an oil rig and needs money, and takes tens of thousands of euros by transfer, cash and gift card codes while the promised meeting never happens"
   }
  ],
  "safePhrases": [
