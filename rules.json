@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-21T05:26",
+ "version": "2026-12-21T07:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1798,6 +1798,11 @@
  "recent": [
   {
    "d": "2026-12-21",
+   "c": "my",
+   "t": "Kuala Terengganu (Malaysia, The Star): a caller posing as an insurance officer says your details were used for fraudulent medical insurance claims, then a fake police officer accuses you of money laundering and says you must transfer money to clear your name - police never ask for transfers"
+  },
+  {
+   "d": "2026-12-21",
    "c": "ru",
    "t": "Russian Interior Ministry (via RIA/News.ru, 21 December): callers posing as police say your purchases at big stores such as Auchan or Lemana PRO make you a suspect in financing the Ukrainian armed forces, then tell you to move money to a 'safe' or 'special' account or hand cash to a 'courier' from Rosfinmonitoring or the FSB - hang up and call the agency yourself"
   },
@@ -2540,11 +2545,6 @@
    "d": "2026-12-19",
    "c": "in",
    "t": "Delhi police (India): a fake social media page offered helicopter bookings for Ayodhya and Gulmarg and took advance payments for trips that did not exist (Rs 5.88 lakh lost)"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "jp",
-   "t": "Japan (fraudnavi): SMS claims a transfer is waiting because you registered for a 'PayPay Rakuten partner mobile', or that you have a new message; links (t6-nox.fun, k7-mov.fun) open the site 'uco' (vul-kp.biz) promising 50 million yen and asking you to save the number and reply - do not"
   }
  ],
  "safePhrases": [
