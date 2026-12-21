@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-21T07:26",
+ "version": "2026-12-21T08:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1798,6 +1798,16 @@
  "recent": [
   {
    "d": "2026-12-21",
+   "c": "in",
+   "t": "Telangana police (India): social media ads for New Year 'strangers' parties' promise singles aged 25-40 a life partner, take registration or entry fees, send links that steal banking logins, and misuse the photos and details collected for blackmail - report on 1930"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "de",
+   "t": "Geretsried (Bavaria, Germany, Radio Oberland): a woman phoning as an insurance company employee tries to get your bank account details - police advise never giving bank data on such calls; hang up and call your insurer yourself"
+  },
+  {
+   "d": "2026-12-21",
    "c": "my",
    "t": "Kuala Terengganu (Malaysia, The Star): a caller posing as an insurance officer says your details were used for fraudulent medical insurance claims, then a fake police officer accuses you of money laundering and says you must transfer money to clear your name - police never ask for transfers"
   },
@@ -2535,16 +2545,6 @@
    "d": "2026-12-19",
    "c": "de",
    "t": "Suedosthessen police (Germany): over 50 hijacked WhatsApp accounts in two weeks - a contact's message links to a fake contest or vote that wants your phone number and code or a QR scan, then the thieves ask your family for money, e.g. 1,200 euros to a foreign account"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "us",
-   "t": "Tipp City police (Ohio, USA): fake texts and emails about holiday parcels claim a delivery problem and ask for an extra fee or a click on a link to reschedule - check only on the shop's or carrier's official site"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "in",
-   "t": "Delhi police (India): a fake social media page offered helicopter bookings for Ayodhya and Gulmarg and took advance payments for trips that did not exist (Rs 5.88 lakh lost)"
   }
  ],
  "safePhrases": [
