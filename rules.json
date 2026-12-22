@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "version": "2026-12-22T10:55",
+  "version": "2026-12-22T11:40",
   "words": {
     "ORGS": [
       "abn amro",
@@ -1325,7 +1325,8 @@
     "10,000 for every sri lankan",
     "rs. 10,000 to every sri lankan",
     "выступал на новогоднем утреннике, вот запись",
-    "a traffic offence has been logged against your vehicle. kindly review the details before further action"
+    "a traffic offence has been logged against your vehicle. kindly review the details before further action",
+    "ihr diesjähriger klimabonus ist nun für sie erhältlich"
   ],
   "badHosts": [
     "platformbyfb.com",
@@ -1745,7 +1746,8 @@
     "amazonwc.com",
     "frostchill.net",
     "frostchillair.au",
-    "frostchill-air.store"
+    "frostchill-air.store",
+    "klimabonus-web.com"
   ],
   "shorteners": [],
   "badPhones": [
@@ -1816,31 +1818,6 @@
     "16782731637"
   ],
   "recent": [
-    {
-      "d": "2026-12-19",
-      "c": "de",
-      "t": "Germany (severint.net): email from 'Reinhard Funkel' says 'Zone 3' covers allocations recorded by a deadline and pushes you to click 'Hauptaktion', without saying what is allocated; links go to baixakifilmes.org"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "jp",
-      "t": "Japan (fraudnavi): email posing as eOrico, '【eオリコ】銀行振込支払い内容確認のご案内', asks you to check a bank transfer payment; the link shows orico.co.jp but opens bridge.wfclqb.store - do not enter card or login data"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "de",
-      "t": "Plochingen (Esslingen, Germany): callers posing as police phone repeatedly, say burglars are active nearby and valuables must be secured; a fake officer then comes into the home for the cash - hang up and dial 110"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "it",
-      "t": "Rieti municipal police (Italy): SMS in the town council's name claims an urgent communication and asks you to call back a number that is not the council's - do not call, use only the contacts on its official website"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "it",
-      "t": "Rome (Italy): caller posing as a carabiniere says your jewellery must be checked over a jewellery-shop robbery and has you prepare cash and valuables for a man who comes to your home - hang up and call 112"
-    },
     {
       "d": "2026-12-19",
       "c": "in",
@@ -2565,6 +2542,31 @@
       "d": "2026-12-22",
       "c": "de",
       "t": "Neubrandenburg police (Mecklenburg-Vorpommern, Germany, 22 December): fake police officers phone and claim criminals can locate banknotes by their silver stripe, then tell you to move your cash into a cooking pot for 'police' to collect - real police never ask you to fetch cash or valuables"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "at",
+      "t": "Watchlist Internet (Austria, 21 December): SMS from an Austrian number says this year's 400-euro Klimabonus is available and to confirm your data by 22.12.26 at klimabonus-web.com, a phishing site that takes personal data and online-banking logins - there is no such payout by SMS"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "jp",
+      "t": "Kuroishi police (Aomori, Japan, 22 December): a dating-app contact invites you to run an online shop, has you pay for 'stock', then demands taxes and fees before you can withdraw sales - a man lost 5.6 million yen; never pay to withdraw money"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "vn",
+      "t": "Vietnam (Viet Nam News / VOV, 22 December): year-end fake job ads on Facebook, TikTok, Zalo and Telegram pose as big companies and ask for deposits, training or equipment fees, or 'online collaborator' tasks with small first payouts, or to rent out your bank account - never pay to get a job or share OTP codes"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "gb",
+      "t": "Which? (UK, 21 December): email posing as Sainsbury's asks for customer feedback, then a copycat site offers a gift after four questions and asks a 99p payment with personal and card details - it is a subscription/card-theft trap"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "gb",
+      "t": "Which? (UK, 21 December): WhatsApp messages about your upcoming Premier Inn stay quote real booking details and even your home address to ask for payment or card details - contact the hotel only through its official app or website"
     }
   ],
   "safePhrases": [
