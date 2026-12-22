@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-22T16:45",
+ "version": "2026-12-22T17:00",
  "words": {
   "ORGS": [
    "abn amro",
@@ -3079,6 +3079,30 @@
     "he": "רשויות לא שולחות SMS עם קישור כדי לשלם קנס, \"להסדיר חוב\" או לקבל החזר. היכנסו רק דרך האתר הרשמי.",
     "en": "Authorities never text a link to pay a fine, settle a debt or claim a refund. Only use the official website.",
     "fr": "Les administrations n'envoient jamais de lien par SMS pour payer une amende, régulariser une dette ou obtenir un remboursement. Passez uniquement par le site officiel."
+   }
+  },
+  {
+   "id": "x-he-points-buyer",
+   "points": 3,
+   "words": [
+    "בכרטיס האשראי יפוגו הלילה",
+    "בכרטיס האשראי עומדות לפוג הלילה",
+    "כבר שילמתי דרך העברה מאובטחת",
+    "רק תאשר את הקבלה בקישור",
+    "נציג אבטחה של גוגל יתקשר",
+    "בתיק הפנסיוני שלך אותרו כספים",
+    "פתחתי קבוצה רק למפוני",
+    "זוגות נעליים, חולצות ומסיכות חינם"
+   ],
+   "label": {
+    "he": "ניסוח מוכר של הונאה: נקודות שפגות, קונה מזויף, \"נציג אבטחה\" או כספים שאותרו",
+    "en": "Known scam wording: expiring points, fake buyer, \"security agent\" or found money",
+    "ru": "Известная мошенническая формулировка: сгорающие баллы, фальшивый покупатель, «служба безопасности»",
+    "ar": "صياغة احتيال معروفة: نقاط تنتهي، مشترٍ مزيف، «موظف أمن» أو أموال تم العثور عليها"
+   },
+   "detail": {
+    "he": "חברות האשראי לא שולחות קישור כדי \"לממש נקודות הלילה\", קונה אמיתי לא מבקש לאשר תשלום בקישור, וגוגל או קרן פנסיה לא מתקשרים או שולחים קישור למשיכת כסף. בדקו רק דרך האפליקציה או האתר הרשמי.",
+    "en": "Card companies never text a link to \"use your points tonight\", real buyers never ask you to confirm a payment by link, and Google or pension funds never call or text a link to withdraw money. Check only in the official app or site."
    }
   }
  ],
