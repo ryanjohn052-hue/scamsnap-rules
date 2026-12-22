@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "version": "2026-12-22T03:26",
+  "version": "2026-12-22T04:25",
   "words": {
     "ORGS": [
       "abn amro",
@@ -1811,11 +1811,6 @@
   "recent": [
     {
       "d": "2026-12-19",
-      "c": "ph",
-      "t": "Baguio police (Philippines): holiday romance scams - an online partner claims a broken camera to avoid video calls, moves you to another messaging app, then invents emergencies and asks for money"
-    },
-    {
-      "d": "2026-12-19",
       "c": "it",
       "t": "Civo (Sondrio, Italy): SMS posing as the town council urgently asks you to call back a number starting +39 893; the mayor says it is not the council's number - do not call, delete the message"
     },
@@ -2558,6 +2553,11 @@
       "d": "2026-12-22",
       "c": "ru",
       "t": "Russia (RIA/Izvestia, 22 December): sellers offer paid subscriptions or 'verified' accounts for an 'uncensored' version of the Claude AI assistant, or guides to bypass restrictions, but deliver malware or phishing pages that steal passwords, browser sessions and crypto wallets - use only the official service"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "it",
+      "t": "Corecom Veneto (Verona, Italy, 22 December): WhatsApp, SMS or email messages quote your real restaurant reservation date and time, stolen from booking platforms, and ask for a 200-euro deposit 'deducted from the bill' within an hour via a cloned payment page that steals card details - often from Mexican-prefix numbers; call the restaurant yourself"
     }
   ],
   "safePhrases": [
