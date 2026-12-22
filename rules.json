@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "version": "2026-12-22T13:35",
+  "version": "2026-12-22T14:27",
   "words": {
     "ORGS": [
       "abn amro",
@@ -1820,21 +1820,6 @@
   "recent": [
     {
       "d": "2026-12-19",
-      "c": "gr",
-      "t": "Greece: callers posing as police cybercrime officers already know your name, father's name and tax number, say your stolen details were used to buy bitcoin and that you made a profit of 0.9615 bitcoin - hang up and report it"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "eg",
-      "t": "Egypt (security expert via Cairo Mubasher): WhatsApp and social media messages posing as InstaPay tell pensioners they won a 200-pound gift or had money withdrawn; the link opens a fake app page that takes their details and empties the account"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "vn",
-      "t": "Son La police (Vietnam): callers pose as the delivery driver who really brought you an earlier parcel, then talk you through steps involving your bank account and empty it; 29 suspects held, thousands of victims"
-    },
-    {
-      "d": "2026-12-19",
       "c": "jp",
       "t": "Japan (fraudnavi): email posing as Amazon says 'お荷物の配達が完了しておりません' (your parcel was not delivered) and sends you to bhpwvul.com to arrange redelivery - check orders only in the Amazon app"
     },
@@ -2567,6 +2552,21 @@
       "d": "2026-12-22",
       "c": "de",
       "t": "Upper Franconia police (Bayreuth, Germany, 22 December): a caller claiming to be a police officer from Spain says burglars still at large carried a note with your address and has you fetch gold coins or valuables from your bank safe-deposit box and hand them to a 'police officer' - real police never collect valuables; hang up and call 110"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "ch",
+      "t": "Uri cantonal police (Altdorf, Switzerland, 22 December): a caller posing as bank staff asks about a supposed transaction, says your money is no longer safe at the bank and has you withdraw a five-figure sum and hand it to a 'contact man' - banks never ask you to withdraw cash for a courier; a courier was arrested"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "de",
+      "t": "Aalen police (Schorndorf, Rems-Murr, Germany, 21 December): a caller posing as the Deutsche Bundesbank says a five-figure loan was taken out in your name and must be repaid quickly; a fake Sparkasse employee then 'confirms' it and cash is handed to collectors - hang up and call 110"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "lk",
+      "t": "Sri Lanka Police (21 December): fake trading apps and websites target elderly people with small investments and fabricated balances, then demand more deposits or fees before any withdrawal - the money is never released; never pay to withdraw"
     }
   ],
   "safePhrases": [
