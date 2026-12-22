@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "version": "2026-12-22T04:25",
+  "version": "2026-12-22T05:40",
   "words": {
     "ORGS": [
       "abn amro",
@@ -1811,16 +1811,6 @@
   "recent": [
     {
       "d": "2026-12-19",
-      "c": "it",
-      "t": "Civo (Sondrio, Italy): SMS posing as the town council urgently asks you to call back a number starting +39 893; the mayor says it is not the council's number - do not call, delete the message"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "jp",
-      "t": "Japan (fraudnavi): caller from a 090 mobile number poses as a police station and asks if you can come in by 18:00; another report says the same number posed as the communications ministry - hang up and call the police station yourself"
-    },
-    {
-      "d": "2026-12-19",
       "c": "us",
       "t": "Caldwell County Sheriff (North Carolina, USA): call shows your husband's real number (spoofed); the caller says a gun is held to his head and demands money at once - never pay, hang up and call your relative yourself"
     },
@@ -2558,6 +2548,16 @@
       "d": "2026-12-22",
       "c": "it",
       "t": "Corecom Veneto (Verona, Italy, 22 December): WhatsApp, SMS or email messages quote your real restaurant reservation date and time, stolen from booking platforms, and ask for a 200-euro deposit 'deducted from the bill' within an hour via a cloned payment page that steals card details - often from Mexican-prefix numbers; call the restaurant yourself"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "nz",
+      "t": "NZ Police (Operation Roadblock, 22 December): callers posing as your bank's fraud team get your online banking login and move the money out through mule accounts - hang up and call your bank on the number on your card"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "in",
+      "t": "Delhi Police (India, 22 December): a pan-India cyber-fraud racket offers fake CNG fuel pump dealerships online and takes money from applicants - verify dealership offers only with the official gas company"
     }
   ],
   "safePhrases": [
