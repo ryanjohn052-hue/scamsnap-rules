@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-22T17:45",
+ "version": "2026-12-22T17:50",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1326,7 +1326,9 @@
   "rs. 10,000 to every sri lankan",
   "выступал на новогоднем утреннике, вот запись",
   "a traffic offence has been logged against your vehicle. kindly review the details before further action",
-  "ihr diesjähriger klimabonus ist nun für sie erhältlich"
+  "ihr diesjähriger klimabonus ist nun für sie erhältlich",
+  "by december 4th to verify your order or delivery information",
+  "x8 violent turbo fan"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1747,7 +1749,9 @@
   "frostchill.net",
   "frostchillair.au",
   "frostchill-air.store",
-  "klimabonus-web.com"
+  "klimabonus-web.com",
+  "fedexpfl.com",
+  "fedexkhp.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1818,36 +1822,6 @@
   "16782731637"
  ],
  "recent": [
-  {
-   "d": "2026-12-19",
-   "c": "jp",
-   "t": "Japan (fraudnavi): one 070 mobile number posed as Kanagawa, Kyoto and Nara prefectural police within about 35 minutes, citing a 'request for support' (応援要請), and hung up when recorded or asked for a callback number - call the police yourself"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "ru",
-   "t": "Russia (senator Sheikin via RIA): fake rental ads with an attractive price, extra photos and video; the 'landlord' cites many other applicants, asks for a small booking payment to take the ad down, then blocks you - never pay before viewing"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "ru",
-   "t": "Russia (RIA, quoting a Yandex security expert): fake invitations to children's New Year parties 'from the school' with a form that takes personal data, fake HR messages about a bonus or pay rise, and holiday greetings carrying an Android installer"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "it",
-   "t": "Gerenzano and Castiglione Olona (Varese, Italy): SMS posing as the town council says it urgently needs to speak to you and tells you to call a number - the councils say they did not send it; do not call, use the council's official number"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "jp",
-   "t": "Japan (fraudnavi): SMS from senders with random letters and digits says there is something you must be told and to call an 050 number urgently, asking for 'Matsunaga', 'Kawata' or similar, with no company name - do not call back"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "br",
-   "t": "Sao Jose do Rio Preto (Brazil): a WhatsApp account with the photo of your former lawyer says court compensation is due, then a fake judge in a video 'hearing' says your accounts are restricted and has you send Pix transfers or use a relative's bank account - call the lawyer on the number you already have"
-  },
   {
    "d": "2026-12-20",
    "c": "au",
@@ -2567,6 +2541,36 @@
    "d": "2026-12-22",
    "c": "co",
    "t": "Bogota police (Colombia, 22 December): a fake social-media job offer to work as a waitress at a Christmas novena lured a young woman into a taxi, where she was kidnapped and held for ransom - verify any job offer and never go alone to an unknown address"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "de",
+   "t": "Rottweil police (Schramberg, Germany, 22 December): a caller posing as a police officer says a burglary series is under way nearby and police must secure your valuables; a man then comes to the door and takes cash and jewellery - real police never collect valuables; hang up and call 110"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "us",
+   "t": "FedEx (USA, onlinethreatalerts, 22 December): voicemails and texts say to visit fedexpfl.com or fedexkhp.com 'by December 4th to verify your order or delivery information' or the parcel returns to sender, then ask for card payment or ID - check tracking only on fedex.com"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "world",
+   "t": "Online ads (onlinethreatalerts, 22 December): AI-edited videos and fake news advertorials sell 'thermal' 5000W handheld snow blowers under rotating brand names (FrostBlaze, SnowBlowX and others); buyers get a cheap mini-fan and no refund"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "my",
+   "t": "Muar police (Johor, Malaysia, 22 December): callers posing as NFCC officials, police and the National Audit Department say your personal data was used for money laundering and get your ATM card and online banking details 'for the investigation' - a retiree lost RM138,000"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "lb",
+   "t": "Lebanon Internal Security Forces (22 December): fake text messages ask you to pay a fine for illegal parking via a link - do not pay through SMS links"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "us",
+   "t": "Cherokee County Sheriff (North Carolina, USA, 22 December): renewed wave of calls saying you missed jury duty or have an arrest warrant and must pay now - officials never demand payment by phone; hang up"
   }
  ],
  "safePhrases": [
