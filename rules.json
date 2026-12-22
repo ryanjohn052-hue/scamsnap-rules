@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-22T19:35",
+ "version": "2026-12-22T20:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1825,16 +1825,6 @@
  "recent": [
   {
    "d": "2026-12-20",
-   "c": "us",
-   "t": "FedEx (USA, onlinethreatalerts): texts, calls and voicemails about an unsuccessful delivery attempt tell you to visit fedexphl.com, fedexkhr.com, fedexdkq.com or fedexdkw.com by a deadline to 'verify your order or delivery information' - the real site is fedex.com"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "us",
-   "t": "Amazon (USA, onlinethreatalerts): a message from the 'Amazon safety team' says an item you bought is recalled over safety concerns and offers a full refund at amzkdq.com - check recalls only in your Amazon account"
-  },
-  {
-   "d": "2026-12-20",
    "c": "in",
    "t": "Nagaland (India, The Open Press): a caller posing as a parcel courier got the state police chief to use a code, then took over his WhatsApp, diverted his calls and SMS and asked his contacts for money - never dial or enter a code given by a courier caller"
   },
@@ -2572,6 +2562,16 @@
    "d": "2026-12-22",
    "c": "gb",
    "t": "Avon and Somerset Police (Bristol, UK, 22 December): buyers who answer Facebook and other online sale ads pay for phones and other items in person with counterfeit 20-pound notes - take payment by online banking and check notes' security features"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "de",
+   "t": "Heilbronn police (Neckar-Odenwald-Kreis, Germany, 22 December): fake donation collectors outside supermarkets, claiming to collect for disabled people or pretending to be deaf, refuse cash and push card payment on a portable terminal, say it failed and have you re-enter the PIN - up to 2,500 euros debited; check the amount shown, donate only to known organisations"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "de",
+   "t": "Nordhessen police (Wehretal, Germany, 22 December): a man in a supermarket car park collects 'donations for blind and deaf-mute people', refuses a 5-euro note, enters the amount on his own card reader and says the payment failed - nearly 1,900 euros were debited"
   }
  ],
  "safePhrases": [
