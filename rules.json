@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-22T21:35",
+ "version": "2026-12-22T23:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1329,7 +1329,8 @@
   "ihr diesjähriger klimabonus ist nun für sie erhältlich",
   "by december 4th to verify your order or delivery information",
   "x8 violent turbo fan",
-  "innerhalb kürzester zeit hohe gewinne erzielen - und das alles ohne risiko"
+  "innerhalb kürzester zeit hohe gewinne erzielen - und das alles ohne risiko",
+  "letzte erinnerung: zugang zur ing app wird gesperrt"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1823,21 +1824,6 @@
   "16782731637"
  ],
  "recent": [
-  {
-   "d": "2026-12-20",
-   "c": "es",
-   "t": "Spain (Atalayar, law firm warning before the 22 December draw): 'participacion fantasma' - a hijacked WhatsApp account of a friend, relative or colleague says they already have the Christmas lottery ticket and asks for about 5 euros by Bizum to 'this number' - phone the person before you pay"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "it",
-   "t": "Grottaferrata (Rome, Italy): a caller posing as a carabiniere tells an elderly couple their car was used in a jewellery-shop robbery, their gold must be checked at once and a 'delegate' will collect all valuables - hang up and call 112 yourself"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "il",
-   "t": "Israel (br7news, National Cyber Directorate warning, first issued 7 December and still circulating): SMS under the sender name 'GOV IL', landing in the same thread as real login codes, demands 250 shekels for an unpaid traffic fine; the link copies the government portal and asks for ID, car number, card with CVV and a one-time code - check fines only by typing gov.il yourself"
-  },
   {
    "d": "2026-12-20",
    "c": "at",
@@ -2567,6 +2553,26 @@
    "d": "2026-12-22",
    "c": "de",
    "t": "Heinsberg police (Germany, 22 December): callers posing as bank staff report a 'security gap' and get remote access to your computer, or say someone is about to debit your account and have you transfer the money to another account 'for protection' with a promised refund next day - banks never ask this; hang up and call your bank"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "de",
+   "t": "Verbraucherzentrale Phishing-Radar (Germany, 22 December): emails posing as ING with subject 'Letzte Erinnerung: Zugang zur ING App wird gesperrt' say the 'ING Banking to go' login will stop working and push a 'Jetzt einloggen' button to a fake login page - open the ING app or website yourself"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "de",
+   "t": "Verbraucherzentrale / netz-trends (Germany, 21-22 December): emails posing as PayPal say your account details are outdated, threaten suspension within 24 hours and push a 'Zum Sicherheitscheck' button to a fake login page - log in only via paypal.com or the app"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "de",
+   "t": "Kitzingen police (Wiesentheid, Bavaria, Germany, 22 December): a fake donation collector outside a supermarket, appearing deaf and mute with a handwritten appeal, takes a card 'donation' of 5 euros on his own card reader - about 1,500 euros were debited; check the amount on the terminal, never hand over your card or PIN"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "ca",
+   "t": "Vancouver police (Canada, 22 December): 'blessing' scam - strangers approach older people on the street, claim bad luck threatens their family and offer a blessing if they bring cash and jewellery in a bag; the valuables are secretly swapped for worthless items - one woman lost over 100,000 dollars; never hand valuables to strangers"
   }
  ],
  "safePhrases": [
