@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-22T20:30",
+ "version": "2026-12-22T21:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1825,36 +1825,6 @@
  "recent": [
   {
    "d": "2026-12-20",
-   "c": "in",
-   "t": "Nagaland (India, The Open Press): a caller posing as a parcel courier got the state police chief to use a code, then took over his WhatsApp, diverted his calls and SMS and asked his contacts for money - never dial or enter a code given by a courier caller"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "it",
-   "t": "Bologna area (Italy): a caller posing as a judge told an 82-year-old woman her son had caused a road accident and sent her to a church to hand over cash to clear him - hang up, call your relative and 112"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "mx",
-   "t": "Mexico (Infobae; Aguascalientes cyber police): WhatsApp messages using President Sheinbaum's name, still circulating, promise a 2,000-peso Christmas gift for all Mexicans and say 'Yo ya recibi el mio'; the link (qxhvm.buzz) steals personal data, codes and bank details - do not open or forward it"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "ar",
-   "t": "WhatsApp (Argentina, Diario Neuquino): posts on TikTok and Facebook offer exclusive sticker packs with sound, then a fake support person asks for the six-digit SMS code to take over your account, or a link installs an APK - never share the code"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "np",
-   "t": "Kathmandu police (Nepal): a seller advertising very cheap goods takes an advance payment, says the money never arrived and asks you to share your screen on WhatsApp, then reads the one-time code and enters your account - never share your screen or a code"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "us",
-   "t": "FBI (USA): people who lost money in a holiday scam are contacted again by a 'recovery' service that promises to get it back for an upfront fee - never pay to recover lost money, call your bank and report at ic3.gov"
-  },
-  {
-   "d": "2026-12-20",
    "c": "es",
    "t": "Spain (Atalayar, law firm warning before the 22 December draw): 'participacion fantasma' - a hijacked WhatsApp account of a friend, relative or colleague says they already have the Christmas lottery ticket and asks for about 5 euros by Bizum to 'this number' - phone the person before you pay"
   },
@@ -2572,6 +2542,31 @@
    "d": "2026-12-22",
    "c": "de",
    "t": "Nordhessen police (Wehretal, Germany, 22 December): a man in a supermarket car park collects 'donations for blind and deaf-mute people', refuses a 5-euro note, enters the amount on his own card reader and says the payment failed - nearly 1,900 euros were debited"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "us",
+   "t": "Tulsa police (Oklahoma, USA, 22 December): emails posing as the City of Tulsa 'planning commission' or 'planning office', sometimes using real employees' names, send invoices to businesses and ask them to wire thousands of dollars - the city never requests funds this way; verify by calling the city directly"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "us",
+   "t": "Horry County officials (South Carolina, USA, 22 December): emails posing as county planning and zoning staff use real public details of land-use applicants and send fake invoices asking them to wire thousands of dollars for an 'approval fee' - the county charges no such fee"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "us",
+   "t": "Tennessee Commerce & Insurance and Attorney General (USA, 22 December): scammers use AI and stolen licence records, seals and signatures of real accountants, architects and engineers to advertise freelance services with their own phone numbers and emails, then demand wire or crypto payment - check the state licence search and meet in person"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "us",
+   "t": "Cortland police (New York, USA, 22 December): fake rental listings on Facebook Marketplace and other sites use photos of real homes; a fake landlord who won't meet asks for application fees or deposits via Cash App, Chime or crypto before any viewing - tour the property and verify the owner first"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "de",
+   "t": "Heinsberg police (Germany, 22 December): callers posing as bank staff report a 'security gap' and get remote access to your computer, or say someone is about to debit your account and have you transfer the money to another account 'for protection' with a promised refund next day - banks never ask this; hang up and call your bank"
   }
  ],
  "safePhrases": [
