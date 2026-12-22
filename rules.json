@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-22T17:50",
+ "version": "2026-12-22T18:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1824,16 +1824,6 @@
  "recent": [
   {
    "d": "2026-12-20",
-   "c": "au",
-   "t": "Team Global Express (Australia/New Zealand, onlinethreatalerts): SMS says a courier could not deliver because the label has no house number and the parcel goes back by 12pm tomorrow unless you open a link on an eu.cc address or reply 'Y' - do not reply or tap, use teamglobalexp.com that you type yourself"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "us",
-   "t": "Palm Beach police (Florida, USA): emails, invoices and payment requests falsely claim to come from the town's Planning, Zoning & Building department - check the sender's full address, not just the display name, and contact the department through the town website before paying"
-  },
-  {
-   "d": "2026-12-20",
    "c": "it",
    "t": "Brenna (Como, Italy): callers using voices like a grandson and daughter-in-law, possibly AI-cloned, say a relative is tied to a robbery; the husband is sent to wait at a station while a fake carabiniere collects gold and cash from the wife - hang up and call 112 and your relative"
   },
@@ -2571,6 +2561,16 @@
    "d": "2026-12-22",
    "c": "us",
    "t": "Cherokee County Sheriff (North Carolina, USA, 22 December): renewed wave of calls saying you missed jury duty or have an arrest warrant and must pay now - officials never demand payment by phone; hang up"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "de",
+   "t": "Neubrandenburg police (Mecklenburg-Vorpommern, Germany, 22 December): callers posing as police say an arrested foreign gang has devices that locate cash by 'silver stripes' on banknotes and use drones, tell you to put your cash in a cooking pot and have police collect it with a 'codeword' - police never ask you to fetch cash; hang up and call 110"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "us",
+   "t": "Phoenixville police (Pennsylvania, USA, 22 December): callers posing as officers, with spoofed caller ID, say you have outstanding warrants and must pay by phone or gift cards to avoid arrest - police never call demanding payment"
   }
  ],
  "safePhrases": [
