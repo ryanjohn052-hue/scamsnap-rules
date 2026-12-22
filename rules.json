@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "version": "2026-12-22T06:45",
+  "version": "2026-12-22T09:21",
   "words": {
     "ORGS": [
       "abn amro",
@@ -1319,7 +1319,12 @@
     "marriage card.apk",
     "ваш ребенок выступал на празднике. вот запись",
     "bei einer ausländischen diebesbande aufgefunden",
-    "pc john farmer"
+    "pc john farmer",
+    "2,000 pesos para todos los mexicanos",
+    "2000 pesos para todos los mexicanos",
+    "10,000 for every sri lankan",
+    "rs. 10,000 to every sri lankan",
+    "выступал на новогоднем утреннике, вот запись"
   ],
   "badHosts": [
     "platformbyfb.com",
@@ -2584,104 +2589,104 @@
   ],
   "qa": [
     {
-      "t": "This is the office of FTC Chairman Andrew Ferguson. Your identity was used in a fraud case. To clear your name and secure your money, withdraw your savings in cash, put it in a shoebox and send it to the address we give you.",
+      "t": "Barclays Fraud Team: we've detected a payment of £1,249.00 to an unknown payee. If this was not you, call us now on 020 3890 4417 so we can move your funds to a safe account.",
       "e": "scam",
-      "c": "us"
+      "c": "gb"
     },
     {
-      "t": "E-ZPass NY: You have an unpaid toll balance of $6.85. Pay by Dec 23 to avoid a $50 late fee and a DMV registration hold: ezpassny-tolls.info",
-      "e": "scam",
-      "c": "us"
-    },
-    {
-      "t": "An Post: Your parcel is being held. A customs charge of €2.99 is due. Pay now to release it: anpost-customs.ie-pay.com",
+      "t": "An Post: Your parcel is on hold due to an unpaid redelivery fee of €2.99. Please pay within 24hrs to avoid return to sender: anpost-redeliver.com",
       "e": "scam",
       "c": "ie"
     },
     {
-      "t": "myGov: Your account has been suspended due to unusual activity. Please verify your identity to restore access: mygov-au-verify.com",
+      "t": "E-ZPass: You have an outstanding toll balance of $6.85. To avoid a late fee of $50 and suspension of your license, pay by Dec 23: ezpass-ny.toll-pay.xyz",
+      "e": "scam",
+      "c": "us"
+    },
+    {
+      "t": "Team Global Express: Your courier could not deliver because the label has no house number. Parcel returns by 12pm tomorrow unless you update details at tge-redeliver.eu.cc or reply Y",
       "e": "scam",
       "c": "au"
     },
     {
-      "t": "ELSTER: Ihre Steuererstattung ist in Bearbeitung. Um die Auszahlung von 418,60 € abzuschließen, bestätigen Sie bitte Ihre Bankverbindung bis 23.12.: elster-erstattung.info",
+      "t": "Edekabank: Bitte aktualisieren Sie Ihre Kundendaten bis zum 01.01.2027 über den QR-Code im Schreiben oder unter edekabank-kundendaten.de, andernfalls wird Ihr Zugang zum Online-Banking eingeschränkt.",
       "e": "scam",
       "c": "de"
     },
     {
-      "t": "Битуах Леуми: Вам начислено пособие 1 920 шек. Для получения подтвердите реквизиты до 24.12 по ссылке: btl-gov.co/ru",
+      "t": "Здравствуйте! Отель Fattal Эйлат: по вашему бронированию №4471029 требуется подтверждение карты. Если не подтвердите в течение 24 часов, бронь будет отменена: fattal-booking.cc",
       "e": "scam",
       "c": "il"
     },
     {
-      "t": "التأمين الوطني: تم إيداع منحة بقيمة 2,150 شيكل باسمك. لاستلامها يرجى تأكيد بيانات الحساب البنكي خلال 48 ساعة عبر الرابط: btl-gov.cc/ar",
+      "t": "التأمين الوطني: تمت الموافقة على منحة بقيمة 1,300 شيكل لحسابك. لاستلامها يرجى تحديث تفاصيل حسابك البنكي عبر الرابط: btl-il.org",
       "e": "scam",
       "c": "il"
     },
     {
-      "t": "שלום, מדבר רס\"ב אלון ממשטרת ישראל, יחידת הונאות. נפתח תיק על חשבון הבנק שלך. אל תספר לבנק, ונעביר יחד את הכסף לחשבון מאובטח שנמסור לך.",
+      "t": "שלום רונית, כאן צוות מלון דן אילת. לגבי הזמנתך מס' 58213940 לתאריכים 28-31.12: נדרש אימות כרטיס האשראי. אם האימות לא יושלם בתוך 24 שעות, ההזמנה תבוטל. לאימות: https://dan-hotels-booking.top/verify",
       "e": "scam",
       "c": "il"
     },
     {
-      "t": "Barclays: A payment of £42.99 to Tesco was made with your card ending 7719. No action needed if this was you.",
+      "t": "Eurostar: We're contacting you about a security incident at one of our suppliers that may have exposed your name, email and booking reference. We will never ask for payment or passwords by text or email.",
       "e": "legit",
       "c": "gb"
     },
     {
-      "t": "Your Wells Fargo direct deposit of $1,842.16 has posted to your checking account ending 0931.",
+      "t": "Westpac: A payment of $89.00 to Origin Energy has been made from your account. If you don't recognise it, call the number on the back of your card.",
       "e": "legit",
-      "c": "us"
+      "c": "au"
     },
     {
-      "t": "Sparkasse: Für Ihr Konto wurde eine Überweisung über 54,90 € freigegeben. Sie müssen nichts weiter tun.",
+      "t": "אורח/ת יקר/ה, רשת מלונות דן מעדכנת כי התרחש אירוע סייבר אצל ספק מערכת ההזמנות. לעולם לא נבקש פרטי אשראי בוואטסאפ או בקישור. בכל שאלה פנו למוקד ההזמנות שלנו בטלפון המופיע באתר.",
+      "e": "legit",
+      "c": "il"
+    },
+    {
+      "t": "Sparkasse: Für Ihr Girokonto wurde eine Lastschrift über 49,99 € von Telekom Deutschland GmbH gebucht. Diese Mitteilung dient nur zur Information, keine Aktion erforderlich.",
       "e": "legit",
       "c": "de"
     },
     {
-      "t": "Ihr Swisscom Bestätigungscode lautet 662013. Geben Sie ihn an niemanden weiter.",
+      "t": "DHL: Ihre Sendung 00340434161094042557 wird heute zwischen 13:15 und 15:15 Uhr zugestellt. Sendungsverfolgung in der Post & DHL App.",
       "e": "legit",
-      "c": "ch"
+      "c": "de"
     },
     {
-      "t": "בנק הפועלים: בוצעה עסקה בכרטיס המסתיים ב-4421 בסך 189.90 ₪ בשופרסל. אם ביצעת את העסקה, אין צורך בפעולה.",
-      "e": "legit",
-      "c": "il"
-    },
-    {
-      "t": "Банк Дисконт: на ваш счёт поступил перевод 3 200 ₪ от «Битуах Леуми». Никаких действий не требуется.",
+      "t": "Маккаби: напоминаем о записи к врачу 29.12 в 08:40, филиал Ашдод. Для отмены ответьте 0.",
       "e": "legit",
       "c": "il"
     },
     {
-      "t": "رمز التحقق الخاص بك في بنك لئومي هو 553018. لا تشارك هذا الرمز مع أي شخص.",
+      "t": "شركة الكهرباء: فاتورتك للفترة 10-11/2026 بمبلغ 386.40 شيكل ستُخصم من بطاقتك بتاريخ 05.01 بالخصم المباشر. لا حاجة لأي إجراء.",
       "e": "legit",
       "c": "il"
     },
     {
-      "t": "ክላሊት፡ በ24.12 ከቀኑ 11:00 የሐኪም ቀጠሮ አለዎት። ለመሰረዝ 1 ብለው ይመልሱ።",
+      "t": "የማረጋገጫ ኮድዎ 618402 ነው። ይህን ኮድ ለማንም አያጋሩ።",
       "e": "legit",
       "c": "il"
     },
     {
-      "t": "Ruf mich bitte zurück, ist wichtig.",
+      "t": "תתקשר אליי כשאתה יכול, זה חשוב",
+      "e": "unclear",
+      "c": "il"
+    },
+    {
+      "t": "Ruf mich bitte zurück, ist dringend",
       "e": "unclear",
       "c": "de"
     },
     {
-      "t": "who is this? you called me earlier",
+      "t": "Hey, is this still your number?",
       "e": "unclear",
-      "c": "us"
+      "c": "gb"
     },
     {
-      "t": "https://bit.ly/3xQ9kLm",
+      "t": "https://bit.ly/3xYz12a",
       "e": "unclear",
       "c": "xx"
-    },
-    {
-      "t": "תתקשר אליי דחוף",
-      "e": "unclear",
-      "c": "il"
     }
   ],
   "extraRules": [
@@ -2924,6 +2929,10 @@
     "nzpost": [
       "nzpost.co.nz",
       "nzp.st"
+    ],
+    "anpost": [
+      "anpost.com",
+      "anpost.ie"
     ]
   },
   "tenantHosts": [
