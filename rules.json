@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-22T16:10",
+ "version": "2026-12-22T16:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -3002,6 +3002,54 @@
    "detail": {
     "he": "מבצעים \"מטורפים\", חבילה שמחכה או בקשה להעביר כסף בהעברה בנקאית הם דרכים מוכרות לגנוב כסף ופרטי כרטיס. היכנסו רק דרך האתר או האפליקציה הרשמיים.",
     "en": "\"Unreal\" deals, a parcel waiting for you, or a request to pay by bank transfer are well-known ways to steal money and card details. Only go through the official website or app."
+   }
+  },
+  {
+   "id": "x-de-fake-bonus-id",
+   "points": 3,
+   "words": [
+    "finanzonline-id ist nur noch gültig",
+    "ihre finanzonline-id läuft",
+    "finanzonline-id erneuern",
+    "klimabonus ist nun für sie",
+    "klimabonus 2026: 400 euro",
+    "nur noch wenige tage einlösbar",
+    "auf ihren namen liegt ein guthaben"
+   ],
+   "label": {
+    "he": "התחזות למשרד האוצר או לבנק המרכזי: \"בונוס\" או \"חשבון שפג תוקפו\"",
+    "en": "Fake tax office or central bank: \"bonus\" or \"expiring ID\"",
+    "de": "Gefälschtes Finanzamt oder Nationalbank: „Bonus“ oder „ablaufende ID“",
+    "ru": "Фальшивая налоговая или нацбанк: «бонус» или «истекает доступ»",
+    "ar": "انتحال صفة مصلحة الضرائب أو البنك المركزي: «مكافأة» أو «انتهاء الحساب»"
+   },
+   "detail": {
+    "he": "משרד האוצר והבנק המרכזי לא שולחים SMS עם קישור לבונוס או לחידוש גישה. היכנסו רק דרך האתר הרשמי.",
+    "en": "Tax offices and central banks never text a link to claim a bonus or renew access. Only log in through the official website.",
+    "de": "Finanzamt und Nationalbank schicken nie SMS mit Link für Boni oder zum Erneuern des Zugangs. Melden Sie sich nur über die offizielle Seite an."
+   }
+  },
+  {
+   "id": "x-de-fake-gift",
+   "points": 3,
+   "words": [
+    "schenkt ihnen ein lebensmittelpaket",
+    "beantworten sie 3 fragen",
+    "nur versand chf",
+    "nur die versandkosten bezahlen",
+    "ihr persönlicher rabattcode für ein erste-hilfe-set"
+   ],
+   "label": {
+    "he": "מתנה מזויפת: \"רק תשלמו משלוח\"",
+    "en": "Fake gift: \"just pay for shipping\"",
+    "de": "Gefälschtes Geschenk: „nur Versand bezahlen“",
+    "ru": "Фальшивый подарок: «оплатите только доставку»",
+    "ar": "هدية مزيفة: «ادفع رسوم الشحن فقط»"
+   },
+   "detail": {
+    "he": "חנויות אמיתיות לא מחלקות מתנות תמורת \"דמי משלוח\" קטנים. זו דרך לגנוב את פרטי הכרטיס.",
+    "en": "Real shops do not give away gifts for a small \"shipping fee\" — it is a way to steal card details.",
+    "de": "Echte Geschäfte verschenken nichts gegen kleine „Versandkosten“ – so werden Kartendaten gestohlen."
    }
   }
  ],
