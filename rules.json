@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "version": "2026-12-22T00:40",
+  "version": "2026-12-22T01:45",
   "words": {
     "ORGS": [
       "abn amro",
@@ -1805,29 +1805,10 @@
     "525664765742",
     "529515893725",
     "573224430131",
-    "15797071918"
+    "15797071918",
+    "16782731637"
   ],
   "recent": [
-    {
-      "d": "2026-12-19",
-      "c": "mx",
-      "t": "Scotiabank (Mexico, also sent in other banks' names): fake SMS asks whether you recognise a login from a new device and tells you to reply, call a number or open a link - do not answer, check in your bank's own app or call the number on your card"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "mx",
-      "t": "Chihuahua cyber police (Mexico): callers posing as your bank report unrecognised charges on your account - hang up and call the number on your card yourself"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "it",
-      "t": "Carinola (Caserta, Italy): people posing as carabinieri, at the door or by phone, win your trust and ask for money, jewellery or valuables - hand over nothing and call 112"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "ke",
-      "t": "NTSA (Kenya): fake texts about traffic violations link to a copycat site (fines-go.eu.cc) that asks for vehicle, personal and payment details - real notices come only from the sender NTSA and fines are paid at KCB bank branches or agents"
-    },
     {
       "d": "2026-12-19",
       "c": "de",
@@ -2557,6 +2538,26 @@
       "d": "2026-12-21",
       "c": "us",
       "t": "Sparta police (Wisconsin, USA, 21 December): scam letters on fake Sparta Police Department letterhead carry the chief's name with an AI-generated department patch and signature - verify any such letter by calling your local police, bank or the named organisation yourself"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "kw",
+      "t": "Kuwait Finance House (Kuwait, 22 December): SMS and messages posing as government agencies say you have fines or violations to pay by a deadline, threaten legal or administrative action and send a link to a fake site that takes card and personal details - the bank never asks for data updates by phone, SMS or email"
+    },
+    {
+      "d": "2026-12-21",
+      "c": "ru",
+      "t": "Russia (TASS, Moshelovka project, 21 December): emails or SMS to students offer a higher scholarship or a one-time New Year payment and link to a form looking like a university site or state portal that asks for personal data and bank card details, including the CVV or SMS code - check only in your university's official channels"
+    },
+    {
+      "d": "2026-12-21",
+      "c": "us",
+      "t": "Steuben County Sheriff (New York, USA, 21 December): callers tell families of people just booked into the county jail they have only 10 minutes to pay to get their relative out - the sheriff never calls asking for wired or mailed money, gift cards or electronic payments; call the jail yourself"
+    },
+    {
+      "d": "2026-12-21",
+      "c": "us",
+      "t": "Haywood County Sheriff (Tennessee, USA, 21 December): callers posing as law enforcement or the county jail say a relative or friend is jailed and needs bond money paid by phone or payment app, sometimes with an AI-cloned voice - never pay bond over the phone; call the jail or your relative yourself"
     }
   ],
   "safePhrases": [
