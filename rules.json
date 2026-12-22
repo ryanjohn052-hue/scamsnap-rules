@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-22T17:20",
+ "version": "2026-12-22T17:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -2589,7 +2589,10 @@
   "statement is now available in the linkt app. your account is in credit",
   "יש להציג תעודת זהות. שעות פתיחה",
   "возьмите с собой теудат зеут",
-  "a payment of $89.00 to origin energy has been made from your account"
+  "a payment of $89.00 to origin energy has been made from your account",
+  "if authorized reply yes, otherwise reply no. to opt out reply stop",
+  "reply yes or no. stop to stop msgs",
+  "dona antes de su llegada en tu punto habitual de donación www.comunidad.madrid/donarsangre"
  ],
  "qa": [
   {
