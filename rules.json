@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "version": "2026-12-22T12:30",
+  "version": "2026-12-22T13:35",
   "words": {
     "ORGS": [
       "abn amro",
@@ -1820,11 +1820,6 @@
   "recent": [
     {
       "d": "2026-12-19",
-      "c": "vn",
-      "t": "Ung Hoa police (Hanoi, Vietnam): warning about fake investment trading platforms that demand more deposits before you can withdraw, offers to place 'guaranteed win' online bets, hijacked accounts of relatives asking for loans, and links that collect bank passwords and OTP codes"
-    },
-    {
-      "d": "2026-12-19",
       "c": "gr",
       "t": "Greece: callers posing as police cybercrime officers already know your name, father's name and tax number, say your stolen details were used to buy bitcoin and that you made a profit of 0.9615 bitcoin - hang up and report it"
     },
@@ -2567,6 +2562,11 @@
       "d": "2026-12-22",
       "c": "de",
       "t": "Paderborn police (Germany, 22 December): callers posing as Sparkasse staff ask about cash at home, or claim an online shop wrongly debited 3,000 euros and a 'colleague' must check your bank card; a man then collects cash and the card and withdraws money"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "de",
+      "t": "Upper Franconia police (Bayreuth, Germany, 22 December): a caller claiming to be a police officer from Spain says burglars still at large carried a note with your address and has you fetch gold coins or valuables from your bank safe-deposit box and hand them to a 'police officer' - real police never collect valuables; hang up and call 110"
     }
   ],
   "safePhrases": [
