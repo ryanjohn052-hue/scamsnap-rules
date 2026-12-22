@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-22T16:25",
+ "version": "2026-12-22T16:45",
  "words": {
   "ORGS": [
    "abn amro",
@@ -3050,6 +3050,35 @@
     "he": "חנויות אמיתיות לא מחלקות מתנות תמורת \"דמי משלוח\" קטנים. זו דרך לגנוב את פרטי הכרטיס.",
     "en": "Real shops do not give away gifts for a small \"shipping fee\" — it is a way to steal card details.",
     "de": "Echte Geschäfte verschenken nichts gegen kleine „Versandkosten“ – so werden Kartendaten gestohlen."
+   }
+  },
+  {
+   "id": "x-fr-fake-refund-fine",
+   "points": 3,
+   "words": [
+    "km/h dans une zone de",
+    "afin d'éviter d'éventuels frais",
+    "un trop-perçu a été constaté",
+    "cliquez pour obtenir votre remboursement",
+    "vous avez droit à un remboursement de",
+    "dossier d’assurance maladie nous avons déterminé que vous recevrez",
+    "votre securepass n'est pas vérifié",
+    "a été constaté sur votre compte. régularisez",
+    "une régularisation de cotisations est en attente",
+    "évitez une majoration de",
+    "des aides de l'etat sont mises en place pour l'installation"
+   ],
+   "label": {
+    "he": "התחזות לרשות (משטרה, ביטוח, מיסים): קנס או החזר כספי",
+    "en": "Fake authority (police, insurance, tax): fine or refund",
+    "fr": "Fausse administration (police, assurance, impôts) : amende ou remboursement",
+    "ru": "Фальшивое ведомство (полиция, страховка, налоги): штраф или возврат",
+    "ar": "انتحال صفة جهة رسمية (شرطة، تأمين، ضرائب): غرامة أو استرداد"
+   },
+   "detail": {
+    "he": "רשויות לא שולחות SMS עם קישור כדי לשלם קנס, \"להסדיר חוב\" או לקבל החזר. היכנסו רק דרך האתר הרשמי.",
+    "en": "Authorities never text a link to pay a fine, settle a debt or claim a refund. Only use the official website.",
+    "fr": "Les administrations n'envoient jamais de lien par SMS pour payer une amende, régulariser une dette ou obtenir un remboursement. Passez uniquement par le site officiel."
    }
   }
  ],
