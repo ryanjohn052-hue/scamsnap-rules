@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "version": "2026-12-22T02:40",
+  "version": "2026-12-22T03:26",
   "words": {
     "ORGS": [
       "abn amro",
@@ -1811,31 +1811,6 @@
   "recent": [
     {
       "d": "2026-12-19",
-      "c": "es",
-      "t": "National Police (Jerez, Spain): callers with a faked bank number cite a security problem or unauthorised access, then ask for passwords or SMS codes, a transfer to a 'safe' account or a remote-access app - hang up and call your bank"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "at",
-      "t": "Tyrol police (Austria): fake SMS says your FinanzOnline-ID is expiring and links to a page to extend it; two days later a caller posing as a bank employee asks for help finishing the registration and has you approve debits in your banking app - approve nothing, hang up and call your bank yourself"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "de",
-      "t": "Ilmenau (Thuringia, Germany): a phone and headphones you never ordered arrive from your mobile provider, then a caller posing as the provider says it was a misdelivery and sends someone to collect the parcel - hand nothing over, call the provider yourself"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "br",
-      "t": "Bolsa Familia (Brazil, police in Piaui): WhatsApp messages say your benefit will be blocked over tax or registration problems, often within 48 hours, and link to a fake site that steals personal and bank data; some victims are told to share their phone screen"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "pl",
-      "t": "OLX sellers (CERT Polska, Poland): fake SMS says there is a problem with your listing and it may be removed, and has you download an 'update' that is malware able to take control of your phone - install updates only from official stores"
-    },
-    {
-      "d": "2026-12-19",
       "c": "ph",
       "t": "Baguio police (Philippines): holiday romance scams - an online partner claims a broken camera to avoid video calls, moves you to another messaging app, then invents emergencies and asks for money"
     },
@@ -2550,6 +2525,11 @@
       "t": "Ireland (Extra.ie / Ireland AM, 21 December): WhatsApp messages about a hotel or spa booking from a compromised booking platform ask for payment or a small fee to keep the booking; bank texts about an unrecognised transaction ask you to call a number that moves you to a 'safe account'; fake DPD missed-delivery texts"
     },
     {
+      "d": "2026-12-21",
+      "c": "lk",
+      "t": "Sri Lanka CERT (21 December): WhatsApp and online messages claim the President is giving Rs. 10,000 to every Sri Lankan as a Christmas gift and ask you to click a link - the message is false and the links steal money and personal data"
+    },
+    {
       "d": "2026-12-22",
       "c": "kw",
       "t": "Kuwait Finance House (Kuwait, 22 December): SMS and messages posing as government agencies say you have fines or violations to pay by a deadline, threaten legal or administrative action and send a link to a fake site that takes card and personal details - the bank never asks for data updates by phone, SMS or email"
@@ -2558,6 +2538,26 @@
       "d": "2026-12-22",
       "c": "gb",
       "t": "Which? (UK, 22 December): a caller claiming to be your bank's fraud team, who knows your name, number and bank, says your account is compromised, then sends a link to a card-payment screen and has you pay thousands 'to keep your money safe' in a safe account - hang up and call the number on your card"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "de",
+      "t": "Edekabank (Germany, 21 December): fake letters in the bank's name ask customers to update their customer data by scanning a QR code before an invented 1 January 2027 deadline; the code leads to a fake bank site - do not scan it; if you entered details, call the bank or block access on 116 116"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "de",
+      "t": "Verbraucherzentrale NRW (Germany, 21 December): fake PayPal email says your account details are outdated and threatens to lock the account within 24 hours unless you click a link to a 'security check' - open the PayPal app or type the address yourself"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "ru",
+      "t": "Russian Interior Ministry (via Moscow 24, 22 December): social-media ads offer a free professional photoshoot if you pay only the studio rent; then the 'photographer is ill', the shoot is cancelled and a refund link asks for card details and the SMS code - never share SMS codes"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "ru",
+      "t": "Russia (RIA/Izvestia, 22 December): sellers offer paid subscriptions or 'verified' accounts for an 'uncensored' version of the Claude AI assistant, or guides to bypass restrictions, but deliver malware or phishing pages that steal passwords, browser sessions and crypto wallets - use only the official service"
     }
   ],
   "safePhrases": [
