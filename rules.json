@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-22T17:31",
+ "version": "2026-12-22T17:45",
  "words": {
   "ORGS": [
    "abn amro",
@@ -2592,7 +2592,10 @@
   "a payment of $89.00 to origin energy has been made from your account",
   "if authorized reply yes, otherwise reply no. to opt out reply stop",
   "reply yes or no. stop to stop msgs",
-  "dona antes de su llegada en tu punto habitual de donación www.comunidad.madrid/donarsangre"
+  "dona antes de su llegada en tu punto habitual de donación www.comunidad.madrid/donarsangre",
+  "reply yes to confirm your appointment",
+  "reply y to confirm your appointment",
+  "move your appointment to"
  ],
  "qa": [
   {
@@ -2699,7 +2702,7 @@
  "extraRules": [
   {
    "id": "x-fake-warrant",
-   "points": 3,
+   "points": 1,
    "words": [
     "missed jury duty",
     "warrant for your arrest",
@@ -2902,7 +2905,7 @@
   },
   {
    "id": "x-traffic-citation",
-   "points": 3,
+   "points": 1,
    "words": [
     "traffic citation requires prompt attention",
     "traffic citation notice or parking violation",
@@ -2948,7 +2951,7 @@
   },
   {
    "id": "x-number-block-threat",
-   "points": 3,
+   "points": 1,
    "words": [
     "your mobile number will be blocked within",
     "illegal activity registered on your aadhaar",
@@ -2968,7 +2971,7 @@
   },
   {
    "id": "x-fake-prize-refund",
-   "points": 3,
+   "points": 1,
    "words": [
     "you have been selected as a lucky winner",
     "selected as a lucky winner of",
@@ -2988,7 +2991,7 @@
   },
   {
    "id": "x-fake-deal-delivery",
-   "points": 3,
+   "points": 1,
    "words": [
     "your anpost parcel is waiting",
     "luxury handbags and watches from",
@@ -3009,7 +3012,7 @@
   },
   {
    "id": "x-de-fake-bonus-id",
-   "points": 3,
+   "points": 1,
    "words": [
     "finanzonline-id ist nur noch gültig",
     "ihre finanzonline-id läuft",
@@ -3034,12 +3037,11 @@
   },
   {
    "id": "x-de-fake-gift",
-   "points": 3,
+   "points": 1,
    "words": [
     "schenkt ihnen ein lebensmittelpaket",
     "beantworten sie 3 fragen",
     "nur versand chf",
-    "nur die versandkosten bezahlen",
     "ihr persönlicher rabattcode für ein erste-hilfe-set"
    ],
    "label": {
@@ -3057,7 +3059,7 @@
   },
   {
    "id": "x-fr-fake-refund-fine",
-   "points": 3,
+   "points": 1,
    "words": [
     "km/h dans une zone de",
     "afin d'éviter d'éventuels frais",
@@ -3086,7 +3088,7 @@
   },
   {
    "id": "x-he-points-buyer",
-   "points": 3,
+   "points": 1,
    "words": [
     "בכרטיס האשראי יפוגו הלילה",
     "בכרטיס האשראי עומדות לפוג הלילה",
@@ -3110,7 +3112,7 @@
   },
   {
    "id": "x-es-latam-fraud",
-   "points": 3,
+   "points": 1,
    "words": [
     "si no lo reconoce responda cancelar",
     "si no lo reconoces responde cancelar",
