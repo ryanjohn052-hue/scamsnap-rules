@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "version": "2026-12-22T14:27",
+  "version": "2026-12-22T15:30",
   "words": {
     "ORGS": [
       "abn amro",
@@ -1821,16 +1821,6 @@
     {
       "d": "2026-12-19",
       "c": "jp",
-      "t": "Japan (fraudnavi): email posing as Amazon says 'お荷物の配達が完了しておりません' (your parcel was not delivered) and sends you to bhpwvul.com to arrange redelivery - check orders only in the Amazon app"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "jp",
-      "t": "Japan (fraudnavi): email posing as Apple, '購入完了のご案内 ONE PIECE バウンティラッシュ', shows a fake 54,000 yen purchase - do not use its links; check purchases in your Apple account"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "jp",
       "t": "Japan (fraudnavi): caller from a 070 mobile number poses as the Chiba prefectural police investigation headquarters - hang up and call the police station yourself on its official number"
     },
     {
@@ -2567,6 +2557,16 @@
       "d": "2026-12-22",
       "c": "lk",
       "t": "Sri Lanka Police (21 December): fake trading apps and websites target elderly people with small investments and fabricated balances, then demand more deposits or fees before any withdrawal - the money is never released; never pay to withdraw"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "de",
+      "t": "Ludwigshafen/Rhein-Pfalz-Kreis police (Germany, 22 December): callers posing as police officers, one claiming to be from the Frankenthal police station, ask seniors whether they noticed a police operation at 5 a.m. or a burglary nearby, to draw them into a fake-police scam - hang up and call your local station yourself"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "de",
+      "t": "Oberbergischer Kreis police (Wipperfürth area, Germany, 22 December): a wave of shock calls - a 'relative' says something terrible happened, then a fake lawyer or police officer demands money or valuables as bail or for hospital treatment - hang up, call the relative on the number you know and the police"
     }
   ],
   "safePhrases": [
