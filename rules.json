@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "version": "2026-12-22T01:45",
+  "version": "2026-12-22T02:40",
   "words": {
     "ORGS": [
       "abn amro",
@@ -1811,16 +1811,6 @@
   "recent": [
     {
       "d": "2026-12-19",
-      "c": "de",
-      "t": "Volksbank Raiffeisenbank customers (Germany, severint.net): email from a 'VR Compliance Team' cites the money-laundering law and asks you to book a 10-15 minute 'Stammdatenpflege' call through a button - it sets up a fraud call; contact your bank yourself"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "pl",
-      "t": "Nidzica police (Poland): phone calls, often from foreign numbers such as +49, offer easy well-paid work, move you to a messaging app, then send links, ask for personal data or demand a fee to start the job - never pay to get work"
-    },
-    {
-      "d": "2026-12-19",
       "c": "es",
       "t": "National Police (Jerez, Spain): callers with a faked bank number cite a security problem or unauthorised access, then ask for passwords or SMS codes, a transfer to a 'safe' account or a remote-access app - hang up and call your bank"
     },
@@ -2540,11 +2530,6 @@
       "t": "Sparta police (Wisconsin, USA, 21 December): scam letters on fake Sparta Police Department letterhead carry the chief's name with an AI-generated department patch and signature - verify any such letter by calling your local police, bank or the named organisation yourself"
     },
     {
-      "d": "2026-12-22",
-      "c": "kw",
-      "t": "Kuwait Finance House (Kuwait, 22 December): SMS and messages posing as government agencies say you have fines or violations to pay by a deadline, threaten legal or administrative action and send a link to a fake site that takes card and personal details - the bank never asks for data updates by phone, SMS or email"
-    },
-    {
       "d": "2026-12-21",
       "c": "ru",
       "t": "Russia (TASS, Moshelovka project, 21 December): emails or SMS to students offer a higher scholarship or a one-time New Year payment and link to a form looking like a university site or state portal that asks for personal data and bank card details, including the CVV or SMS code - check only in your university's official channels"
@@ -2558,6 +2543,21 @@
       "d": "2026-12-21",
       "c": "us",
       "t": "Haywood County Sheriff (Tennessee, USA, 21 December): callers posing as law enforcement or the county jail say a relative or friend is jailed and needs bond money paid by phone or payment app, sometimes with an AI-cloned voice - never pay bond over the phone; call the jail or your relative yourself"
+    },
+    {
+      "d": "2026-12-21",
+      "c": "ie",
+      "t": "Ireland (Extra.ie / Ireland AM, 21 December): WhatsApp messages about a hotel or spa booking from a compromised booking platform ask for payment or a small fee to keep the booking; bank texts about an unrecognised transaction ask you to call a number that moves you to a 'safe account'; fake DPD missed-delivery texts"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "kw",
+      "t": "Kuwait Finance House (Kuwait, 22 December): SMS and messages posing as government agencies say you have fines or violations to pay by a deadline, threaten legal or administrative action and send a link to a fake site that takes card and personal details - the bank never asks for data updates by phone, SMS or email"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "gb",
+      "t": "Which? (UK, 22 December): a caller claiming to be your bank's fraud team, who knows your name, number and bank, says your account is compromised, then sends a link to a card-payment screen and has you pay thousands 'to keep your money safe' in a safe account - hang up and call the number on your card"
     }
   ],
   "safePhrases": [
