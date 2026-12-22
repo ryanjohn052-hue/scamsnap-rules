@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "version": "2026-12-22T10:30",
+  "version": "2026-12-22T10:55",
   "words": {
     "ORGS": [
       "abn amro",
@@ -2913,6 +2913,28 @@
         "he": "נוכלים מתחזים למשטרה או לרשות הרישוי ומבקשים לשלם קנס דרך קישור. אל תלחצו ואל תמסרו פרטי כרטיס. בדקו את הדוח רק באתר הרשמי שהקלדתם בעצמכם.",
         "en": "Scammers pose as the police or the DMV and ask you to pay a fine through a link. Do not click or enter card details. Check the ticket only on the official website you typed in yourself."
       }
+    },
+    {
+      "id": "x-hotel-booking-verify",
+      "mode": "watch",
+      "points": 3,
+      "words": [
+        "verify your card to avoid cancellation",
+        "your booking will be cancelled within 24 hours",
+        "your reservation will be cancelled within 24 hours",
+        "ההזמנה שלך תבוטל תוך 24 שעות",
+        "zahlungsverifizierung für ihre reservierung"
+      ],
+      "label": {
+        "he": "הודעה מזויפת בשם מלון או מסעדה: 'אמתו כרטיס או שההזמנה תבוטל'",
+        "en": "Fake hotel or restaurant message: 'verify your card or the booking is cancelled'",
+        "ru": "Фальшивое сообщение от отеля: «подтвердите карту, иначе бронь отменят»",
+        "ar": "رسالة مزيفة باسم فندق أو مطعم: «أكّد بطاقتك وإلا أُلغي الحجز»"
+      },
+      "detail": {
+        "he": "נוכלים משתמשים בפרטי הזמנה אמיתיים שנגנבו ממערכות הזמנות ומאיימים לבטל אם לא תאמתו כרטיס או תשלמו מקדמה בקישור. פנו למלון או למסעדה בעצמכם במספר הידוע.",
+        "en": "Scammers use real booking details stolen from reservation systems and threaten cancellation unless you verify a card or pay a deposit via a link. Contact the hotel or restaurant yourself on its known number."
+      }
     }
   ],
   "offRules": [
@@ -2925,7 +2947,8 @@
     "x-jp-refund",
     "x-shock-call",
     "x-webmail-cutoff",
-    "x-traffic-citation"
+    "x-traffic-citation",
+    "x-hotel-booking-verify"
   ],
   "brands": {
     "nzpost": [
