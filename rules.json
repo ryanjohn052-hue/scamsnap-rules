@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-22T23:35",
+ "version": "2026-12-23T00:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1826,21 +1826,6 @@
  "recent": [
   {
    "d": "2026-12-20",
-   "c": "at",
-   "t": "Salzburg police (Austria): callers posing as criminal investigators, often showing a local or official number, say a burglary gang is targeting your home and ask you to hand over cash, gold or valuables for 'safekeeping' and tell no one - hang up, real police never ask about your assets"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "de",
-   "t": "Wuelfrath (Mettmann police, Germany), 'Klemmbrettmasche': two men claiming to be deaf ask for donations with a clipboard in a supermarket car park and take cash from an 83-year-old - do not sign or hand over cash"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "my",
-   "t": "Kemaman (Terengganu, Malaysia, The Star): a WhatsApp message posing as the employer told an accounts clerk to check the company balance and transfer money; RM300,000 was lost - call your boss on a known number before paying"
-  },
-  {
-   "d": "2026-12-20",
    "c": "tw",
    "t": "Tainan police (Taiwan): a son's LINE account, apparently hijacked, told his mother he urgently needed money and she nearly wired NT$1 million - call your relative by phone before sending money"
   },
@@ -2573,6 +2558,21 @@
    "d": "2026-12-22",
    "c": "ca",
    "t": "Vancouver police (Canada, 22 December): 'blessing' scam - strangers approach older people on the street, claim bad luck threatens their family and offer a blessing if they bring cash and jewellery in a bag; the valuables are secretly swapped for worthless items - one woman lost over 100,000 dollars; never hand valuables to strangers"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "ca",
+   "t": "Calgary police (Canada, 22 December): calls spoofing the police non-emergency number use an AI-cloned voice of the police chief or officers to get money, crypto transfers, banking details or personal data - ask for name, regimental and case number, hang up and call police back on the official number"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "us",
+   "t": "Jackson County Sheriff (Michigan, USA, 22 December): callers say you missed federal jury duty and an arrest warrant was issued, then demand payment or gift cards to stop the arrest - no officer demands money by phone; hang up"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "us",
+   "t": "Whiteside County Sheriff (Illinois, USA, 22 December): callers posing as sheriff's deputies say there is a warrant for your arrest for failing to appear for jury duty and demand payment to clear it - the sheriff never calls demanding payment; hang up"
   }
  ],
  "safePhrases": [
