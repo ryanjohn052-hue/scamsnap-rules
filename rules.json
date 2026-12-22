@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-22T18:26",
+ "version": "2026-12-22T19:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1328,7 +1328,8 @@
   "a traffic offence has been logged against your vehicle. kindly review the details before further action",
   "ihr diesjähriger klimabonus ist nun für sie erhältlich",
   "by december 4th to verify your order or delivery information",
-  "x8 violent turbo fan"
+  "x8 violent turbo fan",
+  "innerhalb kürzester zeit hohe gewinne erzielen - und das alles ohne risiko"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1822,26 +1823,6 @@
   "16782731637"
  ],
  "recent": [
-  {
-   "d": "2026-12-20",
-   "c": "it",
-   "t": "Brenna (Como, Italy): callers using voices like a grandson and daughter-in-law, possibly AI-cloned, say a relative is tied to a robbery; the husband is sent to wait at a station while a fake carabiniere collects gold and cash from the wife - hang up and call 112 and your relative"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "ar",
-   "t": "Rancul (La Pampa, Argentina): a 'buyer' of items listed on Facebook Marketplace says by WhatsApp that the transfer is frozen ('congelado') and has the seller send Mercado Pago transfers or share the screen, then takes the money or a loan - a seller never has to send money to get paid"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "il",
-   "t": "Israel (N12, newsru, Hotel Association, 20 December): a booking system used by most large hotel chains in Israel and abroad was hacked; expect SMS, emails, WhatsApp or calls posing as your hotel, with your real booking details and a link to 'verify' your card or pay - do not use the link, call the hotel yourself. Hotels are also sending genuine breach notices that ask for no card or payment"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "ch",
-   "t": "Winterthur city police (Switzerland): fake restaurant or hotel reservation confirmations by email or WhatsApp, using real booking details from hacked reservation systems, threaten cancellation and ask for a deposit or card 'Zahlungsverifizierung' through a link - call the restaurant or hotel on its official number"
-  },
   {
    "d": "2026-12-20",
    "c": "us",
@@ -2571,6 +2552,26 @@
    "d": "2026-12-22",
    "c": "us",
    "t": "Phoenixville police (Pennsylvania, USA, 22 December): callers posing as officers, with spoofed caller ID, say you have outstanding warrants and must pay by phone or gift cards to avoid arrest - police never call demanding payment"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "de",
+   "t": "LKA Rhineland-Palatinate (Mainz, Germany, 22 December): social-media ads and AI deepfakes of celebrities promise risk-free high returns on stocks or crypto; fake advisers take growing deposits, then demand fees, taxes or insurance before any payout, and later 'recovery' investigators or lawyers ask for more - over 800 victims in the state"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "de",
+   "t": "Westpfalz police (Kaiserslautern, Germany, 22 December): a fake buyer on a classifieds portal sends a screenshot of a supposed payment and asks the seller to 'verify' the profile by scanning a QR code and entering bank details, then a 'test transaction' of several hundred euros must be confirmed in the banking app"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "in",
+   "t": "Mangaluru City police (India, 22 December): unknown or unexpected photos, videos and PDF files or links on WhatsApp, even from known contacts whose accounts are hacked, install malware giving remote access to messages, contacts and banking apps - do not open them; never share OTPs or PINs"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "gb",
+   "t": "Avon and Somerset Police (Bristol, UK, 22 December): buyers who answer Facebook and other online sale ads pay for phones and other items in person with counterfeit 20-pound notes - take payment by online banking and check notes' security features"
   }
  ],
  "safePhrases": [
