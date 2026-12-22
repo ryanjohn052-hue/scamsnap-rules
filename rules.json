@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "version": "2026-12-22T09:40",
+  "version": "2026-12-22T10:30",
   "words": {
     "ORGS": [
       "abn amro",
@@ -1324,7 +1324,8 @@
     "2000 pesos para todos los mexicanos",
     "10,000 for every sri lankan",
     "rs. 10,000 to every sri lankan",
-    "выступал на новогоднем утреннике, вот запись"
+    "выступал на новогоднем утреннике, вот запись",
+    "a traffic offence has been logged against your vehicle. kindly review the details before further action"
   ],
   "badHosts": [
     "platformbyfb.com",
@@ -1815,16 +1816,6 @@
     "16782731637"
   ],
   "recent": [
-    {
-      "d": "2026-12-19",
-      "c": "ru",
-      "t": "Ryazan police (Russia): before New Year, fraudsters pose as staff of shops, utilities and banks and offer discounts, free gifts, holiday payments or compensation to get you to open a link or share SMS codes and card details"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "de",
-      "t": "Wuerzburg criminal police (Germany): caller posing as a doctor says your daughter has serious cancer and needs expensive medicine; a man then collects gold jewellery at your door - hang up and dial 110"
-    },
     {
       "d": "2026-12-19",
       "c": "de",
@@ -2564,6 +2555,16 @@
       "d": "2026-12-22",
       "c": "us",
       "t": "Harris County Sheriff (Georgia, USA, 21 December): a buyer for an item listed on the Neighbor app claims a Cash App payment that never arrives; a fake Cash App representative has the seller share his phone screen, converts his money to Bitcoin and asks a $500 deposit to 'establish a business account'"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "ke",
+      "t": "Kenya (Tech-ish, NTSA alert, 22 December): SMS from sender 'Pcarwash' says a traffic offence was logged against your vehicle and threatens court referral; the link opens a fake 'Pay Online' page for KES 5,000 that takes card number, expiry and CVV - NTSA instant fines are paid only at KCB branches or agents"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "de",
+      "t": "Neubrandenburg police (Mecklenburg-Vorpommern, Germany, 22 December): fake police officers phone and claim criminals can locate banknotes by their silver stripe, then tell you to move your cash into a cooking pot for 'police' to collect - real police never ask you to fetch cash or valuables"
     }
   ],
   "safePhrases": [
