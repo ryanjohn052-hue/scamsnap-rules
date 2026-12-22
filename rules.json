@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-22T17:00",
+ "version": "2026-12-22T17:20",
  "words": {
   "ORGS": [
    "abn amro",
@@ -3103,6 +3103,35 @@
    "detail": {
     "he": "חברות האשראי לא שולחות קישור כדי \"לממש נקודות הלילה\", קונה אמיתי לא מבקש לאשר תשלום בקישור, וגוגל או קרן פנסיה לא מתקשרים או שולחים קישור למשיכת כסף. בדקו רק דרך האפליקציה או האתר הרשמי.",
     "en": "Card companies never text a link to \"use your points tonight\", real buyers never ask you to confirm a payment by link, and Google or pension funds never call or text a link to withdraw money. Check only in the official app or site."
+   }
+  },
+  {
+   "id": "x-es-latam-fraud",
+   "points": 3,
+   "words": [
+    "si no lo reconoce responda cancelar",
+    "si no lo reconoces responde cancelar",
+    "para activarlo abra una cuenta y deposite",
+    "tienes un bono del estado",
+    "tiene un bono del estado",
+    "reciviste un pago",
+    "para recibirlo confirma tu clave",
+    "autorice el pago por nequi",
+    "ingrese sus datos para desembolsarlo",
+    "me han bloqueado la cuenta del banco",
+    "validá tus datos y tu clave"
+   ],
+   "label": {
+    "he": "הונאה מוכרת באמריקה הלטינית: חיוב מזויף, \"בונוס מהמדינה\" או הלוואה שצריך לשלם עליה",
+    "en": "Known Latin American scam: fake charge, \"state bonus\" or a loan you must pay for",
+    "es": "Estafa conocida: cargo falso, «bono del Estado» o préstamo que pide pagar o dar tu clave",
+    "ru": "Известное мошенничество: фальшивое списание, «госбонус» или кредит за плату",
+    "ar": "احتيال معروف: خصم مزيف أو «منحة حكومية» أو قرض يتطلب الدفع"
+   },
+   "detail": {
+    "he": "בנקים ורשויות לא מבקשים להשיב \"CANCELAR\", למסור סיסמה או להפקיד כסף כדי לקבל בונוס או הלוואה. בדקו רק באפליקציה הרשמית.",
+    "en": "Banks and authorities never ask you to reply CANCEL, give your password or deposit money to receive a bonus or loan. Check only in the official app.",
+    "es": "Los bancos y el Estado nunca piden responder CANCELAR, dar tu clave ni depositar dinero para recibir un bono o un préstamo. Verifica solo en la app oficial."
    }
   }
  ],
