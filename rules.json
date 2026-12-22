@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-23T00:27",
+ "version": "2026-12-23T01:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1826,26 +1826,6 @@
  "recent": [
   {
    "d": "2026-12-20",
-   "c": "tw",
-   "t": "Tainan police (Taiwan): a son's LINE account, apparently hijacked, told his mother he urgently needed money and she nearly wired NT$1 million - call your relative by phone before sending money"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "in",
-   "t": "IndusInd Bank (Hyderabad, India): caller from the 'credit card department' says a Rs 2,000 card protection service was activated and offers to cancel it through a WhatsApp link that installs the app 'IndusInd Credit-Card' (APK), which steals card details - never install an app from a chat link"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "in",
-   "t": "Delhi police (India): a malicious APK sent as a link or attachment gave fraudsters remote access to a phone and Rs 19 lakh was moved out by UPI - do not install app files received in messages"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "jp",
-   "t": "Japan (fraudnavi): SMS from a 050 number signed 'Tominaga' (富永) says there is something you must be told and to call urgently, with no company name or purpose - do not call back"
-  },
-  {
-   "d": "2026-12-20",
    "c": "tr",
    "t": "Turkish National Police (EGM): in a car sale, someone posing as a notary sends a payment link or IBAN for a 'Güvenli Kapora' or 'Teminat Kaporası' deposit - notaries have no such system; do not pay, call 112"
   },
@@ -2573,6 +2553,26 @@
    "d": "2026-12-22",
    "c": "us",
    "t": "Whiteside County Sheriff (Illinois, USA, 22 December): callers posing as sheriff's deputies say there is a warrant for your arrest for failing to appear for jury duty and demand payment to clear it - the sheriff never calls demanding payment; hang up"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "il",
+   "t": "Dan Hotels (Israel, via NEWSru, 22 December): after a leak of customer and booking data, phishing SMS messages ask guests to enter credit card details to 'confirm' their hotel order - delete them and never enter card details from an SMS link"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "mx",
+   "t": "Tijuana municipal cyber police (Mexico, 22 December): free WhatsApp sticker packs from unofficial sites and social-media promos carry malware or lead to fake pages asking for payments or SMS verification codes to take over the account - never share codes"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "mx",
+   "t": "Mexico City SSC cyber police (22 December): emails and chat messages posing as courier companies claim a failed delivery, wrong address or pending payment, warn the parcel will be returned or held, and link to fake carrier pages asking for card details or logins"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "ph",
+   "t": "NCRPO police (Metro Manila, Philippines, 22 December): fake online raffles and giveaways ask for a processing fee or personal data to claim a prize; scammers also pose as HR or bank staff with phishing links, clone relatives' voices for urgent transfers, charge fake redelivery fees and ask for OTP/PIN"
   }
  ],
  "safePhrases": [
