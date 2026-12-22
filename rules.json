@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-22T17:30",
+ "version": "2026-12-22T17:31",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1821,36 +1821,6 @@
   {
    "d": "2026-12-19",
    "c": "jp",
-   "t": "Japan (fraudnavi): caller from a 070 mobile number poses as the Chiba prefectural police investigation headquarters - hang up and call the police station yourself on its official number"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "ru",
-   "t": "Krasnodar police (Russia): before New Year, fake sellers advertise red caviar and seafood at suspiciously low prices in messaging apps, demand prepayment and then stop replying"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "in",
-   "t": "State Bank of India (SBI): fake messages promise large reward points, such as 'one lakh points', and link to an APK file; the installed app can read messages and make unauthorised payments"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "in",
-   "t": "Rajasthan police (India): look-alike sites of IRCTC, temple trusts and travel agencies, pushed by sponsored search ads, Facebook pages and WhatsApp, take QR or UPI payments for fake helicopter, hotel, taxi and train food bookings"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "de",
-   "t": "Leer police (Germany): shock call claims your partner caused a serious crash with several deaths and demands 45,000 to 85,000 euros in cash as bail - police never make such calls; hang up and ring your partner or 110"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "it",
-   "t": "Ancona municipal police (Italy): callers with invented officer names say you must come to the station to collect unspecified paperwork, apparently to empty the home for a burglary - ask for name and office, hang up and call the real command"
-  },
-  {
-   "d": "2026-12-19",
-   "c": "jp",
    "t": "Japan (fraudnavi): one 070 mobile number posed as Kanagawa, Kyoto and Nara prefectural police within about 35 minutes, citing a 'request for support' (応援要請), and hung up when recorded or asked for a callback number - call the police yourself"
   },
   {
@@ -2567,6 +2537,36 @@
    "d": "2026-12-22",
    "c": "de",
    "t": "Oberbergischer Kreis police (Wipperfürth area, Germany, 22 December): a wave of shock calls - a 'relative' says something terrible happened, then a fake lawyer or police officer demands money or valuables as bail or for hospital treatment - hang up, call the relative on the number you know and the police"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "de",
+   "t": "Karlsruhe police (Germany, 22 December): a website with supposedly lucrative investment offers takes a first transfer of a few hundred euros, then a 'sales manager' phones with high profit promises and pushes further transfers for months - an 81-year-old lost a mid six-figure sum; check offers with the police first"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "de",
+   "t": "Prignitz police (Brandenburg, Germany, 22 December): callers posing as the fraud department of an online payment service ask you to approve a debit of several hundred euros from your payment account - hang up, approve nothing"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "de",
+   "t": "Prignitz police (Perleberg, Germany, 22 December): callers posing as police officers say criminal gangs nearby may target your home, ask about cash and valuables and try to get your bank-card PIN - real police never ask for PINs; hang up and call 110"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "il",
+   "t": "Israel Privacy Protection Authority (via ynet, 22 December): after data-security breaches at many Israeli organisations, messages posing as banks and businesses ask you to verify credit-card details, update a payment method or send personal details - do not click links; contact the company through its official channels"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "us",
+   "t": "Mercer County Sheriff (Illinois, USA, 22 December): callers posing as deputies, using real officer names, badge numbers, fake case numbers and a spoofed sheriff's office caller ID, say you missed jury duty or have a warrant and demand immediate payment to avoid arrest - the sheriff never demands payment by phone"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "co",
+   "t": "Bogota police (Colombia, 22 December): a fake social-media job offer to work as a waitress at a Christmas novena lured a young woman into a taxi, where she was kidnapped and held for ransom - verify any job offer and never go alone to an unknown address"
   }
  ],
  "safePhrases": [
