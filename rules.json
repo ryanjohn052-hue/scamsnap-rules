@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "version": "2026-12-22T11:40",
+  "version": "2026-12-22T12:30",
   "words": {
     "ORGS": [
       "abn amro",
@@ -1820,26 +1820,6 @@
   "recent": [
     {
       "d": "2026-12-19",
-      "c": "in",
-      "t": "Uttarakhand (India): callers posing as Department of Telecommunications officials hold you under 'digital arrest' for days and make you transfer money to several accounts; Rs 1.2 crore lost - no agency arrests anyone by video call"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "br",
-      "t": "Picui police (Paraiba, Brazil): a buyer pays shops with fake or only scheduled Pix receipts and promises to settle later - check that the money is in your own bank statement before handing over goods"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "de",
-      "t": "Volksbank customers (Germany, severint.net): email 'Ihr Online-Banking bei der Volksbank' with a 'secureGo Sicherheitsupdate' heading says your online banking is blocked and asks you to confirm your data and a secureGo TAN by a same-day deadline - never enter a TAN from an email link"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "de",
-      "t": "Mainz police (Germany): 'ghost pairing' - a chat message or Instagram story from a hacked contact asks you to vote for someone; the fake site wants your phone number or a QR code scan for 'Identitätsbestätigung', links the scammer's device to your messenger and then asks your contacts for money"
-    },
-    {
-      "d": "2026-12-19",
       "c": "vn",
       "t": "Ung Hoa police (Hanoi, Vietnam): warning about fake investment trading platforms that demand more deposits before you can withdraw, offers to place 'guaranteed win' online bets, hijacked accounts of relatives asking for loans, and links that collect bank passwords and OTP codes"
     },
@@ -2567,6 +2547,26 @@
       "d": "2026-12-22",
       "c": "gb",
       "t": "Which? (UK, 21 December): WhatsApp messages about your upcoming Premier Inn stay quote real booking details and even your home address to ask for payment or card details - contact the hotel only through its official app or website"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "de",
+      "t": "Bielefeld police (Germany, 22 December): a caller with a spoofed number claims to be from a workshop for blind people with little work and pushes elderly people to buy towels and other goods at inflated prices; end the call, cancel any contract in writing within 14 days"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "de",
+      "t": "Westpfalz police (Kaiserslautern, Germany, 22 December): a recorded call with a female voice claims to be from a large online retailer and says several invoices are unpaid, aiming to get payment or personal data"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "de",
+      "t": "Westpfalz police (Kaiserslautern, Germany, 22 December): after you book a trip and pay a deposit, a messenger message asks you to pay the remaining balance via a link; the transfer goes to fraudsters, so confirm payment requests and bank details directly with the travel provider"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "de",
+      "t": "Paderborn police (Germany, 22 December): callers posing as Sparkasse staff ask about cash at home, or claim an online shop wrongly debited 3,000 euros and a 'colleague' must check your bank card; a man then collects cash and the card and withdraws money"
     }
   ],
   "safePhrases": [
