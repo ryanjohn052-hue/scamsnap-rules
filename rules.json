@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "version": "2026-12-22T09:24",
+  "version": "2026-12-22T09:40",
   "words": {
     "ORGS": [
       "abn amro",
@@ -1817,21 +1817,6 @@
   "recent": [
     {
       "d": "2026-12-19",
-      "c": "jp",
-      "t": "Japan (fraudnavi): email posing as Panasonic, '【パナソニック公式】冬のスクラッチ抽選会', offers a free prize draw for a robot vacuum or coins; the button opens lysfbg.com and an odd file is attached - do not open either"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "jp",
-      "t": "Japan (fraudnavi): email posing as JR East's Ekinet says new terms must be accepted by 25 December or services stop, and lists a real ANA phone number to look genuine - do not use its button; sign in only through the official site"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "it",
-      "t": "Trieste/Udine carabinieri (Italy): caller posing as a carabiniere says your car is part of an investigation, has you set aside cash and jewellery, then sends a 'colleague' to collect them - hang up and call 112"
-    },
-    {
-      "d": "2026-12-19",
       "c": "ru",
       "t": "Ryazan police (Russia): before New Year, fraudsters pose as staff of shops, utilities and banks and offer discounts, free gifts, holiday payments or compensation to get you to open a link or share SMS codes and card details"
     },
@@ -2564,6 +2549,21 @@
       "d": "2026-12-22",
       "c": "gb",
       "t": "North Wales Police (Wrexham, 22 December): someone calling himself 'PC John Farmer' asks individuals and local businesses for donations to supposed police-led campaigns - the force has no such officer and never asks for donations this way; give no money or financial details, report on 101"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "de",
+      "t": "Leer/Emden police (Borkum, Germany, 22 December): an online acquaintance quickly declares strong feelings, invents an emergency and keeps asking for transfers over weeks - never send money to someone you know only from the internet"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "ru",
+      "t": "Russian Interior Ministry (via AiF, 22 December): dating-site scammers use AI chat and deepfakes that swap face and voice during video calls to fake a romance, then ask for financial help or joint investments while postponing any meeting - a video call is no proof; meet in person"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "us",
+      "t": "Harris County Sheriff (Georgia, USA, 21 December): a buyer for an item listed on the Neighbor app claims a Cash App payment that never arrives; a fake Cash App representative has the seller share his phone screen, converts his money to Bitcoin and asks a $500 deposit to 'establish a business account'"
     }
   ],
   "safePhrases": [
