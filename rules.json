@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "version": "2026-12-22T05:40",
+  "version": "2026-12-22T06:45",
   "words": {
     "ORGS": [
       "abn amro",
@@ -1318,7 +1318,8 @@
     "put it in a shoebox and send it",
     "marriage card.apk",
     "ваш ребенок выступал на празднике. вот запись",
-    "bei einer ausländischen diebesbande aufgefunden"
+    "bei einer ausländischen diebesbande aufgefunden",
+    "pc john farmer"
   ],
   "badHosts": [
     "platformbyfb.com",
@@ -1809,26 +1810,6 @@
     "16782731637"
   ],
   "recent": [
-    {
-      "d": "2026-12-19",
-      "c": "us",
-      "t": "Caldwell County Sheriff (North Carolina, USA): call shows your husband's real number (spoofed); the caller says a gun is held to his head and demands money at once - never pay, hang up and call your relative yourself"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "us",
-      "t": "Chambersburg police (Pennsylvania, USA): caller posing as your bank cites a charge and offers to remove it by remote access to your computer, fakes a refund that is too large, says they may lose their job and begs you to return it, then drains the account"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "vn",
-      "t": "Dien Bien police (Vietnam): fake social media accounts befriend you, lead you into video calls or sending private photos, then threaten to send them to family and colleagues unless you pay - paying does not stop the demands"
-    },
-    {
-      "d": "2026-12-19",
-      "c": "de",
-      "t": "Tuttlingen (Germany): a sobbing caller, then a fake police officer who knows your family's names, says your daughter hit a girl with her car and fled, the girl died and bail must be paid to free her - hang up and call your daughter"
-    },
     {
       "d": "2026-12-19",
       "c": "jp",
@@ -2515,6 +2496,21 @@
       "t": "Sri Lanka CERT (21 December): WhatsApp and online messages claim the President is giving Rs. 10,000 to every Sri Lankan as a Christmas gift and ask you to click a link - the message is false and the links steal money and personal data"
     },
     {
+      "d": "2026-12-21",
+      "c": "ma",
+      "t": "Al Omrane group (Morocco, 21 December): fake emails and a phone app using its name and logo lure customers into housing bookings, money transfers and handing over personal or bank data - bookings and sales happen only through its agencies and official website"
+    },
+    {
+      "d": "2026-12-21",
+      "c": "de",
+      "t": "Verbraucherzentrale Bayern (Germany, December): fake letters in the name of apoBank ask customers to scan a QR code to update or confirm their data; the code leads to a phishing site - do not scan it, log in only via the official app or typed address"
+    },
+    {
+      "d": "2026-12-21",
+      "c": "de",
+      "t": "Stade police (Lower Saxony, Germany, December): fake online shops offer the game 'GTA VI' for pre-order or sale, take payment and deliver nothing - search the shop name together with 'Fake' or 'Erfahrungen' before buying"
+    },
+    {
       "d": "2026-12-22",
       "c": "kw",
       "t": "Kuwait Finance House (Kuwait, 22 December): SMS and messages posing as government agencies say you have fines or violations to pay by a deadline, threaten legal or administrative action and send a link to a fake site that takes card and personal details - the bank never asks for data updates by phone, SMS or email"
@@ -2558,6 +2554,11 @@
       "d": "2026-12-22",
       "c": "in",
       "t": "Delhi Police (India, 22 December): a pan-India cyber-fraud racket offers fake CNG fuel pump dealerships online and takes money from applicants - verify dealership offers only with the official gas company"
+    },
+    {
+      "d": "2026-12-22",
+      "c": "gb",
+      "t": "North Wales Police (Wrexham, 22 December): someone calling himself 'PC John Farmer' asks individuals and local businesses for donations to supposed police-led campaigns - the force has no such officer and never asks for donations this way; give no money or financial details, report on 101"
     }
   ],
   "safePhrases": [
