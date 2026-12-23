@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-23T14:30",
+ "version": "2026-12-23T15:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1831,21 +1831,6 @@
  "recent": [
   {
    "d": "2026-12-20",
-   "c": "jp",
-   "t": "Japan (fraudnavi): emails posing as 7-Eleven / 7NOW, '【重要】当たったポイントはお支払いに使えます', promise points from a year-end roulette; links go to szhgsm.com or tztthy.com to get a login or personal data - check campaigns only in the official app"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email 'ついに２年ぶりに復活BLACKCAS', with a fake au.com sender name, advertises illegal cards for free BS/CS pay-TV through a shortened lil.ge link - do not open, buy or reply"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "ru",
-   "t": "Russian Interior Ministry (via TASS/Mail.ru): fraudsters combine passport, tax and SNILS numbers and card details to apply for a loan in your name, then push you to read out the SMS code that signs it - never share the code"
-  },
-  {
-   "d": "2026-12-20",
    "c": "tw",
    "t": "Taiwan (SETN via Aboluowang): fake customer service, police or prosecutors, or investment offers, get you to install an unofficial app with screen sharing and remote control, then tell you not to touch the phone while they empty your online bank - call 165"
   },
@@ -2578,6 +2563,21 @@
    "d": "2026-12-23",
    "c": "de",
    "t": "Wilhelmshaven/Friesland police (Varel, Germany, 23 December): an online seller offers 10 grams of dental gold at an attractive price; the buyer pays almost 300 euros, the delivery is partly copper and the seller refuses a refund - avoid prepayment to strangers, use buyer protection"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "de",
+   "t": "Rheinpfalz police (Ludwigshafen, Germany, 23 December): a caller says you won an Audi A6 plus 48,000 euros in a prize draw you never entered, then a second caller asks you to buy a 300-euro Apple gift card to cover 'handover costs' - never pay to claim a prize"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "de",
+   "t": "Borken police (Bocholt/Ahaus, Germany, 23 December): shock calls from a fake doctor saying a relative needs expensive medicine, and fake police officers asking about cash and valuables after 'burglaries nearby'; a fake detective then came to the door offering to photograph the house interior"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "us",
+   "t": "City of Oskaloosa (Iowa, USA, 23 December): emails, letters and invoices posing as city employees demand payment of fees, often by wire transfer - the city never asks for wire transfers; verify with City Hall"
   }
  ],
  "safePhrases": [
