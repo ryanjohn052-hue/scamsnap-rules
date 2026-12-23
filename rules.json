@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-23T01:30",
+ "version": "2026-12-23T02:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1826,16 +1826,6 @@
  "recent": [
   {
    "d": "2026-12-20",
-   "c": "tr",
-   "t": "Turkish National Police (EGM): in a car sale, someone posing as a notary sends a payment link or IBAN for a 'Güvenli Kapora' or 'Teminat Kaporası' deposit - notaries have no such system; do not pay, call 112"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "de",
-   "t": "Frankfurt police (Germany): two men posing as tradesmen said they had to do a check in the flat, were let in and stole jewellery from a resident aged over 80 - let in only tradesmen you or your landlord ordered"
-  },
-  {
-   "d": "2026-12-20",
    "c": "ar",
    "t": "Neuquen police (Argentina, via El Dia): fake holiday rentals on social media, far below normal prices with photos of real homes; the 'owner' says others want the same dates and presses for a deposit by transfer, then vanishes"
   },
@@ -2573,6 +2563,16 @@
    "d": "2026-12-22",
    "c": "ph",
    "t": "NCRPO police (Metro Manila, Philippines, 22 December): fake online raffles and giveaways ask for a processing fee or personal data to claim a prize; scammers also pose as HR or bank staff with phishing links, clone relatives' voices for urgent transfers, charge fake redelivery fees and ask for OTP/PIN"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "us",
+   "t": "Brown County Sheriff (Minnesota, USA, 22 December): callers spoofing a real local police number say you missed jury duty and must pay bail or be arrested, even send a fake warrant with your name and a barcode to 'preload' payment - demand gift cards, payment apps, wires or crypto ATMs; hang up and call the agency yourself"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "us",
+   "t": "Midland County Sheriff (Texas, USA, 22 December): callers posing as local officers, sometimes spoofing the agency's number, say you missed a court date or subpoena or have an active warrant and demand payment by gift card, card or money app - no officer demands money by phone to avoid arrest"
   }
  ],
  "safePhrases": [
