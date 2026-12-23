@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-23T19:26",
+ "version": "2026-12-23T20:28",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1836,26 +1836,6 @@
  "recent": [
   {
    "d": "2026-12-21",
-   "c": "gb",
-   "t": "Eurostar (UK/Europe, 21 December): after a breach at a third-party supplier app exposed names, emails, travel details and booking references, expect convincing emails, texts or calls about your journey asking for payment, passwords or personal details - do not click links or open attachments; contact Eurostar yourself"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "lk",
-   "t": "Sri Lanka Police (21 December): fake trading apps and websites, often aimed at the elderly, promise attractive returns and show fabricated balances; when you try to withdraw they demand more deposits or fees and never release the money - do not invest via apps from unverified links"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "Coesfeld police (Luedinghausen, Germany, 21 December): a WhatsApp message from your child's apparently hacked account says they cannot pay right now and asks you to transfer money to a Spanish account, then asks for more - call your child on the known number before paying"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "ru",
-   "t": "Yekaterinburg (Russia, Uralweb, 21 December): a woman posing as the mother of your child's classmate, knowing your name and your son's name, says he posts dubious videos and sends a link to a fake TikTok video - do not open the link; check with the school or the parent yourself"
-  },
-  {
-   "d": "2026-12-21",
    "c": "in",
    "t": "PIB Fact Check (India, 21 December): WhatsApp wedding invitations from unknown numbers or hacked contacts carry an Android installer such as 'Wedding Invitation.apk' or 'Marriage Card.apk' that steals messages, contacts, passwords and banking details - never install an APK from a chat; report on 1930"
   },
@@ -2583,6 +2563,26 @@
    "d": "2026-12-23",
    "c": "ar",
    "t": "Entre Rios police (Argentina, 23 December): callers posing as known companies or services ask you to read out the 6-digit WhatsApp code sent by SMS 'to validate an appointment, purchase or benefit', then hijack the account and ask your contacts for money - never share the code; enable two-step verification"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "us",
+   "t": "City of Newport News (Virginia, USA, 23 December): callers posing as government officials claim you have outstanding financial obligations and use threats and intimidation to demand immediate payment - hang up and report to police"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "us",
+   "t": "Dawson County Sheriff (Texas, USA, 23 December): a caller posing as a deputy says you have an arrest warrant for missing grand jury duty, tells you to come to the sheriff's office but not go inside, then tries to collect a fine by phone - deputies never collect fines by phone"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "de",
+   "t": "Upper Franconia police (Bindlach near Bayreuth, Germany, 23 December): fake police officers say burglars were arrested with a note bearing your address and your valuables are not safe; a collector wearing a jacket with a police emblem took precious metals worth about 250,000 euros - police never collect valuables"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "de",
+   "t": "Ravensburg police (Vogt, Germany, 23 December): romance scam - a man posing on social media as a surgeon living abroad chats for weeks, then says his accounts are frozen and asks for payment-card codes - never send money or card codes to people you have not met"
   }
  ],
  "safePhrases": [
