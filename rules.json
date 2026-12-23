@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-24T00:35",
+ "version": "2026-12-24T01:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1837,16 +1837,6 @@
  "recent": [
   {
    "d": "2026-12-21",
-   "c": "de",
-   "t": "Pforzheim police (Enzkreis, Germany, 21 December): a letter looking like it is from the company's house bank asks to update master data via a QR code to a fake bank site; days later a fake bank employee says a suspicious debit is pending and has you confirm a push message in the bank's secure app 'to cancel it' - about 200,000 euros lost"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "at",
-   "t": "Upper Austria police (Ried, 21 December): fake buyers answer farmers' hay and straw ads on online sales platforms, inspect the goods and promise cash on pickup, but only a transport company comes and most of the money is never paid - hand over goods only after full payment"
-  },
-  {
-   "d": "2026-12-21",
    "c": "il",
    "t": "Israel National Cyber Directorate (21 December, after a cyber incident at hotel systems; Dan, Fattal and Atlas guests): WhatsApp messages with your real hotel name, dates and booking number ask you to confirm the booking, pay or verify card details, threatening cancellation within 24 hours - contact the hotel yourself; report to 119"
   },
@@ -2584,6 +2574,16 @@
    "d": "2026-12-24",
    "c": "tw",
    "t": "Taiwan CIB (via Taipei Times, 24 December): scam texts spiked - SMS and iMessages posing as Apple, Chunghwa Telecom or e-commerce platforms claim account irregularities, unpaid gift-card orders, duplicate charges or expiring reward points, push phishing links, card details or fake Line customer-service accounts, then fake 'financial advisers' ask for video calls, screen sharing and transfers - hotline 165"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "us",
+   "t": "Clarke County Sheriff's Office (Athens, Georgia, USA, 23 December): callers claiming to work at the sheriff's office say you missed jury duty and pressure you for personal information or payment - verify with the Jury Clerk via the official county site; never pay unsolicited callers"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "de",
+   "t": "Swabia North police (Koenigsbrunn near Augsburg, Germany, 23 December): two callers posing as police officers say there were burglaries nearby and the police will store your valuables for protection, then a collector takes valuables and payment cards - police never take valuables into safekeeping"
   }
  ],
  "safePhrases": [
