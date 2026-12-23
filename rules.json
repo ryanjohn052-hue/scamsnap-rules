@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-23T17:35",
+ "version": "2026-12-23T18:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1836,26 +1836,6 @@
  "recent": [
   {
    "d": "2026-12-20",
-   "c": "jo",
-   "t": "Jordan police cybercrime unit: fake links by phone or social media in the name of the Central Bank of Jordan say your data must be completed or your cards and wallets will be suspended, then ask for account numbers, PINs and the SMS code"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "br",
-   "t": "MPDFT prosecutors (Brasilia, Brazil): WhatsApp messages, emails, calls or video calls posing as a 'Promotor de Justica' cite real case data, say money or a benefit is waiting or a deadline is ending, and demand a fee or Pix at once - the prosecutors' office never charges fees or asks for transfers"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "ru",
-   "t": "Russian Interior Ministry (via TASS/Gazeta.ru): attractive remote jobs on popular job sites move you to a messenger, offer free training, show supposedly successful deals while posing as bank or investment staff, then ask you to invest your own money - a real employer never needs your money"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "it",
-   "t": "Caraffa di Catanzaro (Italy): SMS posing as the town council urges you to contact the offices about an urgent matter; the council did not send them - do not reply, call the number or open links"
-  },
-  {
-   "d": "2026-12-20",
    "c": "us",
    "t": "Norman police (Oklahoma, USA): callers or texters posing as police, a jail or a bail-bond agency tell relatives of a person just arrested that the only way to free them is to send money at once - no legitimate agency keeps calling or texting for bond money; hang up and call the jail yourself"
   },
@@ -2583,6 +2563,26 @@
    "d": "2026-12-23",
    "c": "es",
    "t": "Spain (Andalucia Informacion, 23 December, DGT/INCIBE): SMS or emails claim an unpaid DGT traffic fine that must be paid within 24 hours via a link to a near-identical copy of the DGT site that steals card details - DGT never sends fines by SMS, email or WhatsApp; help: 060 or INCIBE 017"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "de",
+   "t": "Rhein-Erft-Kreis police (Wesseling, Germany, 23 December): 'ghost pairing' - fake messages with links or QR codes trick you into linking the criminals' device to your WhatsApp, then they read chats and write to friends and relatives as you with an 'emergency' money request - check 'Linked devices', enable two-step verification, verify money requests by phone"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "ru",
+   "t": "Russia (RIA via Tolk, 23 December): emails styled as official Gosuslugi notices, sent from a Turkish .tr domain, ask you to confirm personal data and 'review a request in your personal account' via a blue button link that can lead to stolen money - open Gosuslugi only via the official site or app"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "gb",
+   "t": "PSNI (Northern Ireland, 23 December): callers, texts or emails posing as bank customer-service advisers claim suspicious activity, send you to fake bank sites or a fake helpline number, ask for approval codes and have you add new payees to 'move money to safety' - two victims lost 800,000 pounds; never share approval codes"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "us",
+   "t": "Danville police (Kentucky, USA, 23 December): rising pre-Christmas phone calls demanding payment by gift cards of any kind - legitimate organizations never ask for gift cards; hang up"
   }
  ],
  "safePhrases": [
