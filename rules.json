@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-23T13:35",
+ "version": "2026-12-23T14:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1831,16 +1831,6 @@
  "recent": [
   {
    "d": "2026-12-20",
-   "c": "it",
-   "t": "Vimodrone (Milan, Italy): SMS posing as the town council urges you to call back an 'urgent' number, possibly premium-rate; the council never asks for callbacks by SMS - do not call, use the contacts on its official website"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "ua",
-   "t": "Ukraine Interior Ministry service centre and Cyberpolice: sites, chatbots and messenger contacts offer a driving licence without exams, a 'remote exam', extra categories or restoring a revoked licence online, and take money, a selfie and personal data - training and exams are only in person"
-  },
-  {
-   "d": "2026-12-20",
    "c": "jp",
    "t": "Japan (fraudnavi): emails posing as 7-Eleven / 7NOW, '【重要】当たったポイントはお支払いに使えます', promise points from a year-end roulette; links go to szhgsm.com or tztthy.com to get a login or personal data - check campaigns only in the official app"
   },
@@ -2578,6 +2568,16 @@
    "d": "2026-12-23",
    "c": "us",
    "t": "St. Lucie County Sheriff (Florida, USA, 23 December): callers posing as the sheriff's office say you missed jury duty and must pay about $2,500 by debit card or gift cards to avoid arrest - the office never calls to collect money; hang up and call a verified number"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "ru",
+   "t": "Kuzbass Interior Ministry (Kemerovo, Russia, 23 December): callers posing as a school official or teacher check a child's timetable and ask the child to read out an SMS code, followed by threatening calls; others pose as soldiers asking for children's and passport details, then fake FSB calls push you to move savings - never read out SMS codes"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "de",
+   "t": "Wilhelmshaven/Friesland police (Varel, Germany, 23 December): an online seller offers 10 grams of dental gold at an attractive price; the buyer pays almost 300 euros, the delivery is partly copper and the seller refuses a refund - avoid prepayment to strangers, use buyer protection"
   }
  ],
  "safePhrases": [
