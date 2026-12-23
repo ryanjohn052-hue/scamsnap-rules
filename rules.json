@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-23T03:30",
+ "version": "2026-12-23T04:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1826,11 +1826,6 @@
  "recent": [
   {
    "d": "2026-12-20",
-   "c": "jp",
-   "t": "Japan (fraudnavi): caller from a 070 mobile number poses as Toyama prefectural police, confirms your full name and says another officer will call and you must answer - hang up and call the police station yourself on its official number"
-  },
-  {
-   "d": "2026-12-20",
    "c": "de",
    "t": "Radebeul (Saxony, Germany, t-online): a message from a friend's taken-over WhatsApp account asks you to pay a bill for her; the same message goes to her other contacts and a woman lost 1,400 euros - phone the friend before paying"
   },
@@ -2573,6 +2568,11 @@
    "d": "2026-12-23",
    "c": "my",
    "t": "Malaysia (Malay Mail, 23 December, NSRC): messages pose as banks, BNM, NACSA or police saying your account is suspended and you must 're-verify' via a link, push fake 'protection' APK apps, or call offering a 'limit bypass' and ask for OTPs or a transfer to a 'safe account' - NSRC (997) never calls first"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "ae",
+   "t": "UAE (The National, 23 December, citing the UAE Cyber Security Council warning and security firms): ahead of Christmas and New Year, fake delivery texts claim a wrong address or unpaid fee (e.g. Dh5 redelivery) and link to fake courier sites that steal card details later added to digital wallets; also fake voucher/prize surveys shared via WhatsApp and fake New Year's Eve tickets, hotel and desert-camp bookings"
   }
  ],
  "safePhrases": [
