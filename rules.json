@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-23T06:27",
+ "version": "2026-12-23T07:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1753,7 +1753,8 @@
   "frostchill-air.store",
   "klimabonus-web.com",
   "fedexpfl.com",
-  "fedexkhp.com"
+  "fedexkhp.com",
+  "fngg.shop"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1824,21 +1825,6 @@
   "16782731637"
  ],
  "recent": [
-  {
-   "d": "2026-12-20",
-   "c": "es",
-   "t": "Salamanca (Spain, El Debate): a call showing the bank's real customer-service number (spoofed) reports account access from an OPPO phone in Cantabria, asks for part of your online banking key and says calling back means a 53-minute wait - hang up and call the bank yourself"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "jp",
-   "t": "Japan (fraudnavi): an adult site called 'エロリスト' (Erolist) shows a one-click 'registration' bill and a phone number to call - do not call or pay"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "it",
-   "t": "Pesaro (Italy): callers posing as the municipal police ask residents, often elderly, to come to the police headquarters so that their home is empty for a burglary - the local police do not make such calls; verify with the station yourself or call 112"
-  },
   {
    "d": "2026-12-20",
    "c": "de",
@@ -2573,6 +2559,21 @@
    "d": "2026-12-23",
    "c": "at",
    "t": "Vienna restaurant Mraz & Sohn (Austria, via Heute, 22 December): after a reservation-system data leak, WhatsApp messages and emails thank guests for their booking and demand a 300-euro deposit via a link within 24 hours or the table is lost - the restaurant never asks for deposits; click no links, enter no card details"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "sg",
+   "t": "IRAS (Singapore tax authority, 22-23 December): phishing emails with the IRAS logo and subject 'Your revised tax bill (NOA) - YA 2026' say a revised Notice of Assessment is due by 14 January 2027 with a 5% penalty and push a 'View your notice' link - real notices are only in myTax portal; never give bank or card details"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "ru",
+   "t": "Russian Interior Ministry (via TASS/Lenta/Vzglyad, 23 December): a message from a fake local official is followed by fake police calls about a criminal case; you are asked to help 'expose' a corrupt bank employee by withdrawing savings to a 'safe account' or handing cash to a courier with a code word, with a promised cash refund - never hand money to strangers"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "at",
+   "t": "Watchlist Internet (Austria, 22 December): social-media ads promise free 'OG' Fortnite skins from a supposed official Epic Games partner and lead to the fake site fngg.shop that steals Epic Games logins and takes over the account - skins come only through official Epic channels"
   }
  ],
  "safePhrases": [
