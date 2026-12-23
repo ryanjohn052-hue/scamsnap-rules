@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-23T18:35",
+ "version": "2026-12-23T19:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1835,51 +1835,6 @@
  ],
  "recent": [
   {
-   "d": "2026-12-20",
-   "c": "us",
-   "t": "Norman police (Oklahoma, USA): callers or texters posing as police, a jail or a bail-bond agency tell relatives of a person just arrested that the only way to free them is to send money at once - no legitimate agency keeps calling or texting for bond money; hang up and call the jail yourself"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "us",
-   "t": "California DMV and other state DMVs (USA, onlinethreatalerts): texts and calls say your 'traffic citation requires prompt attention' and send you to dmvkcw.com or dmvkhq.com to pay by a same-day deadline - real state DMV sites end in .gov"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "ru",
-   "t": "Russia (RIA via VladNews): fake account of a shop or marketplace offers a New Year gift draw of up to 3,000 rubles; the 'prize amount' you must send back is really a Gosuslugi login code, then fake Central Bank or FSB callers follow"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "us",
-   "t": "FedEx (USA, onlinethreatalerts): new texts and voicemails about an 'unsuccessful delivery attempt' say to visit fedexkht.com or fedexpfr.com to verify order or delivery details or the package goes back to the sender - use only fedex.com"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "gb",
-   "t": "Monzo (UK, onlinethreatalerts): TikTok and Facebook ads with Monzo branding promise about 500 pounds in free cash for a quick quiz or survey, then a phishing site asks for personal and bank details - Monzo says these quizzes are not theirs"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "de",
-   "t": "LKA Rheinland-Pfalz and Verbraucherzentrale (Mainz, Germany): dubious emergency locksmith and heating services found online, often from far away, overcharge on weekends and holidays and demand immediate cash - agree prices first and use a local firm"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "ne",
-   "t": "Niger judicial police cyber unit: messages posing as an 'urgent update' (تحديث عاجل) install spyware that reaches mobile-money apps, and fake prize or free-data offers ask for personal data and forwarding to contacts 'to unlock the prize'"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "Rostock police (Teterow, Germany, 21 December): over 32 calls from anonymous numbers by a man 'acting on behalf of the police' who says your name was on a phone list found with a foreign theft gang, then asks about cash, valuables and personal circumstances - hang up and call 110 yourself"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "us",
-   "t": "Hopkinsville (Kentucky, USA, 21 December): callers posing as police, government officials or your bank use real-sounding names, badge numbers and spoofed caller ID to demand payment to avoid arrest, or tell you to withdraw or transfer money or hand cash to a courier, often by gift card, crypto or wire - hang up and call the agency yourself"
-  },
-  {
    "d": "2026-12-21",
    "c": "gb",
    "t": "Eurostar (UK/Europe, 21 December): after a breach at a third-party supplier app exposed names, emails, travel details and booking references, expect convincing emails, texts or calls about your journey asking for payment, passwords or personal details - do not click links or open attachments; contact Eurostar yourself"
@@ -2583,6 +2538,51 @@
    "d": "2026-12-23",
    "c": "us",
    "t": "Danville police (Kentucky, USA, 23 December): rising pre-Christmas phone calls demanding payment by gift cards of any kind - legitimate organizations never ask for gift cards; hang up"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "de",
+   "t": "Rheinpfalz police (Ludwigshafen area, Germany, 23 December): callers posing as police officers push a senior woman to withdraw 18,000 euros and even book an Uber to take her to a second bank branch - bank staff stopped it; police never ask you to withdraw or hand over money"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "de",
+   "t": "Upper Palatinate police (Schwandorf, Bavaria, Germany, 23 December): shock call from a woman posing as the daughter-in-law says your son was seriously injured and needs urgent surgery, then a woman collects several thousand euros in cash at the door - hang up and call your relatives on their known number"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "de",
+   "t": "Recklinghausen police (Haltern am See, Germany, 23 December): a caller posing as a bank employee says money was debited from your account and your bank card must be checked, then a man in a dark suit collects the card at home - banks never collect cards at the door"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "de",
+   "t": "Konstanz police (Rottweil, Germany, 23 December): Russian-language shock calls say your daughter is in hospital and you must pay for her treatment; a courier collects the cash in the street - verify with your family directly, never hand cash to strangers"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "us",
+   "t": "Craven County Sheriff (North Carolina, USA, 23 December): a caller calling himself 'Sgt. Cunningham' or 'Sheriff Cunningham' demands payment via Cash App, Apple Pay or the Current app to secure an inmate's release - the sheriff's office never asks for payment by phone"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "ca",
+   "t": "Canada (CTC News, Canadian Anti-Fraud Centre, 23 December): a caller posing as Royal Bank of Canada says suspicious transactions were detected and tells you to cut up your card, leave the chip intact and put it in an envelope for a courier - the card is then used for big purchases; banks and police never collect cards"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "ca",
+   "t": "Belleville Police Service (Ontario, Canada, 23 December): callers posing as police officers ask for donations of teddy bears or cash for a supposed holiday drive - don't give money or personal details to unknown callers; verify charities via their official number"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "mx",
+   "t": "Mexico City SSC (23 December): 'La Patrona' fraud - calls or messages posing as your employer or a family member invent an emergency and demand money transfers, jewellery, electronics or confidential information - hang up and call the person on a known number; agree a family password"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "ar",
+   "t": "Entre Rios police (Argentina, 23 December): callers posing as known companies or services ask you to read out the 6-digit WhatsApp code sent by SMS 'to validate an appointment, purchase or benefit', then hijack the account and ask your contacts for money - never share the code; enable two-step verification"
   }
  ],
  "safePhrases": [
