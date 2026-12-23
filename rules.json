@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-23T15:30",
+ "version": "2026-12-23T16:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1831,31 +1831,6 @@
  "recent": [
   {
    "d": "2026-12-20",
-   "c": "tw",
-   "t": "Taiwan (SETN via Aboluowang): fake customer service, police or prosecutors, or investment offers, get you to install an unofficial app with screen sharing and remote control, then tell you not to touch the phone while they empty your online bank - call 165"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "ru",
-   "t": "Russian Interior Ministry (via Komsomolskaya Pravda/Mail.ru): offers of quick income from investing in AI companies, training neural networks or remote work ask you to pay for an 'exclusive' platform, subscription, course or 'insurance deposit', then ask for more or vanish"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "jp",
-   "t": "Japan (JFC fact-check; Gifu, Mino and Kure cities warned in December): emails in a mayor's name call it a work matter and ask you to create a LINE group, add nobody else and reply with its QR code - do not reply, check with the city hall by phone"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "ar",
-   "t": "Mar del Plata (Argentina, Bacap): before Christmas, fake Mercado Pago staff or bank messages cite an unauthorised purchase or a promotion and ask for security codes, and hijacked or copied WhatsApp profiles of contacts ask for transfers - call the person first"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "ru",
-   "t": "Russia (Financial University expert via NEWS.ru): a 'beginner photographer' on social media offers a free barter photo shoot but says you must pay for the studio hall (4,500-10,000 rubles) through his link or bank details, then cancels and disappears"
-  },
-  {
-   "d": "2026-12-20",
    "c": "jp",
    "t": "Japan (fraudnavi): email posing as Amazon, '【明日お届け予定】配送情報のご確認について', says you were out when the driver came and asks you to change the delivery method; the link opens ths8ov.wixsite.com, not Amazon - check orders only in the app"
   },
@@ -2578,6 +2553,31 @@
    "d": "2026-12-23",
    "c": "us",
    "t": "City of Oskaloosa (Iowa, USA, 23 December): emails, letters and invoices posing as city employees demand payment of fees, often by wire transfer - the city never asks for wire transfers; verify with City Hall"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "de",
+   "t": "Stuttgart police (Germany, 23 December): an SMS posing as a credit card company says a 'dubious booking' was found, then the victim is talked into logging into his bank accounts and making 'various transactions' - loss of several hundred thousand euros; never log in or transfer money on request"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "de",
+   "t": "GMX (Germany, via Mimikama/Verbraucherschutzforum, 23 December): phishing emails about a supposed tariff change threaten that receiving email will be restricted and ask for credit card details on a fake page - GMX never asks for card data by email"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "ar",
+   "t": "Bar association of La Pampa (Argentina, 23 December): callers with Santa Rosa area codes and fake names pose as association staff, claim lawyers owe licence fees or debts and ask for personal and bank details or transfers"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "lb",
+   "t": "Lebanese Internal Security Forces (22 December): fraudulent text messages impersonating the ISF and LibanPost demand payment of no-parking fines via a link - do not pay through SMS links"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "ca",
+   "t": "Calgary police (Canada, 22 December): scammers use AI-generated voices of real police officers on calls to trick victims into sending money - hang up and call police on a known number"
   }
  ],
  "safePhrases": [
