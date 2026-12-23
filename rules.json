@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-23T08:30",
+ "version": "2026-12-23T09:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1330,7 +1330,8 @@
   "by december 4th to verify your order or delivery information",
   "x8 violent turbo fan",
   "innerhalb kürzester zeit hohe gewinne erzielen - und das alles ohne risiko",
-  "letzte erinnerung: zugang zur ing app wird gesperrt"
+  "letzte erinnerung: zugang zur ing app wird gesperrt",
+  "при переходе по ссылке надо авторизоваться, иначе голос не будет учтен"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1754,7 +1755,9 @@
   "klimabonus-web.com",
   "fedexpfl.com",
   "fedexkhp.com",
-  "fngg.shop"
+  "fngg.shop",
+  "boutiqueinsel.de",
+  "eisenwoge.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1825,11 +1828,6 @@
   "16782731637"
  ],
  "recent": [
-  {
-   "d": "2026-12-20",
-   "c": "ar",
-   "t": "Chaco police (Argentina): 'KCD', presented as a multinational advertising agency, promises a $1,200 sign-up bonus and pay for rating products, then pushes deposits with 1.9%-9.8% daily returns and referral commissions, and collects ID photos, selfies and bank details - a possible Ponzi scheme"
-  },
   {
    "d": "2026-12-20",
    "c": "jp",
@@ -2574,6 +2572,11 @@
    "d": "2026-12-23",
    "c": "ru",
    "t": "Kaspersky (Russia, via RIA/PRIME, 23 December): emails posing as a 'Social-Labour Service' notice about changed salary and bonus rules carry a password-protected archive (password in the email) whose file installs the Winimbus trojan that steals files - never open archived attachments from such notices"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "ru",
+   "t": "Russian Public Chamber (via TASS/Mail.ru, 23 December): fake copies of school or work messenger chats where a 'volunteer' collects money for holiday gifts, parties or tickets to a personal card; vote-for-a-child contest links that demand a Gosuslugi or online-banking login; fake animator part-time jobs asking passport and bank details"
   }
  ],
  "safePhrases": [
