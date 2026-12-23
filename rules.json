@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-23T10:40",
+ "version": "2026-12-23T11:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1830,11 +1830,6 @@
  "recent": [
   {
    "d": "2026-12-20",
-   "c": "ru",
-   "t": "Yamal (Russia, AiF): hacked accounts send contacts New Year cards, videos or animations that are really malicious files - do not download an archive or install an app to see a greeting"
-  },
-  {
-   "d": "2026-12-20",
    "c": "pl",
    "t": "Parcel SMS (Poland, gp24): 'Twoja paczka została wstrzymana. Uzupełnij dane.' or 'Dopłać 1,99 zł za ponowną dostawę.' link to fake courier or bank pages that take card details, bank logins and SMS codes, or install a malicious app"
   },
@@ -2577,6 +2572,11 @@
    "d": "2026-12-23",
    "c": "de",
    "t": "Westpfalz police (Kaiserslautern, Germany, 22 December): after booking a trip abroad and paying a deposit, a woman got a message about a supposedly outstanding balance of the travel price and transferred several hundred euros - check amounts and bank details in the original booking confirmation and call the provider on a number you already have; never pay via the message link"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "ru",
+   "t": "Bank of Russia (via Ridus, 23 December): before New Year, clone sites of shops, marketplaces and ticket services; fake 'official' shop apps offered for a discount or gift; Secret Santa sites and bots harvesting data; sellers moving chats to another messenger to send a fake payment form; prepayment for 'insider discount' goods in local chats; 'prize' codes - pay only on the official site"
   }
  ],
  "safePhrases": [
