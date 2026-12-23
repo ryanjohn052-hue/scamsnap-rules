@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-23T22:40",
+ "version": "2026-12-23T23:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1837,16 +1837,6 @@
  "recent": [
   {
    "d": "2026-12-21",
-   "c": "au",
-   "t": "Frost Chill Air (Australia/world, onlinethreatalerts, 21 December): ads for a 'zero-installation air conditioner and heater' on frostchill.net, frostchillair.au or frostchill-air.store sell a plain fan heater, bill in USD and ignore refunds - a rebrand of earlier dropshipping shops"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "Maerkischer Kreis police (Balve, Germany, 21 December): fake firewood shop uses the name of a real firewood dealer on a convincing website, takes prepayment and never delivers - check the Impressum and look for warnings from other buyers before paying"
-  },
-  {
-   "d": "2026-12-21",
    "c": "de",
    "t": "Goettingen police (Osterode, Germany, 21 December): a caller posing as the bank's 'Spezialistin fuer Sicherheitsfragen' claims suspicious account activity, then either sends a courier to collect your debit card and PIN or talks you into approving transfers in online banking - end the call, block the card on 116 116 and call 110"
   },
@@ -2584,6 +2574,16 @@
    "d": "2026-12-23",
    "c": "us",
    "t": "City of Mount Airy (North Carolina, USA, 23 December): spam emergency-style text alerts claim a water-main break and a boil-water advisory, also reaching nearby Virginia towns - the city says they are fake; don't follow links asking to 'verify your account' or 'sign up for updates' or pay for water testing"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "us",
+   "t": "Polk County Sheriff (Minnesota, USA, 23 December): callers posing as 'Capt. Michael Anderson' of the sheriff's office say you missed jury duty and have an arrest warrant - no such captain exists; law enforcement never asks for fine or bail money over the phone"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "sg",
+   "t": "Singapore Police Force (23 December): fake buyers of resale BTS concert tickets ask the seller to video call and screen-share to 'prove' the tickets, guide them to log into their ticketing account and reveal passwords and verification codes, then transfer the tickets away - never share codes or screens with buyers"
   }
  ],
  "safePhrases": [
