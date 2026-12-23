@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-23T07:35",
+ "version": "2026-12-23T08:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1827,11 +1827,6 @@
  "recent": [
   {
    "d": "2026-12-20",
-   "c": "de",
-   "t": "Eisenach (Thuringia, Germany): callers posing as police officers phone residents and say criminal gangs are planning to break into their homes - hang up and call 110 yourself"
-  },
-  {
-   "d": "2026-12-20",
    "c": "ar",
    "t": "Chaco police (Argentina): 'KCD', presented as a multinational advertising agency, promises a $1,200 sign-up bonus and pay for rating products, then pushes deposits with 1.9%-9.8% daily returns and referral commissions, and collects ID photos, selfies and bank details - a possible Ponzi scheme"
   },
@@ -2541,6 +2536,11 @@
    "t": "Midland County Sheriff (Texas, USA, 22 December): callers posing as local officers, sometimes spoofing the agency's number, say you missed a court date or subpoena or have an active warrant and demand payment by gift card, card or money app - no officer demands money by phone to avoid arrest"
   },
   {
+   "d": "2026-12-22",
+   "c": "hk",
+   "t": "HKMA (Hong Kong, 22 December): a fake website and internet-banking login screen impersonate The Bank of East Asia to steal logins - banks never send SMS or email links to banking sites for transactions or ask for passwords or OTPs; anyone affected should contact the bank and police (2860 5012)"
+  },
+  {
    "d": "2026-12-23",
    "c": "my",
    "t": "Malaysia (Malay Mail, 23 December, NSRC): messages pose as banks, BNM, NACSA or police saying your account is suspended and you must 're-verify' via a link, push fake 'protection' APK apps, or call offering a 'limit bypass' and ask for OTPs or a transfer to a 'safe account' - NSRC (997) never calls first"
@@ -2549,11 +2549,6 @@
    "d": "2026-12-23",
    "c": "ae",
    "t": "UAE (The National, 23 December, citing the UAE Cyber Security Council warning and security firms): ahead of Christmas and New Year, fake delivery texts claim a wrong address or unpaid fee (e.g. Dh5 redelivery) and link to fake courier sites that steal card details later added to digital wallets; also fake voucher/prize surveys shared via WhatsApp and fake New Year's Eve tickets, hotel and desert-camp bookings"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "hk",
-   "t": "HKMA (Hong Kong, 22 December): a fake website and internet-banking login screen impersonate The Bank of East Asia to steal logins - banks never send SMS or email links to banking sites for transactions or ask for passwords or OTPs; anyone affected should contact the bank and police (2860 5012)"
   },
   {
    "d": "2026-12-23",
@@ -2574,6 +2569,11 @@
    "d": "2026-12-23",
    "c": "at",
    "t": "Watchlist Internet (Austria, 22 December): social-media ads promise free 'OG' Fortnite skins from a supposed official Epic Games partner and lead to the fake site fngg.shop that steals Epic Games logins and takes over the account - skins come only through official Epic channels"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "ru",
+   "t": "Kaspersky (Russia, via RIA/PRIME, 23 December): emails posing as a 'Social-Labour Service' notice about changed salary and bonus rules carry a password-protected archive (password in the email) whose file installs the Winimbus trojan that steals files - never open archived attachments from such notices"
   }
  ],
  "safePhrases": [
