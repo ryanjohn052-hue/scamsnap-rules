@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-23T05:35",
+ "version": "2026-12-23T06:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1826,11 +1826,6 @@
  "recent": [
   {
    "d": "2026-12-20",
-   "c": "br",
-   "t": "Praia Grande (Brazil, city government via A Tribuna): people posing as staff of Hospital Irma Dulce ask for money for exams, surgery or hospital stays; all care there is free - do not pay, call the hospital yourself"
-  },
-  {
-   "d": "2026-12-20",
    "c": "es",
    "t": "Salamanca (Spain, El Debate): a call showing the bank's real customer-service number (spoofed) reports account access from an OPPO phone in Cantabria, asks for part of your online banking key and says calling back means a 53-minute wait - hang up and call the bank yourself"
   },
@@ -2573,6 +2568,11 @@
    "d": "2026-12-22",
    "c": "hk",
    "t": "HKMA (Hong Kong, 22 December): a fake website and internet-banking login screen impersonate The Bank of East Asia to steal logins - banks never send SMS or email links to banking sites for transactions or ask for passwords or OTPs; anyone affected should contact the bank and police (2860 5012)"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "at",
+   "t": "Vienna restaurant Mraz & Sohn (Austria, via Heute, 22 December): after a reservation-system data leak, WhatsApp messages and emails thank guests for their booking and demand a 300-euro deposit via a link within 24 hours or the table is lost - the restaurant never asks for deposits; click no links, enter no card details"
   }
  ],
  "safePhrases": [
