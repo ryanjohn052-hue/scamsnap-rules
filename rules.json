@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-23T11:35",
+ "version": "2026-12-23T12:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1830,31 +1830,6 @@
  "recent": [
   {
    "d": "2026-12-20",
-   "c": "pl",
-   "t": "Parcel SMS (Poland, gp24): 'Twoja paczka została wstrzymana. Uzupełnij dane.' or 'Dopłać 1,99 zł za ponowną dostawę.' link to fake courier or bank pages that take card details, bank logins and SMS codes, or install a malicious app"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "au",
-   "t": "Sunshine Coast Council (Australia): a caller posing as the organisation's own IT help desk persuaded an employee to allow access and viewed about 3,000 files - staff should hang up and call IT back on the known internal number"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "vn",
-   "t": "Hung Yen police (Vietnam): job posts or people posing as companies or banks pay you to rent, lend or sell your bank account, or to receive and forward money for a commission; the account moves stolen money and its owner can be investigated - never hand over your account, password or OTP"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "tw",
-   "t": "Guanshan police (Taiwan): fake Apple SMS claims your account bought 30 gift cards for NT$90,000, cites a failed payment or account freeze and tells you to add a LINE 'customer service' account before 23:59 the same day, then asks for card details, SMS codes or screen sharing - call 165"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "jp",
-   "t": "Japan (fraudnavi): caller from a Tokyo 03 landline poses as NTT Finance and cites fees and direct debits for video content you supposedly use; NTT Finance says it makes no automated voice calls about unpaid fees or legal action - hang up"
-  },
-  {
-   "d": "2026-12-20",
    "c": "it",
    "t": "Trentola Ducenta (Caserta, Italy): callers posing as carabinieri know your name, say a homeowner is linked to a robbery and that a patrol is coming to search the house, in order to get inside - do not open the door, hang up and call 112"
   },
@@ -2577,6 +2552,31 @@
    "d": "2026-12-23",
    "c": "ru",
    "t": "Bank of Russia (via Ridus, 23 December): before New Year, clone sites of shops, marketplaces and ticket services; fake 'official' shop apps offered for a discount or gift; Secret Santa sites and bots harvesting data; sellers moving chats to another messenger to send a fake payment form; prepayment for 'insider discount' goods in local chats; 'prize' codes - pay only on the official site"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "de",
+   "t": "Gelsenkirchen police (Germany, 23 December): a caller posing as a police officer says your bank account is affected by a theft series, a second caller poses as a bank employee, then a fake 'officer' comes to the door and takes jewellery, cash and bank cards with PINs - real police never collect valuables or cards"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "de",
+   "t": "Saalfeld police (Leutenberg, Thuringia, Germany, 23 December): two men posing as energy-utility workers come to read the meters; one pushes the resident into the bathroom while the other steals cash and jewellery - always ask for the company ID and call the utility before letting anyone in"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "de",
+   "t": "Maerkischer Kreis police (Luedenscheid, Germany, 23 December): a fake buyer on an online marketplace claims to have paid for clothes and sends an email asking the seller to log into online banking to 'receive' the payment - doing so confirmed a four-figure debit; never log in or enter data to receive money"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "de",
+   "t": "Euskirchen police (Germany, 23 December): over the holidays fake police officers call about burglaries in the area or arrested burglars, say your savings are in danger and push you to hand over cash, jewellery or valuables for 'safekeeping' - hang up and dial the police yourself, never use callback"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "il",
+   "t": "Unit 8200 Veterans Association (Israel, via NEWSru, 23 December): after a breach at mailing provider ActiveTrail exposed names, emails and phone numbers of members (also National Library and Alut subscribers), expect phishing letters, messages and calls - the association never asks for passwords or payment details"
   }
  ],
  "safePhrases": [
