@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-23T20:28",
+ "version": "2026-12-23T21:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1332,7 +1332,8 @@
   "innerhalb kürzester zeit hohe gewinne erzielen - und das alles ohne risiko",
   "letzte erinnerung: zugang zur ing app wird gesperrt",
   "при переходе по ссылке надо авторизоваться, иначе голос не будет учтен",
-  "ihre ec-karten abgeholt werden müssten"
+  "ihre ec-karten abgeholt werden müssten",
+  "подготовила новогодние подарки для всех пенсионеров! звоните нам, чтобы забрать свой подарок"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1836,21 +1837,6 @@
  "recent": [
   {
    "d": "2026-12-21",
-   "c": "in",
-   "t": "PIB Fact Check (India, 21 December): WhatsApp wedding invitations from unknown numbers or hacked contacts carry an Android installer such as 'Wedding Invitation.apk' or 'Marriage Card.apk' that steals messages, contacts, passwords and banking details - never install an APK from a chat; report on 1930"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "Rheine police (Steinfurt, Germany, 21 December): a fake bank employee says an online-shop debit is pending on your joint account and he stopped it, then a second 'bank employee' comes to collect your debit cards and PINs 'to check for more debits' - hang up and call your bank yourself; banks never collect cards or PINs"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "Moenchengladbach police (Germany, 21 December): pairs posing as city staff reading heating meters or as water-utility workers get into older people's homes; one keeps you talking or runs the water while the other searches cupboards - do not let unannounced strangers in, check ID by calling the utility, call 110"
-  },
-  {
-   "d": "2026-12-21",
    "c": "de",
    "t": "Maerkischer Kreis police (Kierspe, Germany, 21 December): a man met on a dating platform chats intensively, says he is stuck in Africa and needs money to get out of trouble, and keeps asking for transfers instead of meeting - never send money to someone you have not met"
   },
@@ -1998,6 +1984,11 @@
    "d": "2026-12-21",
    "c": "de",
    "t": "Stade police (Lower Saxony, Germany, December): fake online shops offer the game 'GTA VI' for pre-order or sale, take payment and deliver nothing - search the shop name together with 'Fake' or 'Erfahrungen' before buying"
+  },
+  {
+   "d": "2026-12-21",
+   "c": "world",
+   "t": "DHL across Europe (TechRadar, Zimperium/PXLSec research, 21 December): 'Kylin' smishing kit - SMS/iMessage says a parcel could not be delivered and asks a small fee via a mobile-only link (fake CAPTCHA, then fake DHL card page); a scammer then contacts you for one-time codes, PINs or app approvals - hundreds of throwaway .bond domains"
   },
   {
    "d": "2026-12-22",
@@ -2583,6 +2574,16 @@
    "d": "2026-12-23",
    "c": "de",
    "t": "Ravensburg police (Vogt, Germany, 23 December): romance scam - a man posing on social media as a surgeon living abroad chats for weeks, then says his accounts are frozen and asks for payment-card codes - never send money or card codes to people you have not met"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "us",
+   "t": "Pike County Sheriff (Arkansas, USA, 23 December): a caller posing as a department member named 'Steven Smith' with badge number '57R26' says you have outstanding warrants and asks for money to resolve them - deputies never demand payment by phone; hang up"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "ru",
+   "t": "Russia (Channel One, 23 December): SMS posing as a well-known retail chain says New Year gifts were prepared for all pensioners and asks you to call; the caller then asks you to log into Gosuslugi with your SNILS and read out the SMS code, used to take over the account and take microloans - never share codes"
   }
  ],
  "safePhrases": [
