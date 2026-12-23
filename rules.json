@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-23T02:35",
+ "version": "2026-12-23T03:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1826,11 +1826,6 @@
  "recent": [
   {
    "d": "2026-12-20",
-   "c": "ar",
-   "t": "Neuquen police (Argentina, via El Dia): fake holiday rentals on social media, far below normal prices with photos of real homes; the 'owner' says others want the same dates and presses for a deposit by transfer, then vanishes"
-  },
-  {
-   "d": "2026-12-20",
    "c": "jp",
    "t": "Japan (fraudnavi): caller from a 070 mobile number poses as Toyama prefectural police, confirms your full name and says another officer will call and you must answer - hang up and call the police station yourself on its official number"
   },
@@ -2573,6 +2568,11 @@
    "d": "2026-12-22",
    "c": "us",
    "t": "Midland County Sheriff (Texas, USA, 22 December): callers posing as local officers, sometimes spoofing the agency's number, say you missed a court date or subpoena or have an active warrant and demand payment by gift card, card or money app - no officer demands money by phone to avoid arrest"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "my",
+   "t": "Malaysia (Malay Mail, 23 December, NSRC): messages pose as banks, BNM, NACSA or police saying your account is suspended and you must 're-verify' via a link, push fake 'protection' APK apps, or call offering a 'limit bypass' and ask for OTPs or a transfer to a 'safe account' - NSRC (997) never calls first"
   }
  ],
  "safePhrases": [
