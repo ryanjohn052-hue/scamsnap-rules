@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-23T23:30",
+ "version": "2026-12-24T00:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1838,11 +1838,6 @@
   {
    "d": "2026-12-21",
    "c": "de",
-   "t": "Goettingen police (Osterode, Germany, 21 December): a caller posing as the bank's 'Spezialistin fuer Sicherheitsfragen' claims suspicious account activity, then either sends a courier to collect your debit card and PIN or talks you into approving transfers in online banking - end the call, block the card on 116 116 and call 110"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "de",
    "t": "Pforzheim police (Enzkreis, Germany, 21 December): a letter looking like it is from the company's house bank asks to update master data via a QR code to a fake bank site; days later a fake bank employee says a suspicious debit is pending and has you confirm a push message in the bank's secure app 'to cancel it' - about 200,000 euros lost"
   },
   {
@@ -2584,6 +2579,11 @@
    "d": "2026-12-23",
    "c": "sg",
    "t": "Singapore Police Force (23 December): fake buyers of resale BTS concert tickets ask the seller to video call and screen-share to 'prove' the tickets, guide them to log into their ticketing account and reveal passwords and verification codes, then transfer the tickets away - never share codes or screens with buyers"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "tw",
+   "t": "Taiwan CIB (via Taipei Times, 24 December): scam texts spiked - SMS and iMessages posing as Apple, Chunghwa Telecom or e-commerce platforms claim account irregularities, unpaid gift-card orders, duplicate charges or expiring reward points, push phishing links, card details or fake Line customer-service accounts, then fake 'financial advisers' ask for video calls, screen sharing and transfers - hotline 165"
   }
  ],
  "safePhrases": [
