@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-23T12:30",
+ "version": "2026-12-23T13:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1331,7 +1331,8 @@
   "x8 violent turbo fan",
   "innerhalb kürzester zeit hohe gewinne erzielen - und das alles ohne risiko",
   "letzte erinnerung: zugang zur ing app wird gesperrt",
-  "при переходе по ссылке надо авторизоваться, иначе голос не будет учтен"
+  "при переходе по ссылке надо авторизоваться, иначе голос не будет учтен",
+  "ihre ec-karten abgeholt werden müssten"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1828,21 +1829,6 @@
   "16782731637"
  ],
  "recent": [
-  {
-   "d": "2026-12-20",
-   "c": "it",
-   "t": "Trentola Ducenta (Caserta, Italy): callers posing as carabinieri know your name, say a homeowner is linked to a robbery and that a patrol is coming to search the house, in order to get inside - do not open the door, hang up and call 112"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "it",
-   "t": "Montebello Ionico (Calabria, Italy): callers posing as carabinieri or other officers invent an accident or the arrest of a relative and ask for money or jewellery as bail - hang up and call 112"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "tw",
-   "t": "Taiwan Criminal Investigation Bureau: warning ahead of the universal cash handout (普發現金, not yet being paid) - SMS, LINE or social posts posing as the government may say '普發現金登記通知', '領取資格確認', '帳戶資料補登' or '逾期未領取' with a link to a fake official site asking for personal and bank details; no cases reported yet - check only official announcements or call 165"
-  },
   {
    "d": "2026-12-20",
    "c": "it",
@@ -2577,6 +2563,21 @@
    "d": "2026-12-23",
    "c": "il",
    "t": "Unit 8200 Veterans Association (Israel, via NEWSru, 23 December): after a breach at mailing provider ActiveTrail exposed names, emails and phone numbers of members (also National Library and Alut subscribers), expect phishing letters, messages and calls - the association never asks for passwords or payment details"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "de",
+   "t": "Vogelsbergkreis police (Hesse, Germany, 23 December): callers posing as bank employees tell elderly people their bank cards must be collected, then a courier picks up the cards with PIN at the door and the accounts are emptied (19,000 euros lost) - banks never collect cards at the door"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "de",
+   "t": "LKA Rhineland-Palatinate (Germany, via teltarif, 23 December): police are contacting 800+ online investment fraud victims; criminals also pose as investigators or lawyers promising to recover lost money for a fee - verify any police contact via independently found numbers, never pay recovery fees"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "us",
+   "t": "St. Lucie County Sheriff (Florida, USA, 23 December): callers posing as the sheriff's office say you missed jury duty and must pay about $2,500 by debit card or gift cards to avoid arrest - the office never calls to collect money; hang up and call a verified number"
   }
  ],
  "safePhrases": [
