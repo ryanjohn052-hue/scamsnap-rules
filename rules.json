@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-23T09:30",
+ "version": "2026-12-23T09:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -2605,108 +2605,215 @@
   "dona antes de su llegada en tu punto habitual de donación www.comunidad.madrid/donarsangre",
   "reply yes to confirm your appointment",
   "reply y to confirm your appointment",
-  "move your appointment to"
+  "move your appointment to",
+  "your appointment at bondi dental is tomorrow at 9:40am. reply y to confirm or call us to change",
+  "chase fraud alert: did you attempt a $84.12 purchase at target with card ending 4471? reply yes or no",
+  "barclays: did you just try to spend £212.00 at currys? reply y if this was you or n if not",
+  "your appointment with dr nguyen at northside dental is on mon 21 dec at 2:30pm. reply y to confirm",
+  "רשת מלונות דן מעדכנת כי התרחש אירוע סייבר אצל ספק מערכת ההזמנות. לעולם לא נבקש פרטי אשראי בוואטסאפ או בקישור",
+  "australia post: your parcel was delivered to your parcel locker at bondi junction. collect it within 7 days using the code in the australia post app",
+  "we're contacting you about a security incident at one of our suppliers that may have exposed your name, email and booking reference"
  ],
  "qa": [
   {
-   "t": "Barclays Fraud Team: we've detected a payment of £1,249.00 to an unknown payee. If this was not you, call us now on 020 3890 4417 so we can move your funds to a safe account.",
+   "t": "FedEx: Your package could not be delivered. Please visit fedexpfl.com by December 24 to verify your order or delivery information, or it will be returned to sender.",
    "e": "scam",
-   "c": "gb"
+   "c": "US"
   },
   {
-   "t": "An Post: Your parcel is on hold due to an unpaid redelivery fee of €2.99. Please pay within 24hrs to avoid return to sender: anpost-redeliver.com",
+   "t": "Your revised tax bill (NOA) - YA 2026 is ready. Payment is due by 14 January 2027; a 5% penalty applies for late payment. View your notice: https://iras-gov-sg.notice-view.com",
    "e": "scam",
-   "c": "ie"
+   "c": "SG"
   },
   {
-   "t": "E-ZPass: You have an outstanding toll balance of $6.85. To avoid a late fee of $50 and suspension of your license, pay by Dec 23: ezpass-ny.toll-pay.xyz",
+   "t": "This is Deputy Harris with the County Sheriff's Office. You missed federal jury duty and a warrant has been issued for your arrest. To avoid arrest today you must pay a $1,500 bond. Call me back immediately.",
    "e": "scam",
-   "c": "us"
+   "c": "US"
   },
   {
-   "t": "Team Global Express: Your courier could not deliver because the label has no house number. Parcel returns by 12pm tomorrow unless you update details at tge-redeliver.eu.cc or reply Y",
+   "t": "Hi Mum, this is my new number, I dropped my phone in the loo 🙈 can you text me back here? I need to pay a bill today it's urgent",
    "e": "scam",
-   "c": "au"
+   "c": "GB"
   },
   {
-   "t": "Edekabank: Bitte aktualisieren Sie Ihre Kundendaten bis zum 01.01.2027 über den QR-Code im Schreiben oder unter edekabank-kundendaten.de, andernfalls wird Ihr Zugang zum Online-Banking eingeschränkt.",
+   "t": "Hi! I'm Emma from a recruitment agency. We have a remote part-time job: like YouTube videos and earn $50-$300 a day. Interested? Message me on WhatsApp.",
    "e": "scam",
-   "c": "de"
+   "c": "US"
   },
   {
-   "t": "Здравствуйте! Отель Fattal Эйлат: по вашему бронированию №4471029 требуется подтверждение карты. Если не подтвердите в течение 24 часов, бронь будет отменена: fattal-booking.cc",
+   "t": "Letzte Erinnerung: Zugang zur ING App wird gesperrt. Ihr Zugang zu Banking to go wird in Kürze deaktiviert. Bitte bestätigen Sie Ihre Daten. Jetzt einloggen: https://ing-de-sicherheit.com",
    "e": "scam",
-   "c": "il"
+   "c": "DE"
   },
   {
-   "t": "التأمين الوطني: تمت الموافقة على منحة بقيمة 1,300 شيكل لحسابك. لاستلامها يرجى تحديث تفاصيل حسابك البنكي عبر الرابط: btl-il.org",
+   "t": "Vielen Dank für Ihre Reservierung bei Mraz & Sohn. Zur Bestätigung Ihres Tisches ist eine Anzahlung von 300 € innerhalb von 24 Stunden erforderlich, sonst verfällt die Reservierung: https://mraz-reservierung.at-pay.com",
    "e": "scam",
-   "c": "il"
+   "c": "AT"
   },
   {
-   "t": "שלום רונית, כאן צוות מלון דן אילת. לגבי הזמנתך מס' 58213940 לתאריכים 28-31.12: נדרש אימות כרטיס האשראי. אם האימות לא יושלם בתוך 24 שעות, ההזמנה תבוטל. לאימות: https://dan-hotels-booking.top/verify",
+   "t": "Битуах Леуми: вам начислена компенсация 2 340 ₪. Для получения подтвердите данные до 25.12: https://btl-gov-il.info/ru",
    "e": "scam",
-   "c": "il"
+   "c": "IL"
   },
   {
-   "t": "Eurostar: We're contacting you about a security incident at one of our suppliers that may have exposed your name, email and booking reference. We will never ask for payment or passwords by text or email.",
+   "t": "Мама, привет, это мой новый номер, старый телефон сломался. Срочно нужно оплатить счёт, переведи 2 900 шекелей через Бит, завтра верну",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "التأمين الوطني: تمت الموافقة على منحة بقيمة 1,950 شيكل لك. لاستلامها يرجى تحديث بياناتك البنكية عبر الرابط: https://btl-il-gov.com/ar",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "ماما مرحبا، هذا رقمي الجديد، تلفوني خرب. بدي منك تحوليلي 2,500 شيكل ع بيت ضروري، بكرة برجعهم",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "Service fraude de votre banque : une opération suspecte de 1 250 € a été détectée. Si vous n'êtes pas à l'origine, rappelez immédiatement votre conseiller pour faire opposition.",
+   "e": "scam",
+   "c": "FR"
+  },
+  {
+   "t": "Estafeta: No podemos contactar al destinatario y su pedido no se puede entregar. Por favor, verifique inmediatamente para evitar retrasos: https://estafeta-entregas.com",
+   "e": "scam",
+   "c": "MX"
+  },
+  {
+   "t": "ቢቱዋህ ለኡሚ: የ1,800 ሺቅል ክፍያ ተፈቅዶልዎታል። ለመቀበል መረጃዎን በዚህ ሊንክ ያረጋግጡ፦ https://btl-gov.info/am",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "מלונות דן: לאישור הזמנת החדר שלך ל-25.12 נדרש אימות פרטי כרטיס אשראי תוך 12 שעות, אחרת ההזמנה תבוטל: https://danhotels-booking.co/confirm",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "היי, ראיתי שאתה מוכר כרטיסים להופעה. אני קונה, כדי שאוכל להעביר לך את הכסף שלח לי את הקוד בן 6 הספרות שקיבלת עכשיו בהודעה",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "Royal Mail: Your parcel is due today. Track it at royalmail.com/track using reference AB123456789GB. No payment is required.",
    "e": "legit",
-   "c": "gb"
+   "c": "GB"
   },
   {
-   "t": "Westpac: A payment of $89.00 to Origin Energy has been made from your account. If you don't recognise it, call the number on the back of your card.",
+   "t": "Chase: A $42.17 purchase at Target was made on your card ending 4821. If this was you, no action is needed.",
    "e": "legit",
-   "c": "au"
+   "c": "US"
   },
   {
-   "t": "אורח/ת יקר/ה, רשת מלונות דן מעדכנת כי התרחש אירוע סייבר אצל ספק מערכת ההזמנות. לעולם לא נבקש פרטי אשראי בוואטסאפ או בקישור. בכל שאלה פנו למוקד ההזמנות שלנו בטלפון המופיע באתר.",
+   "t": "IRAS: Your Notice of Assessment for YA 2026 is ready. Log in to myTax Portal to view it.",
    "e": "legit",
-   "c": "il"
+   "c": "SG"
   },
   {
-   "t": "Sparkasse: Für Ihr Girokonto wurde eine Lastschrift über 49,99 € von Telekom Deutschland GmbH gebucht. Diese Mitteilung dient nur zur Information, keine Aktion erforderlich.",
+   "t": "Linkt: Your toll statement for November is available in the Linkt app. No payment is due - your account will be topped up automatically.",
    "e": "legit",
-   "c": "de"
+   "c": "AU"
   },
   {
-   "t": "DHL: Ihre Sendung 00340434161094042557 wird heute zwischen 13:15 und 15:15 Uhr zugestellt. Sendungsverfolgung in der Post & DHL App.",
+   "t": "Sparkasse: Neue Anmeldung in der App Sparkasse auf einem neuen Gerät. Wenn Sie das waren, ist keine Aktion erforderlich.",
    "e": "legit",
-   "c": "de"
+   "c": "DE"
   },
   {
-   "t": "Маккаби: напоминаем о записи к врачу 29.12 в 08:40, филиал Ашдод. Для отмены ответьте 0.",
+   "t": "Vielen Dank für Ihre Reservierung im Restaurant Steirereck am 27.12. um 19:00 Uhr für 4 Personen. Wir freuen uns auf Ihren Besuch.",
    "e": "legit",
-   "c": "il"
+   "c": "AT"
   },
   {
-   "t": "شركة الكهرباء: فاتورتك للفترة 10-11/2026 بمبلغ 386.40 شيكل ستُخصم من بطاقتك بتاريخ 05.01 بالخصم المباشر. لا حاجة لأي إجراء.",
+   "t": "Colissimo : votre colis sera livré demain entre 9h et 13h. Suivez-le sur laposte.fr.",
    "e": "legit",
-   "c": "il"
+   "c": "FR"
   },
   {
-   "t": "የማረጋገጫ ኮድዎ 618402 ነው። ይህን ኮድ ለማንም አያጋሩ።",
+   "t": "BBVA: Has recibido una transferencia de 350,00 € de Juan Pérez. No necesitas hacer nada.",
    "e": "legit",
-   "c": "il"
+   "c": "ES"
   },
   {
-   "t": "תתקשר אליי כשאתה יכול, זה חשוב",
+   "t": "Битуах Леуми: пособие на ребёнка за декабрь перечислено на ваш банковский счёт. Подробности в личном кабинете на сайте btl.gov.il.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "رمز التحقق الخاص بك لتطبيق بنك لئومي هو 772914. لا تشارك هذا الرمز مع أي شخص.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "מלונות דן: תודה שבחרת בנו! הזמנתך לתאריך 25.12 אושרה. נשמח לראותך.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "ביט: יוסי שלח לך 150 ₪ עבור 'פיצה שישי'. הכסף כבר בחשבון שלך.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "בנק הפועלים: התקבלה העברה לחשבונך בסך 1,250 ₪ מאת ישראל ישראלי. אין צורך בפעולה.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "דואר ישראל: החבילה RR123456789IL הגיעה לסניף הדואר ברחוב הרצל 12 וממתינה לאיסוף עד 5.1.",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "مصرف الراجحي: تم خصم 120.00 ريال من بطاقتك المنتهية بـ 4412 لدى بنده. إذا كانت العملية منك فلا داعي لأي إجراء.",
+   "e": "legit",
+   "c": "SA"
+  },
+  {
+   "t": "ክላሊት: ነገ 10:00 ላይ ከዶክተር ጋር ቀጠሮ እንዳለዎት እናስታውስዎታለን።",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "תתקשר אליי דחוף",
    "e": "unclear",
-   "c": "il"
+   "c": "IL"
   },
   {
-   "t": "Ruf mich bitte zurück, ist dringend",
+   "t": "https://bit.ly/3xK9pQz",
    "e": "unclear",
-   "c": "de"
+   "c": "world"
   },
   {
-   "t": "Hey, is this still your number?",
+   "t": "who is this?",
    "e": "unclear",
-   "c": "gb"
+   "c": "US"
   },
   {
-   "t": "https://bit.ly/3xYz12a",
+   "t": "Ruf mich bitte zurück",
    "e": "unclear",
-   "c": "xx"
+   "c": "DE"
+  },
+  {
+   "t": "اتصل فيني ضروري",
+   "e": "unclear",
+   "c": "IL"
+  },
+  {
+   "t": "Hola, ¿me puedes llamar?",
+   "e": "unclear",
+   "c": "MX"
+  },
+  {
+   "t": "ראיתי את התמונה שלך, תסתכל: https://photos.app.goo.gl/aB3dEf9",
+   "e": "unclear",
+   "c": "IL"
+  },
+  {
+   "t": "Hallo, ist das noch die Nummer von Thomas?",
+   "e": "unclear",
+   "c": "AT"
   }
  ],
  "extraRules": [
@@ -3148,6 +3255,67 @@
     "en": "Banks and authorities never ask you to reply CANCEL, give your password or deposit money to receive a bonus or loan. Check only in the official app.",
     "es": "Los bancos y el Estado nunca piden responder CANCELAR, dar tu clave ni depositar dinero para recibir un bono o un préstamo. Verifica solo en la app oficial."
    }
+  },
+  {
+   "id": "x-he-brand-quiz-gift",
+   "points": 1,
+   "words": [
+    "חוגגת 100 שנה! ענו על",
+    "חוגגת 50 שנה! ענו על",
+    "חוגגת 75 שנה! ענו על"
+   ],
+   "label": {
+    "he": "חידון מתנה בשם חברה",
+    "en": "Brand quiz 'gift'",
+    "ru": "Викторина с «подарком» от имени компании",
+    "ar": "مسابقة هدية باسم شركة",
+    "de": "Gewinnspiel mit 'Geschenk' im Namen einer Firma",
+    "fr": "Quiz « cadeau » au nom d'une marque",
+    "es": "Concurso de 'regalo' en nombre de una marca"
+   },
+   "detail": {
+    "he": "הודעות 'החברה חוגגת – ענו על כמה שאלות וקבלו מתנה' הן הונאה נפוצה שמובילה לאתר מזויף שגונב פרטי אשראי.",
+    "en": "'The company is celebrating – answer a few questions and get a gift' messages are a common scam leading to a fake site that steals card details."
+   }
+  },
+  {
+   "id": "x-ch-fake-fine",
+   "points": 1,
+   "words": [
+    "sie haben eine offene busse",
+    "offene busse von chf",
+    "begleichen sie diese innert 48"
+   ],
+   "label": {
+    "he": "קנס משטרה מזויף (שווייץ)",
+    "en": "Fake police fine (Switzerland)",
+    "de": "Gefälschte Polizei-Busse (Schweiz)",
+    "fr": "Fausse amende de police (Suisse)"
+   },
+   "detail": {
+    "he": "משטרות שווייץ לא שולחות קנסות לתשלום בקישור ב-SMS.",
+    "en": "Swiss police do not send fines to pay through an SMS link.",
+    "de": "Schweizer Polizeikorps verschicken keine Bussen zum Bezahlen per SMS-Link."
+   }
+  },
+  {
+   "id": "x-fr-interac-refund",
+   "points": 1,
+   "words": [
+    "réclamez-le par interac",
+    "réclamez votre remboursement par interac",
+    "remboursement par virement interac en attente"
+   ],
+   "label": {
+    "he": "החזר כספי מזויף דרך Interac",
+    "en": "Fake Interac refund",
+    "fr": "Faux remboursement par Interac"
+   },
+   "detail": {
+    "he": "חברות וממשלת קנדה לא שולחות החזרים דרך קישור ב-SMS.",
+    "en": "Utilities and government do not send refunds through an SMS link.",
+    "fr": "Hydro-Québec et les gouvernements n'envoient pas de remboursement par lien SMS."
+   }
   }
  ],
  "offRules": [
@@ -3169,6 +3337,17 @@
   "anpost": [
    "anpost.com",
    "anpost.ie"
+  ],
+  "capitalone": [
+   "capitalone.com",
+   "capitalone.ca",
+   "capitalone.co.uk",
+   "capitaloneshopping.com",
+   "capitaloneoffers.com",
+   "capitalonecareers.com",
+   "capitalonearena.com",
+   "capitalone360.com",
+   "capitalonetravel.com"
   ]
  },
  "tenantHosts": [
