@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-23T16:40",
+ "version": "2026-12-23T17:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1758,7 +1758,12 @@
   "fedexkhp.com",
   "fngg.shop",
   "boutiqueinsel.de",
-  "eisenwoge.com"
+  "eisenwoge.com",
+  "condortrips.com",
+  "wizflights.com",
+  "levitours.com",
+  "transaviatrips.com",
+  "bookingstatuscheck.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1829,21 +1834,6 @@
   "16782731637"
  ],
  "recent": [
-  {
-   "d": "2026-12-20",
-   "c": "jp",
-   "t": "Japan (fraudnavi): email posing as Amazon, '【明日お届け予定】配送情報のご確認について', says you were out when the driver came and asks you to change the delivery method; the link opens ths8ov.wixsite.com, not Amazon - check orders only in the app"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "tw",
-   "t": "Tainan police (Taiwan): SMS or emails posing as Shopee or Apple claim an abnormal NT$90,000 order or unpaid gift cards worth NT$105,000, then move you to a fake customer service LINE account that talks you through online banking - call 165"
-  },
-  {
-   "d": "2026-12-20",
-   "c": "vn",
-   "t": "Vinh Long police (Vietnam): people posing as bank staff say your card must be checked, upgraded or replaced, or offer help with a withdrawal, to keep the card and get security details; chips are also peeled off real cards to make copies"
-  },
   {
    "d": "2026-12-20",
    "c": "jo",
@@ -2440,6 +2430,16 @@
    "t": "HKMA (Hong Kong, 22 December): a fake website and internet-banking login screen impersonate The Bank of East Asia to steal logins - banks never send SMS or email links to banking sites for transactions or ask for passwords or OTPs; anyone affected should contact the bank and police (2860 5012)"
   },
   {
+   "d": "2026-12-22",
+   "c": "lb",
+   "t": "Lebanese Internal Security Forces (22 December): fraudulent text messages impersonating the ISF and LibanPost demand payment of no-parking fines via a link - do not pay through SMS links"
+  },
+  {
+   "d": "2026-12-22",
+   "c": "ca",
+   "t": "Calgary police (Canada, 22 December): scammers use AI-generated voices of real police officers on calls to trick victims into sending money - hang up and call police on a known number"
+  },
+  {
    "d": "2026-12-23",
    "c": "my",
    "t": "Malaysia (Malay Mail, 23 December, NSRC): messages pose as banks, BNM, NACSA or police saying your account is suspended and you must 're-verify' via a link, push fake 'protection' APK apps, or call offering a 'limit bypass' and ask for OTPs or a transfer to a 'safe account' - NSRC (997) never calls first"
@@ -2570,14 +2570,19 @@
    "t": "Bar association of La Pampa (Argentina, 23 December): callers with Santa Rosa area codes and fake names pose as association staff, claim lawyers owe licence fees or debts and ask for personal and bank details or transfers"
   },
   {
-   "d": "2026-12-22",
-   "c": "lb",
-   "t": "Lebanese Internal Security Forces (22 December): fraudulent text messages impersonating the ISF and LibanPost demand payment of no-parking fines via a link - do not pay through SMS links"
+   "d": "2026-12-23",
+   "c": "il",
+   "t": "Israel National Cyber Directorate (23 December): WhatsApp messages addressing you by full name claim your phone has a virus that was 'frozen remotely' and link Android users to a fake Google Play page to install an 'anti-virus' app (malware) - the Directorate never sends such links; if installed, go offline and call 119 from another device"
   },
   {
-   "d": "2026-12-22",
-   "c": "ca",
-   "t": "Calgary police (Canada, 22 December): scammers use AI-generated voices of real police officers on calls to trick victims into sending money - hang up and call police on a known number"
+   "d": "2026-12-23",
+   "c": "ch",
+   "t": "Basel-Landschaft police (Allschwil, Switzerland, 23 December): a woman posing as a bank employee says your account data was misused and has you withdraw 30,000 francs to hand to a courier for 'safe keeping' - banks never collect cash; hang up and call your bank yourself"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "es",
+   "t": "Spain (Andalucia Informacion, 23 December, DGT/INCIBE): SMS or emails claim an unpaid DGT traffic fine that must be paid within 24 hours via a link to a near-identical copy of the DGT site that steals card details - DGT never sends fines by SMS, email or WhatsApp; help: 060 or INCIBE 017"
   }
  ],
  "safePhrases": [
