@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-23T21:27",
+ "version": "2026-12-23T22:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1837,16 +1837,6 @@
  "recent": [
   {
    "d": "2026-12-21",
-   "c": "de",
-   "t": "Maerkischer Kreis police (Kierspe, Germany, 21 December): a man met on a dating platform chats intensively, says he is stuck in Africa and needs money to get out of trouble, and keeps asking for transfers instead of meeting - never send money to someone you have not met"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "us",
-   "t": "Amazon (USA, onlinethreatalerts, 21 December): robocalls or live callers say an item you bought was recalled for safety reasons and offer a refund on a lookalike site such as amzkpk.com or amazonwc.com to steal your login, bank details or device access - check recalls only in your Amazon account"
-  },
-  {
-   "d": "2026-12-21",
    "c": "au",
    "t": "Frost Chill Air (Australia/world, onlinethreatalerts, 21 December): ads for a 'zero-installation air conditioner and heater' on frostchill.net, frostchillair.au or frostchill-air.store sell a plain fan heater, bill in USD and ignore refunds - a rebrand of earlier dropshipping shops"
   },
@@ -2584,6 +2574,16 @@
    "d": "2026-12-23",
    "c": "ru",
    "t": "Russia (Channel One, 23 December): SMS posing as a well-known retail chain says New Year gifts were prepared for all pensioners and asks you to call; the caller then asks you to log into Gosuslugi with your SNILS and read out the SMS code, used to take over the account and take microloans - never share codes"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "us",
+   "t": "Walls Police (Mississippi, USA, 23 December): calls and emails posing as Police Chief Jaylin James or the Walls Police Department claim you have a warrant and ask for personal information such as a copy of your driver's licence - police never handle warrants by unsolicited call or email; don't reply or click links"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "us",
+   "t": "City of Mount Airy (North Carolina, USA, 23 December): spam emergency-style text alerts claim a water-main break and a boil-water advisory, also reaching nearby Virginia towns - the city says they are fake; don't follow links asking to 'verify your account' or 'sign up for updates' or pay for water testing"
   }
  ],
  "safePhrases": [
