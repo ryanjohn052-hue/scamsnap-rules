@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-23T09:32",
+ "version": "2026-12-23T10:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1830,11 +1830,6 @@
  "recent": [
   {
    "d": "2026-12-20",
-   "c": "jp",
-   "t": "Japan (fraudnavi): English email 'Job Offer #A081142' to 'Dear Candidate', signed 'Gracie Thomas', says you were selected without naming the company and attaches a password-protected zip with the password in the email - do not open it"
-  },
-  {
-   "d": "2026-12-20",
    "c": "ru",
    "t": "Yamal (Russia, AiF): hacked accounts send contacts New Year cards, videos or animations that are really malicious files - do not download an archive or install an app to see a greeting"
   },
@@ -2577,6 +2572,11 @@
    "d": "2026-12-23",
    "c": "ru",
    "t": "Russian Public Chamber (via TASS/Mail.ru, 23 December): fake copies of school or work messenger chats where a 'volunteer' collects money for holiday gifts, parties or tickets to a personal card; vote-for-a-child contest links that demand a Gosuslugi or online-banking login; fake animator part-time jobs asking passport and bank details"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "de",
+   "t": "Westpfalz police (Kaiserslautern, Germany, 22 December): after booking a trip abroad and paying a deposit, a woman got a message about a supposedly outstanding balance of the travel price and transferred several hundred euros - check amounts and bank details in the original booking confirmation and call the provider on a number you already have; never pay via the message link"
   }
  ],
  "safePhrases": [
