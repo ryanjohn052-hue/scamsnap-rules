@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-24T10:58",
+ "version": "2026-12-24T12:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1766,7 +1766,8 @@
   "transaviatrips.com",
   "bookingstatuscheck.com",
   "uhrenhandelshaus.de",
-  "luhop.cn"
+  "luhop.cn",
+  "elster.help"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1837,16 +1838,6 @@
   "16782731637"
  ],
  "recent": [
-  {
-   "d": "2026-12-21",
-   "c": "us",
-   "t": "Steuben County Sheriff (New York, USA, 21 December): callers tell families of people just booked into the county jail they have only 10 minutes to pay to get their relative out - the sheriff never calls asking for wired or mailed money, gift cards or electronic payments; call the jail yourself"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "us",
-   "t": "Haywood County Sheriff (Tennessee, USA, 21 December): callers posing as law enforcement or the county jail say a relative or friend is jailed and needs bond money paid by phone or payment app, sometimes with an AI-cloned voice - never pay bond over the phone; call the jail or your relative yourself"
-  },
   {
    "d": "2026-12-21",
    "c": "ie",
@@ -2586,6 +2577,16 @@
    "d": "2026-12-24",
    "c": "ru",
    "t": "Russia (Association of Lawyers via RIA Novosti, 24 December): messages posing as company managers ask staff to send money for the New Year corporate party; fake venue-rental sites and invoices take hall prepayments, fake event contractors send malware files, and fake toastmasters or singers take prepayment and vanish - confirm any money request with the manager in person"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "sn",
+   "t": "Senegal National Police (24 December): holiday mobile-money scams - fake operator customer-service agents, messages promising fictitious winnings, fake transfer proofs (screenshots or SMS) followed by demands to 'refund' the money, and links or apps that steal secret codes - never share codes; report to 17 or 800 00 17 00"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "de",
+   "t": "Emsland/Grafschaft Bentheim police (Spelle, Germany, 24 December): a caller posing as a police officer tells an elderly woman a burglary is imminent and that a colleague will secure her valuables; a woman then collects jewellery and bank statements at the door - police never collect valuables; hang up and call 110 yourself, not via the callback button"
   }
  ],
  "safePhrases": [
