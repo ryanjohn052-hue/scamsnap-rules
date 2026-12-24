@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-24T02:30",
+ "version": "2026-12-24T03:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1764,7 +1764,8 @@
   "wizflights.com",
   "levitours.com",
   "transaviatrips.com",
-  "bookingstatuscheck.com"
+  "bookingstatuscheck.com",
+  "uhrenhandelshaus.de"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1835,31 +1836,6 @@
   "16782731637"
  ],
  "recent": [
-  {
-   "d": "2026-12-21",
-   "c": "ae",
-   "t": "Abu Dhabi Police (21 December): social-media ads offer bike rentals and winter camps at attractive prices for Liwa International Festival visitors and ask for advance payment to confirm the reservation to unknown bank accounts, or for bank details - book only through official channels"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "us",
-   "t": "Franklin police (Ohio, USA, 21 December): doorknob hangers left at homes advertise medical alert buttons to collect personal information from older residents - use a reputable company and never give personal details to unsolicited sellers"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "at",
-   "t": "Austrian Finance Ministry (BMF, 21 December): rising SMS, email, messenger, phone and social-media messages and fake FinanzOnline sites pose as Austrian authorities with tax refunds, family benefits or climate-bonus payments and ask you to 'update your data' via a link, give passwords or bank details - log in only by typing finanzonline.bmf.gv.at yourself"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "at",
-   "t": "Upper Austria LKA (Wels and Wels-Land, 21 December): callers posing as police officers, doctors or prosecutors invent an emergency (a relative seriously ill, a traffic accident needing bail, burglars nearby), sometimes with a spoofed number, and send a courier for cash, gold or jewellery; SMS and calls also pose as the Finanzamt, a bank or the OeGK - hang up and check on 059133"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "gb",
-   "t": "Social Security Scotland (21 December): during Winter Heating Payment, Child and Pension Age Winter Heating Payment season, calls, texts and emails pose as officials and ask for personal or bank details or a payment - the agency never asks for these by text or email and never phones to take a payment; payments are automatic"
-  },
   {
    "d": "2026-12-21",
    "c": "at",
@@ -2566,11 +2542,6 @@
    "t": "Singapore Police Force (23 December): fake buyers of resale BTS concert tickets ask the seller to video call and screen-share to 'prove' the tickets, guide them to log into their ticketing account and reveal passwords and verification codes, then transfer the tickets away - never share codes or screens with buyers"
   },
   {
-   "d": "2026-12-24",
-   "c": "tw",
-   "t": "Taiwan CIB (via Taipei Times, 24 December): scam texts spiked - SMS and iMessages posing as Apple, Chunghwa Telecom or e-commerce platforms claim account irregularities, unpaid gift-card orders, duplicate charges or expiring reward points, push phishing links, card details or fake Line customer-service accounts, then fake 'financial advisers' ask for video calls, screen sharing and transfers - hotline 165"
-  },
-  {
    "d": "2026-12-23",
    "c": "us",
    "t": "Clarke County Sheriff's Office (Athens, Georgia, USA, 23 December): callers claiming to work at the sheriff's office say you missed jury duty and pressure you for personal information or payment - verify with the Jury Clerk via the official county site; never pay unsolicited callers"
@@ -2579,6 +2550,36 @@
    "d": "2026-12-23",
    "c": "de",
    "t": "Swabia North police (Koenigsbrunn near Augsburg, Germany, 23 December): two callers posing as police officers say there were burglaries nearby and the police will store your valuables for protection, then a collector takes valuables and payment cards - police never take valuables into safekeeping"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "us",
+   "t": "Westerville police (Ohio, USA, 23 December): holiday phone scams target older adults - callers pose as federal officers, threaten arrest over unpaid bills or utilities, and in one case tried to collect 400,000 dollars in gold bars from a senior - hang up and call back on a verified number"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "ph",
+   "t": "Philippine National Police (via RMN, 23 December): deepfake video calls and cloned voice messages impersonate a relative or friend asking for urgent money (e.g. 17,000 pesos), and messages collect neighbours' personal details for a supposed DSWD aid programme - verify in person; DSWD never asks for details via such messages"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "mx",
+   "t": "Hidalgo cyber police (Mexico, 23 December): SMS and WhatsApp messages posing as parcel couriers claim a wrong address, a package held at customs, a rescheduled delivery or a delivery problem and link to fake sites asking for fees, passwords and card details; unsolicited 'ghost parcels' carry malicious QR codes"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "de",
+   "t": "Rheinpfalz police (Germany, 23 December): a caller says you won an Audi A6 and 48,000 euros in a prize draw you never entered, then a second caller asks you to buy a 300-euro Apple gift card to cover 'handover costs' - you cannot win a lottery you did not enter; never pay to claim a prize"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "at",
+   "t": "Salzburg police (Flachgau, Austria, 23 December): a fake buyer on an online selling platform asks the seller to complete a 'verification process' and enter bank details, then makes unauthorised withdrawals worth five figures - real buyers and platforms never need your bank or card data via links or chat"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "tw",
+   "t": "Taiwan CIB (via Taipei Times, 24 December): scam texts spiked - SMS and iMessages posing as Apple, Chunghwa Telecom or e-commerce platforms claim account irregularities, unpaid gift-card orders, duplicate charges or expiring reward points, push phishing links, card details or fake Line customer-service accounts, then fake 'financial advisers' ask for video calls, screen sharing and transfers - hotline 165"
   },
   {
    "d": "2026-12-24",
