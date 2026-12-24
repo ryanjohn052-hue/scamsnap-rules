@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-24T16:35",
+ "version": "2026-12-24T17:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1840,16 +1840,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "kw",
-   "t": "Kuwait Finance House (Kuwait, 22 December): SMS and messages posing as government agencies say you have fines or violations to pay by a deadline, threaten legal or administrative action and send a link to a fake site that takes card and personal details - the bank never asks for data updates by phone, SMS or email"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "gb",
-   "t": "Which? (UK, 22 December): a caller claiming to be your bank's fraud team, who knows your name, number and bank, says your account is compromised, then sends a link to a card-payment screen and has you pay thousands 'to keep your money safe' in a safe account - hang up and call the number on your card"
-  },
-  {
-   "d": "2026-12-22",
    "c": "de",
    "t": "Edekabank (Germany, 21 December): fake letters in the bank's name ask customers to update their customer data by scanning a QR code before an invented 1 January 2027 deadline; the code leads to a fake bank site - do not scan it; if you entered details, call the bank or block access on 116 116"
   },
@@ -2587,6 +2577,16 @@
    "d": "2026-12-24",
    "c": "de",
    "t": "Wittlich police (Arzfeld, Rhineland-Palatinate, Germany, 24 December): a young man in a supermarket car park collects 'donations for hearing-impaired people' by EC card and debits a much higher amount than the donor intended - don't pay street collectors by card"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "ca",
+   "t": "Stratford Police and OPP Grenville County (Ontario, Canada, 24 December): calls or emails posing as your bank report suspicious transactions on your credit or debit card, ask for your PIN, password or banking details, and sometimes send an Uber or other vehicle to pick up your bank cards from home - hang up and call the number on the back of your card"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "ca",
+   "t": "Durham Regional Police (Ontario, Canada, 24 December): criminals take unactivated gift cards from store displays, tamper with them and put them back, then drain the money once a shopper activates them - inspect gift card packaging, keep receipts and report suspected tampering to police"
   }
  ],
  "safePhrases": [
