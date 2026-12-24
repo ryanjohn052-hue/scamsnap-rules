@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-24T21:30",
+ "version": "2026-12-24T22:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1841,11 +1841,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "it",
-   "t": "Corecom Veneto (Verona, Italy, 22 December): WhatsApp, SMS or email messages quote your real restaurant reservation date and time, stolen from booking platforms, and ask for a 200-euro deposit 'deducted from the bill' within an hour via a cloned payment page that steals card details - often from Mexican-prefix numbers; call the restaurant yourself"
-  },
-  {
-   "d": "2026-12-22",
    "c": "nz",
    "t": "NZ Police (Operation Roadblock, 22 December): callers posing as your bank's fraud team get your online banking login and move the money out through mule accounts - hang up and call your bank on the number on your card"
   },
@@ -2588,6 +2583,11 @@
    "d": "2026-12-24",
    "c": "ru",
    "t": "Moscow police cybercrime department (via TASS, 24 December): ahead of the holidays fraudsters use the pretext of buying theatre and New Year tree show tickets, and send fake Gosuslugi SMS asking you to enter a 4-digit code, then claim your account was hacked and tell you to call back urgently - never enter codes or call numbers from such SMS"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "ph",
+   "t": "Philippine National Police and DSWD (24 December): scammers use AI deepfake video calls and voice messages impersonating people the victim knows to ask for urgent money, and contact friends and neighbours claiming to enroll them in a DSWD financial-assistance program to collect names, mobile numbers, addresses, OTPs and banking details - verify by calling the person directly; use only official DSWD channels"
   }
  ],
  "safePhrases": [
