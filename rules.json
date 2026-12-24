@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-24T04:26",
+ "version": "2026-12-24T05:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1838,11 +1838,6 @@
  "recent": [
   {
    "d": "2026-12-21",
-   "c": "in",
-   "t": "Telangana police (India, 21 December): social-media ads for 'strangers' parties' promise singles aged 25-40 a life partner, collect registration and entry fees, send malicious links that drain bank accounts and may misuse photos for blackmail - avoid unverified organisers; report on 1930"
-  },
-  {
-   "d": "2026-12-21",
    "c": "de",
    "t": "Maerkischer Kreis police (Menden, Germany, 21 December): a crying caller posing as your daughter says she injured a young woman in a car crash and must go to prison, then a man demands bail in cash, collected at the door - hang up and call your relative on the known number"
   },
@@ -2585,6 +2580,11 @@
    "d": "2026-12-24",
    "c": "ru",
    "t": "Russia (People's Front 'Moshelovka' via RIA Novosti, 24 December): messages on social media and messengers, even from contacts, invite you to open an 'interactive holiday postcard'; the link leads to a fake page that steals personal data and passwords - also beware offers to 'restore' Gosuslugi pension points"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "ru",
+   "t": "Russia (State Duma deputy Anton Nemkin via RIA Novosti, 24 December): fake online shops nearly identical to real ones sell New Year trees below market price with free delivery, take payment and never deliver, or send a link to 'confirm the order' or pay delivery that leads to a phishing page for card details - never prepay to a personal card; check the shop and site address"
   }
  ],
  "safePhrases": [
