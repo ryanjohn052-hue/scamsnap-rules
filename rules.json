@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-24T12:40",
+ "version": "2026-12-24T14:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1840,16 +1840,6 @@
  "recent": [
   {
    "d": "2026-12-21",
-   "c": "ie",
-   "t": "Ireland (Extra.ie / Ireland AM, 21 December): WhatsApp messages about a hotel or spa booking from a compromised booking platform ask for payment or a small fee to keep the booking; bank texts about an unrecognised transaction ask you to call a number that moves you to a 'safe account'; fake DPD missed-delivery texts"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "lk",
-   "t": "Sri Lanka CERT (21 December): WhatsApp and online messages claim the President is giving Rs. 10,000 to every Sri Lankan as a Christmas gift and ask you to click a link - the message is false and the links steal money and personal data"
-  },
-  {
-   "d": "2026-12-21",
    "c": "ma",
    "t": "Al Omrane group (Morocco, 21 December): fake emails and a phone app using its name and logo lure customers into housing bookings, money transfers and handing over personal or bank data - bookings and sales happen only through its agencies and official website"
   },
@@ -2587,6 +2577,16 @@
    "d": "2026-12-24",
    "c": "de",
    "t": "Emsland/Grafschaft Bentheim police (Spelle, Germany, 24 December): a caller posing as a police officer tells an elderly woman a burglary is imminent and that a colleague will secure her valuables; a woman then collects jewellery and bank statements at the door - police never collect valuables; hang up and call 110 yourself, not via the callback button"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "us",
+   "t": "Steubenville police (Ohio, USA, 24 December): holiday scams - texts impersonating a pastor ask for gift cards for a 'family in need', calls claim a relative was in a car accident or a 'drug deal gone bad' with screaming in the background, and callers pose as the police department, demanding gift cards, gold or crypto - hang up and call police yourself"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "es",
+   "t": "Spain (Policia Nacional and INCIBE via que.es, 24 December): 'participacion fantasma' - criminals hijack a friend's WhatsApp account (after tricking them into sharing the 6-digit SMS code) and message contacts that they bought a Christmas Lottery ticket (decimo) to share, asking for about 5 euros by Bizum - call the friend to verify; never share WhatsApp codes"
   }
  ],
  "safePhrases": [
