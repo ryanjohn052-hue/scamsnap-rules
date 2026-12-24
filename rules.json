@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-24T19:30",
+ "version": "2026-12-24T20:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1333,7 +1333,8 @@
   "letzte erinnerung: zugang zur ing app wird gesperrt",
   "при переходе по ссылке надо авторизоваться, иначе голос не будет учтен",
   "ihre ec-karten abgeholt werden müssten",
-  "подготовила новогодние подарки для всех пенсионеров! звоните нам, чтобы забрать свой подарок"
+  "подготовила новогодние подарки для всех пенсионеров! звоните нам, чтобы забрать свой подарок",
+  "due to what looks like an incorrect postal code"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1838,16 +1839,6 @@
   "16782731637"
  ],
  "recent": [
-  {
-   "d": "2026-12-22",
-   "c": "de",
-   "t": "Verbraucherzentrale NRW (Germany, 21 December): fake PayPal email says your account details are outdated and threatens to lock the account within 24 hours unless you click a link to a 'security check' - open the PayPal app or type the address yourself"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "ru",
-   "t": "Russian Interior Ministry (via Moscow 24, 22 December): social-media ads offer a free professional photoshoot if you pay only the studio rent; then the 'photographer is ill', the shoot is cancelled and a refund link asks for card details and the SMS code - never share SMS codes"
-  },
   {
    "d": "2026-12-22",
    "c": "ru",
@@ -2587,6 +2578,16 @@
    "d": "2026-12-24",
    "c": "us",
    "t": "Randolph County Sheriff (North Carolina, USA, 24 December): courier pickup scam - callers posing as your bank, police or a government agency say your accounts are under investigation or you have an arrest warrant, tell you to withdraw cash or gather bank cards and valuables 'to keep them safe' and hand them to a courier or rideshare driver at your door, even giving a password - banks and police never send couriers to collect cash or cards"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "ca",
+   "t": "Canada (journalist report, 24 December): Christmas Eve SMS posing as Purolator says the driver could not deliver 'due to what looks like an incorrect postal code' and asks you to click a look-alike purolator-... link to fix your address - Purolator does not ask for this by text; track only on purolator.com"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "pr",
+   "t": "Puerto Rico consumer affairs DACO (24 December): Christmas romance texts from international numbers (Morocco, India, Pakistan, Bangladesh prefixes) invite you to view photos via a Telegram link that gives access to your device and steals birth date, Social Security number, address and bank data - don't click"
   }
  ],
  "safePhrases": [
