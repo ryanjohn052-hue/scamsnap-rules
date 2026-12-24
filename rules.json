@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-24T23:30",
+ "version": "2026-12-25T00:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1841,16 +1841,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "in",
-   "t": "Delhi Police (India, 22 December): a pan-India cyber-fraud racket offers fake CNG fuel pump dealerships online and takes money from applicants - verify dealership offers only with the official gas company"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "gb",
-   "t": "North Wales Police (Wrexham, 22 December): someone calling himself 'PC John Farmer' asks individuals and local businesses for donations to supposed police-led campaigns - the force has no such officer and never asks for donations this way; give no money or financial details, report on 101"
-  },
-  {
-   "d": "2026-12-22",
    "c": "de",
    "t": "Leer/Emden police (Borkum, Germany, 22 December): an online acquaintance quickly declares strong feelings, invents an emergency and keeps asking for transfers over weeks - never send money to someone you know only from the internet"
   },
@@ -2588,6 +2578,16 @@
    "d": "2026-12-24",
    "c": "us",
    "t": "Hawaii Office of Consumer Protection (24 December): texts, emails or calls that appear to come from your boss or a colleague ask you to buy gift cards and send the card PINs - the demand for PINs is the red flag; call your boss on a number you already know"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "de",
+   "t": "Volksbank Trier Eifel (Germany, via anwalt.de, 24 December): phishing emails with subject 'Ihre Buchungsprüfung' ask you to open an attached PDF and log in with your online-banking credentials within 72 hours (by 27 December) - the bank never asks this by email; delete it"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "us",
+   "t": "Brewer Public Library (Richland Center, Wisconsin, USA, via WRCO, 24 December): callers impersonating the library ask for money or try to sell business advertising - the library never calls to solicit money or sell ads; hang up"
   }
  ],
  "safePhrases": [
