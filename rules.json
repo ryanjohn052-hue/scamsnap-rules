@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-24T07:26",
+ "version": "2026-12-24T08:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1838,11 +1838,6 @@
  "recent": [
   {
    "d": "2026-12-21",
-   "c": "ph",
-   "t": "Baguio City police (Philippines, 21 December): fake Facebook pages posing as hotels, resorts or transient houses use stolen photos and very low rates, take a down payment or reservation fee and then go silent - confirm directly with the establishment before paying"
-  },
-  {
-   "d": "2026-12-21",
    "c": "us",
    "t": "New York State Police (USA, 21 December): callers posing as police or government officials threaten arrest on child-pornography or money-laundering charges and make you withdraw thousands of dollars to buy gift cards, then take the card details - police never ask for money to resolve charges"
   },
@@ -2547,6 +2542,16 @@
    "t": "Salzburg police (Flachgau, Austria, 23 December): a fake buyer on an online selling platform asks the seller to complete a 'verification process' and enter bank details, then makes unauthorised withdrawals worth five figures - real buyers and platforms never need your bank or card data via links or chat"
   },
   {
+   "d": "2026-12-23",
+   "c": "in",
+   "t": "Pune traffic police (India, 23 December): fake e-challan SMS messages with payment links and APK apps steal money, OTPs, bank details and UPI PINs - real challans come only from sender ID CP-MAHPOL-S and are paid via mahatrafficechallan.gov.in or the PTP app"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "in",
+   "t": "Sikkim transport department (India, 23 December): fake SMS and WhatsApp messages claim traffic violations, driving licence suspension or permit restrictions and link to fraudulent pages for personal data and payments - use only echallan.sntd.in / m.sntd.in"
+  },
+  {
    "d": "2026-12-24",
    "c": "tw",
    "t": "Taiwan CIB (via Taipei Times, 24 December): scam texts spiked - SMS and iMessages posing as Apple, Chunghwa Telecom or e-commerce platforms claim account irregularities, unpaid gift-card orders, duplicate charges or expiring reward points, push phishing links, card details or fake Line customer-service accounts, then fake 'financial advisers' ask for video calls, screen sharing and transfers - hotline 165"
@@ -2572,19 +2577,14 @@
    "t": "Telangana police (Hyderabad, India, 24 December): fake AI-made social-media videos invite singles to New Year parties to 'find a life partner', charge registration and entry fees, and send links that install malicious APK files to drain bank accounts or gather photos for blackmail - report on 1930"
   },
   {
-   "d": "2026-12-23",
-   "c": "in",
-   "t": "Pune traffic police (India, 23 December): fake e-challan SMS messages with payment links and APK apps steal money, OTPs, bank details and UPI PINs - real challans come only from sender ID CP-MAHPOL-S and are paid via mahatrafficechallan.gov.in or the PTP app"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "in",
-   "t": "Sikkim transport department (India, 23 December): fake SMS and WhatsApp messages claim traffic violations, driving licence suspension or permit restrictions and link to fraudulent pages for personal data and payments - use only echallan.sntd.in / m.sntd.in"
-  },
-  {
    "d": "2026-12-24",
    "c": "ch",
    "t": "Swiss Federal Office for Cybersecurity BACS (via bluewin, 24 December): Christmas fake online shops imitate well-known retailers with 'extreme discounts', AI-written texts, realistic product photos and fake reviews, and parcel-service messages ask for small extra 'customs or shipping fees' - check the shop and never pay fees via SMS links"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "mo",
+   "t": "Macau Judiciary Police (24 December): callers posing as TikTok customer service say you activated a paid livestreaming service and demand a transfer to cancel it, and may ask for screen sharing or use NFC to steal card data - hang up and verify via official channels"
   }
  ],
  "safePhrases": [
