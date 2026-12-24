@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-24T01:30",
+ "version": "2026-12-24T02:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1837,11 +1837,6 @@
  "recent": [
   {
    "d": "2026-12-21",
-   "c": "il",
-   "t": "Israel National Cyber Directorate (21 December, after a cyber incident at hotel systems; Dan, Fattal and Atlas guests): WhatsApp messages with your real hotel name, dates and booking number ask you to confirm the booking, pay or verify card details, threatening cancellation within 24 hours - contact the hotel yourself; report to 119"
-  },
-  {
-   "d": "2026-12-21",
    "c": "ae",
    "t": "Abu Dhabi Police (21 December): social-media ads offer bike rentals and winter camps at attractive prices for Liwa International Festival visitors and ask for advance payment to confirm the reservation to unknown bank accounts, or for bank details - book only through official channels"
   },
@@ -2584,6 +2579,11 @@
    "d": "2026-12-23",
    "c": "de",
    "t": "Swabia North police (Koenigsbrunn near Augsburg, Germany, 23 December): two callers posing as police officers say there were burglaries nearby and the police will store your valuables for protection, then a collector takes valuables and payment cards - police never take valuables into safekeeping"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "ru",
+   "t": "Russia (TASS, Public Chamber, 24 December): fake online ads for New Year red and black caviar, fish delicacies and game demand 100% prepayment then vanish; texts offering gift certificates at 50-70% off ask for card details - buy only from verified sellers, never share card data or SMS codes"
   }
  ],
  "safePhrases": [
