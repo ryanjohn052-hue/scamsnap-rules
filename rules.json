@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-25T00:40",
+ "version": "2026-12-25T01:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1841,21 +1841,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "de",
-   "t": "Leer/Emden police (Borkum, Germany, 22 December): an online acquaintance quickly declares strong feelings, invents an emergency and keeps asking for transfers over weeks - never send money to someone you know only from the internet"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "ru",
-   "t": "Russian Interior Ministry (via AiF, 22 December): dating-site scammers use AI chat and deepfakes that swap face and voice during video calls to fake a romance, then ask for financial help or joint investments while postponing any meeting - a video call is no proof; meet in person"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "us",
-   "t": "Harris County Sheriff (Georgia, USA, 21 December): a buyer for an item listed on the Neighbor app claims a Cash App payment that never arrives; a fake Cash App representative has the seller share his phone screen, converts his money to Bitcoin and asks a $500 deposit to 'establish a business account'"
-  },
-  {
-   "d": "2026-12-22",
    "c": "ke",
    "t": "Kenya (Tech-ish, NTSA alert, 22 December): SMS from sender 'Pcarwash' says a traffic offence was logged against your vehicle and threatens court referral; the link opens a fake 'Pay Online' page for KES 5,000 that takes card number, expiry and CVV - NTSA instant fines are paid only at KCB branches or agents"
   },
@@ -2588,6 +2573,21 @@
    "d": "2026-12-24",
    "c": "us",
    "t": "Brewer Public Library (Richland Center, Wisconsin, USA, via WRCO, 24 December): callers impersonating the library ask for money or try to sell business advertising - the library never calls to solicit money or sell ads; hang up"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "gr",
+   "t": "Greece (interbank operator DIAS via ERT/Athens News, 24 December): a cyberattack leaked names, mobile numbers, tax numbers (AFM) and IBANs - expect convincing calls and SMS that quote your real data, posing as banks or the tax office (TAXISnet/myAADE), asking you to click links or give passwords, PINs or one-time codes - never share codes; call your bank's official number"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "us",
+   "t": "King County Sheriff's Office (Washington, USA, 24 December): fake emails, texts and calls disguised as MyChart ('you've got a new document or diagnosis'), DocuSign or Eventbrite get you to open or upload something that gives access to your data and bank account - only act inside the official app"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "us",
+   "t": "Portsmouth police (Rhode Island, USA, 23 December): 'pick-up' / 'cash carrier' calls say your bank account is compromised or under investigation, tell you to withdraw cash and hand it over for a 'secure account', install remote-access apps and stay on the line telling no one - hang up and call your bank on the number on your card"
   }
  ],
  "safePhrases": [
