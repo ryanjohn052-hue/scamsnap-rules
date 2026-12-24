@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-24T05:27",
+ "version": "2026-12-24T06:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1839,21 +1839,6 @@
   {
    "d": "2026-12-21",
    "c": "de",
-   "t": "Maerkischer Kreis police (Menden, Germany, 21 December): a crying caller posing as your daughter says she injured a young woman in a car crash and must go to prison, then a man demands bail in cash, collected at the door - hang up and call your relative on the known number"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "ru",
-   "t": "Moscow Region prosecutor's office (Russia, 21 December): messenger messages to parents say 'your child performed at the party, here is the recording' with a link disguised as a New Year matinee video that steals personal data - do not open it; check with the school or kindergarten"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "North Hesse police (Frielendorf, Germany, 21 December): a caller posing as a bank employee says your bank card must be replaced and announces a pickup person, who comes to the door during the call and takes the card and PIN - banks never collect cards; hang up and call 110"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "de",
    "t": "Saalfeld police (Thuringia, Germany, 21 December): a man met on social media builds a romance over months, says he works on an oil rig and needs money, and takes tens of thousands of euros by transfer, cash and gift card codes while the promised meeting never happens"
   },
   {
@@ -2585,6 +2570,21 @@
    "d": "2026-12-24",
    "c": "ru",
    "t": "Russia (State Duma deputy Anton Nemkin via RIA Novosti, 24 December): fake online shops nearly identical to real ones sell New Year trees below market price with free delivery, take payment and never deliver, or send a link to 'confirm the order' or pay delivery that leads to a phishing page for card details - never prepay to a personal card; check the shop and site address"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "in",
+   "t": "Telangana police (Hyderabad, India, 24 December): fake AI-made social-media videos invite singles to New Year parties to 'find a life partner', charge registration and entry fees, and send links that install malicious APK files to drain bank accounts or gather photos for blackmail - report on 1930"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "in",
+   "t": "Pune traffic police (India, 23 December): fake e-challan SMS messages with payment links and APK apps steal money, OTPs, bank details and UPI PINs - real challans come only from sender ID CP-MAHPOL-S and are paid via mahatrafficechallan.gov.in or the PTP app"
+  },
+  {
+   "d": "2026-12-23",
+   "c": "in",
+   "t": "Sikkim transport department (India, 23 December): fake SMS and WhatsApp messages claim traffic violations, driving licence suspension or permit restrictions and link to fraudulent pages for personal data and payments - use only echallan.sntd.in / m.sntd.in"
   }
  ],
  "safePhrases": [
