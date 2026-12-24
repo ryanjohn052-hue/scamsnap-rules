@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-24T06:35",
+ "version": "2026-12-24T07:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1838,11 +1838,6 @@
  "recent": [
   {
    "d": "2026-12-21",
-   "c": "de",
-   "t": "Saalfeld police (Thuringia, Germany, 21 December): a man met on social media builds a romance over months, says he works on an oil rig and needs money, and takes tens of thousands of euros by transfer, cash and gift card codes while the promised meeting never happens"
-  },
-  {
-   "d": "2026-12-21",
    "c": "ph",
    "t": "Baguio City police (Philippines, 21 December): fake Facebook pages posing as hotels, resorts or transient houses use stolen photos and very low rates, take a down payment or reservation fee and then go silent - confirm directly with the establishment before paying"
   },
@@ -2585,6 +2580,11 @@
    "d": "2026-12-23",
    "c": "in",
    "t": "Sikkim transport department (India, 23 December): fake SMS and WhatsApp messages claim traffic violations, driving licence suspension or permit restrictions and link to fraudulent pages for personal data and payments - use only echallan.sntd.in / m.sntd.in"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "ch",
+   "t": "Swiss Federal Office for Cybersecurity BACS (via bluewin, 24 December): Christmas fake online shops imitate well-known retailers with 'extreme discounts', AI-written texts, realistic product photos and fake reviews, and parcel-service messages ask for small extra 'customs or shipping fees' - check the shop and never pay fees via SMS links"
   }
  ],
  "safePhrases": [
