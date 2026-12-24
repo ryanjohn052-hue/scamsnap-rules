@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-24T15:30",
+ "version": "2026-12-24T16:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1839,16 +1839,6 @@
  ],
  "recent": [
   {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "Stade police (Lower Saxony, Germany, December): fake online shops offer the game 'GTA VI' for pre-order or sale, take payment and deliver nothing - search the shop name together with 'Fake' or 'Erfahrungen' before buying"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "world",
-   "t": "DHL across Europe (TechRadar, Zimperium/PXLSec research, 21 December): 'Kylin' smishing kit - SMS/iMessage says a parcel could not be delivered and asks a small fee via a mobile-only link (fake CAPTCHA, then fake DHL card page); a scammer then contacts you for one-time codes, PINs or app approvals - hundreds of throwaway .bond domains"
-  },
-  {
    "d": "2026-12-22",
    "c": "kw",
    "t": "Kuwait Finance House (Kuwait, 22 December): SMS and messages posing as government agencies say you have fines or violations to pay by a deadline, threaten legal or administrative action and send a link to a fake site that takes card and personal details - the bank never asks for data updates by phone, SMS or email"
@@ -2587,6 +2577,16 @@
    "d": "2026-12-24",
    "c": "us",
    "t": "Greenville police (Texas, USA, 24 December): callers impersonating law enforcement officers say you missed a court date and demand a cash payment to avoid arrest - police never collect fines or bail by phone; hang up and call the department directly"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "gh",
+   "t": "Ghana Association of Banks (24 December): Christmas fraudsters pose as bank officials, customer-service staff, online sellers and delivery agents, and fake Christmas giveaways promise cash, vouchers or gifts in return for a fee, personal information or advance payment - never share your PIN or OTP"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "de",
+   "t": "Wittlich police (Arzfeld, Rhineland-Palatinate, Germany, 24 December): a young man in a supermarket car park collects 'donations for hearing-impaired people' by EC card and debits a much higher amount than the donor intended - don't pay street collectors by card"
   }
  ],
  "safePhrases": [
