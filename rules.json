@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-24T20:30",
+ "version": "2026-12-24T21:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1841,11 +1841,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "ru",
-   "t": "Russia (RIA/Izvestia, 22 December): sellers offer paid subscriptions or 'verified' accounts for an 'uncensored' version of the Claude AI assistant, or guides to bypass restrictions, but deliver malware or phishing pages that steal passwords, browser sessions and crypto wallets - use only the official service"
-  },
-  {
-   "d": "2026-12-22",
    "c": "it",
    "t": "Corecom Veneto (Verona, Italy, 22 December): WhatsApp, SMS or email messages quote your real restaurant reservation date and time, stolen from booking platforms, and ask for a 200-euro deposit 'deducted from the bill' within an hour via a cloned payment page that steals card details - often from Mexican-prefix numbers; call the restaurant yourself"
   },
@@ -2588,6 +2583,11 @@
    "d": "2026-12-24",
    "c": "pr",
    "t": "Puerto Rico consumer affairs DACO (24 December): Christmas romance texts from international numbers (Morocco, India, Pakistan, Bangladesh prefixes) invite you to view photos via a Telegram link that gives access to your device and steals birth date, Social Security number, address and bank data - don't click"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "ru",
+   "t": "Moscow police cybercrime department (via TASS, 24 December): ahead of the holidays fraudsters use the pretext of buying theatre and New Year tree show tickets, and send fake Gosuslugi SMS asking you to enter a 4-digit code, then claim your account was hacked and tell you to call back urgently - never enter codes or call numbers from such SMS"
   }
  ],
  "safePhrases": [
