@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-24T09:27",
+ "version": "2026-12-24T10:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1838,11 +1838,6 @@
  "recent": [
   {
    "d": "2026-12-21",
-   "c": "ru",
-   "t": "Russia (TASS, Moshelovka project, 21 December): emails or SMS to students offer a higher scholarship or a one-time New Year payment and link to a form looking like a university site or state portal that asks for personal data and bank card details, including the CVV or SMS code - check only in your university's official channels"
-  },
-  {
-   "d": "2026-12-21",
    "c": "us",
    "t": "Steuben County Sheriff (New York, USA, 21 December): callers tell families of people just booked into the county jail they have only 10 minutes to pay to get their relative out - the sheriff never calls asking for wired or mailed money, gift cards or electronic payments; call the jail yourself"
   },
@@ -2585,6 +2580,11 @@
    "d": "2026-12-24",
    "c": "ru",
    "t": "Russian Interior Ministry cyber police (via Rambler, 24 December): social-media and messenger ads posing as public organisations offering to find soldiers missing in action ask relatives for the soldier's personal and unit data, then claim he is alive but wounded or detained and demand a large payment, showing fake official letters - contact only the Defence Ministry"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "ru",
+   "t": "Russia (Association of Lawyers via RIA Novosti, 24 December): messages posing as company managers ask staff to send money for the New Year corporate party; fake venue-rental sites and invoices take hall prepayments, fake event contractors send malware files, and fake toastmasters or singers take prepayment and vanish - confirm any money request with the manager in person"
   }
  ],
  "safePhrases": [
