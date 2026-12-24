@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-24T17:26",
+ "version": "2026-12-24T19:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1841,11 +1841,6 @@
   {
    "d": "2026-12-22",
    "c": "de",
-   "t": "Edekabank (Germany, 21 December): fake letters in the bank's name ask customers to update their customer data by scanning a QR code before an invented 1 January 2027 deadline; the code leads to a fake bank site - do not scan it; if you entered details, call the bank or block access on 116 116"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "de",
    "t": "Verbraucherzentrale NRW (Germany, 21 December): fake PayPal email says your account details are outdated and threatens to lock the account within 24 hours unless you click a link to a 'security check' - open the PayPal app or type the address yourself"
   },
   {
@@ -2587,6 +2582,11 @@
    "d": "2026-12-24",
    "c": "ca",
    "t": "Durham Regional Police (Ontario, Canada, 24 December): criminals take unactivated gift cards from store displays, tamper with them and put them back, then drain the money once a shopper activates them - inspect gift card packaging, keep receipts and report suspected tampering to police"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "us",
+   "t": "Randolph County Sheriff (North Carolina, USA, 24 December): courier pickup scam - callers posing as your bank, police or a government agency say your accounts are under investigation or you have an arrest warrant, tell you to withdraw cash or gather bank cards and valuables 'to keep them safe' and hand them to a courier or rideshare driver at your door, even giving a password - banks and police never send couriers to collect cash or cards"
   }
  ],
  "safePhrases": [
