@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-24T14:30",
+ "version": "2026-12-24T15:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1840,16 +1840,6 @@
  "recent": [
   {
    "d": "2026-12-21",
-   "c": "ma",
-   "t": "Al Omrane group (Morocco, 21 December): fake emails and a phone app using its name and logo lure customers into housing bookings, money transfers and handing over personal or bank data - bookings and sales happen only through its agencies and official website"
-  },
-  {
-   "d": "2026-12-21",
-   "c": "de",
-   "t": "Verbraucherzentrale Bayern (Germany, December): fake letters in the name of apoBank ask customers to scan a QR code to update or confirm their data; the code leads to a phishing site - do not scan it, log in only via the official app or typed address"
-  },
-  {
-   "d": "2026-12-21",
    "c": "de",
    "t": "Stade police (Lower Saxony, Germany, December): fake online shops offer the game 'GTA VI' for pre-order or sale, take payment and deliver nothing - search the shop name together with 'Fake' or 'Erfahrungen' before buying"
   },
@@ -2587,6 +2577,16 @@
    "d": "2026-12-24",
    "c": "es",
    "t": "Spain (Policia Nacional and INCIBE via que.es, 24 December): 'participacion fantasma' - criminals hijack a friend's WhatsApp account (after tricking them into sharing the 6-digit SMS code) and message contacts that they bought a Christmas Lottery ticket (decimo) to share, asking for about 5 euros by Bizum - call the friend to verify; never share WhatsApp codes"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "us",
+   "t": "Luzerne County DA and Sheriff (Pennsylvania, USA, 24 December): callers claiming to be from the Sheriff's Department demand money over unpaid warrants or bail, sometimes by gift card - county offices never demand money by phone; payment requests come by regular mail"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "us",
+   "t": "Greenville police (Texas, USA, 24 December): callers impersonating law enforcement officers say you missed a court date and demand a cash payment to avoid arrest - police never collect fines or bail by phone; hang up and call the department directly"
   }
  ],
  "safePhrases": [
