@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-24T10:26",
+ "version": "2026-12-24T10:58",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1765,7 +1765,8 @@
   "levitours.com",
   "transaviatrips.com",
   "bookingstatuscheck.com",
-  "uhrenhandelshaus.de"
+  "uhrenhandelshaus.de",
+  "luhop.cn"
  ],
  "shorteners": [],
  "badPhones": [
