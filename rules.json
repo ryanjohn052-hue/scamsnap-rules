@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-25T16:45",
+ "version": "2026-12-25T17:45",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1842,11 +1842,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "ch",
-   "t": "Uri cantonal police (Altdorf, Switzerland, 22 December): a caller posing as bank staff asks about a supposed transaction, says your money is no longer safe at the bank and has you withdraw a five-figure sum and hand it to a 'contact man' - banks never ask you to withdraw cash for a courier; a courier was arrested"
-  },
-  {
-   "d": "2026-12-22",
    "c": "de",
    "t": "Aalen police (Schorndorf, Rems-Murr, Germany, 21 December): a caller posing as the Deutsche Bundesbank says a five-figure loan was taken out in your name and must be repaid quickly; a fake Sparkasse employee then 'confirms' it and cash is handed to collectors - hang up and call 110"
   },
@@ -2589,6 +2584,11 @@
    "d": "2026-12-25",
    "c": "de",
    "t": "Polizeidirektion Nord (Wittenberge, Brandenburg, Germany, via dpa 25 December): a caller posing as a police officer asks an elderly man about his valuables and assets and tries to arrange a personal meeting to hand over cash - relatives stopped it; real police never collect money or valuables"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "ie",
+   "t": "Ireland (Bauer Media / Data Protection Commission, 24 December): a breach of the Today FM Cash Machine competition leaked entrants' names, emails and phone numbers - expect calls, texts or emails posing as Bauer Media or the station announcing a prize and asking for details or payment; real winners are phoned live on air"
   }
  ],
  "safePhrases": [
