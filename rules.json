@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-25T03:30",
+ "version": "2026-12-25T05:28",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1841,16 +1841,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "jp",
-   "t": "Kuroishi police (Aomori, Japan, 22 December): a dating-app contact invites you to run an online shop, has you pay for 'stock', then demands taxes and fees before you can withdraw sales - a man lost 5.6 million yen; never pay to withdraw money"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "vn",
-   "t": "Vietnam (Viet Nam News / VOV, 22 December): year-end fake job ads on Facebook, TikTok, Zalo and Telegram pose as big companies and ask for deposits, training or equipment fees, or 'online collaborator' tasks with small first payouts, or to rent out your bank account - never pay to get a job or share OTP codes"
-  },
-  {
-   "d": "2026-12-22",
    "c": "gb",
    "t": "Which? (UK, 21 December): email posing as Sainsbury's asks for customer feedback, then a copycat site offers a gift after four questions and asks a 99p payment with personal and card details - it is a subscription/card-theft trap"
   },
@@ -2588,6 +2578,16 @@
    "d": "2026-12-25",
    "c": "de",
    "t": "Ravensburg police (Germany, 24 December): a phishing email supposedly from the ELSTER tax portal collects your contact details, then a fake bank employee calls, takes remote control of your PC and makes transfers (30,000 euros lost) - ELSTER and banks never do this"
+  },
+  {
+   "d": "2026-12-25",
+   "c": "au",
+   "t": "Australian Banking Association (25 December): ahead of Boxing Day sales, AI-made scam websites copy retailers' logos, photos and whole sites, social-media ads push fake discounts, and messages pose as parcel delivery notices, 'confirm your order' emails for orders you never placed and fake data-breach alerts to steal money and personal details - go straight to the retailer's official site or app"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "hk",
+   "t": "HKCERT (Hong Kong, 24 December): scammers use data leaked from electrical, furniture, airline and supermarket breaches (ID numbers, order history) to pose as company staff or customer service, citing refunds, returns, out-of-stock items, parcel problems or 'account re-verification', and ask for bank details, one-time codes or transfers - verify via the official app or site"
   }
  ],
  "safePhrases": [
