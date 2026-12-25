@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-25T09:26",
+ "version": "2026-12-25T10:50",
  "words": {
   "ORGS": [
    "abn amro",
@@ -3460,6 +3460,28 @@
    "detail": {
     "he": "רשתות לא מחלקות שוברים בסכומים גדולים על סקר דרך קישור.",
     "en": "Stores don't give big vouchers for a survey through a link."
+   }
+  },
+  {
+   "id": "x-giftcard-boss",
+   "mode": "watch",
+   "points": 2,
+   "words": [
+    "i need you to purchase some gift cards",
+    "can you get some gift cards for me",
+    "scratch off the back and send me",
+    "send me pictures of the gift card codes",
+    "gift cards for a family in need"
+   ],
+   "label": {
+    "he": "בקשה לקנות כרטיסי מתנה",
+    "en": "Gift card request",
+    "ru": "Просьба купить подарочные карты",
+    "ar": "طلب شراء بطاقات هدايا"
+   },
+   "detail": {
+    "he": "מנהל, רב או חבר אמיתי לא יבקש לקנות כרטיסי מתנה ולשלוח את הקודים. התקשרו אליו למספר שאתם מכירים.",
+    "en": "A real boss, pastor or friend won't ask you to buy gift cards and send the codes. Call them on a number you know."
    }
   }
  ],
