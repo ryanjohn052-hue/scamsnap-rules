@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-25T19:45",
+ "version": "2026-12-25T21:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1843,21 +1843,6 @@
   {
    "d": "2026-12-22",
    "c": "de",
-   "t": "Ludwigshafen/Rhein-Pfalz-Kreis police (Germany, 22 December): callers posing as police officers, one claiming to be from the Frankenthal police station, ask seniors whether they noticed a police operation at 5 a.m. or a burglary nearby, to draw them into a fake-police scam - hang up and call your local station yourself"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "de",
-   "t": "Oberbergischer Kreis police (Wipperfürth area, Germany, 22 December): a wave of shock calls - a 'relative' says something terrible happened, then a fake lawyer or police officer demands money or valuables as bail or for hospital treatment - hang up, call the relative on the number you know and the police"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "de",
-   "t": "Karlsruhe police (Germany, 22 December): a website with supposedly lucrative investment offers takes a first transfer of a few hundred euros, then a 'sales manager' phones with high profit promises and pushes further transfers for months - an 81-year-old lost a mid six-figure sum; check offers with the police first"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "de",
    "t": "Prignitz police (Brandenburg, Germany, 22 December): callers posing as the fraud department of an online payment service ask you to approve a debit of several hundred euros from your payment account - hang up, approve nothing"
   },
   {
@@ -2589,6 +2574,21 @@
    "d": "2026-12-25",
    "c": "us",
    "t": "BBB Wisconsin (USA, 25 December): unordered 'brushing' packages arrive at your door with a note carrying a QR code that claims to identify the sender or arrange a return - scanning it can lead to a fake site that steals personal information; don't scan it"
+  },
+  {
+   "d": "2026-12-25",
+   "c": "es",
+   "t": "Iberia (Spain, via Euronews 25 December): after a breach of its lost-luggage system exposed names, emails, phones, ticket numbers, routes and bag-delivery addresses, expect phishing emails and messages posing as Iberia about your baggage or flight that cite real booking details - verify the sender and use only the official Iberia app or site"
+  },
+  {
+   "d": "2026-12-25",
+   "c": "us",
+   "t": "Washington County Sheriff's Office (Texas, USA, via KWHI 25 December): callers posing as the Sheriff's Office say you missed a court date or jury duty and demand payment by phone, gift cards or money transfer to 'settle the warrant' - the office never does this; hang up and block the number"
+  },
+  {
+   "d": "2026-12-25",
+   "c": "us",
+   "t": "TDECU credit union (Houston, USA, via KPRC 25 December): callers posing as your bank say suspicious charges were detected and tell you to move your money to another account 'for protection' - that account is the criminal's; hang up and call the number on your card"
   }
  ],
  "safePhrases": [
