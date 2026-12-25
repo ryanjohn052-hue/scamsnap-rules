@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-25T10:50",
+ "version": "2026-12-25T11:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1842,11 +1842,6 @@
   {
    "d": "2026-12-22",
    "c": "gb",
-   "t": "Which? (UK, 21 December): email posing as Sainsbury's asks for customer feedback, then a copycat site offers a gift after four questions and asks a 99p payment with personal and card details - it is a subscription/card-theft trap"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "gb",
    "t": "Which? (UK, 21 December): WhatsApp messages about your upcoming Premier Inn stay quote real booking details and even your home address to ask for payment or card details - contact the hotel only through its official app or website"
   },
   {
@@ -2588,6 +2583,11 @@
    "d": "2026-12-24",
    "c": "hk",
    "t": "HKCERT (Hong Kong, 24 December): scammers use data leaked from electrical, furniture, airline and supermarket breaches (ID numbers, order history) to pose as company staff or customer service, citing refunds, returns, out-of-stock items, parcel problems or 'account re-verification', and ask for bank details, one-time codes or transfers - verify via the official app or site"
+  },
+  {
+   "d": "2026-12-25",
+   "c": "my",
+   "t": "Johor police (Malaysia, via Malay Mail, 25 December): a caller posing as a police officer tells a retiree he is linked to a money-laundering case, says to keep it secret, and gets him to hand over his ATM card, cash and transfers to a 'designated account' for a National Audit Department probe (RM494,000 lost) - police never ask for cards or transfers"
   }
  ],
  "safePhrases": [
