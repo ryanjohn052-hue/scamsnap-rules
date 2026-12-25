@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-25T21:26",
+ "version": "2026-12-25T22:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1843,11 +1843,6 @@
   {
    "d": "2026-12-22",
    "c": "de",
-   "t": "Prignitz police (Brandenburg, Germany, 22 December): callers posing as the fraud department of an online payment service ask you to approve a debit of several hundred euros from your payment account - hang up, approve nothing"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "de",
    "t": "Prignitz police (Perleberg, Germany, 22 December): callers posing as police officers say criminal gangs nearby may target your home, ask about cash and valuables and try to get your bank-card PIN - real police never ask for PINs; hang up and call 110"
   },
   {
@@ -2589,6 +2584,11 @@
    "d": "2026-12-25",
    "c": "us",
    "t": "TDECU credit union (Houston, USA, via KPRC 25 December): callers posing as your bank say suspicious charges were detected and tell you to move your money to another account 'for protection' - that account is the criminal's; hang up and call the number on your card"
+  },
+  {
+   "d": "2026-12-25",
+   "c": "us",
+   "t": "Bank of America (USA, via Korea Daily 25 December): 'double dip' scams target people who were already defrauded - callers or messages pose as trusted entities offering to recover lost funds, then take more money; no one legitimate charges to recover scam losses"
   }
  ],
  "safePhrases": [
