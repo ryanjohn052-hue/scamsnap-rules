@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-25T17:45",
+ "version": "2026-12-25T18:45",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1842,11 +1842,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "de",
-   "t": "Aalen police (Schorndorf, Rems-Murr, Germany, 21 December): a caller posing as the Deutsche Bundesbank says a five-figure loan was taken out in your name and must be repaid quickly; a fake Sparkasse employee then 'confirms' it and cash is handed to collectors - hang up and call 110"
-  },
-  {
-   "d": "2026-12-22",
    "c": "lk",
    "t": "Sri Lanka Police (21 December): fake trading apps and websites target elderly people with small investments and fabricated balances, then demand more deposits or fees before any withdrawal - the money is never released; never pay to withdraw"
   },
@@ -2589,6 +2584,11 @@
    "d": "2026-12-24",
    "c": "ie",
    "t": "Ireland (Bauer Media / Data Protection Commission, 24 December): a breach of the Today FM Cash Machine competition leaked entrants' names, emails and phone numbers - expect calls, texts or emails posing as Bauer Media or the station announcing a prize and asking for details or payment; real winners are phoned live on air"
+  },
+  {
+   "d": "2026-12-25",
+   "c": "ke",
+   "t": "Safaricom (Kenya, via Newstrends, 25 December): over Christmas, fraudsters send fake M-PESA promotional links, post fake holiday accommodation listings, and call pretending to be in an emergency to get money sent."
   }
  ],
  "safePhrases": [
