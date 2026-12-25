@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-25T15:30",
+ "version": "2026-12-25T16:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1843,21 +1843,6 @@
   {
    "d": "2026-12-22",
    "c": "de",
-   "t": "Westpfalz police (Kaiserslautern, Germany, 22 December): a recorded call with a female voice claims to be from a large online retailer and says several invoices are unpaid, aiming to get payment or personal data"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "de",
-   "t": "Westpfalz police (Kaiserslautern, Germany, 22 December): after you book a trip and pay a deposit, a messenger message asks you to pay the remaining balance via a link; the transfer goes to fraudsters, so confirm payment requests and bank details directly with the travel provider"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "de",
-   "t": "Paderborn police (Germany, 22 December): callers posing as Sparkasse staff ask about cash at home, or claim an online shop wrongly debited 3,000 euros and a 'colleague' must check your bank card; a man then collects cash and the card and withdraws money"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "de",
    "t": "Upper Franconia police (Bayreuth, Germany, 22 December): a caller claiming to be a police officer from Spain says burglars still at large carried a note with your address and has you fetch gold coins or valuables from your bank safe-deposit box and hand them to a 'police officer' - real police never collect valuables; hang up and call 110"
   },
   {
@@ -2589,6 +2574,21 @@
    "d": "2026-12-24",
    "c": "us",
    "t": "Sparta police (Tennessee, USA, 24 December): texts about a supposed speeding ticket link to a fake Tennessee traffic-citation site (dmvkbp.com) with official-looking documents and agency names, asking for a $6.99 payment - don't click, reply or pay"
+  },
+  {
+   "d": "2026-12-25",
+   "c": "pk",
+   "t": "Islamabad Traffic Police (Pakistan, 25 December): fake SMS and WhatsApp messages falsely using the name of e-traffic challans carry links that steal personal and bank data - don't click; check challans only on the official ITP channels"
+  },
+  {
+   "d": "2026-12-25",
+   "c": "cn",
+   "t": "China Ministry of Human Resources and Social Security (25 December): people posing as ministry staff promote fake pension apps (e.g. 'Fuwanjia') promising high pension payouts and collect activation or processing fees - pensions are paid only into social security bank accounts, never via apps, and no upfront fees are required"
+  },
+  {
+   "d": "2026-12-25",
+   "c": "world",
+   "t": "Spain INCIBE / Catalan cybersecurity agency (via GameStar, 25 December): criminals secretly get into WhatsApp chats, mostly on older iPhones (before iOS 18, some iOS 26 before 26.7), continue existing conversations with the owner's contacts and soon ask for money under time pressure - the owner never sees these messages; confirm by phone before sending money"
   }
  ],
  "safePhrases": [
