@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-25T01:30",
+ "version": "2026-12-25T03:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1841,21 +1841,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "ke",
-   "t": "Kenya (Tech-ish, NTSA alert, 22 December): SMS from sender 'Pcarwash' says a traffic offence was logged against your vehicle and threatens court referral; the link opens a fake 'Pay Online' page for KES 5,000 that takes card number, expiry and CVV - NTSA instant fines are paid only at KCB branches or agents"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "de",
-   "t": "Neubrandenburg police (Mecklenburg-Vorpommern, Germany, 22 December): fake police officers phone and claim criminals can locate banknotes by their silver stripe, then tell you to move your cash into a cooking pot for 'police' to collect - real police never ask you to fetch cash or valuables"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "at",
-   "t": "Watchlist Internet (Austria, 21 December): SMS from an Austrian number says this year's 400-euro Klimabonus is available and to confirm your data by 22.12.26 at klimabonus-web.com, a phishing site that takes personal data and online-banking logins - there is no such payout by SMS"
-  },
-  {
-   "d": "2026-12-22",
    "c": "jp",
    "t": "Kuroishi police (Aomori, Japan, 22 December): a dating-app contact invites you to run an online shop, has you pay for 'stock', then demands taxes and fees before you can withdraw sales - a man lost 5.6 million yen; never pay to withdraw money"
   },
@@ -2588,6 +2573,21 @@
    "d": "2026-12-24",
    "c": "us",
    "t": "Portsmouth police (Rhode Island, USA, 23 December): 'pick-up' / 'cash carrier' calls say your bank account is compromised or under investigation, tell you to withdraw cash and hand it over for a 'secure account', install remote-access apps and stay on the line telling no one - hang up and call your bank on the number on your card"
+  },
+  {
+   "d": "2026-12-25",
+   "c": "ru",
+   "t": "Russian Interior Ministry (via RIA Novosti, 25 December): before New Year, posts in local chats and social media offer rare goods 'at a discount for our own people' and demand urgent prepayment to the seller's personal card, then vanish; also fake clones of well-known shops, marketplaces and ticket sites"
+  },
+  {
+   "d": "2026-12-25",
+   "c": "ru",
+   "t": "Russian Public Chamber (via TASS/M24, 25 December): messages posing as a shop, hotel, restaurant, fitness/spa or beauty salon offer regular customers a New Year gift, ask for a date and then for an SMS code 'to confirm the booking' - the code opens your Gosuslugi account; also fake gift certificates at 50-70% off via a link that steals card details"
+  },
+  {
+   "d": "2026-12-25",
+   "c": "de",
+   "t": "Ravensburg police (Germany, 24 December): a phishing email supposedly from the ELSTER tax portal collects your contact details, then a fake bank employee calls, takes remote control of your PC and makes transfers (30,000 euros lost) - ELSTER and banks never do this"
   }
  ],
  "safePhrases": [
