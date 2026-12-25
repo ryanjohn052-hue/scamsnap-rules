@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-25T14:26",
+ "version": "2026-12-25T15:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1768,7 +1768,8 @@
   "bookingstatuscheck.com",
   "uhrenhandelshaus.de",
   "luhop.cn",
-  "elster.help"
+  "elster.help",
+  "dmvkbp.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1839,11 +1840,6 @@
   "16782731637"
  ],
  "recent": [
-  {
-   "d": "2026-12-22",
-   "c": "de",
-   "t": "Bielefeld police (Germany, 22 December): a caller with a spoofed number claims to be from a workshop for blind people with little work and pushes elderly people to buy towels and other goods at inflated prices; end the call, cancel any contract in writing within 14 days"
-  },
   {
    "d": "2026-12-22",
    "c": "de",
@@ -2588,6 +2584,11 @@
    "d": "2026-12-25",
    "c": "ru",
    "t": "Russia (RTU MIREA lecturer via Life.ru/News.ru, 25 December): phishing links disguised as New Year greeting cards, and fake sites and bots offering free AI-generated New Year cards, lead to phishing forms that take over accounts, steal bank card details or sign you up for paid subscriptions - use only official apps and check with the sender"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "us",
+   "t": "Sparta police (Tennessee, USA, 24 December): texts about a supposed speeding ticket link to a fake Tennessee traffic-citation site (dmvkbp.com) with official-looking documents and agency names, asking for a $6.99 payment - don't click, reply or pay"
   }
  ],
  "safePhrases": [
