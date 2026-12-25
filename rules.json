@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-25T16:30",
+ "version": "2026-12-25T16:45",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1842,11 +1842,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "de",
-   "t": "Upper Franconia police (Bayreuth, Germany, 22 December): a caller claiming to be a police officer from Spain says burglars still at large carried a note with your address and has you fetch gold coins or valuables from your bank safe-deposit box and hand them to a 'police officer' - real police never collect valuables; hang up and call 110"
-  },
-  {
-   "d": "2026-12-22",
    "c": "ch",
    "t": "Uri cantonal police (Altdorf, Switzerland, 22 December): a caller posing as bank staff asks about a supposed transaction, says your money is no longer safe at the bank and has you withdraw a five-figure sum and hand it to a 'contact man' - banks never ask you to withdraw cash for a courier; a courier was arrested"
   },
@@ -2589,6 +2584,11 @@
    "d": "2026-12-25",
    "c": "world",
    "t": "Spain INCIBE / Catalan cybersecurity agency (via GameStar, 25 December): criminals secretly get into WhatsApp chats, mostly on older iPhones (before iOS 18, some iOS 26 before 26.7), continue existing conversations with the owner's contacts and soon ask for money under time pressure - the owner never sees these messages; confirm by phone before sending money"
+  },
+  {
+   "d": "2026-12-25",
+   "c": "de",
+   "t": "Polizeidirektion Nord (Wittenberge, Brandenburg, Germany, via dpa 25 December): a caller posing as a police officer asks an elderly man about his valuables and assets and tries to arrange a personal meeting to hand over cash - relatives stopped it; real police never collect money or valuables"
   }
  ],
  "safePhrases": [
