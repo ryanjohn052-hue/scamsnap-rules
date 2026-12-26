@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-26T20:30",
+ "version": "2026-12-26T21:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1843,16 +1843,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "us",
-   "t": "Jackson County Sheriff (Michigan, USA, 22 December): callers say you missed federal jury duty and an arrest warrant was issued, then demand payment or gift cards to stop the arrest - no officer demands money by phone; hang up"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "us",
-   "t": "Whiteside County Sheriff (Illinois, USA, 22 December): callers posing as sheriff's deputies say there is a warrant for your arrest for failing to appear for jury duty and demand payment to clear it - the sheriff never calls demanding payment; hang up"
-  },
-  {
-   "d": "2026-12-22",
    "c": "il",
    "t": "Dan Hotels (Israel, via NEWSru, 22 December): after a leak of customer and booking data, phishing SMS messages ask guests to enter credit card details to 'confirm' their hotel order - delete them and never enter card details from an SMS link"
   },
@@ -2590,6 +2580,16 @@
    "d": "2026-12-26",
    "c": "at",
    "t": "Austria (5min.at, 26 December; Bundeskriminalamt warning): emails posing as the Carinthia state police directorate (Landespolizeidirektion) summon you to a court hearing for 'digital pimping', threaten arrest within 48 hours, carry a PDF attachment that may hold malware and lead to money demands - police never send such emails; don't open or reply"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "gr",
+   "t": "Greece (SecNews, 26 December): after a data leak at digital bank Snappi, callers who know your name and quote a real transaction, with spoofed caller ID, pose as the bank to get codes or money moved - hang up and call the bank's official number"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "gr",
+   "t": "Greece (SecNews, 26 December): fake TAXISnet/myAADE messages say 'your password is expiring' ahead of the mandatory password change from 1 January 2027 and link to a fake login page - type the myAADE address yourself"
   }
  ],
  "safePhrases": [
