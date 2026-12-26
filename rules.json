@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-26T07:27",
+ "version": "2026-12-26T09:50",
  "words": {
   "ORGS": [
    "abn amro",
@@ -3552,6 +3552,18 @@
    "anz.com",
    "anz.com.au",
    "anz.co.nz"
+  ],
+  "correos": [
+   "correos.go.cr"
+  ],
+  "wildberries": [
+   "wildberries.by",
+   "wildberries.kz",
+   "wildberries.am"
+  ],
+  "alibaba": [
+   "alibaba-inc.com",
+   "alibabagroup.com"
   ]
  },
  "tenantHosts": [
