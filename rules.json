@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-26T00:45",
+ "version": "2026-12-26T02:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1842,16 +1842,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "us",
-   "t": "Mercer County Sheriff (Illinois, USA, 22 December): callers posing as deputies, using real officer names, badge numbers, fake case numbers and a spoofed sheriff's office caller ID, say you missed jury duty or have a warrant and demand immediate payment to avoid arrest - the sheriff never demands payment by phone"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "co",
-   "t": "Bogota police (Colombia, 22 December): a fake social-media job offer to work as a waitress at a Christmas novena lured a young woman into a taxi, where she was kidnapped and held for ransom - verify any job offer and never go alone to an unknown address"
-  },
-  {
-   "d": "2026-12-22",
    "c": "de",
    "t": "Rottweil police (Schramberg, Germany, 22 December): a caller posing as a police officer says a burglary series is under way nearby and police must secure your valuables; a man then comes to the door and takes cash and jewellery - real police never collect valuables; hang up and call 110"
   },
@@ -2589,6 +2579,16 @@
    "d": "2026-12-25",
    "c": "us",
    "t": "Lookalike domain fedexyfw.com (reported 25 December, registered 20 December, not run by FedEx): fake 'package on hold - update your address' delivery texts and emails can lead to such sites to steal card or personal details - track parcels only on fedex.com"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "kz",
+   "t": "Kazakhstan General Prosecutor's Office (via NewTimes.kz, 26 December): callers posing as prosecutors say suspicious financial operations or loans were made in your name, ask for SMS codes and push you to transfer money to a 'safe account' (5.4 million tenge lost in Semey) - prosecutors never ask for codes or transfers"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "kz",
+   "t": "Kazakhstan General Prosecutor's Office (via NewTimes.kz, 26 December): New Year postcards with links to fake sites steal personal and bank data, and fake 'online services' offering to check whether a relative is registered on dating sites harvest data and take over accounts - don't open such links"
   }
  ],
  "safePhrases": [
