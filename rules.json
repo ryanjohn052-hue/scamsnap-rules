@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-26T12:40",
+ "version": "2026-12-26T13:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1842,16 +1842,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "de",
-   "t": "Westpfalz police (Kaiserslautern, Germany, 22 December): a fake buyer on a classifieds portal sends a screenshot of a supposed payment and asks the seller to 'verify' the profile by scanning a QR code and entering bank details, then a 'test transaction' of several hundred euros must be confirmed in the banking app"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "in",
-   "t": "Mangaluru City police (India, 22 December): unknown or unexpected photos, videos and PDF files or links on WhatsApp, even from known contacts whose accounts are hacked, install malware giving remote access to messages, contacts and banking apps - do not open them; never share OTPs or PINs"
-  },
-  {
-   "d": "2026-12-22",
    "c": "gb",
    "t": "Avon and Somerset Police (Bristol, UK, 22 December): buyers who answer Facebook and other online sale ads pay for phones and other items in person with counterfeit 20-pound notes - take payment by online banking and check notes' security features"
   },
@@ -2536,6 +2526,11 @@
    "t": "Lookalike domain fedexyfw.com (reported 25 December, registered 20 December, not run by FedEx): fake 'package on hold - update your address' delivery texts and emails can lead to such sites to steal card or personal details - track parcels only on fedex.com"
   },
   {
+   "d": "2026-12-25",
+   "c": "my",
+   "t": "Royal Malaysia Police commercial crime department (Bukit Aman, 25 December): online-shopping scammers advertise phones, laptops, gold, supplements and beauty products far below market price, then ask buyers to 'PM tepi' (continue in private messages off the platform) and take payment for goods or fake shipping/customs fees that never arrive - buy only through the platform's own checkout"
+  },
+  {
    "d": "2026-12-26",
    "c": "kz",
    "t": "Kazakhstan General Prosecutor's Office (via NewTimes.kz, 26 December): callers posing as prosecutors say suspicious financial operations or loans were made in your name, ask for SMS codes and push you to transfer money to a 'safe account' (5.4 million tenge lost in Semey) - prosecutors never ask for codes or transfers"
@@ -2554,11 +2549,6 @@
    "d": "2026-12-26",
    "c": "ru",
    "t": "Russian Interior Ministry cybercrime unit (via M24, 26 December): fake Secret Santa sites and Telegram bots invite you to an anonymous gift exchange, collect personal data in a form, charge an 'organizational fee' and have you send a gift - you get nothing back and your data is reused for malware and scams"
-  },
-  {
-   "d": "2026-12-25",
-   "c": "my",
-   "t": "Royal Malaysia Police commercial crime department (Bukit Aman, 25 December): online-shopping scammers advertise phones, laptops, gold, supplements and beauty products far below market price, then ask buyers to 'PM tepi' (continue in private messages off the platform) and take payment for goods or fake shipping/customs fees that never arrive - buy only through the platform's own checkout"
   },
   {
    "d": "2026-12-26",
@@ -2589,6 +2579,16 @@
    "d": "2026-12-26",
    "c": "ru",
    "t": "Russian Interior Ministry cybercrime directorate (via TASS/RT, 26 December): criminals take over Gosuslugi accounts by SIM swap, guessing passwords of long-unused single-factor accounts or look-alike phishing login sites, then take microloans, new phone numbers and online bank cards in your name - enable two-factor login and use only the official site"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "gb",
+   "t": "North Wales Police Cyber Crime Team (26 December): Boxing Day emails, texts and social-media ads promise 'unbelievable' discounts with countdown timers and limited-time pressure, linking to fake shops that take card details or payment - go to retailers' official sites directly"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "pk",
+   "t": "State Bank of Pakistan advisory (via Daily Pakistan, 26 December): websites, mobile apps and social-media posts promote investment schemes 'promising extraordinary or guaranteed profits' that seem risk-free, then ask for transfers, account details, PINs or OTPs - never share them and check the scheme's legitimacy first"
   }
  ],
  "safePhrases": [
