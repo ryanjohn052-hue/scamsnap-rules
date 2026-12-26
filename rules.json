@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-26T03:26",
+ "version": "2026-12-26T04:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1842,11 +1842,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "world",
-   "t": "Online ads (onlinethreatalerts, 22 December): AI-edited videos and fake news advertorials sell 'thermal' 5000W handheld snow blowers under rotating brand names (FrostBlaze, SnowBlowX and others); buyers get a cheap mini-fan and no refund"
-  },
-  {
-   "d": "2026-12-22",
    "c": "my",
    "t": "Muar police (Johor, Malaysia, 22 December): callers posing as NFCC officials, police and the National Audit Department say your personal data was used for money laundering and get your ATM card and online banking details 'for the investigation' - a retiree lost RM138,000"
   },
@@ -2589,6 +2584,11 @@
    "d": "2026-12-26",
    "c": "ru",
    "t": "Russian Interior Ministry cybercrime unit (via M24, 26 December): fake Secret Santa sites and Telegram bots invite you to an anonymous gift exchange, collect personal data in a form, charge an 'organizational fee' and have you send a gift - you get nothing back and your data is reused for malware and scams"
+  },
+  {
+   "d": "2026-12-25",
+   "c": "my",
+   "t": "Royal Malaysia Police commercial crime department (Bukit Aman, 25 December): online-shopping scammers advertise phones, laptops, gold, supplements and beauty products far below market price, then ask buyers to 'PM tepi' (continue in private messages off the platform) and take payment for goods or fake shipping/customs fees that never arrive - buy only through the platform's own checkout"
   }
  ],
  "safePhrases": [
