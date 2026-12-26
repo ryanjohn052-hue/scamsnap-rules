@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-26T04:27",
+ "version": "2026-12-26T06:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1842,11 +1842,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "my",
-   "t": "Muar police (Johor, Malaysia, 22 December): callers posing as NFCC officials, police and the National Audit Department say your personal data was used for money laundering and get your ATM card and online banking details 'for the investigation' - a retiree lost RM138,000"
-  },
-  {
-   "d": "2026-12-22",
    "c": "lb",
    "t": "Lebanon Internal Security Forces (22 December): fake text messages ask you to pay a fine for illegal parking via a link - do not pay through SMS links"
   },
@@ -2589,6 +2584,11 @@
    "d": "2026-12-25",
    "c": "my",
    "t": "Royal Malaysia Police commercial crime department (Bukit Aman, 25 December): online-shopping scammers advertise phones, laptops, gold, supplements and beauty products far below market price, then ask buyers to 'PM tepi' (continue in private messages off the platform) and take payment for goods or fake shipping/customs fees that never arrive - buy only through the platform's own checkout"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "kr",
+   "t": "South Korea (Korea Herald, 26 December): online ads aimed at international students in need of quick cash offer money for 'temporary use' of a Korean bank account, for registering phone lines or handing over SIM cards - they are used for fraud and gambling; lending them is a crime that can lead to deportation"
   }
  ],
  "safePhrases": [
