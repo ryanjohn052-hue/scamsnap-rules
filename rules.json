@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-26T09:24",
+ "version": "2026-12-26T07:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1842,16 +1842,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "lb",
-   "t": "Lebanon Internal Security Forces (22 December): fake text messages ask you to pay a fine for illegal parking via a link - do not pay through SMS links"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "us",
-   "t": "Cherokee County Sheriff (North Carolina, USA, 22 December): renewed wave of calls saying you missed jury duty or have an arrest warrant and must pay now - officials never demand payment by phone; hang up"
-  },
-  {
-   "d": "2026-12-22",
    "c": "de",
    "t": "Neubrandenburg police (Mecklenburg-Vorpommern, Germany, 22 December): callers posing as police say an arrested foreign gang has devices that locate cash by 'silver stripes' on banknotes and use drones, tell you to put your cash in a cooking pot and have police collect it with a 'codeword' - police never ask you to fetch cash; hang up and call 110"
   },
@@ -2589,6 +2579,16 @@
    "d": "2026-12-26",
    "c": "kr",
    "t": "South Korea (Korea Herald, 26 December): online ads aimed at international students in need of quick cash offer money for 'temporary use' of a Korean bank account, for registering phone lines or handing over SIM cards - they are used for fraud and gambling; lending them is a crime that can lead to deportation"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "ru",
+   "t": "Russian Ministry of Defence (via TASS, 26 December): holiday greetings in messengers and social networks invite you to view an 'interactive postcard' - the link opens a phishing site that steals personal data, passwords, SMS codes and bank details; don't open it even from a known contact, whose account may be hacked"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "ru",
+   "t": "Russia (Senator Sheikin via RIA Novosti/NEWS.ru, 26 December): fake employers posing as well-known companies contact job seekers from resume sites, hold interviews, then require them to register as a sole proprietor (IP) and open an account at a 'partner bank' - the account and personal data are used for crime"
   }
  ],
  "safePhrases": [
