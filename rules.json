@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-26T17:30",
+ "version": "2026-12-26T18:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1843,16 +1843,6 @@
   {
    "d": "2026-12-22",
    "c": "de",
-   "t": "Verbraucherzentrale Phishing-Radar (Germany, 22 December): emails posing as ING with subject 'Letzte Erinnerung: Zugang zur ING App wird gesperrt' say the 'ING Banking to go' login will stop working and push a 'Jetzt einloggen' button to a fake login page - open the ING app or website yourself"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "de",
-   "t": "Verbraucherzentrale / netz-trends (Germany, 21-22 December): emails posing as PayPal say your account details are outdated, threaten suspension within 24 hours and push a 'Zum Sicherheitscheck' button to a fake login page - log in only via paypal.com or the app"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "de",
    "t": "Kitzingen police (Wiesentheid, Bavaria, Germany, 22 December): a fake donation collector outside a supermarket, appearing deaf and mute with a handwritten appeal, takes a card 'donation' of 5 euros on his own card reader - about 1,500 euros were debited; check the amount on the terminal, never hand over your card or PIN"
   },
   {
@@ -2491,6 +2481,11 @@
    "t": "Royal Malaysia Police commercial crime department (Bukit Aman, 25 December): online-shopping scammers advertise phones, laptops, gold, supplements and beauty products far below market price, then ask buyers to 'PM tepi' (continue in private messages off the platform) and take payment for goods or fake shipping/customs fees that never arrive - buy only through the platform's own checkout"
   },
   {
+   "d": "2026-12-25",
+   "c": "in",
+   "t": "Indian Cyber Crime Coordination Centre I4C / CyberDost (25 December): 'dual-identity' iPhone App Store apps disguised as calculators, recipe or lifestyle utilities turn into digital lending, one-to-one video chat or real-money gaming platforms after install, promoted via social-media ads, forwarded messages and links - avoid them and check the developer"
+  },
+  {
    "d": "2026-12-26",
    "c": "kz",
    "t": "Kazakhstan General Prosecutor's Office (via NewTimes.kz, 26 December): callers posing as prosecutors say suspicious financial operations or loans were made in your name, ask for SMS codes and push you to transfer money to a 'safe account' (5.4 million tenge lost in Semey) - prosecutors never ask for codes or transfers"
@@ -2556,11 +2551,6 @@
    "t": "Pepkor (South Africa, via IOL/DFA 26 December): after a breach of its +more loyalty platform exposed names, ID numbers, cellphone numbers, emails and +more card numbers, expect SMS and emails posing as +more or other Pepkor group brands that greet you by name, quote your +more card number and ask you to follow a link to 'verify your account' - don't click; Pepkor says card and bank details were not exposed"
   },
   {
-   "d": "2026-12-25",
-   "c": "in",
-   "t": "Indian Cyber Crime Coordination Centre I4C / CyberDost (25 December): 'dual-identity' iPhone App Store apps disguised as calculators, recipe or lifestyle utilities turn into digital lending, one-to-one video chat or real-money gaming platforms after install, promoted via social-media ads, forwarded messages and links - avoid them and check the developer"
-  },
-  {
    "d": "2026-12-26",
    "c": "in",
    "t": "Arka Mediaworks, Baahubali co-producer (India, 26 December): fake casting calls and audition announcements falsely using its name circulate online - they are not authorised; official announcements come only via Arka's official handles; don't engage or pay"
@@ -2589,6 +2579,16 @@
    "d": "2026-12-26",
    "c": "us",
    "t": "FBI San Diego (USA, 26 December): holiday-season lookalike websites of retailers and delivery services, fake promotions and gift-card offers, and fraudulent charities take payment for goods that never arrive or fake donations - verify the seller or charity before you buy or donate and report to ic3.gov"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "de",
+   "t": "Hesse police, Alsfeld station (Germany, 26 December): callers posing as bank staff ('Bankmitarbeiter') tell elderly people their EC/debit cards must be collected, then a courier at the door takes the card and PIN and empties the account (19,000 euros lost) - banks never collect cards at the door; never give out PIN or TAN, block the card and call police"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "za",
+   "t": "Standard Bank (South Africa, via BusinessTech 26 December): calls spoofing the bank's real numbers ask for OTPs, passwords or PINs; branded phishing links and QR codes, fake SARS/police/traffic-fine 'suspended licence' notices, fake fraud alerts and parcel 'release fee' messages, AI-cloned voices of bank staff - the bank never asks for OTPs or PINs"
   }
  ],
  "safePhrases": [
