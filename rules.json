@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-25T22:40",
+ "version": "2026-12-26T00:45",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1842,16 +1842,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "de",
-   "t": "Prignitz police (Perleberg, Germany, 22 December): callers posing as police officers say criminal gangs nearby may target your home, ask about cash and valuables and try to get your bank-card PIN - real police never ask for PINs; hang up and call 110"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "il",
-   "t": "Israel Privacy Protection Authority (via ynet, 22 December): after data-security breaches at many Israeli organisations, messages posing as banks and businesses ask you to verify credit-card details, update a payment method or send personal details - do not click links; contact the company through its official channels"
-  },
-  {
-   "d": "2026-12-22",
    "c": "us",
    "t": "Mercer County Sheriff (Illinois, USA, 22 December): callers posing as deputies, using real officer names, badge numbers, fake case numbers and a spoofed sheriff's office caller ID, say you missed jury duty or have a warrant and demand immediate payment to avoid arrest - the sheriff never demands payment by phone"
   },
@@ -2496,6 +2486,26 @@
    "t": "Portsmouth police (Rhode Island, USA, 23 December): 'pick-up' / 'cash carrier' calls say your bank account is compromised or under investigation, tell you to withdraw cash and hand it over for a 'secure account', install remote-access apps and stay on the line telling no one - hang up and call your bank on the number on your card"
   },
   {
+   "d": "2026-12-24",
+   "c": "hk",
+   "t": "HKCERT (Hong Kong, 24 December): scammers use data leaked from electrical, furniture, airline and supermarket breaches (ID numbers, order history) to pose as company staff or customer service, citing refunds, returns, out-of-stock items, parcel problems or 'account re-verification', and ask for bank details, one-time codes or transfers - verify via the official app or site"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "us",
+   "t": "Sparta police (Tennessee, USA, 24 December): texts about a supposed speeding ticket link to a fake Tennessee traffic-citation site (dmvkbp.com) with official-looking documents and agency names, asking for a $6.99 payment - don't click, reply or pay"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "ie",
+   "t": "Ireland (Bauer Media / Data Protection Commission, 24 December): a breach of the Today FM Cash Machine competition leaked entrants' names, emails and phone numbers - expect calls, texts or emails posing as Bauer Media or the station announcing a prize and asking for details or payment; real winners are phoned live on air"
+  },
+  {
+   "d": "2026-12-24",
+   "c": "us",
+   "t": "Spokane Police Department (Washington, USA, 24 December): calls posing as police or a government agency, often with spoofed caller ID, say you have a warrant, missed jury duty, unpaid fines or pending charges and demand immediate payment or personal details to avoid arrest - police never demand money by phone; hang up"
+  },
+  {
    "d": "2026-12-25",
    "c": "ru",
    "t": "Russian Interior Ministry (via RIA Novosti, 25 December): before New Year, posts in local chats and social media offer rare goods 'at a discount for our own people' and demand urgent prepayment to the seller's personal card, then vanish; also fake clones of well-known shops, marketplaces and ticket sites"
@@ -2516,11 +2526,6 @@
    "t": "Australian Banking Association (25 December): ahead of Boxing Day sales, AI-made scam websites copy retailers' logos, photos and whole sites, social-media ads push fake discounts, and messages pose as parcel delivery notices, 'confirm your order' emails for orders you never placed and fake data-breach alerts to steal money and personal details - go straight to the retailer's official site or app"
   },
   {
-   "d": "2026-12-24",
-   "c": "hk",
-   "t": "HKCERT (Hong Kong, 24 December): scammers use data leaked from electrical, furniture, airline and supermarket breaches (ID numbers, order history) to pose as company staff or customer service, citing refunds, returns, out-of-stock items, parcel problems or 'account re-verification', and ask for bank details, one-time codes or transfers - verify via the official app or site"
-  },
-  {
    "d": "2026-12-25",
    "c": "my",
    "t": "Johor police (Malaysia, via Malay Mail, 25 December): a caller posing as a police officer tells a retiree he is linked to a money-laundering case, says to keep it secret, and gets him to hand over his ATM card, cash and transfers to a 'designated account' for a National Audit Department probe (RM494,000 lost) - police never ask for cards or transfers"
@@ -2529,11 +2534,6 @@
    "d": "2026-12-25",
    "c": "ru",
    "t": "Russia (RTU MIREA lecturer via Life.ru/News.ru, 25 December): phishing links disguised as New Year greeting cards, and fake sites and bots offering free AI-generated New Year cards, lead to phishing forms that take over accounts, steal bank card details or sign you up for paid subscriptions - use only official apps and check with the sender"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "us",
-   "t": "Sparta police (Tennessee, USA, 24 December): texts about a supposed speeding ticket link to a fake Tennessee traffic-citation site (dmvkbp.com) with official-looking documents and agency names, asking for a $6.99 payment - don't click, reply or pay"
   },
   {
    "d": "2026-12-25",
@@ -2554,11 +2554,6 @@
    "d": "2026-12-25",
    "c": "de",
    "t": "Polizeidirektion Nord (Wittenberge, Brandenburg, Germany, via dpa 25 December): a caller posing as a police officer asks an elderly man about his valuables and assets and tries to arrange a personal meeting to hand over cash - relatives stopped it; real police never collect money or valuables"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "ie",
-   "t": "Ireland (Bauer Media / Data Protection Commission, 24 December): a breach of the Today FM Cash Machine competition leaked entrants' names, emails and phone numbers - expect calls, texts or emails posing as Bauer Media or the station announcing a prize and asking for details or payment; real winners are phoned live on air"
   },
   {
    "d": "2026-12-25",
@@ -2589,6 +2584,11 @@
    "d": "2026-12-25",
    "c": "us",
    "t": "Bank of America (USA, via Korea Daily 25 December): 'double dip' scams target people who were already defrauded - callers or messages pose as trusted entities offering to recover lost funds, then take more money; no one legitimate charges to recover scam losses"
+  },
+  {
+   "d": "2026-12-25",
+   "c": "us",
+   "t": "Lookalike domain fedexyfw.com (reported 25 December, registered 20 December, not run by FedEx): fake 'package on hold - update your address' delivery texts and emails can lead to such sites to steal card or personal details - track parcels only on fedex.com"
   }
  ],
  "safePhrases": [
