@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-26T21:30",
+ "version": "2026-12-26T23:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1843,16 +1843,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "il",
-   "t": "Dan Hotels (Israel, via NEWSru, 22 December): after a leak of customer and booking data, phishing SMS messages ask guests to enter credit card details to 'confirm' their hotel order - delete them and never enter card details from an SMS link"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "mx",
-   "t": "Tijuana municipal cyber police (Mexico, 22 December): free WhatsApp sticker packs from unofficial sites and social-media promos carry malware or lead to fake pages asking for payments or SMS verification codes to take over the account - never share codes"
-  },
-  {
-   "d": "2026-12-22",
    "c": "mx",
    "t": "Mexico City SSC cyber police (22 December): emails and chat messages posing as courier companies claim a failed delivery, wrong address or pending payment, warn the parcel will be returned or held, and link to fake carrier pages asking for card details or logins"
   },
@@ -2590,6 +2580,16 @@
    "d": "2026-12-26",
    "c": "gr",
    "t": "Greece (SecNews, 26 December): fake TAXISnet/myAADE messages say 'your password is expiring' ahead of the mandatory password change from 1 January 2027 and link to a fake login page - type the myAADE address yourself"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "tw",
+   "t": "Taiwan (Taipei Times, 26 December): fraud rings pose as real charities (United Way of Taiwan, Zhi-Shan, Good Shepherd, Eden foundations) or use celebrity photos in one-page ads selling cheap fruit or pans, 'volunteer stipends' or prize draws, ask you to 'donate the shipping fee to support a good cause' (NT$68-1,288), then pull you into investment or romance scam groups - call 165"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "jp",
+   "t": "KFC Japan (notice 23 December, via Hacked.com 26 December): after unauthorized access to up to 17.45 million app member records (names, phone numbers, birth dates, some emails, loyalty IDs), expect calls, texts and emails that know your name and membership details - KFC Japan never asks for PINs, passwords or card details by phone, text or email"
   }
  ],
  "safePhrases": [
