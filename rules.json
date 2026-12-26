@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-26T16:40",
+ "version": "2026-12-26T17:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1843,11 +1843,6 @@
   {
    "d": "2026-12-22",
    "c": "de",
-   "t": "Heinsberg police (Germany, 22 December): callers posing as bank staff report a 'security gap' and get remote access to your computer, or say someone is about to debit your account and have you transfer the money to another account 'for protection' with a promised refund next day - banks never ask this; hang up and call your bank"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "de",
    "t": "Verbraucherzentrale Phishing-Radar (Germany, 22 December): emails posing as ING with subject 'Letzte Erinnerung: Zugang zur ING App wird gesperrt' say the 'ING Banking to go' login will stop working and push a 'Jetzt einloggen' button to a fake login page - open the ING app or website yourself"
   },
   {
@@ -2589,6 +2584,11 @@
    "d": "2026-12-26",
    "c": "es",
    "t": "Guardia Civil Navarra (Spain, 26 December): SMS messages from fake 'customer service' congratulate you on winning a Christmas prize and ask you to open a link that steals personal, bank or login data - don't click; check with 062"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "us",
+   "t": "FBI San Diego (USA, 26 December): holiday-season lookalike websites of retailers and delivery services, fake promotions and gift-card offers, and fraudulent charities take payment for goods that never arrive or fake donations - verify the seller or charity before you buy or donate and report to ic3.gov"
   }
  ],
  "safePhrases": [
