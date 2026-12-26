@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-26T11:05",
+ "version": "2026-12-26T11:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1842,11 +1842,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "de",
-   "t": "Neubrandenburg police (Mecklenburg-Vorpommern, Germany, 22 December): callers posing as police say an arrested foreign gang has devices that locate cash by 'silver stripes' on banknotes and use drones, tell you to put your cash in a cooking pot and have police collect it with a 'codeword' - police never ask you to fetch cash; hang up and call 110"
-  },
-  {
-   "d": "2026-12-22",
    "c": "us",
    "t": "Phoenixville police (Pennsylvania, USA, 22 December): callers posing as officers, with spoofed caller ID, say you have outstanding warrants and must pay by phone or gift cards to avoid arrest - police never call demanding payment"
   },
@@ -2589,6 +2584,11 @@
    "d": "2026-12-26",
    "c": "ru",
    "t": "Russia (Senator Sheikin via RIA Novosti/NEWS.ru, 26 December): fake employers posing as well-known companies contact job seekers from resume sites, hold interviews, then require them to register as a sole proprietor (IP) and open an account at a 'partner bank' - the account and personal data are used for crime"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "ru",
+   "t": "Moscow city 'Call Back Yourself' project (via Moscow24/Rambler, 26 December): closed messenger chats and 'clubs' offer elite alcohol, caviar and seafood for New Year at 2-3 times below store prices 'direct from the supplier', use bots and fake reviews, demand full prepayment or a large advance, then vanish"
   }
  ],
  "safePhrases": [
