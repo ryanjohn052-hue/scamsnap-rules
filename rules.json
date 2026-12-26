@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-26T23:30",
+ "version": "2026-12-27T01:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1843,16 +1843,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "mx",
-   "t": "Mexico City SSC cyber police (22 December): emails and chat messages posing as courier companies claim a failed delivery, wrong address or pending payment, warn the parcel will be returned or held, and link to fake carrier pages asking for card details or logins"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "ph",
-   "t": "NCRPO police (Metro Manila, Philippines, 22 December): fake online raffles and giveaways ask for a processing fee or personal data to claim a prize; scammers also pose as HR or bank staff with phishing links, clone relatives' voices for urgent transfers, charge fake redelivery fees and ask for OTP/PIN"
-  },
-  {
-   "d": "2026-12-22",
    "c": "us",
    "t": "Brown County Sheriff (Minnesota, USA, 22 December): callers spoofing a real local police number say you missed jury duty and must pay bail or be arrested, even send a fake warrant with your name and a barcode to 'preload' payment - demand gift cards, payment apps, wires or crypto ATMs; hang up and call the agency yourself"
   },
@@ -2590,6 +2580,16 @@
    "d": "2026-12-26",
    "c": "jp",
    "t": "KFC Japan (notice 23 December, via Hacked.com 26 December): after unauthorized access to up to 17.45 million app member records (names, phone numbers, birth dates, some emails, loyalty IDs), expect calls, texts and emails that know your name and membership details - KFC Japan never asks for PINs, passwords or card details by phone, text or email"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "bz",
+   "t": "Central Bank of Belize (26 December): after online-banking disruptions and the Belize Bank cyberattack, fraudsters may send emails, texts and calls posing as banks or the regulator asking for card details, usernames, passwords or PINs - no bank or regulator will ask; hang up and call your bank directly"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "us",
+   "t": "Chesterfield County Sheriff's Office (South Carolina, USA, 26 December): callers using the name 'Deputy Brian Walker' claim you have outstanding tickets or warrants and demand immediate online payment to avoid arrest - law enforcement never does this; hang up"
   }
  ],
  "safePhrases": [
