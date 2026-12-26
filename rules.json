@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-26T13:30",
+ "version": "2026-12-26T14:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1842,11 +1842,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "gb",
-   "t": "Avon and Somerset Police (Bristol, UK, 22 December): buyers who answer Facebook and other online sale ads pay for phones and other items in person with counterfeit 20-pound notes - take payment by online banking and check notes' security features"
-  },
-  {
-   "d": "2026-12-22",
    "c": "de",
    "t": "Heilbronn police (Neckar-Odenwald-Kreis, Germany, 22 December): fake donation collectors outside supermarkets, claiming to collect for disabled people or pretending to be deaf, refuse cash and push card payment on a portable terminal, say it failed and have you re-enter the PIN - up to 2,500 euros debited; check the amount shown, donate only to known organisations"
   },
@@ -2589,6 +2584,11 @@
    "d": "2026-12-26",
    "c": "pk",
    "t": "State Bank of Pakistan advisory (via Daily Pakistan, 26 December): websites, mobile apps and social-media posts promote investment schemes 'promising extraordinary or guaranteed profits' that seem risk-free, then ask for transfers, account details, PINs or OTPs - never share them and check the scheme's legitimacy first"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "za",
+   "t": "Pepkor (South Africa, via IOL/DFA 26 December): after a breach of its +more loyalty platform exposed names, ID numbers, cellphone numbers, emails and +more card numbers, expect SMS and emails posing as +more or other Pepkor group brands that greet you by name, quote your +more card number and ask you to follow a link to 'verify your account' - don't click; Pepkor says card and bank details were not exposed"
   }
  ],
  "safePhrases": [
