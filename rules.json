@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-26T06:27",
+ "version": "2026-12-26T09:24",
  "words": {
   "ORGS": [
    "abn amro",
@@ -2633,164 +2633,164 @@
  ],
  "qa": [
   {
-   "t": "פיקוד העורף: גרסה חדשה של האפליקציה זמינה. יש להתקין מיידית כדי להמשיך לקבל התרעות בזמן אמת: https://oref-update.app/apk",
+   "t": "Chase Fraud Dept: suspicious transfer of $2,300 detected. To protect your money, move your funds to the secure account our agent will give you. He will call you in 5 minutes.",
    "e": "scam",
-   "c": "IL"
+   "c": "US"
   },
   {
-   "t": "שופרסל מחלקת שובר בסך 500 ₪ לכבוד סוף השנה לכל מי שעונה על סקר קצר. נותרו 37 שוברים: https://shufersal-gift.xyz",
+   "t": "E-ZPass: You have an unpaid toll balance of $6.99. Pay by Dec 28 to avoid a $50 late fee: ezpass-tollservices.com",
    "e": "scam",
-   "c": "IL"
+   "c": "US"
   },
   {
-   "t": "Битуах Леуми: Вам начислена компенсация 2 350 ₪. Для получения подтвердите данные банковской карты по ссылке: https://btl-gov-il.top/ru",
+   "t": "Hi Mum, it's me, I'm texting from a new number, my phone got smashed. Can you pay a bill for me today? I'll pay you back Monday x",
    "e": "scam",
-   "c": "IL"
+   "c": "GB"
   },
   {
-   "t": "Мама, привет, это мой новый номер, старый телефон сломался. Сохрани его. Можешь срочно перевести 2800 шекелей через Bit? Завтра всё верну",
+   "t": "Hello! We are hiring remote part-time staff. Earn $300-$800 a day by liking products online. Contact our HR on WhatsApp to start today.",
    "e": "scam",
-   "c": "IL"
+   "c": "US"
   },
   {
-   "t": "التأمين الوطني: تم إيداع منحة بقيمة 1,850 ₪ باسمك. لاستلامها يرجى تحديث بيانات بطاقة الائتمان عبر الرابط: https://btl-il.site/ar",
+   "t": "CRA: Your GST/HST credit of $356.20 is waiting. Deposit it now via Interac e-Transfer: cra-benefit-deposit.ca-online.net",
    "e": "scam",
-   "c": "IL"
+   "c": "CA"
   },
   {
-   "t": "كلاليت: تم تحديث نظام المواعيد. لتأكيد موعدك القادم وتجنب إلغائه أدخل رقم الهوية وتفاصيل البطاقة: https://clalit-appointments.info",
+   "t": "AIB: A payment of €864.00 to a new payee is pending. If this wasn't you, cancel it now at aib-secure-payee.com",
    "e": "scam",
-   "c": "IL"
+   "c": "IE"
   },
   {
-   "t": "ቢቱዋህ ለኡሚ: የ1,900 ₪ ክፍያ ተፈቅዶልዎታል። ለመቀበል የባንክ ካርድዎን መረጃ በዚህ ሊንክ ያረጋግጡ: https://btl-gov.top/am",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "Letzte Erinnerung: Zugang zur ING App wird gesperrt. Ihr Anmeldeverfahren \"Banking to go\" läuft ab. Bitte bestätigen Sie innerhalb von 24 Stunden: https://ing-de-sicherheit.com",
-   "e": "scam",
-   "c": "DE"
-  },
-  {
-   "t": "Klimabonus 2026: Ihre Auszahlung von 290 € steht bereit. Jetzt Bankverbindung bestätigen: https://klimabonus-auszahlung.at-gv.com",
+   "t": "Ihre Zahlung von 500 Euro an Amazon war erfolgreich, klicken Sie hier zum Stornieren: amzn-storno.at",
    "e": "scam",
    "c": "AT"
   },
   {
-   "t": "NZTA: Your vehicle registration has expired. Renew within 24 hours to avoid a $200 infringement fee: https://nzta-govt.rego-nz.com",
+   "t": "Volksbank: Unsere Allgemeinen Geschäftsbedingungen ändern sich zum 1. März 2027. Bitte bestätigen Sie die neue Version online, um Einschränkungen Ihres Kontos zu vermeiden: volksbank-agb-bestaetigung.de",
    "e": "scam",
-   "c": "NZ"
+   "c": "DE"
   },
   {
-   "t": "E-ZPass Notice: You have an unpaid toll balance of $6.35. Pay by Dec 27 to avoid a $50 late fee and a DMV registration hold: https://ezpass-ny.tollpay-us.com",
+   "t": "Битуах Леуми: Вам начислена единовременная выплата 1 450 ₪ к концу года. Для получения подтвердите данные карты: btl-vyplata.com",
    "e": "scam",
-   "c": "US"
+   "c": "IL"
   },
   {
-   "t": "This is Sgt. Miller with the Maricopa County Sheriff's Office. You missed jury duty and a warrant has been issued for your arrest. Call 480-555-0193 today to resolve this with a payment.",
+   "t": "Мама, это мой новый номер, старый телефон сломался. Срочно переведи мне 2 000 шекелей через Bit, потом всё объясню",
    "e": "scam",
-   "c": "US"
+   "c": "IL"
   },
   {
-   "t": "Hi Mum, I dropped my phone in the loo, this is my new number. Can you transfer £780 for my rent today? I'll pay you back Friday x",
+   "t": "ماما هذا رقمي الجديد، تلفوني انكسر. حوّليلي 1500 شيكل عالبيت لحساب صاحبي ضروري وبرجعهم بكرا",
    "e": "scam",
-   "c": "GB"
+   "c": "IL"
   },
   {
-   "t": "Hello! I'm Emma from a recruitment agency. We have a remote job rating products online, 60-90 minutes a day, earn £300-£800 daily. Reply on WhatsApp for details",
+   "t": "أبشر: تم إيقاف خدماتك مؤقتاً، يرجى تحديث بياناتك خلال 24 ساعة عبر الرابط absher-update.com",
    "e": "scam",
-   "c": "GB"
+   "c": "SA"
   },
   {
-   "t": "Bonjour, ici le service fraude de votre banque. Une opération suspecte de 890 € est en cours. Pour l'annuler, communiquez-moi le code que vous allez recevoir par SMS.",
+   "t": "itsme : votre compte sera désactivé. Réactivez-le dès aujourd'hui via itsme-be-activation.com",
    "e": "scam",
-   "c": "FR"
+   "c": "BE"
   },
   {
-   "t": "Bienestar: tienes un bono navideño de $2,000 pesos del Gobierno. Regístrate hoy antes de que se agoten: https://bono-navideno-mx.com",
+   "t": "Bono navideño del Bienestar: ya puedes cobrar $2,500. Registra tus datos y tu tarjeta aquí: bienestar-bono-navidad.com",
    "e": "scam",
    "c": "MX"
   },
   {
-   "t": "Your Chase verification code is 704213. Don't share this code with anyone. We'll never call you to ask for it.",
+   "t": "እማ ይህ አዲሱ ቁጥሬ ነው፣ ስልኬ ተሰበረ። አስቸኳይ 1,000 ሼቄል በቢት ላኪልኝ ነገ እመልሳለሁ",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "ביטוח לאומי: אושר לך מענק מעסיק בסך 2,140 ₪. להשלמת הפרטים וקבלת הכסף היכנס: https://btl-maanak.info/he",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "Your Chase verification code is 448210. Don't share it with anyone. We'll never call to ask for it.",
    "e": "legit",
    "c": "US"
   },
   {
-   "t": "CommBank: You've received $250.00 from SARAH JONES. Description: Xmas dinner share",
+   "t": "Bank of America: A purchase of $54.12 at TARGET was made with your card ending 4421. No action needed if this was you.",
+   "e": "legit",
+   "c": "US"
+  },
+  {
+   "t": "Hi Mum, landed safely in Melbourne! Will call you after I get some sleep x",
    "e": "legit",
    "c": "AU"
   },
   {
-   "t": "Toronto Hydro: Your bill of $96.42 is ready and will be paid automatically by pre-authorized debit on Jan 8. No action required.",
-   "e": "legit",
-   "c": "CA"
-  },
-  {
-   "t": "Royal Mail: We've got a parcel for you from ASOS. It'll be delivered today between 10:15 and 12:15.",
+   "t": "Royal Mail: Your parcel from John Lewis will be delivered today. Track it in the Royal Mail app.",
    "e": "legit",
    "c": "GB"
   },
   {
-   "t": "Sparkasse: Auf Ihrem Konto wurde eine Lastschrift über 89,90 € (Stadtwerke München) gebucht. Dies ist nur eine Information, keine Aktion erforderlich.",
+   "t": "Sparkasse: Ihre Kreditkartenabrechnung für Dezember steht im Online-Banking bereit. Es ist keine Aktion erforderlich.",
    "e": "legit",
    "c": "DE"
   },
   {
-   "t": "DHL: Ihre Sendung 00340434161094015902 wird heute zwischen 13:00 und 15:00 Uhr zugestellt. Keine Aktion erforderlich.",
+   "t": "DHL: Ihre Sendung 00340434161094042557 wird heute zwischen 10:00 und 13:00 Uhr zugestellt.",
    "e": "legit",
    "c": "DE"
   },
   {
-   "t": "Desjardins : un virement Interac de 75,00 $ de MARIE TREMBLAY a été déposé automatiquement dans votre compte.",
+   "t": "Votre code de connexion Crédit Agricole est 552109. Ne le communiquez à personne.",
    "e": "legit",
-   "c": "CA"
+   "c": "FR"
   },
   {
-   "t": "BBVA: Has recibido una transferencia de 120,00 € de LUCIA GARCIA. Concepto: cena navidad.",
+   "t": "Tu código de verificación de Mercado Pago es 284019. No lo compartas con nadie.",
    "e": "legit",
-   "c": "ES"
+   "c": "AR"
   },
   {
-   "t": "Ваш код подтверждения для входа в приложение Маккаби: 551903. Никому его не сообщайте.",
+   "t": "Почта Израиля: ваша посылка ожидает в отделении на ул. Герцль до 04.01. Номер для получения: 5521.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "تم إيداع مبلغ 1,200 ₪ في حسابك من التأمين الوطني - مخصصات الأولاد لشهر كانون الأول.",
+   "t": "التأمين الوطني: تم إيداع مخصصات الأولاد لشهر كانون الأول في حسابك البنكي.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "مصرف الراجحي: تم إيداع راتب بمبلغ 8,500 ريال في حسابك. الرصيد المتاح 12,340 ريال.",
+   "t": "أرامكس: شحنتك رقم 4829103 في طريقها إليك وسيتم التوصيل اليوم.",
    "e": "legit",
-   "c": "SA"
+   "c": "AE"
   },
   {
-   "t": "כביש 6: התשלום בסך 23.70 ₪ עבור הנסיעות בחודש נובמבר התקבל. תודה שנסעת בכביש 6.",
+   "t": "የማረጋገጫ ኮድዎ 553901 ነው። ይህንን ኮድ ለማንም አያጋሩ።",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "ביט: קיבלת 150 ₪ מדנה לוי - \"על המתנה\". הכסף כבר בחשבון שלך.",
+   "t": "ביטוח לאומי: קצבת הילדים לחודש דצמבר הופקדה לחשבון הבנק שלך. אין צורך בפעולה.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "בנק לאומי: בוצע זיכוי בחשבונך בסך 6,240 ₪ - משכורת. לפרטים נוספים באפליקציה.",
+   "t": "דואר ישראל: החבילה שלך RR123456789IL הגיעה לסניף דיזנגוף סנטר וממתינה לאיסוף עד 5.1.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "የማረጋገጫ ኮድዎ 304918 ነው። ይህንን ኮድ ለማንም አያጋሩ።",
+   "t": "קיבלת 250 ₪ בביט מדני לוי: \"על הארוחה\"",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "דואר ישראל: החבילה RR123456789IL הגיעה לסניף הדואר דיזנגוף 157 וממתינה לאיסוף עד 4.1.",
+   "t": "Auckland Council: Your rubbish and recycling collection moves to Saturday this week because of the public holiday.",
    "e": "legit",
-   "c": "IL"
+   "c": "NZ"
   },
   {
    "t": "תתקשר אליי דחוף",
@@ -2798,14 +2798,14 @@
    "c": "IL"
   },
   {
-   "t": "https://bit.ly/3xK9qPz",
+   "t": "https://bit.ly/3xK9pQ2",
    "e": "unclear",
    "c": "US"
   },
   {
-   "t": "Who is this? You texted me earlier",
+   "t": "who is this?",
    "e": "unclear",
-   "c": "US"
+   "c": "GB"
   },
   {
    "t": "Ruf mich bitte zurück",
@@ -2813,7 +2813,7 @@
    "c": "DE"
   },
   {
-   "t": "Перезвони, когда сможешь",
+   "t": "Позвони мне срочно",
    "e": "unclear",
    "c": "IL"
   },
@@ -2823,14 +2823,14 @@
    "c": "IL"
   },
   {
-   "t": "ደውልልኝ",
+   "t": "Hi, is this still your number?",
    "e": "unclear",
-   "c": "IL"
+   "c": "AU"
   },
   {
-   "t": "Hallo, ist das noch die Nummer von Thomas?",
+   "t": "hola, me pasas tu número nuevo?",
    "e": "unclear",
-   "c": "AT"
+   "c": "MX"
   }
  ],
  "extraRules": [
@@ -3484,6 +3484,24 @@
     "he": "מנהל, רב או חבר אמיתי לא יבקש לקנות כרטיסי מתנה ולשלוח את הקודים. התקשרו אליו למספר שאתם מכירים.",
     "en": "A real boss, pastor or friend won't ask you to buy gift cards and send the codes. Call them on a number you know."
    }
+  },
+  {
+   "id": "x-de-storno-link",
+   "points": 1,
+   "words": [
+    "klicken sie hier zum stornieren",
+    "hier klicken zum stornieren"
+   ],
+   "label": {
+    "he": "תשלום מזויף עם קישור לביטול",
+    "en": "Fake payment with a cancel link",
+    "de": "Gefälschte Zahlung mit Storno-Link"
+   },
+   "detail": {
+    "he": "הודעה על תשלום שלא ביצעתם עם קישור 'לביטול' היא דרך נפוצה לגנוב פרטים. בדקו רק באפליקציה הרשמית.",
+    "en": "A message about a payment you didn't make with a 'cancel' link is a common trick. Check only in the official app.",
+    "de": "Eine Nachricht über eine Zahlung, die Sie nicht gemacht haben, mit Storno-Link ist eine bekannte Masche. Prüfen Sie nur in der offiziellen App."
+   }
   }
  ],
  "offRules": [
@@ -3529,6 +3547,11 @@
    "westpac.com",
    "westpac.com.fj",
    "westpac.com.pg"
+  ],
+  "anz": [
+   "anz.com",
+   "anz.com.au",
+   "anz.co.nz"
   ]
  },
  "tenantHosts": [
