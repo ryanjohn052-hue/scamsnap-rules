@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-26T14:26",
+ "version": "2026-12-26T15:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1842,16 +1842,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "de",
-   "t": "Heilbronn police (Neckar-Odenwald-Kreis, Germany, 22 December): fake donation collectors outside supermarkets, claiming to collect for disabled people or pretending to be deaf, refuse cash and push card payment on a portable terminal, say it failed and have you re-enter the PIN - up to 2,500 euros debited; check the amount shown, donate only to known organisations"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "de",
-   "t": "Nordhessen police (Wehretal, Germany, 22 December): a man in a supermarket car park collects 'donations for blind and deaf-mute people', refuses a 5-euro note, enters the amount on his own card reader and says the payment failed - nearly 1,900 euros were debited"
-  },
-  {
-   "d": "2026-12-22",
    "c": "us",
    "t": "Tulsa police (Oklahoma, USA, 22 December): emails posing as the City of Tulsa 'planning commission' or 'planning office', sometimes using real employees' names, send invoices to businesses and ask them to wire thousands of dollars - the city never requests funds this way; verify by calling the city directly"
   },
@@ -2589,6 +2579,16 @@
    "d": "2026-12-26",
    "c": "za",
    "t": "Pepkor (South Africa, via IOL/DFA 26 December): after a breach of its +more loyalty platform exposed names, ID numbers, cellphone numbers, emails and +more card numbers, expect SMS and emails posing as +more or other Pepkor group brands that greet you by name, quote your +more card number and ask you to follow a link to 'verify your account' - don't click; Pepkor says card and bank details were not exposed"
+  },
+  {
+   "d": "2026-12-25",
+   "c": "in",
+   "t": "Indian Cyber Crime Coordination Centre I4C / CyberDost (25 December): 'dual-identity' iPhone App Store apps disguised as calculators, recipe or lifestyle utilities turn into digital lending, one-to-one video chat or real-money gaming platforms after install, promoted via social-media ads, forwarded messages and links - avoid them and check the developer"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "in",
+   "t": "Arka Mediaworks, Baahubali co-producer (India, 26 December): fake casting calls and audition announcements falsely using its name circulate online - they are not authorised; official announcements come only via Arka's official handles; don't engage or pay"
   }
  ],
  "safePhrases": [
