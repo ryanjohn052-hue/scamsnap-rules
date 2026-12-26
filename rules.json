@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-26T09:50",
+ "version": "2026-12-26T11:05",
  "words": {
   "ORGS": [
    "abn amro",
@@ -3501,6 +3501,27 @@
     "he": "הודעה על תשלום שלא ביצעתם עם קישור 'לביטול' היא דרך נפוצה לגנוב פרטים. בדקו רק באפליקציה הרשמית.",
     "en": "A message about a payment you didn't make with a 'cancel' link is a common trick. Check only in the official app.",
     "de": "Eine Nachricht über eine Zahlung, die Sie nicht gemacht haben, mit Storno-Link ist eine bekannte Masche. Prüfen Sie nur in der offiziellen App."
+   }
+  },
+  {
+   "id": "x-ru-postcard-link",
+   "mode": "watch",
+   "points": 2,
+   "words": [
+    "посмотреть интерактивную открытку",
+    "открыть интерактивную открытку",
+    "интерактивная новогодняя открытка",
+    "интерактивную новогоднюю открытку"
+   ],
+   "label": {
+    "he": "גלויית חג עם קישור",
+    "en": "Holiday card link",
+    "ru": "Открытка по ссылке",
+    "ar": "بطاقة تهنئة عبر رابط"
+   },
+   "detail": {
+    "he": "\"גלויה אינטראקטיבית\" לחג שנפתחת בקישור היא שיטת הונאה ידועה לגניבת חשבונות ופרטי בנק. אל תלחצו, גם אם זה נשלח מחבר.",
+    "en": "An 'interactive holiday postcard' that opens from a link is a known trick to steal accounts and bank details. Don't tap it, even if a friend sent it."
    }
   }
  ],
