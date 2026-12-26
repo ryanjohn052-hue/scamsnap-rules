@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-26T15:30",
+ "version": "2026-12-26T16:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1842,26 +1842,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "us",
-   "t": "Tulsa police (Oklahoma, USA, 22 December): emails posing as the City of Tulsa 'planning commission' or 'planning office', sometimes using real employees' names, send invoices to businesses and ask them to wire thousands of dollars - the city never requests funds this way; verify by calling the city directly"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "us",
-   "t": "Horry County officials (South Carolina, USA, 22 December): emails posing as county planning and zoning staff use real public details of land-use applicants and send fake invoices asking them to wire thousands of dollars for an 'approval fee' - the county charges no such fee"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "us",
-   "t": "Tennessee Commerce & Insurance and Attorney General (USA, 22 December): scammers use AI and stolen licence records, seals and signatures of real accountants, architects and engineers to advertise freelance services with their own phone numbers and emails, then demand wire or crypto payment - check the state licence search and meet in person"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "us",
-   "t": "Cortland police (New York, USA, 22 December): fake rental listings on Facebook Marketplace and other sites use photos of real homes; a fake landlord who won't meet asks for application fees or deposits via Cash App, Chime or crypto before any viewing - tour the property and verify the owner first"
-  },
-  {
-   "d": "2026-12-22",
    "c": "de",
    "t": "Heinsberg police (Germany, 22 December): callers posing as bank staff report a 'security gap' and get remote access to your computer, or say someone is about to debit your account and have you transfer the money to another account 'for protection' with a promised refund next day - banks never ask this; hang up and call your bank"
   },
@@ -2589,6 +2569,26 @@
    "d": "2026-12-26",
    "c": "in",
    "t": "Arka Mediaworks, Baahubali co-producer (India, 26 December): fake casting calls and audition announcements falsely using its name circulate online - they are not authorised; official announcements come only via Arka's official handles; don't engage or pay"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "us",
+   "t": "PG&E (California, USA, via AOL 26 December): callers posing as Pacific Gas and Electric, sometimes with a spoofed 800 number on caller ID, threaten an immediate power shutoff and send you to pay at a store payment kiosk, by prepaid card, money transfer or barcode/QR code - hang up and check your account via pge.com or the number on your bill"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "au",
+   "t": "HelloFresh (customers emailed 26 December, incl. Australia): after a breach of customer records (names, addresses, emails, phones, order details), expect texts, emails and calls posing as HelloFresh about a failed payment, a delayed box or a refund that quote your real order details, and fake payout/claim forms - don't click; check in the official app"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "gb",
+   "t": "Suffolk Police (UK, 26 December): buyers of second-hand phones on Facebook Marketplace show a fake bank-transfer confirmation on their phone (the money never arrives) or pay with counterfeit cash - wait until funds are in your account before handing over the item"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "es",
+   "t": "Guardia Civil Navarra (Spain, 26 December): SMS messages from fake 'customer service' congratulate you on winning a Christmas prize and ask you to open a link that steals personal, bank or login data - don't click; check with 062"
   }
  ],
  "safePhrases": [
