@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-26T11:40",
+ "version": "2026-12-26T12:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1842,16 +1842,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "us",
-   "t": "Phoenixville police (Pennsylvania, USA, 22 December): callers posing as officers, with spoofed caller ID, say you have outstanding warrants and must pay by phone or gift cards to avoid arrest - police never call demanding payment"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "de",
-   "t": "LKA Rhineland-Palatinate (Mainz, Germany, 22 December): social-media ads and AI deepfakes of celebrities promise risk-free high returns on stocks or crypto; fake advisers take growing deposits, then demand fees, taxes or insurance before any payout, and later 'recovery' investigators or lawyers ask for more - over 800 victims in the state"
-  },
-  {
-   "d": "2026-12-22",
    "c": "de",
    "t": "Westpfalz police (Kaiserslautern, Germany, 22 December): a fake buyer on a classifieds portal sends a screenshot of a supposed payment and asks the seller to 'verify' the profile by scanning a QR code and entering bank details, then a 'test transaction' of several hundred euros must be confirmed in the banking app"
   },
@@ -2589,6 +2579,16 @@
    "d": "2026-12-26",
    "c": "ru",
    "t": "Moscow city 'Call Back Yourself' project (via Moscow24/Rambler, 26 December): closed messenger chats and 'clubs' offer elite alcohol, caviar and seafood for New Year at 2-3 times below store prices 'direct from the supplier', use bots and fake reviews, demand full prepayment or a large advance, then vanish"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "ru",
+   "t": "Moscow Prosecutor's Office (via TASS, 26 December): emails or texts say your app subscription has expired and give a link to 'renew or cancel' it, then callers pose as law enforcement, claim your account was hacked or a passport issued in your name and get victims to hand over cash (42.1 million rubles lost) - don't follow such links"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "ru",
+   "t": "Russian Interior Ministry cybercrime directorate (via TASS/RT, 26 December): criminals take over Gosuslugi accounts by SIM swap, guessing passwords of long-unused single-factor accounts or look-alike phishing login sites, then take microloans, new phone numbers and online bank cards in your name - enable two-factor login and use only the official site"
   }
  ],
  "safePhrases": [
