@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-26T18:35",
+ "version": "2026-12-26T19:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1842,16 +1842,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "de",
-   "t": "Kitzingen police (Wiesentheid, Bavaria, Germany, 22 December): a fake donation collector outside a supermarket, appearing deaf and mute with a handwritten appeal, takes a card 'donation' of 5 euros on his own card reader - about 1,500 euros were debited; check the amount on the terminal, never hand over your card or PIN"
-  },
-  {
-   "d": "2026-12-22",
-   "c": "ca",
-   "t": "Vancouver police (Canada, 22 December): 'blessing' scam - strangers approach older people on the street, claim bad luck threatens their family and offer a blessing if they bring cash and jewellery in a bag; the valuables are secretly swapped for worthless items - one woman lost over 100,000 dollars; never hand valuables to strangers"
-  },
-  {
-   "d": "2026-12-22",
    "c": "ca",
    "t": "Calgary police (Canada, 22 December): calls spoofing the police non-emergency number use an AI-cloned voice of the police chief or officers to get money, crypto transfers, banking details or personal data - ask for name, regimental and case number, hang up and call police back on the official number"
   },
@@ -2589,6 +2579,16 @@
    "d": "2026-12-26",
    "c": "za",
    "t": "Standard Bank (South Africa, via BusinessTech 26 December): calls spoofing the bank's real numbers ask for OTPs, passwords or PINs; branded phishing links and QR codes, fake SARS/police/traffic-fine 'suspended licence' notices, fake fraud alerts and parcel 'release fee' messages, AI-cloned voices of bank staff - the bank never asks for OTPs or PINs"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "ua",
+   "t": "Ukraine Centre for Countering Disinformation (via LB.ua, 26 December): scammers use AI deepfakes to copy relatives' voices and faces even in live video calls, join residents' group chats via hacked accounts and exploit power cuts, benefit payments and army fundraising to ask for urgent money - end the call and ring back on the person's usual mobile number"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "us",
+   "t": "Otter Tail County Sheriff's Office (Minnesota, USA, 26 December): callers posing as county jail staff ask for bail money to release a relative and try to get bank account, credit card and Social Security numbers - real jail staff never call asking for bail money; hang up and call the sheriff's office directly"
   }
  ],
  "safePhrases": [
