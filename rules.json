@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-26T19:30",
+ "version": "2026-12-26T20:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1334,7 +1334,8 @@
   "при переходе по ссылке надо авторизоваться, иначе голос не будет учтен",
   "ihre ec-karten abgeholt werden müssten",
   "подготовила новогодние подарки для всех пенсионеров! звоните нам, чтобы забрать свой подарок",
-  "due to what looks like an incorrect postal code"
+  "due to what looks like an incorrect postal code",
+  "einladung zur festgesetzten verhandlung – digitale zuhälterei"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1840,11 +1841,6 @@
   "16782731637"
  ],
  "recent": [
-  {
-   "d": "2026-12-22",
-   "c": "ca",
-   "t": "Calgary police (Canada, 22 December): calls spoofing the police non-emergency number use an AI-cloned voice of the police chief or officers to get money, crypto transfers, banking details or personal data - ask for name, regimental and case number, hang up and call police back on the official number"
-  },
   {
    "d": "2026-12-22",
    "c": "us",
@@ -2589,6 +2585,11 @@
    "d": "2026-12-26",
    "c": "us",
    "t": "Otter Tail County Sheriff's Office (Minnesota, USA, 26 December): callers posing as county jail staff ask for bail money to release a relative and try to get bank account, credit card and Social Security numbers - real jail staff never call asking for bail money; hang up and call the sheriff's office directly"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "at",
+   "t": "Austria (5min.at, 26 December; Bundeskriminalamt warning): emails posing as the Carinthia state police directorate (Landespolizeidirektion) summon you to a court hearing for 'digital pimping', threaten arrest within 48 hours, carry a PDF attachment that may hold malware and lead to money demands - police never send such emails; don't open or reply"
   }
  ],
  "safePhrases": [
