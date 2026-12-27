@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-27T17:26",
+ "version": "2026-12-27T18:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1877,21 +1877,6 @@
   {
    "d": "2026-12-23",
    "c": "de",
-   "t": "Rheinpfalz police (Ludwigshafen, Germany, 23 December): a caller says you won an Audi A6 plus 48,000 euros in a prize draw you never entered, then a second caller asks you to buy a 300-euro Apple gift card to cover 'handover costs' - never pay to claim a prize"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "de",
-   "t": "Borken police (Bocholt/Ahaus, Germany, 23 December): shock calls from a fake doctor saying a relative needs expensive medicine, and fake police officers asking about cash and valuables after 'burglaries nearby'; a fake detective then came to the door offering to photograph the house interior"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "us",
-   "t": "City of Oskaloosa (Iowa, USA, 23 December): emails, letters and invoices posing as city employees demand payment of fees, often by wire transfer - the city never asks for wire transfers; verify with City Hall"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "de",
    "t": "Stuttgart police (Germany, 23 December): an SMS posing as a credit card company says a 'dubious booking' was found, then the victim is talked into logging into his bank accounts and making 'various transactions' - loss of several hundred thousand euros; never log in or transfer money on request"
   },
   {
@@ -2623,6 +2608,21 @@
    "d": "2026-12-27",
    "c": "in",
    "t": "Yamunanagar Police (Haryana, India, via UNI 27 December): fake e-challan SMS, WhatsApp and email messages claim a traffic violation and threaten legal action unless paid at once, linking to fake government-look portals that ask for bank login, card details and OTPs - check challans only on the official portal"
+  },
+  {
+   "d": "2026-12-27",
+   "c": "de",
+   "t": "Alpsee-Gruenten Tourismus (Bavaria, Germany, via Netz Trends 27 December): after a breach of the Feratel booking system (9-13 December), guests' phone numbers and booking data are used for fake WhatsApp messages asking them to confirm their reservation or enter bank details - clarify payments only via the contact in your original booking confirmation"
+  },
+  {
+   "d": "2026-12-27",
+   "c": "de",
+   "t": "Karlsruhe criminal police (Germany, 27 December): online ads for lucrative investments (Bitcoin, shares, fixed or overnight deposits) lead to a fake 'investment advisor' who, with professional websites and fake certificates, pushes ever larger transfers until the money is gone - an 81-year-old lost a mid six-figure sum; check providers with BaFin"
+  },
+  {
+   "d": "2026-12-27",
+   "c": "sg",
+   "t": "Singapore Police Force and CSA (27 December): after recent AI-assisted data breaches of local organisations, scammers may call or text quoting your real personal details - knowing your details does not prove a caller is genuine; check with ScamShield or the 1799 anti-scam helpline before sending money or credentials"
   }
  ],
  "safePhrases": [
