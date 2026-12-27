@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-27T20:40",
+ "version": "2026-12-27T21:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1773,7 +1773,8 @@
   "luhop.cn",
   "elster.help",
   "dmvkbp.com",
-  "pistenlotse.eu"
+  "pistenlotse.eu",
+  "khtiomlimited.net"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1874,11 +1875,6 @@
   "213659576139"
  ],
  "recent": [
-  {
-   "d": "2026-12-23",
-   "c": "il",
-   "t": "Israel National Cyber Directorate (23 December): WhatsApp messages addressing you by full name claim your phone has a virus that was 'frozen remotely' and link Android users to a fake Google Play page to install an 'anti-virus' app (malware) - the Directorate never sends such links; if installed, go offline and call 119 from another device"
-  },
   {
    "d": "2026-12-23",
    "c": "ch",
@@ -2623,6 +2619,11 @@
    "d": "2026-12-27",
    "c": "al",
    "t": "Albanian Cyber Security Authority AKSK (via Top Channel 27 December): holiday WhatsApp and social-media messages use well-known companies' names and logos to promise valuable free gifts, ask you to share the link with friends and fill short surveys, then collect your name, country and phone number on fake sites with fake winner comments - don't click such links"
+  },
+  {
+   "d": "2026-12-27",
+   "c": "mv",
+   "t": "Maldives Police (via Edition.mv 27 December): SMS, Viber and WhatsApp messages say the HDC housing flat list has been published and ask you to click a link to check your name; the fake portal (khtiomlimited.net) asks for ID card number, OTP or bank details to take over accounts - check only on HDC's official portal"
   }
  ],
  "safePhrases": [
