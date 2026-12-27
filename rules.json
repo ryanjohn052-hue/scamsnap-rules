@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-27T07:26",
+ "version": "2026-12-27T08:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1843,21 +1843,6 @@
  "recent": [
   {
    "d": "2026-12-23",
-   "c": "sg",
-   "t": "IRAS (Singapore tax authority, 22-23 December): phishing emails with the IRAS logo and subject 'Your revised tax bill (NOA) - YA 2026' say a revised Notice of Assessment is due by 14 January 2027 with a 5% penalty and push a 'View your notice' link - real notices are only in myTax portal; never give bank or card details"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "ru",
-   "t": "Russian Interior Ministry (via TASS/Lenta/Vzglyad, 23 December): a message from a fake local official is followed by fake police calls about a criminal case; you are asked to help 'expose' a corrupt bank employee by withdrawing savings to a 'safe account' or handing cash to a courier with a code word, with a promised cash refund - never hand money to strangers"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "at",
-   "t": "Watchlist Internet (Austria, 22 December): social-media ads promise free 'OG' Fortnite skins from a supposed official Epic Games partner and lead to the fake site fngg.shop that steals Epic Games logins and takes over the account - skins come only through official Epic channels"
-  },
-  {
-   "d": "2026-12-23",
    "c": "ru",
    "t": "Kaspersky (Russia, via RIA/PRIME, 23 December): emails posing as a 'Social-Labour Service' notice about changed salary and bonus rules carry a password-protected archive (password in the email) whose file installs the Winimbus trojan that steals files - never open archived attachments from such notices"
   },
@@ -2590,6 +2575,21 @@
    "d": "2026-12-27",
    "c": "ru",
    "t": "Russian Interior Ministry (via TASS/VZGLYAD 27 December): callers posing as a delivery service, shop, utility, school or military enlistment office ask you to read out an SMS code, or a fake message says your Gosuslugi account was hacked and asks you to call back a number - never share codes or call such numbers"
+  },
+  {
+   "d": "2026-12-27",
+   "c": "fj",
+   "t": "Fiji Government (via Fiji Sun, 27 December): a fake application form on social media promises $12,000 in government financial assistance with official-looking logos and stamps, and asks for ID documents, bank or M-PAiSA details, PINs/OTPs or a processing fee - official schemes are announced only on fiji.gov.fj and verified government pages"
+  },
+  {
+   "d": "2026-12-27",
+   "c": "ng",
+   "t": "NNPC Limited (Nigeria, notice 24 December, via OkayNews 27 December): fake recruitment adverts in the oil company's name ask jobseekers for personal details or application fees - NNPC is not advertising vacancies, charges no fees and recruits only via careers.nnpcgroup.com"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "mx",
+   "t": "Veracruz State Attorney General's Office (Mexico, 26 December): people posing as 'policia cibernetica' officers on social media offer to recover hacked accounts, then ask for passwords, personal data or a bank transfer - the real cyber police never charge; use official channels only"
   }
  ],
  "safePhrases": [
