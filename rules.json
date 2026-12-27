@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-27T11:30",
+ "version": "2026-12-27T12:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1875,21 +1875,6 @@
   {
    "d": "2026-12-23",
    "c": "de",
-   "t": "Maerkischer Kreis police (Luedenscheid, Germany, 23 December): a fake buyer on an online marketplace claims to have paid for clothes and sends an email asking the seller to log into online banking to 'receive' the payment - doing so confirmed a four-figure debit; never log in or enter data to receive money"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "de",
-   "t": "Euskirchen police (Germany, 23 December): over the holidays fake police officers call about burglaries in the area or arrested burglars, say your savings are in danger and push you to hand over cash, jewellery or valuables for 'safekeeping' - hang up and dial the police yourself, never use callback"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "il",
-   "t": "Unit 8200 Veterans Association (Israel, via NEWSru, 23 December): after a breach at mailing provider ActiveTrail exposed names, emails and phone numbers of members (also National Library and Alut subscribers), expect phishing letters, messages and calls - the association never asks for passwords or payment details"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "de",
    "t": "Vogelsbergkreis police (Hesse, Germany, 23 December): callers posing as bank employees tell elderly people their bank cards must be collected, then a courier picks up the cards with PIN at the door and the accounts are emptied (19,000 euros lost) - banks never collect cards at the door"
   },
   {
@@ -2621,6 +2606,21 @@
    "d": "2026-12-27",
    "c": "kz",
    "t": "Kazakhstan Prosecutor General's Office (via nv.kz 27 December): callers posing as prosecutors say loans or suspicious transactions were taken out in your name, ask for SMS codes and to move money to a 'safe account'; also New Year card links to phishing sites and fake 'check if your relative is on dating sites' services - prosecutors never ask for codes"
+  },
+  {
+   "d": "2026-12-27",
+   "c": "ru",
+   "t": "Russia (Federation Council digital-economy council, via ABN24/TASS 27 December): messages posing as mobile operators offer a free New Year melody instead of call beeps, then a paid subscription; the 'cancel' link opens a fake operator site asking for your phone number and SMS code to take over the account."
+  },
+  {
+   "d": "2026-12-27",
+   "c": "ru",
+   "t": "Russia (Garda security, via RIA Novosti 27 December): ads for 'letters to Ded Moroz' or AI New Year video greetings collect children's names, family photos and voice recordings, and ask you to log in via messenger with a code on a fake page - used for account takeover, deepfakes and voice-clone money requests to relatives."
+  },
+  {
+   "d": "2026-12-27",
+   "c": "de",
+   "t": "Borken police (Ahaus, Germany, 27 December): after installing software, a fake 'software company employee' contacts the victim by email and phone and talks them into bank transfers; police also warn about fake investment platforms."
   }
  ],
  "safePhrases": [
