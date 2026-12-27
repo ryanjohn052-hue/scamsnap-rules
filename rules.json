@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-27T10:50",
+ "version": "2026-12-27T11:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1770,7 +1770,8 @@
   "uhrenhandelshaus.de",
   "luhop.cn",
   "elster.help",
-  "dmvkbp.com"
+  "dmvkbp.com",
+  "pistenlotse.eu"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1871,26 +1872,6 @@
   "213659576139"
  ],
  "recent": [
-  {
-   "d": "2026-12-23",
-   "c": "de",
-   "t": "Westpfalz police (Kaiserslautern, Germany, 22 December): after booking a trip abroad and paying a deposit, a woman got a message about a supposedly outstanding balance of the travel price and transferred several hundred euros - check amounts and bank details in the original booking confirmation and call the provider on a number you already have; never pay via the message link"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "ru",
-   "t": "Bank of Russia (via Ridus, 23 December): before New Year, clone sites of shops, marketplaces and ticket services; fake 'official' shop apps offered for a discount or gift; Secret Santa sites and bots harvesting data; sellers moving chats to another messenger to send a fake payment form; prepayment for 'insider discount' goods in local chats; 'prize' codes - pay only on the official site"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "de",
-   "t": "Gelsenkirchen police (Germany, 23 December): a caller posing as a police officer says your bank account is affected by a theft series, a second caller poses as a bank employee, then a fake 'officer' comes to the door and takes jewellery, cash and bank cards with PINs - real police never collect valuables or cards"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "de",
-   "t": "Saalfeld police (Leutenberg, Thuringia, Germany, 23 December): two men posing as energy-utility workers come to read the meters; one pushes the resident into the bathroom while the other steals cash and jewellery - always ask for the company ID and call the utility before letting anyone in"
-  },
   {
    "d": "2026-12-23",
    "c": "de",
@@ -2572,6 +2553,11 @@
    "t": "Hisar Police (Haryana, India, 26 December): SMS and WhatsApp messages from fake bank officials say your account will be closed or suspended unless you update e-KYC, and ask you to click a link, install an APK file or share an OTP - leading to unauthorised transactions; verify with your bank directly"
   },
   {
+   "d": "2026-12-26",
+   "c": "mx",
+   "t": "Veracruz State Attorney General's Office (Mexico, 26 December): people posing as 'policia cibernetica' officers on social media offer to recover hacked accounts, then ask for passwords, personal data or a bank transfer - the real cyber police never charge; use official channels only"
+  },
+  {
    "d": "2026-12-27",
    "c": "ru",
    "t": "Russian Interior Ministry (via AiF, 27 December): fake notices of parking-rule fines threaten a bigger penalty if not paid at once and give payment details of a private person or an e-wallet, with no decision (postanovlenie) number - check fines only in Gosuslugi or the official 'Parkovki Rossii' app"
@@ -2607,11 +2593,6 @@
    "t": "NNPC Limited (Nigeria, notice 24 December, via OkayNews 27 December): fake recruitment adverts in the oil company's name ask jobseekers for personal details or application fees - NNPC is not advertising vacancies, charges no fees and recruits only via careers.nnpcgroup.com"
   },
   {
-   "d": "2026-12-26",
-   "c": "mx",
-   "t": "Veracruz State Attorney General's Office (Mexico, 26 December): people posing as 'policia cibernetica' officers on social media offer to recover hacked accounts, then ask for passwords, personal data or a bank transfer - the real cyber police never charge; use official channels only"
-  },
-  {
    "d": "2026-12-27",
    "c": "ru",
    "t": "Russia (RIA Novosti, 27 December): before New Year, fake 'wishlist' links ask for your phone number and SMS code as a 'robot check'; callers posing as couriers or 'secret surprise' organizers demand an SMS code to deliver a gift; fake big retailers offer 'unsold' goods; 'Secret Santa' invitations in messengers lead to phishing links or malware files - never share SMS codes"
@@ -2620,6 +2601,26 @@
    "d": "2026-12-27",
    "c": "fr",
    "t": "French police (Montrabé near Toulouse, 27 December): in a shopping-centre car park a person with a 'communication aid' booklet and charity donation form asks for a 10-euro card donation, the victim types the PIN and 1,000 euros is debited - never enter your PIN for strangers outdoors; check the amount; block the card and file a complaint"
+  },
+  {
+   "d": "2026-12-27",
+   "c": "at",
+   "t": "Austria (weekend.at 27 December; Watchlist Internet 23 December): fake ticket shop 'Pistenlotse' (pistenlotse.eu) sells discounted ski passes for Gerlitzen, Kitzsteinhorn Kaprun, Schmittenhoehe, Werfenweng, Obertauern, Hochfuegen and Skicircus Saalbach - the ski areas say it has no connection to them; buy passes only from the ski area's own site or ticket office"
+  },
+  {
+   "d": "2026-12-27",
+   "c": "ru",
+   "t": "Russian Interior Ministry cybercrime unit UBK (via RIA Novosti 27 December): emails from a fake 'Social-Labor Service' about changes to how salaries, bonuses and allowances are paid ask you to open a password-protected archive; it shows a PDF while installing Winimbus malware that steals files and company access - don't open such archives; check with HR directly"
+  },
+  {
+   "d": "2026-12-27",
+   "c": "ru",
+   "t": "Russian Defence Ministry (26 December, via Vesti Voronezh 27 December): interactive New Year greeting-card links, even from friends' hacked accounts, lead to phishing sites that ask for passwords, SMS codes or bank details - never enter them on pages opened from holiday mailings"
+  },
+  {
+   "d": "2026-12-27",
+   "c": "kz",
+   "t": "Kazakhstan Prosecutor General's Office (via nv.kz 27 December): callers posing as prosecutors say loans or suspicious transactions were taken out in your name, ask for SMS codes and to move money to a 'safe account'; also New Year card links to phishing sites and fake 'check if your relative is on dating sites' services - prosecutors never ask for codes"
   }
  ],
  "safePhrases": [
