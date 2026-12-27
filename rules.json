@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-27T23:30",
+ "version": "2026-12-28T00:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1879,11 +1879,6 @@
  "recent": [
   {
    "d": "2026-12-23",
-   "c": "de",
-   "t": "Rhein-Erft-Kreis police (Wesseling, Germany, 23 December): 'ghost pairing' - fake messages with links or QR codes trick you into linking the criminals' device to your WhatsApp, then they read chats and write to friends and relatives as you with an 'emergency' money request - check 'Linked devices', enable two-step verification, verify money requests by phone"
-  },
-  {
-   "d": "2026-12-23",
    "c": "ru",
    "t": "Russia (RIA via Tolk, 23 December): emails styled as official Gosuslugi notices, sent from a Turkish .tr domain, ask you to confirm personal data and 'review a request in your personal account' via a blue button link that can lead to stolen money - open Gosuslugi only via the official site or app"
   },
@@ -2626,6 +2621,11 @@
    "d": "2026-12-27",
    "c": "at",
    "t": "Watchlist Internet (Austria, via 5min.at 27 December): shop stillohr.de (earlier sanftohr.de) sells a dog noise 'Stillhaube' for New Year's Eve with AI-made Instagram videos, fake reviews, seals and partner logos and a fake imprint company; cheap goods from China and a hidden subscription in the terms - avoid it"
+  },
+  {
+   "d": "2026-12-27",
+   "c": "br",
+   "t": "Brazil's National Justice Council CNJ (InfoAlerta 2026-0014, via GazetaWeb 27 December): fake 'technical support' staff of the CNJ / Plataforma Digital do Poder Judiciario contact court-system users on WhatsApp to get their login passwords - CNJ support never asks for passwords by WhatsApp; use only suporteti.cnj.jus.br"
   }
  ],
  "safePhrases": [
