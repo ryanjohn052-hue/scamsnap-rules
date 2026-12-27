@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-27T14:40",
+ "version": "2026-12-27T17:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1876,16 +1876,6 @@
  "recent": [
   {
    "d": "2026-12-23",
-   "c": "ru",
-   "t": "Kuzbass Interior Ministry (Kemerovo, Russia, 23 December): callers posing as a school official or teacher check a child's timetable and ask the child to read out an SMS code, followed by threatening calls; others pose as soldiers asking for children's and passport details, then fake FSB calls push you to move savings - never read out SMS codes"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "de",
-   "t": "Wilhelmshaven/Friesland police (Varel, Germany, 23 December): an online seller offers 10 grams of dental gold at an attractive price; the buyer pays almost 300 euros, the delivery is partly copper and the seller refuses a refund - avoid prepayment to strangers, use buyer protection"
-  },
-  {
-   "d": "2026-12-23",
    "c": "de",
    "t": "Rheinpfalz police (Ludwigshafen, Germany, 23 December): a caller says you won an Audi A6 plus 48,000 euros in a prize draw you never entered, then a second caller asks you to buy a 300-euro Apple gift card to cover 'handover costs' - never pay to claim a prize"
   },
@@ -2623,6 +2613,16 @@
    "d": "2026-12-27",
    "c": "de",
    "t": "Refurbed (refurbished-electronics shop, customer email via IT-BOLTWISE 27 December): cloned Refurbed shop sites, reached via fake emails and SMS, steal passwords and payment data; messages use urgent lines like 'your order has been blocked' or 'your refund expires today' and ask for extra payments for customs or 'activation' - Refurbed never asks for passwords, bank data or such payments; open the shop directly"
+  },
+  {
+   "d": "2026-12-27",
+   "c": "at",
+   "t": "Watchlist Internet (Austria, via 5min.at/headtopics 27 December): SMS from an Austrian number promises a 400-euro 'Klimabonus' payout and asks you to confirm your data within a few days via a link to a fake site with the Finance Ministry logo, stealing bank data - check claims only on klimabonus.gv.at"
+  },
+  {
+   "d": "2026-12-27",
+   "c": "in",
+   "t": "Yamunanagar Police (Haryana, India, via UNI 27 December): fake e-challan SMS, WhatsApp and email messages claim a traffic violation and threaten legal action unless paid at once, linking to fake government-look portals that ask for bank login, card details and OTPs - check challans only on the official portal"
   }
  ],
  "safePhrases": [
