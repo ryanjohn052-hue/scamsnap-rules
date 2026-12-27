@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-28T00:26",
+ "version": "2026-12-28T01:32",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1879,11 +1879,6 @@
  "recent": [
   {
    "d": "2026-12-23",
-   "c": "ru",
-   "t": "Russia (RIA via Tolk, 23 December): emails styled as official Gosuslugi notices, sent from a Turkish .tr domain, ask you to confirm personal data and 'review a request in your personal account' via a blue button link that can lead to stolen money - open Gosuslugi only via the official site or app"
-  },
-  {
-   "d": "2026-12-23",
    "c": "gb",
    "t": "PSNI (Northern Ireland, 23 December): callers, texts or emails posing as bank customer-service advisers claim suspicious activity, send you to fake bank sites or a fake helpline number, ask for approval codes and have you add new payees to 'move money to safety' - two victims lost 800,000 pounds; never share approval codes"
   },
@@ -2626,6 +2621,11 @@
    "d": "2026-12-27",
    "c": "br",
    "t": "Brazil's National Justice Council CNJ (InfoAlerta 2026-0014, via GazetaWeb 27 December): fake 'technical support' staff of the CNJ / Plataforma Digital do Poder Judiciario contact court-system users on WhatsApp to get their login passwords - CNJ support never asks for passwords by WhatsApp; use only suporteti.cnj.jus.br"
+  },
+  {
+   "d": "2026-12-27",
+   "c": "fr",
+   "t": "SOWELL hotels (France, 27 December): WhatsApp messages from a fake 'hotel manager' quote real details of 2027 bookings and ask you to confirm the stay within 24 hours or lose the room - SOWELL never contacts customers via WhatsApp; check only via sowell.fr or your booking confirmation"
   }
  ],
  "safePhrases": [
