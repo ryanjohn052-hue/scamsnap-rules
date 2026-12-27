@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-27T18:30",
+ "version": "2026-12-27T19:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1876,16 +1876,6 @@
  "recent": [
   {
    "d": "2026-12-23",
-   "c": "de",
-   "t": "Stuttgart police (Germany, 23 December): an SMS posing as a credit card company says a 'dubious booking' was found, then the victim is talked into logging into his bank accounts and making 'various transactions' - loss of several hundred thousand euros; never log in or transfer money on request"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "de",
-   "t": "GMX (Germany, via Mimikama/Verbraucherschutzforum, 23 December): phishing emails about a supposed tariff change threaten that receiving email will be restricted and ask for credit card details on a fake page - GMX never asks for card data by email"
-  },
-  {
-   "d": "2026-12-23",
    "c": "ar",
    "t": "Bar association of La Pampa (Argentina, 23 December): callers with Santa Rosa area codes and fake names pose as association staff, claim lawyers owe licence fees or debts and ask for personal and bank details or transfers"
   },
@@ -2623,6 +2613,16 @@
    "d": "2026-12-27",
    "c": "sg",
    "t": "Singapore Police Force and CSA (27 December): after recent AI-assisted data breaches of local organisations, scammers may call or text quoting your real personal details - knowing your details does not prove a caller is genuine; check with ScamShield or the 1799 anti-scam helpline before sending money or credentials"
+  },
+  {
+   "d": "2026-12-27",
+   "c": "ma",
+   "t": "Moroccan consumer-protection groups (via Hespress, 27 December): fake New Year discounts on social-media shop accounts use 'offer ends today' pressure, then deliver defective or different goods or nothing, or ask you to pay via unfamiliar links or share passwords, bank details or verification codes - compare prices and buy from known sellers"
+  },
+  {
+   "d": "2026-12-27",
+   "c": "es",
+   "t": "Guardia Civil (Spain, via 20minutos 27 December): Christmas SMS posing as courier companies say 'No hemos podido entregar tu paquete' and ask you to update your details via a link to a fake site that steals personal and bank data - check deliveries only in the courier's official app or website"
   }
  ],
  "safePhrases": [
