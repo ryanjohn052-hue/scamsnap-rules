@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-27T02:30",
+ "version": "2026-12-27T03:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1843,11 +1843,6 @@
  "recent": [
   {
    "d": "2026-12-22",
-   "c": "us",
-   "t": "Midland County Sheriff (Texas, USA, 22 December): callers posing as local officers, sometimes spoofing the agency's number, say you missed a court date or subpoena or have an active warrant and demand payment by gift card, card or money app - no officer demands money by phone to avoid arrest"
-  },
-  {
-   "d": "2026-12-22",
    "c": "hk",
    "t": "HKMA (Hong Kong, 22 December): a fake website and internet-banking login screen impersonate The Bank of East Asia to steal logins - banks never send SMS or email links to banking sites for transactions or ask for passwords or OTPs; anyone affected should contact the bank and police (2860 5012)"
   },
@@ -2590,6 +2585,11 @@
    "d": "2026-12-26",
    "c": "us",
    "t": "Lincoln County Sheriff's Office (Oklahoma, USA, via KOKH 26 December): people posing as PayPal representatives got a senior to wire money, asked for remote access to the computer and online-banking details, and pushed further deposits into a Bitcoin ATM - PayPal never asks for remote access or crypto ATM payments; hang up and call the sheriff"
+  },
+  {
+   "d": "2026-12-26",
+   "c": "ca",
+   "t": "Rogers (Canada, via CTV News 26 December): a cybersecurity incident may have exposed names, addresses and other data of some internet and TV customers in Eastern Canada - treat calls, texts and emails posing as Rogers about the incident that quote your details and ask you to 'verify' your account, pay or click a link as possible phishing; contact Rogers only via its official app or number"
   }
  ],
  "safePhrases": [
