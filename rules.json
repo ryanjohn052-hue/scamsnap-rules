@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-27T22:31",
+ "version": "2026-12-27T23:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1774,7 +1774,9 @@
   "elster.help",
   "dmvkbp.com",
   "pistenlotse.eu",
-  "khtiomlimited.net"
+  "khtiomlimited.net",
+  "stillohr.de",
+  "sanftohr.de"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1875,11 +1877,6 @@
   "213659576139"
  ],
  "recent": [
-  {
-   "d": "2026-12-23",
-   "c": "es",
-   "t": "Spain (Andalucia Informacion, 23 December, DGT/INCIBE): SMS or emails claim an unpaid DGT traffic fine that must be paid within 24 hours via a link to a near-identical copy of the DGT site that steals card details - DGT never sends fines by SMS, email or WhatsApp; help: 060 or INCIBE 017"
-  },
   {
    "d": "2026-12-23",
    "c": "de",
@@ -2624,6 +2621,11 @@
    "d": "2026-12-27",
    "c": "world",
    "t": "Verbraucherschutz.com (Germany, 27 December): a series of emails from a fake 'United Nations Grant Foundation' promises a 5-million-dollar 'compensation payment' - the UN pays no such compensation by email; never send fees or personal data to claim it"
+  },
+  {
+   "d": "2026-12-27",
+   "c": "at",
+   "t": "Watchlist Internet (Austria, via 5min.at 27 December): shop stillohr.de (earlier sanftohr.de) sells a dog noise 'Stillhaube' for New Year's Eve with AI-made Instagram videos, fake reviews, seals and partner logos and a fake imprint company; cheap goods from China and a hidden subscription in the terms - avoid it"
   }
  ],
  "safePhrases": [
