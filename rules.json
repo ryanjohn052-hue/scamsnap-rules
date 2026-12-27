@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-27T05:30",
+ "version": "2026-12-27T06:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1843,11 +1843,6 @@
  "recent": [
   {
    "d": "2026-12-23",
-   "c": "my",
-   "t": "Malaysia (Malay Mail, 23 December, NSRC): messages pose as banks, BNM, NACSA or police saying your account is suspended and you must 're-verify' via a link, push fake 'protection' APK apps, or call offering a 'limit bypass' and ask for OTPs or a transfer to a 'safe account' - NSRC (997) never calls first"
-  },
-  {
-   "d": "2026-12-23",
    "c": "ae",
    "t": "UAE (The National, 23 December, citing the UAE Cyber Security Council warning and security firms): ahead of Christmas and New Year, fake delivery texts claim a wrong address or unpaid fee (e.g. Dh5 redelivery) and link to fake courier sites that steal card details later added to digital wallets; also fake voucher/prize surveys shared via WhatsApp and fake New Year's Eve tickets, hotel and desert-camp bookings"
   },
@@ -2590,6 +2585,11 @@
    "d": "2026-12-27",
    "c": "ru",
    "t": "Russian Social Fund SFR (Novosibirsk, via MK 27 December): messages posing as SFR staff cite a 'technical update' of the pension-rights statement service and ask you to follow a link to 'clarify your work record' or 'correct your data' on a fake site - get statements only via Gosuslugi or the SFR office"
+  },
+  {
+   "d": "2026-12-27",
+   "c": "nz",
+   "t": "Bunnings NZ (customers emailed, via B2B News 27 December): after a breach of about 70,000 customer and supplier records (names, addresses, emails, phones, order details from bunnings.co.nz, the trade site and PowerPass app), expect emails, texts and calls posing as Bunnings with fake order updates or parcel redirection that quote your real details - don't click; check orders on the official site or app"
   }
  ],
  "safePhrases": [
