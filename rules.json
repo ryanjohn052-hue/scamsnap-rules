@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-27T10:35",
+ "version": "2026-12-27T10:50",
  "words": {
   "ORGS": [
    "abn amro",
@@ -3593,6 +3593,29 @@
     "he": "גופי ביטחון לא שולחים איומים משפטיים בהודעות.",
     "en": "Security agencies do not send legal threats by message.",
     "ar": "الجهات الأمنية لا ترسل تهديدات قانونية عبر الرسائل. لا ترد ولا ترسل أي مال أو بيانات."
+   }
+  },
+  {
+   "id": "x-ru-sms-code-ask",
+   "mode": "watch",
+   "points": 3,
+   "words": [
+    "продиктуйте код из sms",
+    "продиктуйте код из смс",
+    "назовите код из смс",
+    "назовите код из sms",
+    "сообщите код из смс",
+    "сообщите код из sms"
+   ],
+   "label": {
+    "he": "בקשה להקריא קוד שהגיע ב-SMS",
+    "en": "Request to read out a code from an SMS",
+    "ru": "Просьба продиктовать код из SMS",
+    "ar": "طلب قراءة رمز وصل في رسالة SMS"
+   },
+   "detail": {
+    "he": "בנק, שליח, בית ספר או חברת שירות אמיתיים לעולם לא יבקשו להקריא קוד שהגיע אליכם ב-SMS. מי שמקבל את הקוד יכול להשתלט על החשבון. אל תמסרו אותו לאף אחד.",
+    "en": "A real bank, courier, school or utility will never ask you to read out a code you got by SMS. Whoever gets the code can take over your account. Never give it to anyone."
    }
   }
  ],
