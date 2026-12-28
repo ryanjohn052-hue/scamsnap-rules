@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-28T15:26",
+ "version": "2026-12-28T16:24",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1879,26 +1879,6 @@
  ],
  "recent": [
   {
-   "d": "2026-12-23",
-   "c": "in",
-   "t": "Pune traffic police (India, 23 December): fake e-challan SMS messages with payment links and APK apps steal money, OTPs, bank details and UPI PINs - real challans come only from sender ID CP-MAHPOL-S and are paid via mahatrafficechallan.gov.in or the PTP app"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "in",
-   "t": "Sikkim transport department (India, 23 December): fake SMS and WhatsApp messages claim traffic violations, driving licence suspension or permit restrictions and link to fraudulent pages for personal data and payments - use only echallan.sntd.in / m.sntd.in"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "tw",
-   "t": "Taiwan CIB (via Taipei Times, 24 December): scam texts spiked - SMS and iMessages posing as Apple, Chunghwa Telecom or e-commerce platforms claim account irregularities, unpaid gift-card orders, duplicate charges or expiring reward points, push phishing links, card details or fake Line customer-service accounts, then fake 'financial advisers' ask for video calls, screen sharing and transfers - hotline 165"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "ru",
-   "t": "Russia (TASS, Public Chamber, 24 December): fake online ads for New Year red and black caviar, fish delicacies and game demand 100% prepayment then vanish; texts offering gift certificates at 50-70% off ask for card details - buy only from verified sellers, never share card data or SMS codes"
-  },
-  {
    "d": "2026-12-24",
    "c": "ru",
    "t": "Russia (People's Front 'Moshelovka' via RIA Novosti, 24 December): messages on social media and messengers, even from contacts, invite you to open an 'interactive holiday postcard'; the link leads to a fake page that steals personal data and passwords - also beware offers to 'restore' Gosuslugi pension points"
@@ -2627,6 +2607,26 @@
    "d": "2026-12-28",
    "c": "jo",
    "t": "Jordan Public Security Directorate (via Khaberni 28 December): fake SMS posing as official bodies tell you to pay traffic fines quickly via a link to avoid the fine being doubled or extra penalties - delete them; pay only on known official websites"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "il",
+   "t": "Israel National Cyber Directorate (via NEWSru.co.il 28 December): emails posing as Israel Police say your name appears in a criminal investigation and urge you to download the 'case materials' - the file is malware giving remote control of your computer; don't open it, disconnect from the network if you did and call 119"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "cy",
+   "t": "Cyprus Police (Limassol CID, via Sigmalive 28 December): a caller says your son applied to insure your jewellery, asks you to show it on a video call and bag it, then a 'collector' comes to your door to take it - never show or hand valuables to strangers"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "de",
+   "t": "Polizeipraesidium Suedhessen (Griesheim, Germany, 28 December): fake police officers call saying a burglary gang was arrested with a list or photos of target houses including your name and address, and ask you to hand over cash and valuables for 'safekeeping' - police never do this; hang up and call 110"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "in",
+   "t": "PIB Fact Check (Government of India, via Digit 28 December): WhatsApp messages promise a 'free mobile recharge' and share suspicious links to steal OTPs, banking and personal details - don't click; verify offers only through official sources"
   }
  ],
  "safePhrases": [
