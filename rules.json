@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-28T07:23",
+ "version": "2026-12-28T10:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1881,11 +1881,6 @@
   {
    "d": "2026-12-23",
    "c": "ca",
-   "t": "Canada (CTC News, Canadian Anti-Fraud Centre, 23 December): a caller posing as Royal Bank of Canada says suspicious transactions were detected and tells you to cut up your card, leave the chip intact and put it in an envelope for a courier - the card is then used for big purchases; banks and police never collect cards"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "ca",
    "t": "Belleville Police Service (Ontario, Canada, 23 December): callers posing as police officers ask for donations of teddy bears or cash for a supposed holiday drive - don't give money or personal details to unknown callers; verify charities via their official number"
   },
   {
@@ -2627,6 +2622,11 @@
    "d": "2026-12-28",
    "c": "th",
    "t": "Thailand's BAAC agricultural bank (via Thai Enquirer 28 December): after online claims that BAAC customer data is for sale on the dark web, customers are urged not to share passwords, OTPs or personal details or click suspicious links - expect fake 'bank' messages or calls quoting your data"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "mx",
+   "t": "Mexico City SSC cyber police (via ABC Noticias 27-28 December): messages posing as 'soporte tecnico' or urgent requests ask for the 6-digit WhatsApp SMS verification code; scammers then take over the account and ask your contacts for urgent loans or spread malicious links - never share WhatsApp codes"
   }
  ],
  "safePhrases": [
