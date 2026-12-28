@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-28T02:26",
+ "version": "2026-12-28T04:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1337,7 +1337,8 @@
   "due to what looks like an incorrect postal code",
   "einladung zur festgesetzten verhandlung – digitale zuhälterei",
   "deine rückerstattung verfällt heute",
-  "deine bestellung wurde gesperrt"
+  "deine bestellung wurde gesperrt",
+  "чат переносится!! нажмите на текст, чтобы перейти в новую группу!!!"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1877,16 +1878,6 @@
   "213659576139"
  ],
  "recent": [
-  {
-   "d": "2026-12-23",
-   "c": "de",
-   "t": "Rheinpfalz police (Ludwigshafen area, Germany, 23 December): callers posing as police officers push a senior woman to withdraw 18,000 euros and even book an Uber to take her to a second bank branch - bank staff stopped it; police never ask you to withdraw or hand over money"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "de",
-   "t": "Upper Palatinate police (Schwandorf, Bavaria, Germany, 23 December): shock call from a woman posing as the daughter-in-law says your son was seriously injured and needs urgent surgery, then a woman collects several thousand euros in cash at the door - hang up and call your relatives on their known number"
-  },
   {
    "d": "2026-12-23",
    "c": "de",
@@ -2626,6 +2617,16 @@
    "d": "2026-12-28",
    "c": "th",
    "t": "Sriracha police (Chonburi, Thailand, via Pattaya Mail 28 December): Koh Si Chang visitors were tricked into transferring deposits to people advertising accommodation that does not exist, and into renting unsafe motorcycles - verify the rental company and the accommodation before paying any deposit"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "ru",
+   "t": "F6 analysts (Russia, via Lenta.ru 28 December): in Telegram group chats a hijacked account posts, then a fake 'admin' bot says the chat is moving and offers a button to a Telegram mini-app that asks for your phone number, the login code and the cloud password to take over the account - never enter Telegram codes in mini-apps"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "ru",
+   "t": "Moshelovka / 'For Borrowers' Rights' (Russia, via TASS 28 December): fake pages of known restaurants sell New Year dinner delivery for 30-31 December with prepayment; then a fake restaurant employee calls about a 'technical failure' with the payment and sends a link to re-enter your bank card details for a 'refund' - check by the restaurant's official phone"
   }
  ],
  "safePhrases": [
