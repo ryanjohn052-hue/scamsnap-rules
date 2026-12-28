@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-28T21:35",
+ "version": "2026-12-28T22:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1876,9 +1876,25 @@
   "213798848480",
   "213779613105",
   "213659576139",
-  "5491130612783"
+  "5491130612783",
+  "14322205289"
  ],
  "recent": [
+  {
+   "d": "2026-12-28",
+   "c": "us",
+   "t": "Pecos County Sheriff's Office (Texas, USA, via KWES 28 December): a caller claiming to be an officer with 'Pecos County Pretrial Services' phones residents from 432-220-5289 seeking personal or financial information or money - hang up and call the agency directly"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "ae",
+   "t": "Dubai Consumer Protection, Dubai Police and Abu Dhabi Police (UAE, via Al Khaleej 28 December): New Year's Eve ticket scams - cloned sites with one letter changed, fake accounts of venues that move buyers to WhatsApp to sell tickets or VIP packages, one real ticket image sold to many buyers, and fake camp or bike rentals asking for deposits - buy only on official sites"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "at",
+   "t": "Mimikama Warnradar (Austria, 28 December): messages posing as Raiffeisen 'INFINITY' business banking demand a quick data confirmation for your business account via a link to a phishing page - log in only via the official Raiffeisen app or site"
+  },
   {
    "d": "2026-12-28",
    "c": "de",
@@ -2613,21 +2629,6 @@
    "d": "2026-12-24",
    "c": "gh",
    "t": "Ghana Association of Banks (24 December): Christmas fraudsters pose as bank officials, customer-service staff, online sellers and delivery agents, and fake Christmas giveaways promise cash, vouchers or gifts in return for a fee, personal information or advance payment - never share your PIN or OTP"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "de",
-   "t": "Wittlich police (Arzfeld, Rhineland-Palatinate, Germany, 24 December): a young man in a supermarket car park collects 'donations for hearing-impaired people' by EC card and debits a much higher amount than the donor intended - don't pay street collectors by card"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "ca",
-   "t": "Stratford Police and OPP Grenville County (Ontario, Canada, 24 December): calls or emails posing as your bank report suspicious transactions on your credit or debit card, ask for your PIN, password or banking details, and sometimes send an Uber or other vehicle to pick up your bank cards from home - hang up and call the number on the back of your card"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "ca",
-   "t": "Durham Regional Police (Ontario, Canada, 24 December): criminals take unactivated gift cards from store displays, tamper with them and put them back, then drain the money once a shopper activates them - inspect gift card packaging, keep receipts and report suspected tampering to police"
   }
  ],
  "safePhrases": [
