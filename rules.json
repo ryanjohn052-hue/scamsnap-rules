@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-28T19:35",
+ "version": "2026-12-28T20:55",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1880,6 +1880,26 @@
  "recent": [
   {
    "d": "2026-12-28",
+   "c": "us",
+   "t": "Tulare County Sheriff (California, USA, via KMPH 28 December): callers posing as law enforcement tell families of jail inmates to pay by Zelle, gift card or wire transfer to get their loved one released - the Sheriff never asks for such payments; hang up and call the Sheriff yourself"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "in",
+   "t": "Maharashtra Cyber (India, via Free Press Journal 28 December): 'boss scam' - fake emails or WhatsApp messages from a CEO, MD or senior official pressure employees into urgent money transfers or sharing OTPs, passwords or internal data - call the boss on a saved number first; report on 1930"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "mx",
+   "t": "Chihuahua Municipal Cyber Police (Mexico, via El Tiempo 28 December): callers posing as bank staff tell older adults about unrecognised charges or risks to their accounts to take their money (losses up to 800,000 pesos); thieves at ATMs trick users into giving up cards and PINs - hang up and call your bank yourself"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "ru",
+   "t": "Russia (expert via 360.ru / RT 28 December): before New Year, fake ads in building chats and marketplaces sell red caviar at 'from the manufacturer' prices, take prepayment and stop answering, or send links - buy only from verified sellers"
+  },
+  {
+   "d": "2026-12-28",
    "c": "de",
    "t": "Polizeipraesidium Nordhessen (Niestetal near Kassel, Germany, 28 December): a landline caller posing as police says there is a string of break-ins nearby and police are running 'security checks', then a fake plainclothes policewoman collects the senior's bank card and PIN at the door and empties the account - police never collect cards, cash or valuables at homes"
   },
@@ -2607,26 +2627,6 @@
    "d": "2026-12-24",
    "c": "ru",
    "t": "Moscow police cybercrime department (via TASS, 24 December): ahead of the holidays fraudsters use the pretext of buying theatre and New Year tree show tickets, and send fake Gosuslugi SMS asking you to enter a 4-digit code, then claim your account was hacked and tell you to call back urgently - never enter codes or call numbers from such SMS"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "ph",
-   "t": "Philippine National Police and DSWD (24 December): scammers use AI deepfake video calls and voice messages impersonating people the victim knows to ask for urgent money, and contact friends and neighbours claiming to enroll them in a DSWD financial-assistance program to collect names, mobile numbers, addresses, OTPs and banking details - verify by calling the person directly; use only official DSWD channels"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "us",
-   "t": "Hawaii Office of Consumer Protection (24 December): texts, emails or calls that appear to come from your boss or a colleague ask you to buy gift cards and send the card PINs - the demand for PINs is the red flag; call your boss on a number you already know"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "de",
-   "t": "Volksbank Trier Eifel (Germany, via anwalt.de, 24 December): phishing emails with subject 'Ihre Buchungsprüfung' ask you to open an attached PDF and log in with your online-banking credentials within 72 hours (by 27 December) - the bank never asks this by email; delete it"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "us",
-   "t": "Brewer Public Library (Richland Center, Wisconsin, USA, via WRCO, 24 December): callers impersonating the library ask for money or try to sell business advertising - the library never calls to solicit money or sell ads; hang up"
   }
  ],
  "safePhrases": [
