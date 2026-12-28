@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-28T22:27",
+ "version": "2026-12-28T23:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1883,6 +1883,26 @@
   {
    "d": "2026-12-28",
    "c": "us",
+   "t": "Moore Police Department (Oklahoma, USA, 28 December): people who posted about a lost pet get texts from someone claiming to have the animal, with an AI-generated photo, demanding payment by Zelle, Cash App or similar before returning it - meet only at animal control to scan the microchip; never pay first"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "de",
+   "t": "Wesel district police (Rheinberg, Germany, 28 December): 'falscher Ableser' - a man claims he must read the heating meters, is let into the home and guided through rooms while an accomplice waits; money and jewellery are stolen - check announcements, call the utility or landlord yourself, never leave strangers alone"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "us",
+   "t": "Arizona Attorney General (via KJZZ 28 December): door-to-door sellers claim they found an urgent problem with your roof or driveway, push to enter the home and demand up-front cash, money transfer or gift-card payment without a written contract - say no and verify contractors yourself"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "us",
+   "t": "Carbon County Sheriff (Pennsylvania, USA, via Times News 28 December): callers posing as sheriff's office staff say you have a warrant and demand money or gift cards or you will be jailed - the sheriff never calls about warrants; check the official warrant list or call the office yourself"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "us",
    "t": "Pecos County Sheriff's Office (Texas, USA, via KWES 28 December): a caller claiming to be an officer with 'Pecos County Pretrial Services' phones residents from 432-220-5289 seeking personal or financial information or money - hang up and call the agency directly"
   },
   {
@@ -2609,26 +2629,6 @@
    "d": "2026-12-24",
    "c": "us",
    "t": "Steubenville police (Ohio, USA, 24 December): holiday scams - texts impersonating a pastor ask for gift cards for a 'family in need', calls claim a relative was in a car accident or a 'drug deal gone bad' with screaming in the background, and callers pose as the police department, demanding gift cards, gold or crypto - hang up and call police yourself"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "es",
-   "t": "Spain (Policia Nacional and INCIBE via que.es, 24 December): 'participacion fantasma' - criminals hijack a friend's WhatsApp account (after tricking them into sharing the 6-digit SMS code) and message contacts that they bought a Christmas Lottery ticket (decimo) to share, asking for about 5 euros by Bizum - call the friend to verify; never share WhatsApp codes"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "us",
-   "t": "Luzerne County DA and Sheriff (Pennsylvania, USA, 24 December): callers claiming to be from the Sheriff's Department demand money over unpaid warrants or bail, sometimes by gift card - county offices never demand money by phone; payment requests come by regular mail"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "us",
-   "t": "Greenville police (Texas, USA, 24 December): callers impersonating law enforcement officers say you missed a court date and demand a cash payment to avoid arrest - police never collect fines or bail by phone; hang up and call the department directly"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "gh",
-   "t": "Ghana Association of Banks (24 December): Christmas fraudsters pose as bank officials, customer-service staff, online sellers and delivery agents, and fake Christmas giveaways promise cash, vouchers or gifts in return for a fee, personal information or advance payment - never share your PIN or OTP"
   }
  ],
  "safePhrases": [
