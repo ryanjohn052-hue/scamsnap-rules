@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-28T04:35",
+ "version": "2026-12-28T05:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1881,11 +1881,6 @@
   {
    "d": "2026-12-23",
    "c": "de",
-   "t": "Recklinghausen police (Haltern am See, Germany, 23 December): a caller posing as a bank employee says money was debited from your account and your bank card must be checked, then a man in a dark suit collects the card at home - banks never collect cards at the door"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "de",
    "t": "Konstanz police (Rottweil, Germany, 23 December): Russian-language shock calls say your daughter is in hospital and you must pay for her treatment; a courier collects the cash in the street - verify with your family directly, never hand cash to strangers"
   },
   {
@@ -2627,6 +2622,11 @@
    "d": "2026-12-28",
    "c": "ru",
    "t": "Moshelovka / 'For Borrowers' Rights' (Russia, via TASS 28 December): fake pages of known restaurants sell New Year dinner delivery for 30-31 December with prepayment; then a fake restaurant employee calls about a 'technical failure' with the payment and sends a link to re-enter your bank card details for a 'refund' - check by the restaurant's official phone"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "tw",
+   "t": "Taiwan (National Police Agency warning, via China Times 28 December): a fake 'system update' screen loops 0-99% for days while a hidden app with accessibility/remote-control permissions empties online bank accounts - don't install unknown apps or grant accessibility access; if it happens remove the SIM, turn off Wi-Fi and call 165"
   }
  ],
  "safePhrases": [
