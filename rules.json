@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-28T18:45",
+ "version": "2026-12-28T19:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1880,6 +1880,21 @@
  "recent": [
   {
    "d": "2026-12-28",
+   "c": "de",
+   "t": "Polizeipraesidium Nordhessen (Niestetal near Kassel, Germany, 28 December): a landline caller posing as police says there is a string of break-ins nearby and police are running 'security checks', then a fake plainclothes policewoman collects the senior's bank card and PIN at the door and empties the account - police never collect cards, cash or valuables at homes"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "at",
+   "t": "Landespolizeidirektion Steiermark (Liezen district, Austria, 28 December): callers posing as 'Polizeidirektion Liezen' or 'Polizeiinspektion Rottenmann' warn of an imminent burglary by a criminal gang or say your address is in a burglar's notebook, and tell you to put cash and valuables in a bag outside your front door 'to be returned next morning' - police never do this; hang up and call 133"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "cy",
+   "t": "Cyprus Police (via Cyprus Inform, 28 December): callers claiming to represent a company or organisation use a pretext or real matters about you to win trust, then get you to install a remote-access app and ask for passwords, one-time codes and card details, taking over your banking app - no legitimate bank or organisation needs remote control of your device"
+  },
+  {
+   "d": "2026-12-28",
    "c": "us",
    "t": "Massachusetts Department of Fire Services and State Police (via WCVB 28 December): callers posing as fire officials threaten businesses over an 'upcoming fire inspection' or new safety equipment, ask for texted photos/tag numbers of extinguishers, bank details, and urgent payment in register cash, wire, gift cards, payment apps or crypto ATMs - call your local fire department to verify"
   },
@@ -2612,21 +2627,6 @@
    "d": "2026-12-24",
    "c": "us",
    "t": "Brewer Public Library (Richland Center, Wisconsin, USA, via WRCO, 24 December): callers impersonating the library ask for money or try to sell business advertising - the library never calls to solicit money or sell ads; hang up"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "gr",
-   "t": "Greece (interbank operator DIAS via ERT/Athens News, 24 December): a cyberattack leaked names, mobile numbers, tax numbers (AFM) and IBANs - expect convincing calls and SMS that quote your real data, posing as banks or the tax office (TAXISnet/myAADE), asking you to click links or give passwords, PINs or one-time codes - never share codes; call your bank's official number"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "us",
-   "t": "King County Sheriff's Office (Washington, USA, 24 December): fake emails, texts and calls disguised as MyChart ('you've got a new document or diagnosis'), DocuSign or Eventbrite get you to open or upload something that gives access to your data and bank account - only act inside the official app"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "us",
-   "t": "Portsmouth police (Rhode Island, USA, 23 December): 'pick-up' / 'cash carrier' calls say your bank account is compromised or under investigation, tell you to withdraw cash and hand it over for a 'secure account', install remote-access apps and stay on the line telling no one - hang up and call your bank on the number on your card"
   }
  ],
  "safePhrases": [
