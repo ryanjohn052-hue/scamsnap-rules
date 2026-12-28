@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-28T12:30",
+ "version": "2026-12-28T13:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1880,31 +1880,6 @@
  "recent": [
   {
    "d": "2026-12-23",
-   "c": "ar",
-   "t": "Entre Rios police (Argentina, 23 December): callers posing as known companies or services ask you to read out the 6-digit WhatsApp code sent by SMS 'to validate an appointment, purchase or benefit', then hijack the account and ask your contacts for money - never share the code; enable two-step verification"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "us",
-   "t": "City of Newport News (Virginia, USA, 23 December): callers posing as government officials claim you have outstanding financial obligations and use threats and intimidation to demand immediate payment - hang up and report to police"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "us",
-   "t": "Dawson County Sheriff (Texas, USA, 23 December): a caller posing as a deputy says you have an arrest warrant for missing grand jury duty, tells you to come to the sheriff's office but not go inside, then tries to collect a fine by phone - deputies never collect fines by phone"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "de",
-   "t": "Upper Franconia police (Bindlach near Bayreuth, Germany, 23 December): fake police officers say burglars were arrested with a note bearing your address and your valuables are not safe; a collector wearing a jacket with a police emblem took precious metals worth about 250,000 euros - police never collect valuables"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "de",
-   "t": "Ravensburg police (Vogt, Germany, 23 December): romance scam - a man posing on social media as a surgeon living abroad chats for weeks, then says his accounts are frozen and asks for payment-card codes - never send money or card codes to people you have not met"
-  },
-  {
-   "d": "2026-12-23",
    "c": "us",
    "t": "Pike County Sheriff (Arkansas, USA, 23 December): a caller posing as a department member named 'Steven Smith' with badge number '57R26' says you have outstanding warrants and asks for money to resolve them - deputies never demand payment by phone; hang up"
   },
@@ -2627,6 +2602,31 @@
    "d": "2026-12-28",
    "c": "fr",
    "t": "Dayuse (French day-use hotel booking platform, via Hospitality Tribune 28 December): after a breach of its reservation tool, guests booked from 17 December get WhatsApp messages that look like they come from the booked hotel, quote real booking details and ask for an online payment to confirm the visit - no payment is due outside the Dayuse site/app or the hotel reception"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "de",
+   "t": "Oberpfalz police (Tirschenreuth/Kemnath, Germany, via news.de 28 December): 'quishing' - a genuine-looking letter from your 'Hausbank' with a QR code says a banking-app update is required or the account will be blocked; the code leads to a fake bank site for online-banking logins, then a fake bank employee calls about an 'imminent withdrawal' and asks you to confirm transactions in your TAN app - never approve TAN requests you did not start"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "de",
+   "t": "Sparkassen-Finanzgruppe CERT (Germany, via chip.de / ad-hoc-news 27-28 December): fake letters, SMS and emails build trust, then callers posing as Sparkasse staff push you to install unknown 'Sparkasse' apps that hand over your banking - install banking apps only from the official store and hang up on such calls"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "de",
+   "t": "GMX (Germany/Austria, COMPUTER BILD and Mimikama 28 December): emails from a fake 'GMX technical customer service' claim only 5,000 incoming emails a year are allowed and that you must switch to a paid tariff via a link; a copied GMX ProMail page offers a free trial for personal data and full card details incl. security code - GMX has no such limit"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "ke",
+   "t": "Kenya Judiciary (via Kenyans.co.ke 28 December): a fake traffic-fines portal with Judiciary branding and coat of arms targets motorists with instant-fine payment demands - instant fines are not paid via eCitizen or SMS links; genuine NTSA offence notices come from 22847_NTSA"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "us",
+   "t": "City of Greenville (South Carolina, USA, 28 December): phishing emails posing as an airline (Frontier Airlines confirmed a campaign against its customers) offer flight refunds and lead to fake sites that steal personal and payment data - check refunds only in your airline account or app"
   }
  ],
  "safePhrases": [
