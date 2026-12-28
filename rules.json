@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-28T10:40",
+ "version": "2026-12-28T12:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1880,16 +1880,6 @@
  "recent": [
   {
    "d": "2026-12-23",
-   "c": "ca",
-   "t": "Belleville Police Service (Ontario, Canada, 23 December): callers posing as police officers ask for donations of teddy bears or cash for a supposed holiday drive - don't give money or personal details to unknown callers; verify charities via their official number"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "mx",
-   "t": "Mexico City SSC (23 December): 'La Patrona' fraud - calls or messages posing as your employer or a family member invent an emergency and demand money transfers, jewellery, electronics or confidential information - hang up and call the person on a known number; agree a family password"
-  },
-  {
-   "d": "2026-12-23",
    "c": "ar",
    "t": "Entre Rios police (Argentina, 23 December): callers posing as known companies or services ask you to read out the 6-digit WhatsApp code sent by SMS 'to validate an appointment, purchase or benefit', then hijack the account and ask your contacts for money - never share the code; enable two-step verification"
   },
@@ -2627,6 +2617,16 @@
    "d": "2026-12-28",
    "c": "mx",
    "t": "Mexico City SSC cyber police (via ABC Noticias 27-28 December): messages posing as 'soporte tecnico' or urgent requests ask for the 6-digit WhatsApp SMS verification code; scammers then take over the account and ask your contacts for urgent loans or spread malicious links - never share WhatsApp codes"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "us",
+   "t": "Bath village police (New York, via FingerLakes1 28 December): TikTok videos advertise homes and apartments for rent (fake or copied listings); the 'landlord' says other renters are interested and asks for a nonrefundable application fee or holding deposit via Venmo, Cash App, Apple Cash, Zelle or gift cards before any tour - never pay before seeing the property"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "fr",
+   "t": "Dayuse (French day-use hotel booking platform, via Hospitality Tribune 28 December): after a breach of its reservation tool, guests booked from 17 December get WhatsApp messages that look like they come from the booked hotel, quote real booking details and ask for an online payment to confirm the visit - no payment is due outside the Dayuse site/app or the hotel reception"
   }
  ],
  "safePhrases": [
