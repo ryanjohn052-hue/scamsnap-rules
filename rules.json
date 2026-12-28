@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-28T06:26",
+ "version": "2026-12-28T07:23",
  "words": {
   "ORGS": [
    "abn amro",
@@ -2671,178 +2671,191 @@
   "סיפרו לי שמישהו קיבל הודעה",
   "התשלום בהוראת קבע יתבצע כרגיל",
   "على المولود الجديد",
-  "linkt: thanks, your payment of"
+  "linkt: thanks, your payment of",
+  "ihr deutsche bahn bestätigungscode lautet",
+  "there's a fake e-zpass text going around",
+  "לא לחצתי, רק שתדעי שזה מסתובב"
  ],
  "qa": [
   {
-   "t": "משטרת ישראל: נרשם לחובתך דו\"ח תנועה על סך 250 ש\"ח שטרם שולם. יש להסדיר את התשלום עד 29.12 למניעת תוספת פיגורים ועיכוב רישיון הנהיגה: police-gov-il.pay-fines.com/d",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "bit: התקבלה בקשה להעברת 1,850 ₪ מחשבונך. אם לא ביצעת את הפעולה, בטל אותה מיד כאן: bit-cancel.app/he",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "Битуах Леуми: вам начислена выплата 1 280 ₪ за 2026 год. Для получения подтвердите реквизиты банковского счёта до 30.12: btl-il.pay-refund.com",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "Мама, это я, у меня новый номер, старый телефон сломался. Срочно нужно перевести 2500 шекелей через Bit, завтра верну. Не звони, я на работе, пиши сюда",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "التأمين الوطني: يحق لك استرداد مبلغ 1,150 شيكل عن عام 2026. لاستلام المبلغ يرجى تحديث بيانات الحساب البنكي عبر الرابط: btl-gov-refund.com",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "ماما هذا رقمي الجديد، تلفوني انكسر. بدي منك تحوليلي 1800 شيكل ع بيت ضروري اليوم وبرجعهم بكرا",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "ቢቱዋህ ለኡሚ፦ የ2026 ተመላሽ ገንዘብ 1,300 ሸቅል ተፈቅዶልዎታል። ገንዘቡን ለመቀበል የባንክ ሂሳብዎን በዚህ ሊንክ ያረጋግጡ፦ btl-refund-am.com",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "Kantonspolizei Zürich: Gegen Sie liegt eine Anzeige wegen Internetkriminalität vor. Rufen Sie umgehend zurück, sonst wird ein Haftbefehl gegen Sie ausgestellt.",
-   "e": "scam",
-   "c": "CH"
-  },
-  {
-   "t": "Deutsche Rentenversicherung: Ihr aktueller Rentenbescheid – Neuberechnung abgeschlossen (2 847,36 €). Bitte bestätigen Sie Ihre Bankverbindung, um die Nachzahlung zu erhalten: drv-rentenbescheid.online",
-   "e": "scam",
-   "c": "DE"
-  },
-  {
-   "t": "Arizona MVD: Final notice. Your traffic citation #AZ-44871 is unpaid. Pay $86.50 by 12/29 to avoid license suspension: azmvd-citation.com",
+   "t": "E-ZPass final notice: You have an outstanding toll balance of $6.85. Pay by Dec 30 to avoid a $50 late fee and DMV registration hold: ezpass-ny-tolls.vip",
    "e": "scam",
    "c": "US"
   },
   {
-   "t": "NatWest Fraud Team: we have blocked a payment of £1,940 to Amazon. Reply YES if this was you or NO and an advisor will call you to move your money to a safe account.",
+   "t": "FedEx: Your package is on hold. Please update your shipping address to release it: fedexyfw.com/track",
+   "e": "scam",
+   "c": "US"
+  },
+  {
+   "t": "HMRC: You are eligible for a tax refund of £326.18. Claim before 31 December or it will be forfeited: hmrc-refund-claim.co",
    "e": "scam",
    "c": "GB"
   },
   {
-   "t": "CRA: You have received an INTERAC e-Transfer of $412.50 from Canada Revenue Agency (GST/HST credit). Accept your deposit: cra-etransfer-deposit.ca",
+   "t": "Hi Mum, I dropped my phone in the toilet, this is my new number. Can you help me pay a bill today? I can't log into my banking app yet",
+   "e": "scam",
+   "c": "AU"
+  },
+  {
+   "t": "Bank of Ireland: A new device has been added to your 365 account. If this was not you, cancel immediately: boi-365-secure.ie-alert.com",
+   "e": "scam",
+   "c": "IE"
+  },
+  {
+   "t": "This is Deputy Brian Walker with the Sheriff's Office. You missed jury duty and there is a warrant for your arrest. To settle it today you must pay $1,200 in gift cards. Do not hang up.",
+   "e": "scam",
+   "c": "US"
+  },
+  {
+   "t": "Klimabonus 2026: Ihnen stehen noch 400 EUR zu. Bestätigen Sie Ihre Bankdaten bis 31.12., sonst verfällt der Anspruch: klimabonus-auszahlung.at",
+   "e": "scam",
+   "c": "AT"
+  },
+  {
+   "t": "ING: Letzte Erinnerung – Ihr Zugang zur ING App wird gesperrt. Aktualisieren Sie Ihre Daten innerhalb von 24 Stunden: ing-app-aktualisierung.de",
+   "e": "scam",
+   "c": "DE"
+  },
+  {
+   "t": "Битуах Леуми: вам начислено пособие на отопление 980 ₪. Чтобы получить выплату, подтвердите банковские данные до 30.12: btl-gov-il.help/ru",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "Мама, привет, это мой новый номер, старый телефон сломался. Срочно нужно оплатить счёт, переведи мне 1800 через Bit, вечером всё объясню",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "التأمين الوطني: تمت الموافقة على منحة شتوية بقيمة 1,100 شيكل. لاستلام المبلغ يرجى تحديث تفاصيل حسابك البنكي عبر الرابط: btl-minha.com/ar",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "أبشر: تم إيقاف خدماتك مؤقتاً لعدم تحديث البيانات. يرجى تحديث بياناتك البنكية خلال 24 ساعة عبر الرابط: absher-update-sa.com",
+   "e": "scam",
+   "c": "SA"
+  },
+  {
+   "t": "Postes Canada : votre colis est retenu. Des frais de 2,49 $ sont requis pour la livraison. Confirmez ici : postescanada-livraison.info",
    "e": "scam",
    "c": "CA"
   },
   {
-   "t": "Hi, I'm Lisa from Ample Recruitment. We have a remote job rating hotels online, earn $300-$800 a day for 60-90 minutes. Reply on WhatsApp to get started.",
+   "t": "Estafeta: Hubo un problema con la entrega de su paquete navideño. Pague $28 MXN de reenvío o será devuelto: estafeta-mx-envio.com",
    "e": "scam",
-   "c": "US"
+   "c": "MX"
   },
   {
-   "t": "Woolworths Everyday Rewards: your 8,500 points expire tonight! Redeem them for a $50 gift card now: everydayrewards-points.au.com",
+   "t": "የእስራኤል ፖስታ፡ እሽግዎ በጉምሩክ ክፍያ ምክንያት ተይዟል። በ24 ሰዓት ውስጥ 7.20 ሸቅል ይክፈሉ፡ israelpost-am.top",
    "e": "scam",
-   "c": "AU"
+   "c": "IL"
   },
   {
-   "t": "Crédit Agricole : un paiement de 1 249 € a été initié depuis votre compte. Si vous n'êtes pas à l'origine de cette opération, appelez immédiatement notre service opposition.",
+   "t": "שלום, אני מחלקת ההונאות של בנק לאומי. החשבון שלך נפרץ ואנחנו צריכים שתעביר את הכסף לחשבון מאובטח זמני. אל תספר לאף אחד בסניף, זה חלק מהחקירה",
    "e": "scam",
-   "c": "FR"
+   "c": "IL"
   },
   {
-   "t": "Bancolombia: ganaste un bono navideño de $500.000. Reclámalo hoy ingresando tus datos en bancolombia-bono.co",
-   "e": "scam",
-   "c": "CO"
-  },
-  {
-   "t": "Chase: You made a $64.18 transaction with TARGET on Dec 26. Not you? Call the number on the back of your card.",
+   "t": "Chase: A $64.20 transaction at TARGET was made with your card ending 3301. No action needed if you recognize this.",
    "e": "legit",
    "c": "US"
   },
   {
-   "t": "Linkt: Thanks, your payment of $23.40 was received for account ending 5512.",
+   "t": "Your Rogers verification code is 418226. Rogers will never ask you for this code.",
    "e": "legit",
-   "c": "AU"
+   "c": "CA"
   },
   {
-   "t": "USPS: Your package 9400111202555842761234 was delivered in or at the mailbox at 2:14 pm on December 26 in AUSTIN, TX 78704.",
+   "t": "Did you see the news? There's a fake E-ZPass text going around asking people to pay a toll fee. I almost clicked it lol",
    "e": "legit",
    "c": "US"
   },
   {
-   "t": "Sparkasse: Ihre Kartenzahlung über 54,20 EUR bei REWE wurde erfolgreich durchgeführt. Es ist keine Aktion erforderlich.",
+   "t": "Evri: Your parcel from ASOS will be delivered today between 11:15 and 12:15. Track at evri.com",
+   "e": "legit",
+   "c": "GB"
+  },
+  {
+   "t": "Dear Customer, Rs 2,499.00 debited from A/c XX4410 on 27-12-26 to AMAZON PAY. Not you? Call 1800-1234 (SMS BLOCK to 9215676766).",
+   "e": "legit",
+   "c": "IN"
+  },
+  {
+   "t": "Sparkasse: Für Ihr Konto wurde eine Lastschrift über 49,99 EUR an Telekom Deutschland GmbH gebucht. Diese Mitteilung ist rein informativ, keine Aktion erforderlich.",
    "e": "legit",
    "c": "DE"
   },
   {
-   "t": "DHL: Ihre Sendung 00340434161234567890 wird heute zwischen 13:00 und 16:00 Uhr zugestellt.",
+   "t": "Ihr Deutsche Bahn Bestätigungscode lautet 662810. Geben Sie diesen Code nicht weiter.",
    "e": "legit",
    "c": "DE"
   },
   {
-   "t": "Colissimo : votre colis 6A12345678901 sera livré demain entre 9h et 13h. Suivez-le sur l'application La Poste.",
+   "t": "Hydro-Québec : votre facture de 132,45 $ est disponible dans votre Espace client. Prélèvement automatique le 8 janvier.",
    "e": "legit",
-   "c": "FR"
+   "c": "CA"
   },
   {
-   "t": "BBVA: Has recibido una transferencia de 250,00 EUR de MARIA LOPEZ. Ya está disponible en tu cuenta.",
+   "t": "BBVA: Recibiste una transferencia SPEI de $1,500.00 de JUAN PEREZ. Consulta tu saldo en la app.",
    "e": "legit",
-   "c": "ES"
+   "c": "MX"
   },
   {
-   "t": "Ваш код для входа в личный кабинет Битуах Леуми: 529013. Никому не сообщайте этот код.",
-   "e": "legit",
-   "c": "IL"
-  },
-  {
-   "t": "رمز التحقق الخاص بك لتطبيق بنك هبوعليم هو 381904. لا تشارك هذا الرمز مع أي شخص.",
+   "t": "Битуах Леуми: пособие за декабрь переведено на ваш банковский счёт. Подробности в личном кабинете на сайте.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "עיריית רמת גן: שובר הארנונה לחודשים ינואר-פברואר נשלח לתיבת הדואר שלך ולאזור האישי באתר העירייה. התשלום בהוראת קבע יתבצע כרגיל.",
+   "t": "تذكير: موعدك في عيادة مكابي الناصرة يوم الأربعاء 31.12 الساعة 10:15. لإلغاء الموعد رد بالرقم 1.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "בנק לאומי: בוצע חיוב בכרטיס המסתיים ב-4421 בסך 312.40 ₪ בשופרסל. אם ביצעת את הפעולה, אין צורך בפעולה נוספת.",
+   "t": "הי, רציתי לספר לך שקיבלתי היום הודעה מזויפת כאילו מכביש 6 עם קישור לתשלום. לא לחצתי, רק שתדעי שזה מסתובב",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "בדיוק סיפרו לי שמישהו קיבל הודעה על דו\"ח תנועה מהמשטרה עם קישור לתשלום, ממש מפחיד, כולם צריכים לשים לב",
+   "t": "ישראכרט: חיוב בסך 89.90 ₪ בנטפליקס בוצע בכרטיסך המסתיים ב-4421. אין צורך בפעולה נוספת.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "דואר ישראל: חבילה מספר RR123456789IL הגיעה לסניף דואר הרצל 50. ניתן לאסוף עד 10.1. יש להציג תעודה מזהה.",
+   "t": "ביטוח לאומי: הגמלה לחודש דצמבר הועברה לחשבון הבנק שלך. פרטים באזור האישי באתר.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "ክላሊት፦ ማክሰኞ 29.12 በ9:30 ከዶክተር ጋር ቀጠሮ አለዎት። ለመሰረዝ 0 ይመልሱ።",
+   "t": "דואר ישראל: דבר דואר רשום ממתין לך בסניף רמת אביב ג. יש להגיע עם תעודה מזהה עד 7.1. מספר פריט RR123456789IL",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "مصرف الراجحي: تم خصم 145.00 ريال من بطاقتك مدى ****2290 لدى بنده. الرصيد المتاح 3,210.55 ريال.",
+   "t": "تم إضافة 500 جنيه إلى محفظة فودافون كاش الخاصة بك من رقم 0100xxxx. رصيدك الحالي 1,250 جنيه.",
    "e": "legit",
-   "c": "SA"
+   "c": "EG"
   },
   {
-   "t": "مبروك يا أخوي على المولود الجديد، الله يحفظه ويخليه لكم",
-   "e": "legit",
-   "c": "JO"
-  },
-  {
-   "t": "תתקשר אליי כשאתה יכול, זה חשוב",
+   "t": "תתקשר אליי דחוף",
    "e": "unclear",
    "c": "IL"
   },
   {
-   "t": "https://bit.ly/3xR9pQ2",
+   "t": "https://bit.ly/3xK9pQa",
    "e": "unclear",
-   "c": "US"
+   "c": "IL"
+  },
+  {
+   "t": "Перезвони мне, пожалуйста, это важно",
+   "e": "unclear",
+   "c": "IL"
+  },
+  {
+   "t": "مين معي؟",
+   "e": "unclear",
+   "c": "IL"
   },
   {
    "t": "Ruf mich bitte zurück, ist dringend",
@@ -2850,29 +2863,19 @@
    "c": "DE"
   },
   {
+   "t": "who is this?",
+   "e": "unclear",
+   "c": "US"
+  },
+  {
    "t": "Hey, is this still your number?",
    "e": "unclear",
    "c": "GB"
   },
   {
-   "t": "Перезвони мне, пожалуйста",
+   "t": "Check this out lol https://tinyurl.com/4hz8mv2",
    "e": "unclear",
-   "c": "IL"
-  },
-  {
-   "t": "اتصل فيني ضروري",
-   "e": "unclear",
-   "c": "IL"
-  },
-  {
-   "t": "Sorry, wrong number",
-   "e": "unclear",
-   "c": "US"
-  },
-  {
-   "t": "Please call me back regarding your account",
-   "e": "unclear",
-   "c": "CA"
+   "c": "AU"
   }
  ],
  "extraRules": [
@@ -3196,7 +3199,8 @@
     "klimabonus ist nun für sie",
     "klimabonus 2026: 400 euro",
     "nur noch wenige tage einlösbar",
-    "auf ihren namen liegt ein guthaben"
+    "auf ihren namen liegt ein guthaben",
+    "ihnen stehen noch 400 eur zu"
    ],
    "label": {
     "he": "התחזות למשרד האוצר או לבנק המרכזי: \"בונוס\" או \"חשבון שפג תוקפו\"",
@@ -3623,6 +3627,68 @@
    "detail": {
     "he": "בנק, שליח, בית ספר או חברת שירות אמיתיים לעולם לא יבקשו להקריא קוד שהגיע אליכם ב-SMS. מי שמקבל את הקוד יכול להשתלט על החשבון. אל תמסרו אותו לאף אחד.",
     "en": "A real bank, courier, school or utility will never ask you to read out a code you got by SMS. Whoever gets the code can take over your account. Never give it to anyone."
+   }
+  },
+  {
+   "id": "x-fr-colis-frais-requis",
+   "points": 1,
+   "words": [
+    "sont requis pour la livraison",
+    "est requis pour la livraison"
+   ],
+   "label": {
+    "he": "דרישת תשלום קטן לשחרור חבילה",
+    "en": "Small fee \"required\" to release a parcel",
+    "fr": "Petits frais « requis » pour livrer un colis",
+    "de": "Kleine Gebühr für die Paketzustellung „erforderlich“",
+    "ru": "«Требуется» небольшая оплата за доставку посылки",
+    "ar": "رسوم صغيرة «مطلوبة» لتسليم الطرد",
+    "es": "Pequeña tarifa «requerida» para entregar un paquete"
+   },
+   "detail": {
+    "he": "חברות דואר לא מבקשות בהודעה עם קישור לשלם סכום קטן כדי לשחרר חבילה. בדקו רק באתר או באפליקציה הרשמיים.",
+    "en": "Postal services do not text a link asking for a small fee to release a parcel. Check only on the official website or app.",
+    "fr": "La poste ne demande pas par SMS avec un lien de petits frais pour livrer un colis. Vérifiez uniquement sur le site ou l’application officiels."
+   }
+  },
+  {
+   "id": "x-ru-chat-move",
+   "points": 1,
+   "words": [
+    "чат переезжает",
+    "группа переезжает"
+   ],
+   "label": {
+    "he": "\"הקבוצה עוברת\" – בקשה לאשר מספר וקוד",
+    "en": "\"The chat is moving\" – asks for your number and login code",
+    "ru": "«Чат переезжает» – просят номер и код входа",
+    "ar": "«المجموعة تنتقل» – طلب رقمك ورمز الدخول",
+    "de": "„Der Chat zieht um“ – Abfrage von Nummer und Login-Code"
+   },
+   "detail": {
+    "he": "מי שמבקש קוד כניסה לטלגרם או לוואטסאפ כדי \"לעבור לקבוצה חדשה\" מנסה להשתלט על החשבון. אל תמסרו את הקוד.",
+    "en": "Anyone asking for your Telegram or WhatsApp login code to \"move to a new group\" is trying to take over your account. Never give the code.",
+    "ru": "Кто просит код входа в Telegram или WhatsApp, чтобы «перейти в новую группу», пытается угнать аккаунт. Никому не сообщайте код."
+   }
+  },
+  {
+   "id": "x-de-bankdaten-deadline",
+   "points": 1,
+   "words": [
+    "bestätigen sie ihre bankdaten bis",
+    "sonst verfällt der anspruch"
+   ],
+   "label": {
+    "he": "דרישה לאשר פרטי בנק עד תאריך, \"אחרת הזכאות תפוג\"",
+    "en": "Asks you to confirm bank details by a deadline or \"lose your claim\"",
+    "de": "Bankdaten bis Frist bestätigen, „sonst verfällt der Anspruch“",
+    "ru": "Требуют подтвердить банковские данные до срока, «иначе право сгорит»",
+    "ar": "طلب تأكيد بيانات البنك قبل موعد «وإلا يسقط الحق»"
+   },
+   "detail": {
+    "he": "גופים ממשלתיים ובנקים לא מבקשים בהודעה עם קישור לאשר פרטי בנק עד תאריך מסוים. היכנסו רק דרך האתר הרשמי.",
+    "en": "Government offices and banks do not text a link asking you to confirm bank details by a deadline. Only log in through the official website.",
+    "de": "Behörden und Banken fordern nie per SMS mit Link auf, Bankdaten bis zu einer Frist zu bestätigen. Melden Sie sich nur über die offizielle Seite an."
    }
   }
  ],
