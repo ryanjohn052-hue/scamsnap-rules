@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-28T23:40",
+ "version": "2026-12-29T00:45",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1338,7 +1338,8 @@
   "einladung zur festgesetzten verhandlung – digitale zuhälterei",
   "deine rückerstattung verfällt heute",
   "deine bestellung wurde gesperrt",
-  "чат переносится!! нажмите на текст, чтобы перейти в новую группу!!!"
+  "чат переносится!! нажмите на текст, чтобы перейти в новую группу!!!",
+  "download your personalised wishes"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1880,6 +1881,11 @@
   "14322205289"
  ],
  "recent": [
+  {
+   "d": "2026-12-28",
+   "c": "in",
+   "t": "India (India TV, 28 December): WhatsApp messages from unknown numbers or hacked contacts send fake 'Happy New Year 2027' greeting cards, videos or stickers with links or APK files ('Download your personalised wishes') that request phone permissions and steal banking data - don't install greeting apps or files"
+  },
   {
    "d": "2026-12-28",
    "c": "us",
@@ -2624,11 +2630,6 @@
    "d": "2026-12-24",
    "c": "de",
    "t": "Emsland/Grafschaft Bentheim police (Spelle, Germany, 24 December): a caller posing as a police officer tells an elderly woman a burglary is imminent and that a colleague will secure her valuables; a woman then collects jewellery and bank statements at the door - police never collect valuables; hang up and call 110 yourself, not via the callback button"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "us",
-   "t": "Steubenville police (Ohio, USA, 24 December): holiday scams - texts impersonating a pastor ask for gift cards for a 'family in need', calls claim a relative was in a car accident or a 'drug deal gone bad' with screaming in the background, and callers pose as the police department, demanding gift cards, gold or crypto - hang up and call police yourself"
   }
  ],
  "safePhrases": [
