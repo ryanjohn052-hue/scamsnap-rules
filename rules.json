@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-28T20:55",
+ "version": "2026-12-28T21:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1875,9 +1875,30 @@
   "213658722924",
   "213798848480",
   "213779613105",
-  "213659576139"
+  "213659576139",
+  "5491130612783"
  ],
  "recent": [
+  {
+   "d": "2026-12-28",
+   "c": "de",
+   "t": "Sigmaringen police (Baden-Wuerttemberg, Germany, 28 December): a social-media contact posing as a Ukrainian soldier asks you to store 'gold he found' in Germany, then keeps demanding 'fees' sent to foreign accounts - a 60-year-old lost about 150,000 euros over three years; never pay fees to online contacts"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "ar",
+   "t": "Municipality of Formosa (Argentina, 28 December): a fake WhatsApp account using the municipality's name offers a 'provincial and national subsidy' and asks residents to transfer money or share personal data and codes - the number +54 9 11 3061-2783 is fake; block and report it"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "in",
+   "t": "Telangana cybercrime officials (India, via Telangana Today 28 December): New Year 2027 scams - fake party passes and celebrity/DJ event tickets sold for advance UPI payment, fake event-booking and cheap hotel/resort sites stealing card details and OTPs, fake 'booking confirmation' or refund QR codes that authorise payments, lucky-draw 'processing charges' and malicious greeting-card APK files - book only on verified platforms; report on 1930"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "ie",
+   "t": "MyHome.ie (Ireland, via Irish Times / The Journal 27-28 December): after a breach of users' names and emails the property portal went offline, and phishing emails pretending to be from MyHome were sent to users - don't click links, open attachments or share personal or banking details"
+  },
   {
    "d": "2026-12-28",
    "c": "us",
@@ -2607,26 +2628,6 @@
    "d": "2026-12-24",
    "c": "ca",
    "t": "Durham Regional Police (Ontario, Canada, 24 December): criminals take unactivated gift cards from store displays, tamper with them and put them back, then drain the money once a shopper activates them - inspect gift card packaging, keep receipts and report suspected tampering to police"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "us",
-   "t": "Randolph County Sheriff (North Carolina, USA, 24 December): courier pickup scam - callers posing as your bank, police or a government agency say your accounts are under investigation or you have an arrest warrant, tell you to withdraw cash or gather bank cards and valuables 'to keep them safe' and hand them to a courier or rideshare driver at your door, even giving a password - banks and police never send couriers to collect cash or cards"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "ca",
-   "t": "Canada (journalist report, 24 December): Christmas Eve SMS posing as Purolator says the driver could not deliver 'due to what looks like an incorrect postal code' and asks you to click a look-alike purolator-... link to fix your address - Purolator does not ask for this by text; track only on purolator.com"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "pr",
-   "t": "Puerto Rico consumer affairs DACO (24 December): Christmas romance texts from international numbers (Morocco, India, Pakistan, Bangladesh prefixes) invite you to view photos via a Telegram link that gives access to your device and steals birth date, Social Security number, address and bank data - don't click"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "ru",
-   "t": "Moscow police cybercrime department (via TASS, 24 December): ahead of the holidays fraudsters use the pretext of buying theatre and New Year tree show tickets, and send fake Gosuslugi SMS asking you to enter a 4-digit code, then claim your account was hacked and tell you to call back urgently - never enter codes or call numbers from such SMS"
   }
  ],
  "safePhrases": [
