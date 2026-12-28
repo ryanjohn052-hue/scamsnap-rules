@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-28T14:26",
+ "version": "2026-12-28T15:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1880,51 +1880,6 @@
  "recent": [
   {
    "d": "2026-12-23",
-   "c": "us",
-   "t": "Polk County Sheriff (Minnesota, USA, 23 December): callers posing as 'Capt. Michael Anderson' of the sheriff's office say you missed jury duty and have an arrest warrant - no such captain exists; law enforcement never asks for fine or bail money over the phone"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "sg",
-   "t": "Singapore Police Force (23 December): fake buyers of resale BTS concert tickets ask the seller to video call and screen-share to 'prove' the tickets, guide them to log into their ticketing account and reveal passwords and verification codes, then transfer the tickets away - never share codes or screens with buyers"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "us",
-   "t": "Clarke County Sheriff's Office (Athens, Georgia, USA, 23 December): callers claiming to work at the sheriff's office say you missed jury duty and pressure you for personal information or payment - verify with the Jury Clerk via the official county site; never pay unsolicited callers"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "de",
-   "t": "Swabia North police (Koenigsbrunn near Augsburg, Germany, 23 December): two callers posing as police officers say there were burglaries nearby and the police will store your valuables for protection, then a collector takes valuables and payment cards - police never take valuables into safekeeping"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "us",
-   "t": "Westerville police (Ohio, USA, 23 December): holiday phone scams target older adults - callers pose as federal officers, threaten arrest over unpaid bills or utilities, and in one case tried to collect 400,000 dollars in gold bars from a senior - hang up and call back on a verified number"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "ph",
-   "t": "Philippine National Police (via RMN, 23 December): deepfake video calls and cloned voice messages impersonate a relative or friend asking for urgent money (e.g. 17,000 pesos), and messages collect neighbours' personal details for a supposed DSWD aid programme - verify in person; DSWD never asks for details via such messages"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "mx",
-   "t": "Hidalgo cyber police (Mexico, 23 December): SMS and WhatsApp messages posing as parcel couriers claim a wrong address, a package held at customs, a rescheduled delivery or a delivery problem and link to fake sites asking for fees, passwords and card details; unsolicited 'ghost parcels' carry malicious QR codes"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "de",
-   "t": "Rheinpfalz police (Germany, 23 December): a caller says you won an Audi A6 and 48,000 euros in a prize draw you never entered, then a second caller asks you to buy a 300-euro Apple gift card to cover 'handover costs' - you cannot win a lottery you did not enter; never pay to claim a prize"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "at",
-   "t": "Salzburg police (Flachgau, Austria, 23 December): a fake buyer on an online selling platform asks the seller to complete a 'verification process' and enter bank details, then makes unauthorised withdrawals worth five figures - real buyers and platforms never need your bank or card data via links or chat"
-  },
-  {
-   "d": "2026-12-23",
    "c": "in",
    "t": "Pune traffic police (India, 23 December): fake e-challan SMS messages with payment links and APK apps steal money, OTPs, bank details and UPI PINs - real challans come only from sender ID CP-MAHPOL-S and are paid via mahatrafficechallan.gov.in or the PTP app"
   },
@@ -2539,6 +2494,11 @@
    "t": "Rajasthan Police Cyber Crime (India, via Hindustan Times 27 December): fake WhatsApp accounts, emails and AI-cloned voices impersonate senior officials or colleagues, using names and photos from websites and social media, and urgently ask for money for a medical or other emergency - verify via the person's known official number"
   },
   {
+   "d": "2026-12-27",
+   "c": "de",
+   "t": "Plusnet (Cologne telecom provider, via Borns IT-Blog 27 December): after attackers stole customer data from its IT systems, Plusnet warns that the data may be used in phishing emails or calls quoting your real details - verify any 'Plusnet' request via the official portal or known number"
+  },
+  {
    "d": "2026-12-28",
    "c": "th",
    "t": "Sriracha police (Chonburi, Thailand, via Pattaya Mail 28 December): Koh Si Chang visitors were tricked into transferring deposits to people advertising accommodation that does not exist, and into renting unsafe motorcycles - verify the rental company and the accommodation before paying any deposit"
@@ -2614,11 +2574,6 @@
    "t": "Maybank Singapore (via Malay Mail 28 December): after a cyber breach hit about 1,160 accounts and web banking (Maybank2u SG) was restricted, scammers may send messages offering to 'restore' your digital banking access - don't click such links; use only the official Maybank app or website"
   },
   {
-   "d": "2026-12-27",
-   "c": "de",
-   "t": "Plusnet (Cologne telecom provider, via Borns IT-Blog 27 December): after attackers stole customer data from its IT systems, Plusnet warns that the data may be used in phishing emails or calls quoting your real details - verify any 'Plusnet' request via the official portal or known number"
-  },
-  {
    "d": "2026-12-28",
    "c": "at",
    "t": "Cafe Promenade Graz (Austria, via Heute.at 28 December): its hacked reservation system sends fake reservation messages asking guests to pay - the cafe is closed after a fire and takes no bookings; make no payments, click no links, and call your bank if you paid"
@@ -2627,6 +2582,51 @@
    "d": "2026-12-28",
    "c": "gb",
    "t": "Norfolk Trading Standards (UK, via The Independent 28 December): texts posing as Nationwide say 'Transaction for £944.82 requires confirmation. If this wasn't you, contact customer service' with a fake phone number - call only the number on your card or in the Nationwide app"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "de",
+   "t": "Kaiserslautern police (Germany, 28 December): a caller from a supposed 'contract brokering company' says a monthly amount will be debited for a 'lottery contract' you never signed and asks for your bank details to 'cancel' it - never give bank details; hang up and check your account with your bank"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "de",
+   "t": "Kaiserslautern police (Germany, 28 December): on classifieds platforms a fake buyer sends sellers a link to a fake payment page that asks for online-banking details; the scammers then make debits and digital-payment transfers - never enter bank data via a buyer's link"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "de",
+   "t": "Coesfeld police (Havixbeck, Germany, 28 December): WhatsApp messages from someone posing as a daughter with a new number ask the parent for an urgent four-digit instant transfer - call your child on the known number before paying"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "co",
+   "t": "Bogota Police and Gaula (Colombia, 28 December): 'falso servicio' - fake short-term, unusually well-paid year-end job or event-service offers on social networks lure workers to isolated meetings, where they are held while ransom is demanded from their families - verify any employer before meeting"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "pa",
+   "t": "Panama DIJ cybercrime unit (via Telemetro 28 December): social-media posts sell high-end cellphones, game consoles and used cars far below market price and take payment without delivery; messages and emails also ask you to 'update bank details' via a link - banks never ask for this by link"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "ar",
+   "t": "IPS Buenos Aires pension institute (Argentina, 28 December): WhatsApp messages tell retirees they won a trip, tourist promotion or gift from the IPS to obtain personal data, bank details and security codes - the IPS does not call beneficiaries and gives no trips or gifts"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "ke",
+   "t": "DCI Kenya (via The Kenya Times 28 December): fake 'recruitment agents' sell forged National Police Service recruitment calling letters or 'shortcuts' into the police for KSh600,000 or more - police recruitment is free; report to DCI"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "ru",
+   "t": "Omsk city administration (Russia, via Om1 28 December): callers posing as mayor's office staff offer elderly residents a 10,000-ruble New Year bonus, a pension recalculation or an invitation to an award ceremony, to get personal data and access to money - the mayor's office makes no such calls"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "jo",
+   "t": "Jordan Public Security Directorate (via Khaberni 28 December): fake SMS posing as official bodies tell you to pay traffic fines quickly via a link to avoid the fine being doubled or extra penalties - delete them; pay only on known official websites"
   }
  ],
  "safePhrases": [
