@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-28T13:30",
+ "version": "2026-12-28T14:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1881,26 +1881,6 @@
   {
    "d": "2026-12-23",
    "c": "us",
-   "t": "Pike County Sheriff (Arkansas, USA, 23 December): a caller posing as a department member named 'Steven Smith' with badge number '57R26' says you have outstanding warrants and asks for money to resolve them - deputies never demand payment by phone; hang up"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "ru",
-   "t": "Russia (Channel One, 23 December): SMS posing as a well-known retail chain says New Year gifts were prepared for all pensioners and asks you to call; the caller then asks you to log into Gosuslugi with your SNILS and read out the SMS code, used to take over the account and take microloans - never share codes"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "us",
-   "t": "Walls Police (Mississippi, USA, 23 December): calls and emails posing as Police Chief Jaylin James or the Walls Police Department claim you have a warrant and ask for personal information such as a copy of your driver's licence - police never handle warrants by unsolicited call or email; don't reply or click links"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "us",
-   "t": "City of Mount Airy (North Carolina, USA, 23 December): spam emergency-style text alerts claim a water-main break and a boil-water advisory, also reaching nearby Virginia towns - the city says they are fake; don't follow links asking to 'verify your account' or 'sign up for updates' or pay for water testing"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "us",
    "t": "Polk County Sheriff (Minnesota, USA, 23 December): callers posing as 'Capt. Michael Anderson' of the sheriff's office say you missed jury duty and have an arrest warrant - no such captain exists; law enforcement never asks for fine or bail money over the phone"
   },
   {
@@ -2627,6 +2607,26 @@
    "d": "2026-12-28",
    "c": "us",
    "t": "City of Greenville (South Carolina, USA, 28 December): phishing emails posing as an airline (Frontier Airlines confirmed a campaign against its customers) offer flight refunds and lead to fake sites that steal personal and payment data - check refunds only in your airline account or app"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "sg",
+   "t": "Maybank Singapore (via Malay Mail 28 December): after a cyber breach hit about 1,160 accounts and web banking (Maybank2u SG) was restricted, scammers may send messages offering to 'restore' your digital banking access - don't click such links; use only the official Maybank app or website"
+  },
+  {
+   "d": "2026-12-27",
+   "c": "de",
+   "t": "Plusnet (Cologne telecom provider, via Borns IT-Blog 27 December): after attackers stole customer data from its IT systems, Plusnet warns that the data may be used in phishing emails or calls quoting your real details - verify any 'Plusnet' request via the official portal or known number"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "at",
+   "t": "Cafe Promenade Graz (Austria, via Heute.at 28 December): its hacked reservation system sends fake reservation messages asking guests to pay - the cafe is closed after a fire and takes no bookings; make no payments, click no links, and call your bank if you paid"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "gb",
+   "t": "Norfolk Trading Standards (UK, via The Independent 28 December): texts posing as Nationwide say 'Transaction for £944.82 requires confirmation. If this wasn't you, contact customer service' with a fake phone number - call only the number on your card or in the Nationwide app"
   }
  ],
  "safePhrases": [
