@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-28T01:32",
+ "version": "2026-12-28T02:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1879,16 +1879,6 @@
  "recent": [
   {
    "d": "2026-12-23",
-   "c": "gb",
-   "t": "PSNI (Northern Ireland, 23 December): callers, texts or emails posing as bank customer-service advisers claim suspicious activity, send you to fake bank sites or a fake helpline number, ask for approval codes and have you add new payees to 'move money to safety' - two victims lost 800,000 pounds; never share approval codes"
-  },
-  {
-   "d": "2026-12-23",
-   "c": "us",
-   "t": "Danville police (Kentucky, USA, 23 December): rising pre-Christmas phone calls demanding payment by gift cards of any kind - legitimate organizations never ask for gift cards; hang up"
-  },
-  {
-   "d": "2026-12-23",
    "c": "de",
    "t": "Rheinpfalz police (Ludwigshafen area, Germany, 23 December): callers posing as police officers push a senior woman to withdraw 18,000 euros and even book an Uber to take her to a second bank branch - bank staff stopped it; police never ask you to withdraw or hand over money"
   },
@@ -2626,6 +2616,16 @@
    "d": "2026-12-27",
    "c": "fr",
    "t": "SOWELL hotels (France, 27 December): WhatsApp messages from a fake 'hotel manager' quote real details of 2027 bookings and ask you to confirm the stay within 24 hours or lose the room - SOWELL never contacts customers via WhatsApp; check only via sowell.fr or your booking confirmation"
+  },
+  {
+   "d": "2026-12-27",
+   "c": "in",
+   "t": "Rajasthan Police Cyber Crime (India, via Hindustan Times 27 December): fake WhatsApp accounts, emails and AI-cloned voices impersonate senior officials or colleagues, using names and photos from websites and social media, and urgently ask for money for a medical or other emergency - verify via the person's known official number"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "th",
+   "t": "Sriracha police (Chonburi, Thailand, via Pattaya Mail 28 December): Koh Si Chang visitors were tricked into transferring deposits to people advertising accommodation that does not exist, and into renting unsafe motorcycles - verify the rental company and the accommodation before paying any deposit"
   }
  ],
  "safePhrases": [
