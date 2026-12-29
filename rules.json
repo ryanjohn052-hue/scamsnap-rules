@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-29T04:40",
+ "version": "2026-12-29T05:36",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1882,6 +1882,11 @@
  ],
  "recent": [
   {
+   "d": "2026-12-29",
+   "c": "ru",
+   "t": "Irkutsk regional police (Russia, via IrCity 29 December): a call about an unpaid flower delivery is followed by fake law-enforcement and Rosfinmonitoring officers who say the family's Gosuslugi account was hacked, pressure a teenager for days and get the family's savings handed to an 'incasso collector' courier after a code word - police never collect money"
+  },
+  {
    "d": "2026-12-28",
    "c": "us",
    "t": "Fort Bend County Sheriff's Office (Texas, USA, via KPRC 28 December): after a relative is arrested, callers who know real arrest details from public records demand money for bail or bond, or upfront payments for ankle monitors, sometimes from spoofed official numbers - verify directly with the jail, court or bail bond company"
@@ -2625,11 +2630,6 @@
    "d": "2026-12-24",
    "c": "mo",
    "t": "Macau Judiciary Police (24 December): callers posing as TikTok customer service say you activated a paid livestreaming service and demand a transfer to cancel it, and may ask for screen sharing or use NFC to steal card data - hang up and verify via official channels"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "de",
-   "t": "Verbraucherzentrale Phishing-Radar (Germany, 23-24 December): emails posing as Volksbank / Volksbanken Raiffeisenbanken ask you to complete an 'AGB-Aktualisierung' (terms update) that takes 'ca. 2 Minuten' with 'TAN nicht erforderlich', linking to a fake login page that steals banking credentials - banks never ask this by email link"
   }
  ],
  "safePhrases": [
