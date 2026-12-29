@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-29T18:35",
+ "version": "2026-12-29T19:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1888,36 +1888,6 @@
  "recent": [
   {
    "d": "2026-12-26",
-   "c": "ru",
-   "t": "Moscow Prosecutor's Office (via TASS, 26 December): emails or texts say your app subscription has expired and give a link to 'renew or cancel' it, then callers pose as law enforcement, claim your account was hacked or a passport issued in your name and get victims to hand over cash (42.1 million rubles lost) - don't follow such links"
-  },
-  {
-   "d": "2026-12-26",
-   "c": "ru",
-   "t": "Russian Interior Ministry cybercrime directorate (via TASS/RT, 26 December): criminals take over Gosuslugi accounts by SIM swap, guessing passwords of long-unused single-factor accounts or look-alike phishing login sites, then take microloans, new phone numbers and online bank cards in your name - enable two-factor login and use only the official site"
-  },
-  {
-   "d": "2026-12-26",
-   "c": "gb",
-   "t": "North Wales Police Cyber Crime Team (26 December): Boxing Day emails, texts and social-media ads promise 'unbelievable' discounts with countdown timers and limited-time pressure, linking to fake shops that take card details or payment - go to retailers' official sites directly"
-  },
-  {
-   "d": "2026-12-26",
-   "c": "pk",
-   "t": "State Bank of Pakistan advisory (via Daily Pakistan, 26 December): websites, mobile apps and social-media posts promote investment schemes 'promising extraordinary or guaranteed profits' that seem risk-free, then ask for transfers, account details, PINs or OTPs - never share them and check the scheme's legitimacy first"
-  },
-  {
-   "d": "2026-12-26",
-   "c": "za",
-   "t": "Pepkor (South Africa, via IOL/DFA 26 December): after a breach of its +more loyalty platform exposed names, ID numbers, cellphone numbers, emails and +more card numbers, expect SMS and emails posing as +more or other Pepkor group brands that greet you by name, quote your +more card number and ask you to follow a link to 'verify your account' - don't click; Pepkor says card and bank details were not exposed"
-  },
-  {
-   "d": "2026-12-26",
-   "c": "in",
-   "t": "Arka Mediaworks, Baahubali co-producer (India, 26 December): fake casting calls and audition announcements falsely using its name circulate online - they are not authorised; official announcements come only via Arka's official handles; don't engage or pay"
-  },
-  {
-   "d": "2026-12-26",
    "c": "us",
    "t": "PG&E (California, USA, via AOL 26 December): callers posing as Pacific Gas and Electric, sometimes with a spoofed 800 number on caller ID, threaten an immediate power shutoff and send you to pay at a store payment kiosk, by prepaid card, money transfer or barcode/QR code - hang up and check your account via pge.com or the number on your bill"
   },
@@ -2635,6 +2605,36 @@
    "d": "2026-12-29",
    "c": "ca",
    "t": "Quinte West OPP (Ontario, Canada, via Quinte News 29 December): a Bitcoin 'investment' scheme cost a victim about $27,000, with payments through Bitcoin ATMs and urgent pressure - legitimate businesses and government agencies never demand payment through crypto ATMs; report to the Canadian Anti-Fraud Centre"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "ru",
+   "t": "Kirov region prosecutor's office (Russia, via TASS 29 December): at year-end recalculation time, fake utility (ZhKU) bills with a QR code are dropped into mailboxes, from another organisation or with changed bank details - scanning the QR code sends the payment to scammers; check the payee details with your utility before paying"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "bm",
+   "t": "Bermuda (Royal Gazette 29 December, police advice): a caller from a seemingly local number says unusual transactions were flagged and your bank card is being blocked, then offers a 'free app' to deliver a new card - hang up, click nothing, share no details and report it to your bank and police"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "es",
+   "t": "DGT traffic authority (Spain, 29 December): emails and SMS claim an unpaid traffic fine ('multa pendiente', 'ultimo aviso') with a surcharge if not paid within about 24 hours and link to a fake DGT site asking for card and personal details - DGT never asks for fine payments by email or SMS; check only on the DGT Sede Electronica or miDGT app"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "co",
+   "t": "Gaula police (Quindio, Colombia, 29 December): WhatsApp messages posing as shipping companies say a relative abroad sent you gifts but the package is held until you pay a fee right away - call the relative first; verify suspicious messages on the police WhatsApp line or CAI Virtual"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "de",
+   "t": "Polizeidirektion Ratzeburg (Bad Oldesloe, Germany, 29 December): after a power cut, a senior found an 'emergency electrician' online; two fake technicians opened the fuse box, billed a four-digit sum and pushed her to withdraw cash at the bank - use only known local trades, never pay inflated bills in cash on the spot"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "de",
+   "t": "Polizeiinspektion Emsland/Grafschaft (Spelle, Germany, 29 December): callers posing as Kriminalpolizei Osnabrueck warn of rising break-ins nearby, then a fake officer comes to 'secure' your jewellery and takes it - police never ask for cash or jewellery by phone; hang up and dial 110 yourself"
   }
  ],
  "safePhrases": [
