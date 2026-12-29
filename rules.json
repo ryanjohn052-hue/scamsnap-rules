@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-29T05:36",
+ "version": "2026-12-29T06:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1884,6 +1884,16 @@
   {
    "d": "2026-12-29",
    "c": "ru",
+   "t": "Russian Interior Ministry (Irina Volk, via Ridus 28 December): callers posing as school staff, security agencies or bank employees phone teenagers via messengers, claim a 'violation' or an 'urgent check', build pressure and ask them to share their screen, read out an SMS code or move money to a 'safe account' - hang up and tell parents"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "us",
+   "t": "Huntington Police Department (West Virginia, USA, via Herald-Dispatch 28 December): callers posing as Huntington police officers, sometimes showing a police number on caller ID, demand $1,000 for 'missing jury duty' and threaten arrest - police never ask for payment by gift card, wire, crypto or payment apps; hang up"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "ru",
    "t": "Irkutsk regional police (Russia, via IrCity 29 December): a call about an unpaid flower delivery is followed by fake law-enforcement and Rosfinmonitoring officers who say the family's Gosuslugi account was hacked, pressure a teenager for days and get the family's savings handed to an 'incasso collector' courier after a code word - police never collect money"
   },
   {
@@ -2620,16 +2630,6 @@
    "d": "2026-12-24",
    "c": "in",
    "t": "Telangana police (Hyderabad, India, 24 December): fake AI-made social-media videos invite singles to New Year parties to 'find a life partner', charge registration and entry fees, and send links that install malicious APK files to drain bank accounts or gather photos for blackmail - report on 1930"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "ch",
-   "t": "Swiss Federal Office for Cybersecurity BACS (via bluewin, 24 December): Christmas fake online shops imitate well-known retailers with 'extreme discounts', AI-written texts, realistic product photos and fake reviews, and parcel-service messages ask for small extra 'customs or shipping fees' - check the shop and never pay fees via SMS links"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "mo",
-   "t": "Macau Judiciary Police (24 December): callers posing as TikTok customer service say you activated a paid livestreaming service and demand a transfer to cancel it, and may ask for screen sharing or use NFC to steal card data - hang up and verify via official channels"
   }
  ],
  "safePhrases": [
