@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-29T12:27",
+ "version": "2026-12-29T13:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1883,16 +1883,6 @@
  "recent": [
   {
    "d": "2026-12-25",
-   "c": "world",
-   "t": "Spain INCIBE / Catalan cybersecurity agency (via GameStar, 25 December): criminals secretly get into WhatsApp chats, mostly on older iPhones (before iOS 18, some iOS 26 before 26.7), continue existing conversations with the owner's contacts and soon ask for money under time pressure - the owner never sees these messages; confirm by phone before sending money"
-  },
-  {
-   "d": "2026-12-25",
-   "c": "de",
-   "t": "Polizeidirektion Nord (Wittenberge, Brandenburg, Germany, via dpa 25 December): a caller posing as a police officer asks an elderly man about his valuables and assets and tries to arrange a personal meeting to hand over cash - relatives stopped it; real police never collect money or valuables"
-  },
-  {
-   "d": "2026-12-25",
    "c": "ke",
    "t": "Safaricom (Kenya, via Newstrends, 25 December): over Christmas, fraudsters send fake M-PESA promotional links, post fake holiday accommodation listings, and call pretending to be in an emergency to get money sent."
   },
@@ -2630,6 +2620,16 @@
    "d": "2026-12-29",
    "c": "es",
    "t": "Policia Nacional (Navarra, Spain, via OKDiario 29 December): callers posing as bank staff warn of 'fraudulent transfers' on holidays when branches are closed to get passwords, security codes or card details; also door-to-door fake salespeople and online goods at excessively low prices with advance payment - hang up and call the bank's official number"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "nz",
+   "t": "NZ Police (Tauranga, via 1XX 29 December): festive-season callers or visitors pose as bank staff saying your card is compromised or expiring and ask you to leave the card and PIN in your letterbox for collection; others pose as police, bank fraud teams or telecom/internet providers ('faulty modem') to get PINs, passwords, card details, transfers or computer access - banks and police never ask this; check on 105"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "kr",
+   "t": "AhnLab (South Korea, via EDAILY 29 December): year-end texts posing as tax-settlement or tax-refund notices, parcel delivery alerts, New Year events, financial transaction alerts and mobile wedding invitations or obituaries lead to fake sites stealing accounts or install malicious apps - don't tap links in such texts"
   }
  ],
  "safePhrases": [
