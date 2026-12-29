@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-29T22:35",
+ "version": "2026-12-29T23:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1888,26 +1888,6 @@
  "recent": [
   {
    "d": "2026-12-26",
-   "c": "gr",
-   "t": "Greece (SecNews, 26 December): after a data leak at digital bank Snappi, callers who know your name and quote a real transaction, with spoofed caller ID, pose as the bank to get codes or money moved - hang up and call the bank's official number"
-  },
-  {
-   "d": "2026-12-26",
-   "c": "gr",
-   "t": "Greece (SecNews, 26 December): fake TAXISnet/myAADE messages say 'your password is expiring' ahead of the mandatory password change from 1 January 2027 and link to a fake login page - type the myAADE address yourself"
-  },
-  {
-   "d": "2026-12-26",
-   "c": "tw",
-   "t": "Taiwan (Taipei Times, 26 December): fraud rings pose as real charities (United Way of Taiwan, Zhi-Shan, Good Shepherd, Eden foundations) or use celebrity photos in one-page ads selling cheap fruit or pans, 'volunteer stipends' or prize draws, ask you to 'donate the shipping fee to support a good cause' (NT$68-1,288), then pull you into investment or romance scam groups - call 165"
-  },
-  {
-   "d": "2026-12-26",
-   "c": "jp",
-   "t": "KFC Japan (notice 23 December, via Hacked.com 26 December): after unauthorized access to up to 17.45 million app member records (names, phone numbers, birth dates, some emails, loyalty IDs), expect calls, texts and emails that know your name and membership details - KFC Japan never asks for PINs, passwords or card details by phone, text or email"
-  },
-  {
-   "d": "2026-12-26",
    "c": "bz",
    "t": "Central Bank of Belize (26 December): after online-banking disruptions and the Belize Bank cyberattack, fraudsters may send emails, texts and calls posing as banks or the regulator asking for card details, usernames, passwords or PINs - no bank or regulator will ask; hang up and call your bank directly"
   },
@@ -2635,6 +2615,26 @@
    "d": "2026-12-29",
    "c": "us",
    "t": "Giles County Sheriff's Office (Tennessee, USA, via WKSR 29 December): a 3 a.m. caller posing as a deputy asks you to come and post bond for an inmate so they won't spend the holidays in jail - the sheriff never calls asking you to post bail or bond; hang up"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "us",
+   "t": "Army and Air Force Exchange Service (via Military Times 29 December): emails using the Exchange logo say you received a free $200 e-gift card with a 'View eGift Card' button, sent via a third-party marketing service - real Exchange e-gift cards come only when bought on ShopMyExchange.com; don't click, report to customerrelations@aafes.com"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "ch",
+   "t": "BACS Swiss cybersecurity office (via providerliste.ch 29 December): emails in the name of various companies ask you to download an invoice via a link that installs password-stealing malware or opens a fake Microsoft 365 login; also fake 'executives' on Microsoft Teams asking finance staff to release payments - don't open invoice links you didn't expect"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "at",
+   "t": "Tyrol police (Reutte, Austria, via Tiroler Tageszeitung 29 December): a letter by post from a supposed 'Rechtsanwalt aus den USA' offers you half of a multi-million-euro inheritance and asks you to contact him within 14 days - advance-fee fraud; don't reply, report to police"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "ar",
+   "t": "Las Flores police (Buenos Aires province, Argentina, 29 December): callers pretend to be a relative in trouble and urgently ask for money or bank transfers - call the relative on their usual number first; never hand over money or transfer to the caller"
   }
  ],
  "safePhrases": [
