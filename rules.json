@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-30T00:35",
+ "version": "2026-12-30T01:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1887,11 +1887,6 @@
  ],
  "recent": [
   {
-   "d": "2026-12-26",
-   "c": "us",
-   "t": "Chesterfield County Sheriff's Office (South Carolina, USA, 26 December): callers using the name 'Deputy Brian Walker' claim you have outstanding tickets or warrants and demand immediate online payment to avoid arrest - law enforcement never does this; hang up"
-  },
-  {
    "d": "2026-12-27",
    "c": "ru",
    "t": "Russian Interior Ministry (via AiF, 27 December): fake notices of parking-rule fines threaten a bigger penalty if not paid at once and give payment details of a private person or an e-wallet, with no decision (postanovlenie) number - check fines only in Gosuslugi or the official 'Parkovki Rossii' app"
@@ -2635,6 +2630,11 @@
    "d": "2026-12-29",
    "c": "ca",
    "t": "Halifax Regional Municipality (Nova Scotia, Canada, via CTV News 29 December): text messages claim you have an unpaid parking ticket and push you to pay through a link - a scam; the municipality does not ask for parking ticket payment by text, don't click or pay"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "uy",
+   "t": "Antel (Uruguay state telecom, via Telenoche 29 December): WhatsApp accounts using the Antel logo and named 'Antel oficial' (one from an Argentine number) offer bill discounts or service updates or say your phone was hacked and loans are being taken in your name, then ask for codes, keys or to share your screen - Antel never asks for passwords, security codes or bank details; hang up and check with Antel directly"
   }
  ],
  "safePhrases": [
