@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-29T19:40",
+ "version": "2026-12-29T20:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1888,21 +1888,6 @@
  "recent": [
   {
    "d": "2026-12-26",
-   "c": "us",
-   "t": "PG&E (California, USA, via AOL 26 December): callers posing as Pacific Gas and Electric, sometimes with a spoofed 800 number on caller ID, threaten an immediate power shutoff and send you to pay at a store payment kiosk, by prepaid card, money transfer or barcode/QR code - hang up and check your account via pge.com or the number on your bill"
-  },
-  {
-   "d": "2026-12-26",
-   "c": "au",
-   "t": "HelloFresh (customers emailed 26 December, incl. Australia): after a breach of customer records (names, addresses, emails, phones, order details), expect texts, emails and calls posing as HelloFresh about a failed payment, a delayed box or a refund that quote your real order details, and fake payout/claim forms - don't click; check in the official app"
-  },
-  {
-   "d": "2026-12-26",
-   "c": "gb",
-   "t": "Suffolk Police (UK, 26 December): buyers of second-hand phones on Facebook Marketplace show a fake bank-transfer confirmation on their phone (the money never arrives) or pay with counterfeit cash - wait until funds are in your account before handing over the item"
-  },
-  {
-   "d": "2026-12-26",
    "c": "es",
    "t": "Guardia Civil Navarra (Spain, 26 December): SMS messages from fake 'customer service' congratulate you on winning a Christmas prize and ask you to open a link that steals personal, bank or login data - don't click; check with 062"
   },
@@ -2635,6 +2620,21 @@
    "d": "2026-12-29",
    "c": "de",
    "t": "Polizeiinspektion Emsland/Grafschaft (Spelle, Germany, 29 December): callers posing as Kriminalpolizei Osnabrueck warn of rising break-ins nearby, then a fake officer comes to 'secure' your jewellery and takes it - police never ask for cash or jewellery by phone; hang up and dial 110 yourself"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "es",
+   "t": "Policia Municipal de Estella (Navarra, Spain, via OKDiario 29 December): people knock on doors claiming to be from the town's Servicio Social de Base (social services) without an appointment, and text messages posing as official bodies ask for transfers, payments or personal and bank details - real visits are by appointment only; don't pay or click, check via official channels"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "co",
+   "t": "Policia Bolivar (Colombia, via Diario La Libertad 29 December): holiday-season fake vacation rentals on social media or posing as known booking platforms, with attractive photos and very low prices, demand an advance payment for lodgings that don't exist - verify in the Registro Nacional de Turismo, don't transfer to unknown accounts; report on 123"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "us",
+   "t": "Nicholasville Police Department (Kentucky, USA, via WKYT 29 December): callers posing as Nicholasville police officers demand payment over the phone for warrant-related and other legal fees - the police never collect fees or do business by phone; hang up"
   }
  ],
  "safePhrases": [
