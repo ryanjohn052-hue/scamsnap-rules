@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-29T13:35",
+ "version": "2026-12-29T14:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1339,7 +1339,8 @@
   "deine rückerstattung verfällt heute",
   "deine bestellung wurde gesperrt",
   "чат переносится!! нажмите на текст, чтобы перейти в новую группу!!!",
-  "download your personalised wishes"
+  "download your personalised wishes",
+  "due to potential quality and safety concerns, we are issuing a recall"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1778,7 +1779,11 @@
   "pistenlotse.eu",
   "khtiomlimited.net",
   "stillohr.de",
-  "sanftohr.de"
+  "sanftohr.de",
+  "amzrtm.com",
+  "amzkyp.com",
+  "amzpfr.com",
+  "amzrkt.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1881,16 +1886,6 @@
   "14322205289"
  ],
  "recent": [
-  {
-   "d": "2026-12-25",
-   "c": "ke",
-   "t": "Safaricom (Kenya, via Newstrends, 25 December): over Christmas, fraudsters send fake M-PESA promotional links, post fake holiday accommodation listings, and call pretending to be in an emergency to get money sent."
-  },
-  {
-   "d": "2026-12-25",
-   "c": "us",
-   "t": "BBB Wisconsin (USA, 25 December): unordered 'brushing' packages arrive at your door with a note carrying a QR code that claims to identify the sender or arrange a return - scanning it can lead to a fake site that steals personal information; don't scan it"
-  },
   {
    "d": "2026-12-25",
    "c": "es",
@@ -2630,6 +2625,16 @@
    "d": "2026-12-29",
    "c": "kr",
    "t": "AhnLab (South Korea, via EDAILY 29 December): year-end texts posing as tax-settlement or tax-refund notices, parcel delivery alerts, New Year events, financial transaction alerts and mobile wedding invitations or obituaries lead to fake sites stealing accounts or install malicious apps - don't tap links in such texts"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "de",
+   "t": "Polizeipraesidium Offenburg (Baden-Baden, Germany, 29 December): a caller posing as a bank employee says a 'Abgleich' (matching check) of your bank data is needed, asks for personal data and a 'Freigabe' (approval) - followed by debits of several tens of thousands of euros; banks never ask this by phone, hang up"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "us",
+   "t": "Amazon impersonation (via Online Threat Alerts / Settlement Insight 29 December): recorded calls or texts from the 'Amazon safety team' say an item you bought is recalled over safety concerns and send you to lookalike sites (e.g. amzrtm.com, amzkyp.com) to 'arrange a full refund' - Amazon doesn't text about recalls; check 'Your Recalls and Product Safety Alerts' in your account"
   }
  ],
  "safePhrases": [
