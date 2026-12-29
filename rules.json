@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-29T01:26",
+ "version": "2026-12-29T02:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1884,6 +1884,11 @@
   {
    "d": "2026-12-28",
    "c": "us",
+   "t": "Jay County Sheriff's Department (Indiana, USA, via WTHR 28 December): letters with an IU Hospital letterhead offer 'a free medical alert device' and ask you to call a number, where the caller tries to get personal information including bank account numbers - banks and medical providers never ask for this by phone"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "us",
    "t": "Beaufort County Sheriff's Office (North Carolina, USA, 28 December): callers posing as law enforcement say you missed jury duty and must pay immediately, claim a 'third-party agency' handles the fine, ask for 'signature verification' and use police jargon like '10-4' - the sheriff never asks for money by phone; hang up and call the office directly"
   },
   {
@@ -2625,11 +2630,6 @@
    "d": "2026-12-24",
    "c": "ru",
    "t": "Russia (Association of Lawyers via RIA Novosti, 24 December): messages posing as company managers ask staff to send money for the New Year corporate party; fake venue-rental sites and invoices take hall prepayments, fake event contractors send malware files, and fake toastmasters or singers take prepayment and vanish - confirm any money request with the manager in person"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "sn",
-   "t": "Senegal National Police (24 December): holiday mobile-money scams - fake operator customer-service agents, messages promising fictitious winnings, fake transfer proofs (screenshots or SMS) followed by demands to 'refund' the money, and links or apps that steal secret codes - never share codes; report to 17 or 800 00 17 00"
   }
  ],
  "safePhrases": [
