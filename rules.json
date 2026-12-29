@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-29T11:35",
+ "version": "2026-12-29T12:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1883,26 +1883,6 @@
  "recent": [
   {
    "d": "2026-12-25",
-   "c": "my",
-   "t": "Johor police (Malaysia, via Malay Mail, 25 December): a caller posing as a police officer tells a retiree he is linked to a money-laundering case, says to keep it secret, and gets him to hand over his ATM card, cash and transfers to a 'designated account' for a National Audit Department probe (RM494,000 lost) - police never ask for cards or transfers"
-  },
-  {
-   "d": "2026-12-25",
-   "c": "ru",
-   "t": "Russia (RTU MIREA lecturer via Life.ru/News.ru, 25 December): phishing links disguised as New Year greeting cards, and fake sites and bots offering free AI-generated New Year cards, lead to phishing forms that take over accounts, steal bank card details or sign you up for paid subscriptions - use only official apps and check with the sender"
-  },
-  {
-   "d": "2026-12-25",
-   "c": "pk",
-   "t": "Islamabad Traffic Police (Pakistan, 25 December): fake SMS and WhatsApp messages falsely using the name of e-traffic challans carry links that steal personal and bank data - don't click; check challans only on the official ITP channels"
-  },
-  {
-   "d": "2026-12-25",
-   "c": "cn",
-   "t": "China Ministry of Human Resources and Social Security (25 December): people posing as ministry staff promote fake pension apps (e.g. 'Fuwanjia') promising high pension payouts and collect activation or processing fees - pensions are paid only into social security bank accounts, never via apps, and no upfront fees are required"
-  },
-  {
-   "d": "2026-12-25",
    "c": "world",
    "t": "Spain INCIBE / Catalan cybersecurity agency (via GameStar, 25 December): criminals secretly get into WhatsApp chats, mostly on older iPhones (before iOS 18, some iOS 26 before 26.7), continue existing conversations with the owner's contacts and soon ask for money under time pressure - the owner never sees these messages; confirm by phone before sending money"
   },
@@ -2630,6 +2610,26 @@
    "d": "2026-12-29",
    "c": "in",
    "t": "Goa Police cybercrime unit (India, via Feedzop 29 December): Instagram ads and WhatsApp messages sell discounted New Year's Eve concert tickets and passes paid by UPI, then demand extra 'refundable' convenience or booking fees - tickets never arrive; buy only from official sellers, report on 1930"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "de",
+   "t": "Polizeipraesidium Pforzheim (Keltern, Germany, 29 December): a caller posing as the bank's 'Sicherheitsbeauftragter' (security officer) reports unusual debits on your account, gets you to give him access to online banking and then makes several transfers - banks never ask for access by phone; hang up and call your bank yourself"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "ru",
+   "t": "Financial University expert (Russia, via NEWS.ru 29 December): scammers create fake parent chats copying a real class chat's name and members, pose as the class teacher and launch 'urgent, by end of day' collections for New Year gifts or decorations - confirm with the teacher directly and check the payment details before paying"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "ph",
+   "t": "PhilHealth (Philippines, 29 December): text messages offer a '2026 Medical Assistance Program' with a link asking for personal data and OTPs - no such program exists; don't click, report to the PhilHealth Corporate Action Center"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "es",
+   "t": "Policia Nacional (Navarra, Spain, via OKDiario 29 December): callers posing as bank staff warn of 'fraudulent transfers' on holidays when branches are closed to get passwords, security codes or card details; also door-to-door fake salespeople and online goods at excessively low prices with advance payment - hang up and call the bank's official number"
   }
  ],
  "safePhrases": [
