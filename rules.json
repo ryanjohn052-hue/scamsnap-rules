@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-29T08:35",
+ "version": "2026-12-29T09:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1883,6 +1883,21 @@
  "recent": [
   {
    "d": "2026-12-29",
+   "c": "kz",
+   "t": "Kazakhstan Interior Ministry (via Zakon.kz 29 December): before New Year, fake sellers and copycat shops of well-known marketplaces post listings for goods that don't exist, send fake payment links, push full prepayment and ask for SMS codes, CVV, PINs or banking-app passwords - call your bank to block the card and police on 102"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "ee",
+   "t": "Estonian police (via Postimees 29 December): callers posing as Swedbank security staff get victims to install a remote-access app and hand their bank card to a courier; on Discord a fake 'crypto trader' offers automated trading on BloFin and says the account must be 'linked to a crypto wallet', then drains it"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "ru",
+   "t": "Russia (security experts via Izvestia/RT 29 December): after the holidays, fake gym subscriptions, 'fitness marathons' of well-known trainers, AI workout apps sent as files in chats and deepfake doctors or celebrities selling weight-loss products steal money and data - check the site before paying and never install apps from chat files"
+  },
+  {
+   "d": "2026-12-29",
    "c": "us",
    "t": "Odessa Police Department (Texas, USA, via KOSA 28 December): callers claiming to be police, a bank or a credit card company say you have a warrant or an account problem and demand money or a payment - police never call asking for money; hang up and contact the agency directly"
   },
@@ -2615,21 +2630,6 @@
    "d": "2026-12-25",
    "c": "us",
    "t": "Washington County Sheriff's Office (Texas, USA, via KWHI 25 December): callers posing as the Sheriff's Office say you missed a court date or jury duty and demand payment by phone, gift cards or money transfer to 'settle the warrant' - the office never does this; hang up and block the number"
-  },
-  {
-   "d": "2026-12-25",
-   "c": "us",
-   "t": "TDECU credit union (Houston, USA, via KPRC 25 December): callers posing as your bank say suspicious charges were detected and tell you to move your money to another account 'for protection' - that account is the criminal's; hang up and call the number on your card"
-  },
-  {
-   "d": "2026-12-25",
-   "c": "us",
-   "t": "Bank of America (USA, via Korea Daily 25 December): 'double dip' scams target people who were already defrauded - callers or messages pose as trusted entities offering to recover lost funds, then take more money; no one legitimate charges to recover scam losses"
-  },
-  {
-   "d": "2026-12-25",
-   "c": "us",
-   "t": "Lookalike domain fedexyfw.com (reported 25 December, registered 20 December, not run by FedEx): fake 'package on hold - update your address' delivery texts and emails can lead to such sites to steal card or personal details - track parcels only on fedex.com"
   }
  ],
  "safePhrases": [
