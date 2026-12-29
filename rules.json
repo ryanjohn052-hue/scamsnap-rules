@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-29T03:35",
+ "version": "2026-12-29T04:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1884,6 +1884,11 @@
   {
    "d": "2026-12-28",
    "c": "us",
+   "t": "Fort Bend County Sheriff's Office (Texas, USA, via KPRC 28 December): after a relative is arrested, callers who know real arrest details from public records demand money for bail or bond, or upfront payments for ankle monitors, sometimes from spoofed official numbers - verify directly with the jail, court or bail bond company"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "us",
    "t": "Ross Township Police (Pennsylvania, USA, via WPXI 28 December): an unknown sender makes an unsolicited deposit by Zelle, Venmo or Apple Pay, then asks you to send the money back or forward it to someone else, often citing personal details found online - don't respond; block the sender and tell your bank"
   },
   {
@@ -2625,11 +2630,6 @@
    "d": "2026-12-24",
    "c": "de",
    "t": "Verbraucherzentrale Phishing-Radar (Germany, 23-24 December): emails posing as Volksbank / Volksbanken Raiffeisenbanken ask you to complete an 'AGB-Aktualisierung' (terms update) that takes 'ca. 2 Minuten' with 'TAN nicht erforderlich', linking to a fake login page that steals banking credentials - banks never ask this by email link"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "ru",
-   "t": "Russian Interior Ministry cyber police (via Rambler, 24 December): social-media and messenger ads posing as public organisations offering to find soldiers missing in action ask relatives for the soldier's personal and unit data, then claim he is alive but wounded or detained and demand a large payment, showing fake official letters - contact only the Defence Ministry"
   }
  ],
  "safePhrases": [
