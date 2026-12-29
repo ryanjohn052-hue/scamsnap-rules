@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-29T23:35",
+ "version": "2026-12-30T00:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1888,11 +1888,6 @@
  "recent": [
   {
    "d": "2026-12-26",
-   "c": "bz",
-   "t": "Central Bank of Belize (26 December): after online-banking disruptions and the Belize Bank cyberattack, fraudsters may send emails, texts and calls posing as banks or the regulator asking for card details, usernames, passwords or PINs - no bank or regulator will ask; hang up and call your bank directly"
-  },
-  {
-   "d": "2026-12-26",
    "c": "us",
    "t": "Chesterfield County Sheriff's Office (South Carolina, USA, 26 December): callers using the name 'Deputy Brian Walker' claim you have outstanding tickets or warrants and demand immediate online payment to avoid arrest - law enforcement never does this; hang up"
   },
@@ -2635,6 +2630,11 @@
    "d": "2026-12-29",
    "c": "ar",
    "t": "Las Flores police (Buenos Aires province, Argentina, 29 December): callers pretend to be a relative in trouble and urgently ask for money or bank transfers - call the relative on their usual number first; never hand over money or transfer to the caller"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "ca",
+   "t": "Halifax Regional Municipality (Nova Scotia, Canada, via CTV News 29 December): text messages claim you have an unpaid parking ticket and push you to pay through a link - a scam; the municipality does not ask for parking ticket payment by text, don't click or pay"
   }
  ],
  "safePhrases": [
