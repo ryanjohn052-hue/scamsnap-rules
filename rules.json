@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-29T21:30",
+ "version": "2026-12-29T22:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1888,21 +1888,6 @@
  "recent": [
   {
    "d": "2026-12-26",
-   "c": "ua",
-   "t": "Ukraine Centre for Countering Disinformation (via LB.ua, 26 December): scammers use AI deepfakes to copy relatives' voices and faces even in live video calls, join residents' group chats via hacked accounts and exploit power cuts, benefit payments and army fundraising to ask for urgent money - end the call and ring back on the person's usual mobile number"
-  },
-  {
-   "d": "2026-12-26",
-   "c": "us",
-   "t": "Otter Tail County Sheriff's Office (Minnesota, USA, 26 December): callers posing as county jail staff ask for bail money to release a relative and try to get bank account, credit card and Social Security numbers - real jail staff never call asking for bail money; hang up and call the sheriff's office directly"
-  },
-  {
-   "d": "2026-12-26",
-   "c": "at",
-   "t": "Austria (5min.at, 26 December; Bundeskriminalamt warning): emails posing as the Carinthia state police directorate (Landespolizeidirektion) summon you to a court hearing for 'digital pimping', threaten arrest within 48 hours, carry a PDF attachment that may hold malware and lead to money demands - police never send such emails; don't open or reply"
-  },
-  {
-   "d": "2026-12-26",
    "c": "gr",
    "t": "Greece (SecNews, 26 December): after a data leak at digital bank Snappi, callers who know your name and quote a real transaction, with spoofed caller ID, pose as the bank to get codes or money moved - hang up and call the bank's official number"
   },
@@ -2635,6 +2620,21 @@
    "d": "2026-12-29",
    "c": "world",
    "t": "Kaspersky (via AiF 29 December): phishing sites copying well-known streaming services promise free viewing of the new Harry Potter series or 'Avengers: Doomsday', then ask for your phone number and a confirmation code (which hijacks your messenger account) or a bank card (leading to costly recurring subscriptions) - found in English, Spanish, Portuguese, Arabic and Thai"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "sa",
+   "t": "Saudi Consulate General in Houston (USA, via Al Yaum/25h 29 December): callers spoof the consulate's official phone number on caller ID to defraud Saudi citizens - don't respond or transfer any money; verify only through the consulate's official channels"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "at",
+   "t": "konfipay payment platform (cisbox GmbH; used by banks in Austria, Germany, Switzerland, Liechtenstein, via Heute 29 December): data including personal data was stolen in a breach from 17 December - expect follow-up fraud; check your transactions, change reused passwords and never give out passwords, TANs or keys"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "us",
+   "t": "Giles County Sheriff's Office (Tennessee, USA, via WKSR 29 December): a 3 a.m. caller posing as a deputy asks you to come and post bond for an inmate so they won't spend the holidays in jail - the sheriff never calls asking you to post bail or bond; hang up"
   }
  ],
  "safePhrases": [
