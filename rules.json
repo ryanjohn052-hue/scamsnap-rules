@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-29T20:40",
+ "version": "2026-12-29T21:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1888,26 +1888,6 @@
  "recent": [
   {
    "d": "2026-12-26",
-   "c": "es",
-   "t": "Guardia Civil Navarra (Spain, 26 December): SMS messages from fake 'customer service' congratulate you on winning a Christmas prize and ask you to open a link that steals personal, bank or login data - don't click; check with 062"
-  },
-  {
-   "d": "2026-12-26",
-   "c": "us",
-   "t": "FBI San Diego (USA, 26 December): holiday-season lookalike websites of retailers and delivery services, fake promotions and gift-card offers, and fraudulent charities take payment for goods that never arrive or fake donations - verify the seller or charity before you buy or donate and report to ic3.gov"
-  },
-  {
-   "d": "2026-12-26",
-   "c": "de",
-   "t": "Hesse police, Alsfeld station (Germany, 26 December): callers posing as bank staff ('Bankmitarbeiter') tell elderly people their EC/debit cards must be collected, then a courier at the door takes the card and PIN and empties the account (19,000 euros lost) - banks never collect cards at the door; never give out PIN or TAN, block the card and call police"
-  },
-  {
-   "d": "2026-12-26",
-   "c": "za",
-   "t": "Standard Bank (South Africa, via BusinessTech 26 December): calls spoofing the bank's real numbers ask for OTPs, passwords or PINs; branded phishing links and QR codes, fake SARS/police/traffic-fine 'suspended licence' notices, fake fraud alerts and parcel 'release fee' messages, AI-cloned voices of bank staff - the bank never asks for OTPs or PINs"
-  },
-  {
-   "d": "2026-12-26",
    "c": "ua",
    "t": "Ukraine Centre for Countering Disinformation (via LB.ua, 26 December): scammers use AI deepfakes to copy relatives' voices and faces even in live video calls, join residents' group chats via hacked accounts and exploit power cuts, benefit payments and army fundraising to ask for urgent money - end the call and ring back on the person's usual mobile number"
   },
@@ -2635,6 +2615,26 @@
    "d": "2026-12-29",
    "c": "us",
    "t": "Nicholasville Police Department (Kentucky, USA, via WKYT 29 December): callers posing as Nicholasville police officers demand payment over the phone for warrant-related and other legal fees - the police never collect fees or do business by phone; hang up"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "ua",
+   "t": "State Tax Service of Ukraine (via LB.ua 29 December): mass emails from non-official addresses say you owe tax and ask you to click a link 'to check', or carry .pdf/.zip/.rar/.exe/.scr attachments that install remote-access malware - real tax emails come only from @tax.gov.ua; don't open attachments"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "md",
+   "t": "Moldova General Police Inspectorate (via NewsMaker 29 December): scam calls spoof the emergency number 112 on caller ID to get personal and bank details (one victim lost 250,000 lei) - 112 never calls citizens; hang up and report to police"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "ar",
+   "t": "Santa Cruz Police Cybercrime unit (Rio Gallegos, Argentina, via La Opinion Austral 29 December): callers simulating calls from abroad tell a retiree a shipment is held and must be paid to be released, leading to several bank transfers - distrust unknown contacts that claim to be from abroad; never pay to release a parcel"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "world",
+   "t": "Kaspersky (via AiF 29 December): phishing sites copying well-known streaming services promise free viewing of the new Harry Potter series or 'Avengers: Doomsday', then ask for your phone number and a confirmation code (which hijacks your messenger account) or a bank card (leading to costly recurring subscriptions) - found in English, Spanish, Portuguese, Arabic and Thai"
   }
  ],
  "safePhrases": [
