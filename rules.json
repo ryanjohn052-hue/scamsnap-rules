@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-29T02:35",
+ "version": "2026-12-29T03:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1884,6 +1884,11 @@
   {
    "d": "2026-12-28",
    "c": "us",
+   "t": "Ross Township Police (Pennsylvania, USA, via WPXI 28 December): an unknown sender makes an unsolicited deposit by Zelle, Venmo or Apple Pay, then asks you to send the money back or forward it to someone else, often citing personal details found online - don't respond; block the sender and tell your bank"
+  },
+  {
+   "d": "2026-12-28",
+   "c": "us",
    "t": "Jay County Sheriff's Department (Indiana, USA, via WTHR 28 December): letters with an IU Hospital letterhead offer 'a free medical alert device' and ask you to call a number, where the caller tries to get personal information including bank account numbers - banks and medical providers never ask for this by phone"
   },
   {
@@ -2625,11 +2630,6 @@
    "d": "2026-12-24",
    "c": "ru",
    "t": "Russian Interior Ministry cyber police (via Rambler, 24 December): social-media and messenger ads posing as public organisations offering to find soldiers missing in action ask relatives for the soldier's personal and unit data, then claim he is alive but wounded or detained and demand a large payment, showing fake official letters - contact only the Defence Ministry"
-  },
-  {
-   "d": "2026-12-24",
-   "c": "ru",
-   "t": "Russia (Association of Lawyers via RIA Novosti, 24 December): messages posing as company managers ask staff to send money for the New Year corporate party; fake venue-rental sites and invoices take hall prepayments, fake event contractors send malware files, and fake toastmasters or singers take prepayment and vanish - confirm any money request with the manager in person"
   }
  ],
  "safePhrases": [
