@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-29T14:30",
+ "version": "2026-12-29T15:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1887,21 +1887,6 @@
  ],
  "recent": [
   {
-   "d": "2026-12-25",
-   "c": "es",
-   "t": "Iberia (Spain, via Euronews 25 December): after a breach of its lost-luggage system exposed names, emails, phones, ticket numbers, routes and bag-delivery addresses, expect phishing emails and messages posing as Iberia about your baggage or flight that cite real booking details - verify the sender and use only the official Iberia app or site"
-  },
-  {
-   "d": "2026-12-25",
-   "c": "us",
-   "t": "Washington County Sheriff's Office (Texas, USA, via KWHI 25 December): callers posing as the Sheriff's Office say you missed a court date or jury duty and demand payment by phone, gift cards or money transfer to 'settle the warrant' - the office never does this; hang up and block the number"
-  },
-  {
-   "d": "2026-12-26",
-   "c": "kz",
-   "t": "Kazakhstan General Prosecutor's Office (via NewTimes.kz, 26 December): callers posing as prosecutors say suspicious financial operations or loans were made in your name, ask for SMS codes and push you to transfer money to a 'safe account' (5.4 million tenge lost in Semey) - prosecutors never ask for codes or transfers"
-  },
-  {
    "d": "2026-12-26",
    "c": "kz",
    "t": "Kazakhstan General Prosecutor's Office (via NewTimes.kz, 26 December): New Year postcards with links to fake sites steal personal and bank data, and fake 'online services' offering to check whether a relative is registered on dating sites harvest data and take over accounts - don't open such links"
@@ -2635,6 +2620,21 @@
    "d": "2026-12-29",
    "c": "us",
    "t": "Amazon impersonation (via Online Threat Alerts / Settlement Insight 29 December): recorded calls or texts from the 'Amazon safety team' say an item you bought is recalled over safety concerns and send you to lookalike sites (e.g. amzrtm.com, amzkyp.com) to 'arrange a full refund' - Amazon doesn't text about recalls; check 'Your Recalls and Product Safety Alerts' in your account"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "de",
+   "t": "Polizeipraesidium Rheinpfalz (Speyer, Frankenthal, Neustadt, Germany, 29 December): a wave of calls from fake police officers (nine reports in one day), sometimes showing 110 on caller ID - police never call from 110 and never ask about money or valuables; hang up and dial 110 yourself"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "de",
+   "t": "Polizeipraesidium Westpfalz (Kaiserslautern district, Germany, 29 December): a fake customer-service phone number for an electronics retailer found online; the 'staff' ask for remote access to your computer and then make purchases with your payment service - get support numbers only from the retailer's official site, never allow remote access"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "at",
+   "t": "Arbeiterkammer Wien (Austria, 29 December): criminals use customer data stolen in company hacks to place fake orders in your name, then invoices, reminders and debt-collection letters follow; also convincing phishing emails, SMS and WhatsApp messages seeming to come from accommodation you booked, linking to fake sites - check with the company directly and don't pay unknown invoices"
   }
  ],
  "safePhrases": [
