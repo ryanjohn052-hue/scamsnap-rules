@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-29T15:30",
+ "version": "2026-12-29T16:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1888,21 +1888,6 @@
  "recent": [
   {
    "d": "2026-12-26",
-   "c": "kz",
-   "t": "Kazakhstan General Prosecutor's Office (via NewTimes.kz, 26 December): New Year postcards with links to fake sites steal personal and bank data, and fake 'online services' offering to check whether a relative is registered on dating sites harvest data and take over accounts - don't open such links"
-  },
-  {
-   "d": "2026-12-26",
-   "c": "ru",
-   "t": "Russian Interior Ministry (via Teleport2001, 26 December): phishing mobile apps disguised as games, photo editors, 'video hosting access' tools or virtual hairstyle try-on apps gain access to online-banking apps and steal money - install apps only from official stores and check the developer"
-  },
-  {
-   "d": "2026-12-26",
-   "c": "ru",
-   "t": "Russian Interior Ministry cybercrime unit (via M24, 26 December): fake Secret Santa sites and Telegram bots invite you to an anonymous gift exchange, collect personal data in a form, charge an 'organizational fee' and have you send a gift - you get nothing back and your data is reused for malware and scams"
-  },
-  {
-   "d": "2026-12-26",
    "c": "kr",
    "t": "South Korea (Korea Herald, 26 December): online ads aimed at international students in need of quick cash offer money for 'temporary use' of a Korean bank account, for registering phone lines or handing over SIM cards - they are used for fraud and gambling; lending them is a crime that can lead to deportation"
   },
@@ -2635,6 +2620,21 @@
    "d": "2026-12-29",
    "c": "at",
    "t": "Arbeiterkammer Wien (Austria, 29 December): criminals use customer data stolen in company hacks to place fake orders in your name, then invoices, reminders and debt-collection letters follow; also convincing phishing emails, SMS and WhatsApp messages seeming to come from accommodation you booked, linking to fake sites - check with the company directly and don't pay unknown invoices"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "de",
+   "t": "Dortmund police (Germany, 29 December): callers posing as police and then a fake bank employee say burglaries nearby make your valuables unsafe and tell you to empty your bank safe-deposit box and hand the cash or valuables to a 'Mitarbeiter' near a police station; calls come from Austrian (0043) numbers - police never collect valuables; hang up and call 110"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "kg",
+   "t": "Kyrgyzstan Interior Ministry (via Open.kg 29 December): before New Year, messages with links disguised as prize draws, gifts and special offers aim to steal personal data and money - don't click, don't trust easy winnings, never share SMS codes or passwords"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "ru",
+   "t": "Roskachestvo Center for Digital Expertise (Russia, via Lenta.ru/Gazeta 29 December): ads in big Telegram channels for fake New Year lotteries lead to bots copying a known service that ask for your phone number and then the Telegram login code 'to check the result' - this hands over your account; never share Telegram codes"
   }
  ],
  "safePhrases": [
