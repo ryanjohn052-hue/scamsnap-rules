@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-30T01:35",
+ "version": "2026-12-30T02:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1888,21 +1888,6 @@
  "recent": [
   {
    "d": "2026-12-27",
-   "c": "ru",
-   "t": "Russian Interior Ministry (via AiF, 27 December): fake notices of parking-rule fines threaten a bigger penalty if not paid at once and give payment details of a private person or an e-wallet, with no decision (postanovlenie) number - check fines only in Gosuslugi or the official 'Parkovki Rossii' app"
-  },
-  {
-   "d": "2026-12-27",
-   "c": "ru",
-   "t": "Russian Social Fund SFR (Novosibirsk, via MK 27 December): messages posing as SFR staff cite a 'technical update' of the pension-rights statement service and ask you to follow a link to 'clarify your work record' or 'correct your data' on a fake site - get statements only via Gosuslugi or the SFR office"
-  },
-  {
-   "d": "2026-12-27",
-   "c": "nz",
-   "t": "Bunnings NZ (customers emailed, via B2B News 27 December): after a breach of about 70,000 customer and supplier records (names, addresses, emails, phones, order details from bunnings.co.nz, the trade site and PowerPass app), expect emails, texts and calls posing as Bunnings with fake order updates or parcel redirection that quote your real details - don't click; check orders on the official site or app"
-  },
-  {
-   "d": "2026-12-27",
    "c": "au",
    "t": "Booking.com fake listing (Australia, via ABC News 27 December): a real property listed by fake 'hosts' with good photos and reviews asks for payment by direct bank transfer instead of card, sends a fake message saying Booking.com confirmed the transfer is legitimate and a fake payment confirmation - pay only inside the platform, never by bank transfer"
   },
@@ -2635,6 +2620,21 @@
    "d": "2026-12-29",
    "c": "uy",
    "t": "Antel (Uruguay state telecom, via Telenoche 29 December): WhatsApp accounts using the Antel logo and named 'Antel oficial' (one from an Argentine number) offer bill discounts or service updates or say your phone was hacked and loans are being taken in your name, then ask for codes, keys or to share your screen - Antel never asks for passwords, security codes or bank details; hang up and check with Antel directly"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "world",
+   "t": "GoPlus Security (via TheStreet 29 December): fake recruiters, journalists or investors on X and Telegram share a real Google Docs link plus an 'access key'; entering it shows a fake error telling you to install an update or run a command, which installs malware stealing crypto wallets and passwords or giving remote access - never run commands or installs a document asks for"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "us",
+   "t": "Virgin Voyages / Princess Cruises (via Cruise Hive 29 December): emails with real logos and booking details claim 'payment failed' or 'balance due', a changed booking needing more payment, or a refund needing card or bank details, and threaten cancellation within the hour - check only in your official cruise account or by calling the line yourself"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "us",
+   "t": "Iowa Insurance Division (via WHO Radio 29 December): fake pop-ups on phones or computers claiming to come from a trusted source accuse you of illegal activity and demand immediate action; callers then pose as tech support, police or federal agents to get financial information - don't click such pop-ups or call numbers in them"
   }
  ],
  "safePhrases": [
