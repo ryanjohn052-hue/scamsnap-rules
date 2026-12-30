@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-30T05:40",
+ "version": "2026-12-30T06:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1340,7 +1340,8 @@
   "deine bestellung wurde gesperrt",
   "чат переносится!! нажмите на текст, чтобы перейти в новую группу!!!",
   "download your personalised wishes",
-  "due to potential quality and safety concerns, we are issuing a recall"
+  "due to potential quality and safety concerns, we are issuing a recall",
+  "ранее оформленный заказ подорожал и для получения товара необходимо внести дополнительный платеж"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1887,21 +1888,6 @@
   "14322205289"
  ],
  "recent": [
-  {
-   "d": "2026-12-27",
-   "c": "ru",
-   "t": "Russian Interior Ministry cybercrime unit UBK (via RIA Novosti 27 December): emails from a fake 'Social-Labor Service' about changes to how salaries, bonuses and allowances are paid ask you to open a password-protected archive; it shows a PDF while installing Winimbus malware that steals files and company access - don't open such archives; check with HR directly"
-  },
-  {
-   "d": "2026-12-27",
-   "c": "ru",
-   "t": "Russian Defence Ministry (26 December, via Vesti Voronezh 27 December): interactive New Year greeting-card links, even from friends' hacked accounts, lead to phishing sites that ask for passwords, SMS codes or bank details - never enter them on pages opened from holiday mailings"
-  },
-  {
-   "d": "2026-12-27",
-   "c": "kz",
-   "t": "Kazakhstan Prosecutor General's Office (via nv.kz 27 December): callers posing as prosecutors say loans or suspicious transactions were taken out in your name, ask for SMS codes and to move money to a 'safe account'; also New Year card links to phishing sites and fake 'check if your relative is on dating sites' services - prosecutors never ask for codes"
-  },
   {
    "d": "2026-12-27",
    "c": "ru",
@@ -2636,6 +2622,21 @@
    "d": "2026-12-29",
    "c": "it",
    "t": "Bergamo authorities (Italy, via Bergamonews 29 December): callers say they found your documents and you must come to a municipal office, or that a relative had an accident and you must go to the hospital - a ploy to get you out of the house for burglary; verify first, call local police, warn elderly relatives"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "ru",
+   "t": "Narodny Front 'Mosholovka' platform (Russia, via RIA Novosti 30 December): fake notices in the name of online stores, marketplaces or delivery services say your order became more expensive due to a new 'technological fee' and ask for an extra payment via a link or a transfer to a personal card - check the price only in the official app or site"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "in",
+   "t": "Cyberabad/Telangana police (India, via ANI 30 December): a fake 'HR representative of IndiGo Airlines' offers cabin crew and air hostess jobs to young people and collects UPI payments for 'registration, admission, gate pass, dress code, hostel accommodation' fees - airlines never charge for jobs; report on 1930 or cybercrime.gov.in"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "de",
+   "t": "ELSTER / Online-Finanzamt (Germany, via Netz Trends 29 December): phishing emails citing the Bundesfinanzministerium promise a tax refund of 3.215,20 Euro and ask you to confirm your bank details via a 'Zur Bestätigung' button, saying it takes 'nur einen Moment' - the tax office never asks for bank details by email link; log in to ELSTER yourself"
   }
  ],
  "safePhrases": [
