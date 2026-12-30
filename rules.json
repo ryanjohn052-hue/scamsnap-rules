@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-30T20:35",
+ "version": "2026-12-30T21:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1893,16 +1893,6 @@
  "recent": [
   {
    "d": "2026-12-28",
-   "c": "de",
-   "t": "Sigmaringen police (Baden-Wuerttemberg, Germany, 28 December): a social-media contact posing as a Ukrainian soldier asks you to store 'gold he found' in Germany, then keeps demanding 'fees' sent to foreign accounts - a 60-year-old lost about 150,000 euros over three years; never pay fees to online contacts"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "ar",
-   "t": "Municipality of Formosa (Argentina, 28 December): a fake WhatsApp account using the municipality's name offers a 'provincial and national subsidy' and asks residents to transfer money or share personal data and codes - the number +54 9 11 3061-2783 is fake; block and report it"
-  },
-  {
-   "d": "2026-12-28",
    "c": "in",
    "t": "Telangana cybercrime officials (India, via Telangana Today 28 December): New Year 2027 scams - fake party passes and celebrity/DJ event tickets sold for advance UPI payment, fake event-booking and cheap hotel/resort sites stealing card details and OTPs, fake 'booking confirmation' or refund QR codes that authorise payments, lucky-draw 'processing charges' and malicious greeting-card APK files - book only on verified platforms; report on 1930"
   },
@@ -2640,6 +2630,16 @@
    "d": "2026-12-30",
    "c": "us",
    "t": "Lady Lake police (Florida, USA, via WFTV 30 December): a 2 a.m. caller claiming to be from 'EMU Group' used a real arrest record of a relative to demand bond, towing, ankle-monitor and diversion fees via a payment app - knowing arrest details doesn't make a caller legitimate; call the jail or court on a number you find yourself"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "de",
+   "t": "Viersen district police (Nettetal, Germany, via Antenne NRW 30 December): callers posing as police say a neighbour was burgled and you are next on the gang list, then tell you to leave valuables outside the front door or hand them to an officer who will collect them - police never collect valuables at home; just hang up and call 110"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "us",
+   "t": "Dickinson County Sheriff's Office (Kansas, USA, via KCLY 30 December): callers claiming to be from the sheriff's office say you missed jury duty and ask for payment or personal details - the office never asks for payment by phone; hang up and verify with the District Court Clerk's Office"
   }
  ],
  "safePhrases": [
