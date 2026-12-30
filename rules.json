@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-30T23:30",
+ "version": "2026-12-31T01:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1342,7 +1342,8 @@
   "download your personalised wishes",
   "due to potential quality and safety concerns, we are issuing a recall",
   "ранее оформленный заказ подорожал и для получения товара необходимо внести дополнительный платеж",
-  "שמך מופיע בתיק חקירה"
+  "שמך מופיע בתיק חקירה",
+  "ihre umsatzsteuerkonforme rechnung für die kürzlich erbrachten leistungen in deutschland wurde erstellt"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1891,31 +1892,6 @@
   "14322205289"
  ],
  "recent": [
-  {
-   "d": "2026-12-28",
-   "c": "mx",
-   "t": "Chihuahua Municipal Cyber Police (Mexico, via El Tiempo 28 December): callers posing as bank staff tell older adults about unrecognised charges or risks to their accounts to take their money (losses up to 800,000 pesos); thieves at ATMs trick users into giving up cards and PINs - hang up and call your bank yourself"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "ru",
-   "t": "Russia (expert via 360.ru / RT 28 December): before New Year, fake ads in building chats and marketplaces sell red caviar at 'from the manufacturer' prices, take prepayment and stop answering, or send links - buy only from verified sellers"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "de",
-   "t": "Polizeipraesidium Nordhessen (Niestetal near Kassel, Germany, 28 December): a landline caller posing as police says there is a string of break-ins nearby and police are running 'security checks', then a fake plainclothes policewoman collects the senior's bank card and PIN at the door and empties the account - police never collect cards, cash or valuables at homes"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "at",
-   "t": "Landespolizeidirektion Steiermark (Liezen district, Austria, 28 December): callers posing as 'Polizeidirektion Liezen' or 'Polizeiinspektion Rottenmann' warn of an imminent burglary by a criminal gang or say your address is in a burglar's notebook, and tell you to put cash and valuables in a bag outside your front door 'to be returned next morning' - police never do this; hang up and call 133"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "cy",
-   "t": "Cyprus Police (via Cyprus Inform, 28 December): callers claiming to represent a company or organisation use a pretext or real matters about you to win trust, then get you to install a remote-access app and ask for passwords, one-time codes and card details, taking over your banking app - no legitimate bank or organisation needs remote control of your device"
-  },
   {
    "d": "2026-12-28",
    "c": "us",
@@ -2640,6 +2616,31 @@
    "d": "2026-12-30",
    "c": "de",
    "t": "Hof police (Upper Franconia, Germany, via inFranken 30 December): a website offering a paid side job (product tests, app tasks) moves you to Telegram and asks you to upload a photo and ID data; the data is then used to open bank accounts in your name - never upload ID copies or selfies for online job offers"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "gr",
+   "t": "Nea Attiki Odos and Greek police (Greece, via ProtoThema 30 December): SMS and emails about an unpaid motorway toll (a bogus EUR 2 fine), traffic fine or road tax carry a payment link that steals card details - the operator never asks e-PASS subscribers to pay via links; report to Cybercrime 11188"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "be",
+   "t": "KBC bank (Belgium, via 7sur7 30 December): emails in KBC's name pressure you to act fast, then fake staff ask you to move money to a 'vault account' or to 'cancel a card request' by giving codes from the KBC card reader or itsme - KBC never asks for secret codes"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "za",
+   "t": "South African banks (via BusinessTech 30 December): an SMS or email about a traffic fine, FICA update or courier delivery captures your details, then a fake bank official calls and pushes you to approve a transaction to 'stop or reverse fraud' - never approve app prompts for a caller; call your bank yourself"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "ky",
+   "t": "Royal Cayman Islands Police (via Radio Cayman 30 December): fake social media accounts impersonating a popular YouTube creator offer an investment opportunity and move you to WhatsApp, promising your money back with profit and interest - it is fraud; don't send money"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "de",
+   "t": "Spree Cloud Services (Germany, via Mimikama 30 December): fake invoice email from 'Kundenservice Rechnung' says a VAT-compliant invoice was created, with a 'Beigefuegte PDF-Rechnung ansehen' button that downloads a ZIP file (malware) - don't open attachments from unexpected invoices"
   }
  ],
  "safePhrases": [
