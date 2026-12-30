@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-30T03:35",
+ "version": "2026-12-30T04:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1889,21 +1889,6 @@
  "recent": [
   {
    "d": "2026-12-27",
-   "c": "fj",
-   "t": "Fiji Government (via Fiji Sun, 27 December): a fake application form on social media promises $12,000 in government financial assistance with official-looking logos and stamps, and asks for ID documents, bank or M-PAiSA details, PINs/OTPs or a processing fee - official schemes are announced only on fiji.gov.fj and verified government pages"
-  },
-  {
-   "d": "2026-12-27",
-   "c": "ng",
-   "t": "NNPC Limited (Nigeria, notice 24 December, via OkayNews 27 December): fake recruitment adverts in the oil company's name ask jobseekers for personal details or application fees - NNPC is not advertising vacancies, charges no fees and recruits only via careers.nnpcgroup.com"
-  },
-  {
-   "d": "2026-12-27",
-   "c": "ru",
-   "t": "Russia (RIA Novosti, 27 December): before New Year, fake 'wishlist' links ask for your phone number and SMS code as a 'robot check'; callers posing as couriers or 'secret surprise' organizers demand an SMS code to deliver a gift; fake big retailers offer 'unsold' goods; 'Secret Santa' invitations in messengers lead to phishing links or malware files - never share SMS codes"
-  },
-  {
-   "d": "2026-12-27",
    "c": "fr",
    "t": "French police (Montrabé near Toulouse, 27 December): in a shopping-centre car park a person with a 'communication aid' booklet and charity donation form asks for a 10-euro card donation, the victim types the PIN and 1,000 euros is debited - never enter your PIN for strangers outdoors; check the amount; block the card and file a complaint"
   },
@@ -2636,6 +2621,21 @@
    "d": "2026-12-29",
    "c": "at",
    "t": "Pfarre Brunn am Gebirge (Austria, 29 December): emails from a Gmail address in the name of a parish priest ask 'Sind Sie gerade erreichbar?', say he is in a meeting and can only email, then ask for Google Play, Apple or Paysafecard gift card codes or a bank transfer - don't reply; check with the parish by phone"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "us",
+   "t": "St. Louis Water Division (Missouri, USA, 29 December): callers posing as Water Division employees say your bill is overdue and ask for bank account details - the city never calls to collect past-due bills by phone; hang up and call the Water Division yourself"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "ar",
+   "t": "Chaco Police Cybercrime (Resistencia, Argentina, via Alerta Urbana 29 December): a pop-up with the Banco Galicia logo says you must update the app, a bot asks you to scan your face with the camera, then a fake 'update' screen locks the phone while money is transferred out - never tap bank pop-ups; update only from the official store"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "at",
+   "t": "Police Ried im Innkreis (Upper Austria, via topagrar/Kronen Zeitung 29 December): a buyer offers farmers good prices for scarce hay and straw, sends a freight company to collect it, then never pays with repeated excuses ('payment tomorrow') - insist on payment before loading; check the buyer first"
   }
  ],
  "safePhrases": [
