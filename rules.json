@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-30T15:27",
+ "version": "2026-12-30T18:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1894,26 +1894,6 @@
   {
    "d": "2026-12-28",
    "c": "us",
-   "t": "Beaufort County Sheriff's Office (North Carolina, USA, 28 December): callers posing as law enforcement say you missed jury duty and must pay immediately, claim a 'third-party agency' handles the fine, ask for 'signature verification' and use police jargon like '10-4' - the sheriff never asks for money by phone; hang up and call the office directly"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "in",
-   "t": "India (India TV, 28 December): WhatsApp messages from unknown numbers or hacked contacts send fake 'Happy New Year 2027' greeting cards, videos or stickers with links or APK files ('Download your personalised wishes') that request phone permissions and steal banking data - don't install greeting apps or files"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "us",
-   "t": "Moore Police Department (Oklahoma, USA, 28 December): people who posted about a lost pet get texts from someone claiming to have the animal, with an AI-generated photo, demanding payment by Zelle, Cash App or similar before returning it - meet only at animal control to scan the microchip; never pay first"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "de",
-   "t": "Wesel district police (Rheinberg, Germany, 28 December): 'falscher Ableser' - a man claims he must read the heating meters, is let into the home and guided through rooms while an accomplice waits; money and jewellery are stolen - check announcements, call the utility or landlord yourself, never leave strangers alone"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "us",
    "t": "Arizona Attorney General (via KJZZ 28 December): door-to-door sellers claim they found an urgent problem with your roof or driveway, push to enter the home and demand up-front cash, money transfer or gift-card payment without a written contract - say no and verify contractors yourself"
   },
   {
@@ -2640,6 +2620,26 @@
    "d": "2026-12-30",
    "c": "il",
    "t": "Israel National Cyber Directorate (via Maariv 30 December): new wave of emails posing as official Israel Police notices urge you to download the 'case documents' (מסמכי התיק) - the file is malware that gives remote control of the computer to steal passwords and card data; don't open it, report to 119"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "in",
+   "t": "Ministry of Road Transport and Highways (India, via Deccan Herald 30 December): fake SMS in the name of the ministry or state transport departments demand immediate payment of a traffic challan via a link, with threatening language - genuine alerts come only from authorised sender IDs such as VAAHAN; don't click, pay or share OTP or bank details"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "de",
+   "t": "Rheinpfalz police (Ludwigshafen, Germany, via MRN-News 30 December): an SMS that looks like American Express reports an eToro charge of almost 15,000 Euro and gives a number to call; the fake customer service gets card details and has you install remote-access software, then moves money out - never call numbers from such SMS or install remote software for a caller"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "de",
+   "t": "Rostock police (Germany, 30 December): callers posing as bank staff tell elderly people there are problems or a 'Sicherheitsluecke im Onlinebanking' with their account and that a bank employee must collect the EC card at the door - banks and police never collect cards or PINs at home; hang up and call the bank on its known number"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "xk",
+   "t": "Kosovo State Police (via Kosovarja 30 December): year-end SMS and messages posing as public institutions, banks, postal operators or supermarket chains ask you to pay a 'fine, bill or delivery fee' or update personal data via links to copies of official sites - banks never ask for PINs, passwords or codes; report on 112"
   }
  ],
  "safePhrases": [
