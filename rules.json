@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-30T09:35",
+ "version": "2026-12-30T10:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1891,26 +1891,6 @@
   {
    "d": "2026-12-27",
    "c": "de",
-   "t": "Refurbed (refurbished-electronics shop, customer email via IT-BOLTWISE 27 December): cloned Refurbed shop sites, reached via fake emails and SMS, steal passwords and payment data; messages use urgent lines like 'your order has been blocked' or 'your refund expires today' and ask for extra payments for customs or 'activation' - Refurbed never asks for passwords, bank data or such payments; open the shop directly"
-  },
-  {
-   "d": "2026-12-27",
-   "c": "at",
-   "t": "Watchlist Internet (Austria, via 5min.at/headtopics 27 December): SMS from an Austrian number promises a 400-euro 'Klimabonus' payout and asks you to confirm your data within a few days via a link to a fake site with the Finance Ministry logo, stealing bank data - check claims only on klimabonus.gv.at"
-  },
-  {
-   "d": "2026-12-27",
-   "c": "in",
-   "t": "Yamunanagar Police (Haryana, India, via UNI 27 December): fake e-challan SMS, WhatsApp and email messages claim a traffic violation and threaten legal action unless paid at once, linking to fake government-look portals that ask for bank login, card details and OTPs - check challans only on the official portal"
-  },
-  {
-   "d": "2026-12-27",
-   "c": "de",
-   "t": "Alpsee-Gruenten Tourismus (Bavaria, Germany, via Netz Trends 27 December): after a breach of the Feratel booking system (9-13 December), guests' phone numbers and booking data are used for fake WhatsApp messages asking them to confirm their reservation or enter bank details - clarify payments only via the contact in your original booking confirmation"
-  },
-  {
-   "d": "2026-12-27",
-   "c": "de",
    "t": "Karlsruhe criminal police (Germany, 27 December): online ads for lucrative investments (Bitcoin, shares, fixed or overnight deposits) lead to a fake 'investment advisor' who, with professional websites and fake certificates, pushes ever larger transfers until the money is gone - an 81-year-old lost a mid six-figure sum; check providers with BaFin"
   },
   {
@@ -2637,6 +2617,26 @@
    "d": "2026-12-30",
    "c": "us",
    "t": "Platte County Sheriff's Office (Missouri, USA, via Northwest MO Info 29 December): callers spoofing caller ID pose as deputies, police officers or FTC agents, threaten arrest or offer fake 'protection' schemes and demand unusual payment methods while telling you to keep it secret - hang up immediately; report at ReportFraud.ftc.gov"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "de",
+   "t": "Mettmann police (Erkrath, Germany, 30 December): at the A3 'Stinderhof' rest stop two men posing as 'Zivilfahnder der Polizei' staged a traffic check and drug search of a car, took the travellers' cash and the car key - real plainclothes officers show ID and never take your cash; call 110 if in doubt"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "ru",
+   "t": "Rosselkhozbank experts (Russia, via TASS 30 December): callers say an anonymous 'Secret Santa' gift is on its way and send a link during the call to enter personal or bank details; also fake 'menu' files for office parties that lock company networks for ransom, prepaid fake Ded Moroz/photographer services, and 'blocked unusual transfer' calls asking for the SMS code - never give codes or enter card data from a call"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "ru",
+   "t": "Russian Interior Ministry cyber unit (via TASS 30 December): people who post about a lost pet (or lost documents or phone) are contacted by someone claiming to have found it who asks for a 'reward' or money for the animal's keep and transport, then disappears - don't pay before the pet is actually returned; don't open 'pet delivery' links"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "nz",
+   "t": "NZ Police (via 1News 30 December): festive-season scams - callers or visitors posing as the bank ask you to leave your card and PIN in the letterbox or move money to a 'safe account'; fake police calls or emails about 'suspicious banking activity'; fake telco staff say your modem is faulty or you'll be disconnected and ask for bank details or computer access - hang up; call police on 105"
   }
  ],
  "safePhrases": [
