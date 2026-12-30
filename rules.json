@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-30T09:24",
+ "version": "2026-12-30T09:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1891,16 +1891,6 @@
   {
    "d": "2026-12-27",
    "c": "de",
-   "t": "Borken police (Ahaus, Germany, 27 December): romance scam - a fake 'American' met a woman on social media, moved the chat to WhatsApp, built a love relationship and repeatedly asked for money for supposed personal emergencies; never send money to online acquaintances you have not met"
-  },
-  {
-   "d": "2026-12-27",
-   "c": "de",
-   "t": "Gera police (Altenburg, Germany, 27 December): with stolen personal data a fraudster opened a bank account in the victim's name and moved a five-figure sum from his business account to it - watch for unexpected account-opening or identity-check messages (e.g. video-ident requests) and report them to your bank"
-  },
-  {
-   "d": "2026-12-27",
-   "c": "de",
    "t": "Refurbed (refurbished-electronics shop, customer email via IT-BOLTWISE 27 December): cloned Refurbed shop sites, reached via fake emails and SMS, steal passwords and payment data; messages use urgent lines like 'your order has been blocked' or 'your refund expires today' and ask for extra payments for customs or 'activation' - Refurbed never asks for passwords, bank data or such payments; open the shop directly"
   },
   {
@@ -2637,6 +2627,16 @@
    "d": "2026-12-30",
    "c": "ru",
    "t": "Russia (Plekhanov University tourism expert via RIA Novosti/Vzglyad 30 December): messenger chat-bots pose as tour operators or tour-selection services, ask your budget, send a 'personal offer' and a payment link to a fake site - the money is taken and no tour exists; book only via known operators' official sites"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "us",
+   "t": "Berkshire County Sheriff's Office (Massachusetts, USA, via CBS6 Albany 29 December): callers posing as the sheriff's office say a warrant has been issued for your arrest and tell you to deposit money at kiosks around the county or report to a location - the office never calls demanding payment to resolve a warrant; hang up and call police"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "us",
+   "t": "Platte County Sheriff's Office (Missouri, USA, via Northwest MO Info 29 December): callers spoofing caller ID pose as deputies, police officers or FTC agents, threaten arrest or offer fake 'protection' schemes and demand unusual payment methods while telling you to keep it secret - hang up immediately; report at ReportFraud.ftc.gov"
   }
  ],
  "safePhrases": [
