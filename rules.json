@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-30T18:35",
+ "version": "2026-12-30T19:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1894,16 +1894,6 @@
   {
    "d": "2026-12-28",
    "c": "us",
-   "t": "Arizona Attorney General (via KJZZ 28 December): door-to-door sellers claim they found an urgent problem with your roof or driveway, push to enter the home and demand up-front cash, money transfer or gift-card payment without a written contract - say no and verify contractors yourself"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "us",
-   "t": "Carbon County Sheriff (Pennsylvania, USA, via Times News 28 December): callers posing as sheriff's office staff say you have a warrant and demand money or gift cards or you will be jailed - the sheriff never calls about warrants; check the official warrant list or call the office yourself"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "us",
    "t": "Pecos County Sheriff's Office (Texas, USA, via KWES 28 December): a caller claiming to be an officer with 'Pecos County Pretrial Services' phones residents from 432-220-5289 seeking personal or financial information or money - hang up and call the agency directly"
   },
   {
@@ -2640,6 +2630,16 @@
    "d": "2026-12-30",
    "c": "xk",
    "t": "Kosovo State Police (via Kosovarja 30 December): year-end SMS and messages posing as public institutions, banks, postal operators or supermarket chains ask you to pay a 'fine, bill or delivery fee' or update personal data via links to copies of official sites - banks never ask for PINs, passwords or codes; report on 112"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "de",
+   "t": "Nordhessen police (Kassel, Germany, via news.de 30 December): a caller posing as a police officer says your address is on a burglary gang's list and police want to inspect your valuables and 'bring them to safety'; a fake plainclothes officer then collects jewelry and gold coins at the door - police never collect valuables, EC cards or cash at home; hang up and call 110"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "de",
+   "t": "Ostprignitz-Ruppin police (Neuruppin, Germany, via news.de 30 December): a letter that looks like it comes from your bank has a QR code to scan; then a caller posing as the bank's 'IT security team' asks you to approve ('freigeben') a transfer - never approve transfers for a caller; call your bank on its known number"
   }
  ],
  "safePhrases": [
