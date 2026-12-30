@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-30T22:26",
+ "version": "2026-12-30T23:00",
  "words": {
   "ORGS": [
    "abn amro",
@@ -4004,5 +4004,56 @@
  },
  "tenantHosts": [
   "esaas.inmoment.com.au"
- ]
+ ],
+ "ruleExceptions": {
+  "money-prize": [
+   "come pick it up",
+   "church raffle",
+   "raffle at church",
+   "school raffle",
+   "you won the cake"
+  ],
+  "x-fake-prize-refund": [
+   "come pick it up",
+   "church raffle",
+   "raffle at church",
+   "school raffle",
+   "you won the cake"
+  ],
+  "sensitive-info": [
+   "iban at reception",
+   "iban at the reception"
+  ],
+  "x-fake-deal-delivery": [
+   "iban at reception",
+   "iban at the reception"
+  ],
+  "debt-threat": [
+   "va contester",
+   "vais contester",
+   "contester au tribunal",
+   "notice sent by post",
+   "sent to you by post"
+  ],
+  "x-fr-fake-refund-fine": [
+   "va contester",
+   "vais contester",
+   "contester au tribunal"
+  ],
+  "x-traffic-citation": [
+   "notice sent by post",
+   "sent to you by post"
+  ],
+  "account": [
+   "sms block to",
+   "sms block "
+  ],
+  "PRIZE": [
+   "come pick it up",
+   "church raffle",
+   "raffle at church",
+   "school raffle",
+   "you won the cake"
+  ]
+ }
 }
