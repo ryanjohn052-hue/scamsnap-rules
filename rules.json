@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-30T22:05",
+ "version": "2026-12-30T22:15",
  "words": {
   "ORGS": [
    "abn amro",
@@ -3906,7 +3906,7 @@
     "has been flagged as fraud on your card",
     "if this was not you reply back no"
    ],
-   "points": 5,
+   "points": 4,
    "label": {
     "he": "נוסח של הונאה שדווחה",
     "en": "Wording of a reported scam",
