@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-30T11:30",
+ "version": "2026-12-30T12:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1891,21 +1891,6 @@
  "recent": [
   {
    "d": "2026-12-27",
-   "c": "mv",
-   "t": "Maldives Police (via Edition.mv 27 December): SMS, Viber and WhatsApp messages say the HDC housing flat list has been published and ask you to click a link to check your name; the fake portal (khtiomlimited.net) asks for ID card number, OTP or bank details to take over accounts - check only on HDC's official portal"
-  },
-  {
-   "d": "2026-12-27",
-   "c": "world",
-   "t": "Verbraucherschutz.com (Germany, 27 December): a series of emails from a fake 'United Nations Grant Foundation' promises a 5-million-dollar 'compensation payment' - the UN pays no such compensation by email; never send fees or personal data to claim it"
-  },
-  {
-   "d": "2026-12-27",
-   "c": "at",
-   "t": "Watchlist Internet (Austria, via 5min.at 27 December): shop stillohr.de (earlier sanftohr.de) sells a dog noise 'Stillhaube' for New Year's Eve with AI-made Instagram videos, fake reviews, seals and partner logos and a fake imprint company; cheap goods from China and a hidden subscription in the terms - avoid it"
-  },
-  {
-   "d": "2026-12-27",
    "c": "br",
    "t": "Brazil's National Justice Council CNJ (InfoAlerta 2026-0014, via GazetaWeb 27 December): fake 'technical support' staff of the CNJ / Plataforma Digital do Poder Judiciario contact court-system users on WhatsApp to get their login passwords - CNJ support never asks for passwords by WhatsApp; use only suporteti.cnj.jus.br"
   },
@@ -2638,6 +2623,21 @@
    "d": "2026-12-30",
    "c": "de",
    "t": "Aalen police (Waiblingen, Germany, 30 December): an SMS in the bank's name reports 'unrechtmaessige Abbuchungen' and asks you to call a number; the fake bank employee sends a link for your online-banking login and has you approve push-TANs to 'cancel' transfers, draining the accounts - never approve a pushTAN you didn't start; call the bank's own number"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "de",
+   "t": "Suhl police (Geisa, Thuringia, Germany, 30 December): an email that looks like it comes from the online classifieds platform has a link where you enter your phone number; criminals take over the account, post fake listings and get buyers to transfer money - log in only via the official app or site, never via an email link"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "ru",
+   "t": "Moscow deputy mayor for housing and utilities (via RIA Novosti 30 December): fake utility workers come to apartments of elderly people during the holidays offering to replace meters, check gas stoves or sell expensive equipment - utilities don't do surprise holiday visits; check notices in your building entrance"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "ru",
+   "t": "Russia (Financial University expert via NEWS.ru 30 December): SMS offers to renew your insurance policy or subscription before 31 December 'at the old price or with a big discount' lead to a fake form asking for personal and bank details - renew only in the insurer's official app"
   }
  ],
  "safePhrases": [
