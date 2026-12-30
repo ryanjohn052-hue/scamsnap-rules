@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-30T23:00",
+ "version": "2026-12-30T23:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1893,21 +1893,6 @@
  "recent": [
   {
    "d": "2026-12-28",
-   "c": "ie",
-   "t": "MyHome.ie (Ireland, via Irish Times / The Journal 27-28 December): after a breach of users' names and emails the property portal went offline, and phishing emails pretending to be from MyHome were sent to users - don't click links, open attachments or share personal or banking details"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "us",
-   "t": "Tulare County Sheriff (California, USA, via KMPH 28 December): callers posing as law enforcement tell families of jail inmates to pay by Zelle, gift card or wire transfer to get their loved one released - the Sheriff never asks for such payments; hang up and call the Sheriff yourself"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "in",
-   "t": "Maharashtra Cyber (India, via Free Press Journal 28 December): 'boss scam' - fake emails or WhatsApp messages from a CEO, MD or senior official pressure employees into urgent money transfers or sharing OTPs, passwords or internal data - call the boss on a saved number first; report on 1930"
-  },
-  {
-   "d": "2026-12-28",
    "c": "mx",
    "t": "Chihuahua Municipal Cyber Police (Mexico, via El Tiempo 28 December): callers posing as bank staff tell older adults about unrecognised charges or risks to their accounts to take their money (losses up to 800,000 pesos); thieves at ATMs trick users into giving up cards and PINs - hang up and call your bank yourself"
   },
@@ -2640,6 +2625,21 @@
    "d": "2026-12-30",
    "c": "de",
    "t": "Landau police (Billigheim-Ingenheim and Goecklingen, Germany, via MRN-News 30 December): wave of calls since about 6 pm from callers posing as police officers who claim there was a break-in in your neighbourhood and ask about cash and valuables at home - police never ask about valuables by phone; hang up and call 110"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "ca",
+   "t": "Regina Police Service (Saskatchewan, Canada, 30 December): several gift-card scams in 48 hours (over $100,000 lost) - fake online partners, fake lottery wins with 'fees', grandparent emergencies (bail, legal or accident costs) and fake bosses asking staff to buy gift cards for 'business expenses', then share the numbers and PINs - any request to pay by gift card is fraud"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "de",
+   "t": "Landkreis Zwickau (Saxony, Germany, via DieSachsen 29 December): fake buyers on Kleinanzeigen send sellers a link to a 'Direktkauf' page that is a convincing fake site; victims enter data and are asked to approve a payment of thousands of euros, which is then debited - never use links sent by buyers; use only the official app"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "de",
+   "t": "Hof police (Upper Franconia, Germany, via inFranken 30 December): a website offering a paid side job (product tests, app tasks) moves you to Telegram and asks you to upload a photo and ID data; the data is then used to open bank accounts in your name - never upload ID copies or selfies for online job offers"
   }
  ],
  "safePhrases": [
