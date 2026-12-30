@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-30T02:35",
+ "version": "2026-12-30T03:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1783,7 +1783,8 @@
   "amzrtm.com",
   "amzkyp.com",
   "amzpfr.com",
-  "amzrkt.com"
+  "amzrkt.com",
+  "tcwanujm.it.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1886,16 +1887,6 @@
   "14322205289"
  ],
  "recent": [
-  {
-   "d": "2026-12-27",
-   "c": "au",
-   "t": "Booking.com fake listing (Australia, via ABC News 27 December): a real property listed by fake 'hosts' with good photos and reviews asks for payment by direct bank transfer instead of card, sends a fake message saying Booking.com confirmed the transfer is legitimate and a fake payment confirmation - pay only inside the platform, never by bank transfer"
-  },
-  {
-   "d": "2026-12-27",
-   "c": "ru",
-   "t": "Russian Interior Ministry (via TASS/VZGLYAD 27 December): callers posing as a delivery service, shop, utility, school or military enlistment office ask you to read out an SMS code, or a fake message says your Gosuslugi account was hacked and asks you to call back a number - never share codes or call such numbers"
-  },
   {
    "d": "2026-12-27",
    "c": "fj",
@@ -2635,6 +2626,16 @@
    "d": "2026-12-29",
    "c": "us",
    "t": "Iowa Insurance Division (via WHO Radio 29 December): fake pop-ups on phones or computers claiming to come from a trusted source accuse you of illegal activity and demand immediate action; callers then pose as tech support, police or federal agents to get financial information - don't click such pop-ups or call numbers in them"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "ie",
+   "t": "Donegal Gardai (Ireland, via Donegal News 29 December): 'ghost brokers' and cloned websites, spoof portals and social media ads pose as real insurers and sell worthless car insurance and fake certificates, often as one-day or 28-day policies - buy only from known insurers or brokers and check the policy with the insurer directly"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "at",
+   "t": "Pfarre Brunn am Gebirge (Austria, 29 December): emails from a Gmail address in the name of a parish priest ask 'Sind Sie gerade erreichbar?', say he is in a meeting and can only email, then ask for Google Play, Apple or Paysafecard gift card codes or a bank transfer - don't reply; check with the parish by phone"
   }
  ],
  "safePhrases": [
