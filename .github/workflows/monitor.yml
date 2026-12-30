@@ -1,0 +1,32 @@
+# Independent monitor (free): checks the ScamSnap server every 30 minutes from outside Cloudflare.
+# If the server is down or reports a problem, this run fails and opens an issue, so GitHub e-mails the owner
+# even when the server itself can't send any e-mail.
+name: Server monitor
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+permissions:
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check /health and /rules
+        id: c
+        run: |
+          set +e
+          H=$(curl -s -m 25 https://worker-wandering-recipe-c017.scamsnap26.workers.dev/health)
+          R=$(curl -s -m 25 -o /dev/null -w '%{http_code}' https://worker-wandering-recipe-c017.scamsnap26.workers.dev/rules)
+          echo "health=$H rules=$R"
+          if echo "$H" | grep -q '"ok":true' && [ "$R" = "200" ]; then echo "ok=1" >> $GITHUB_OUTPUT; else echo "ok=0" >> $GITHUB_OUTPUT; echo "msg=health: $H / rules HTTP $R" >> $GITHUB_OUTPUT; fi
+      - name: Open an issue when something is wrong (one open issue at a time)
+        if: steps.c.outputs.ok != '1'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const open = await github.rest.issues.listForRepo({ owner: context.repo.owner, repo: context.repo.repo, state: 'open', labels: 'server-down' });
+            if (!open.data.length) await github.rest.issues.create({ owner: context.repo.owner, repo: context.repo.repo, labels: ['server-down'],
+              title: 'ScamSnap server problem', body: 'השרת לא עונה כמו שצריך.\n\n${{ steps.c.outputs.msg }}' });
+            core.setFailed('server problem');
