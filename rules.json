@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-30T13:30",
+ "version": "2026-12-30T14:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1890,16 +1890,6 @@
  ],
  "recent": [
   {
-   "d": "2026-12-27",
-   "c": "in",
-   "t": "Rajasthan Police Cyber Crime (India, via Hindustan Times 27 December): fake WhatsApp accounts, emails and AI-cloned voices impersonate senior officials or colleagues, using names and photos from websites and social media, and urgently ask for money for a medical or other emergency - verify via the person's known official number"
-  },
-  {
-   "d": "2026-12-27",
-   "c": "de",
-   "t": "Plusnet (Cologne telecom provider, via Borns IT-Blog 27 December): after attackers stole customer data from its IT systems, Plusnet warns that the data may be used in phishing emails or calls quoting your real details - verify any 'Plusnet' request via the official portal or known number"
-  },
-  {
    "d": "2026-12-28",
    "c": "us",
    "t": "Fort Bend County Sheriff's Office (Texas, USA, via KPRC 28 December): after a relative is arrested, callers who know real arrest details from public records demand money for bail or bond, or upfront payments for ankle monitors, sometimes from spoofed official numbers - verify directly with the jail, court or bail bond company"
@@ -2530,6 +2520,11 @@
    "t": "Bergamo authorities (Italy, via Bergamonews 29 December): callers say they found your documents and you must come to a municipal office, or that a relative had an accident and you must go to the hospital - a ploy to get you out of the house for burglary; verify first, call local police, warn elderly relatives"
   },
   {
+   "d": "2026-12-29",
+   "c": "us",
+   "t": "Sedgwick County District Attorney's Office (Kansas, USA, via KWCH 29 December): callers posing as your bank report 'suspicious activity' and tell you to dial a code such as *72 or **21 plus a number - this forwards your calls, including verification codes and one-time passcodes, to the scammer; hang up and call the number on your card"
+  },
+  {
    "d": "2026-12-30",
    "c": "ru",
    "t": "Narodny Front 'Mosholovka' platform (Russia, via RIA Novosti 30 December): fake notices in the name of online stores, marketplaces or delivery services say your order became more expensive due to a new 'technological fee' and ask for an extra payment via a link or a transfer to a personal card - check the price only in the official app or site"
@@ -2635,9 +2630,14 @@
    "t": "Waterloo Regional Police (Ontario, Canada, via CBC 30 December): fake roofers say urgent repairs are needed, take payment up front and never do the work; later fake 'police investigators' or 'plainclothes officers' visit the same victims to get more money or valuables - real officers never discourage you from verifying their identity; call police yourself"
   },
   {
-   "d": "2026-12-29",
-   "c": "us",
-   "t": "Sedgwick County District Attorney's Office (Kansas, USA, via KWCH 29 December): callers posing as your bank report 'suspicious activity' and tell you to dial a code such as *72 or **21 plus a number - this forwards your calls, including verification codes and one-time passcodes, to the scammer; hang up and call the number on your card"
+   "d": "2026-12-30",
+   "c": "de",
+   "t": "Mönchengladbach police (Germany, via news.de 30 December): a caller posing as an employee of your house bank announces a 'system update' at the bank and asks you to approve it in your banking app - the approval actually authorises a debit from your account; never confirm anything in the app at a caller's request; call your bank yourself"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "in",
+   "t": "Dhanbad police (Jharkhand, India, via IANS/The Hans India 30 December): WhatsApp or SMS 'Happy New Year' greetings, e-cards and congratulation messages carry links or APK files that give criminals access to your phone and banking details - don't install APKs from unknown numbers; report on 1930 or cybercrime.gov.in"
   }
  ],
  "safePhrases": [
