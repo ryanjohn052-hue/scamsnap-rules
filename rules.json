@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-30T06:40",
+ "version": "2026-12-30T07:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1890,16 +1890,6 @@
  "recent": [
   {
    "d": "2026-12-27",
-   "c": "ru",
-   "t": "Russia (Federation Council digital-economy council, via ABN24/TASS 27 December): messages posing as mobile operators offer a free New Year melody instead of call beeps, then a paid subscription; the 'cancel' link opens a fake operator site asking for your phone number and SMS code to take over the account."
-  },
-  {
-   "d": "2026-12-27",
-   "c": "ru",
-   "t": "Russia (Garda security, via RIA Novosti 27 December): ads for 'letters to Ded Moroz' or AI New Year video greetings collect children's names, family photos and voice recordings, and ask you to log in via messenger with a code on a fake page - used for account takeover, deepfakes and voice-clone money requests to relatives."
-  },
-  {
-   "d": "2026-12-27",
    "c": "de",
    "t": "Borken police (Ahaus, Germany, 27 December): after installing software, a fake 'software company employee' contacts the victim by email and phone and talks them into bank transfers; police also warn about fake investment platforms."
   },
@@ -2637,6 +2627,16 @@
    "d": "2026-12-30",
    "c": "de",
    "t": "ELSTER / Online-Finanzamt (Germany, via Netz Trends 29 December): phishing emails citing the Bundesfinanzministerium promise a tax refund of 3.215,20 Euro and ask you to confirm your bank details via a 'Zur Bestätigung' button, saying it takes 'nur einen Moment' - the tax office never asks for bank details by email link; log in to ELSTER yourself"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "tw",
+   "t": "Taiwan Criminal Investigation Bureau (via Taipei Times 30 December): iMessage texts, mostly from +84/+66/+63 numbers, pose as customer service of online shops, fashion brands, transport firms or payment apps (or a 'financial risk management specialist') and claim a suspicious purchase or international charge, then push you to 'cancel' it by authorizing transfers, join a fake support group or mail your bank cards - hang up; call 165"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "ru",
+   "t": "Russian Interior Ministry cyber unit (via TASS/Mail.ru 30 December): messages with a link to 'check your New Year bonus' lead to a fake online-banking login page; the entered login and password are used to empty the real account - never log in to your bank through a link in a message"
   }
  ],
  "safePhrases": [
