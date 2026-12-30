@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-30T10:26",
+ "version": "2026-12-30T11:05",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1341,7 +1341,8 @@
   "чат переносится!! нажмите на текст, чтобы перейти в новую группу!!!",
   "download your personalised wishes",
   "due to potential quality and safety concerns, we are issuing a recall",
-  "ранее оформленный заказ подорожал и для получения товара необходимо внести дополнительный платеж"
+  "ранее оформленный заказ подорожал и для получения товара необходимо внести дополнительный платеж",
+  "שמך מופיע בתיק חקירה"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -3789,6 +3790,29 @@
     "he": "משטרה ובתי משפט לא גובים ערבות בטלפון או בכרטיסי מתנה. נתקו והתקשרו בעצמכם לתחנה.",
     "en": "Police and courts never collect bail or bond by phone or gift cards. Hang up and call the station yourself.",
     "es": "La policía nunca cobra fianzas por teléfono ni con tarjetas de regalo. Cuelgue y llame usted mismo."
+   }
+  },
+  {
+   "id": "x-lost-pet-ransom",
+   "mode": "watch",
+   "points": 2,
+   "words": [
+    "before i return your dog",
+    "before i bring your dog back",
+    "send the code to prove you are the owner",
+    "pay for the transport of your pet",
+    "оплатите доставку питомца",
+    "תעביר כסף ואחזיר לך את הכלב"
+   ],
+   "label": {
+    "he": "'מצאתי את החיה שלך' – ודרישת תשלום מראש",
+    "en": "'I found your pet' – pay first demand",
+    "ru": "«Нашёл вашего питомца» – требуют оплату вперёд",
+    "ar": "«وجدت حيوانك الأليف» – طلب دفع مسبق"
+   },
+   "detail": {
+    "he": "נוכלים עונים למודעות על חיה שאבדה, שולחים תמונה מזויפת ודורשים כסף או קוד לפני שמחזירים אותה. אל תשלמו מראש – היפגשו רק אחרי שראיתם את החיה.",
+    "en": "Scammers answer lost-pet posts with a fake photo and ask for money or a code before returning the animal. Never pay first – meet only once you have seen the pet."
    }
   }
  ],
