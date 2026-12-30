@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-30T11:05",
+ "version": "2026-12-30T11:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1891,31 +1891,6 @@
  "recent": [
   {
    "d": "2026-12-27",
-   "c": "de",
-   "t": "Karlsruhe criminal police (Germany, 27 December): online ads for lucrative investments (Bitcoin, shares, fixed or overnight deposits) lead to a fake 'investment advisor' who, with professional websites and fake certificates, pushes ever larger transfers until the money is gone - an 81-year-old lost a mid six-figure sum; check providers with BaFin"
-  },
-  {
-   "d": "2026-12-27",
-   "c": "sg",
-   "t": "Singapore Police Force and CSA (27 December): after recent AI-assisted data breaches of local organisations, scammers may call or text quoting your real personal details - knowing your details does not prove a caller is genuine; check with ScamShield or the 1799 anti-scam helpline before sending money or credentials"
-  },
-  {
-   "d": "2026-12-27",
-   "c": "ma",
-   "t": "Moroccan consumer-protection groups (via Hespress, 27 December): fake New Year discounts on social-media shop accounts use 'offer ends today' pressure, then deliver defective or different goods or nothing, or ask you to pay via unfamiliar links or share passwords, bank details or verification codes - compare prices and buy from known sellers"
-  },
-  {
-   "d": "2026-12-27",
-   "c": "es",
-   "t": "Guardia Civil (Spain, via 20minutos 27 December): Christmas SMS posing as courier companies say 'No hemos podido entregar tu paquete' and ask you to update your details via a link to a fake site that steals personal and bank data - check deliveries only in the courier's official app or website"
-  },
-  {
-   "d": "2026-12-27",
-   "c": "al",
-   "t": "Albanian Cyber Security Authority AKSK (via Top Channel 27 December): holiday WhatsApp and social-media messages use well-known companies' names and logos to promise valuable free gifts, ask you to share the link with friends and fill short surveys, then collect your name, country and phone number on fake sites with fake winner comments - don't click such links"
-  },
-  {
-   "d": "2026-12-27",
    "c": "mv",
    "t": "Maldives Police (via Edition.mv 27 December): SMS, Viber and WhatsApp messages say the HDC housing flat list has been published and ask you to click a link to check your name; the fake portal (khtiomlimited.net) asks for ID card number, OTP or bank details to take over accounts - check only on HDC's official portal"
   },
@@ -2638,6 +2613,31 @@
    "d": "2026-12-30",
    "c": "nz",
    "t": "NZ Police (via 1News 30 December): festive-season scams - callers or visitors posing as the bank ask you to leave your card and PIN in the letterbox or move money to a 'safe account'; fake police calls or emails about 'suspicious banking activity'; fake telco staff say your modem is faulty or you'll be disconnected and ask for bank details or computer access - hang up; call police on 105"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "ru",
+   "t": "Russian Interior Ministry (Irina Volk, via RIA Novosti 30 December): callers posing as bank or social-security staff say holiday/New Year payments have arrived in your account and you only need to 'complete the operation' by giving card details and the SMS code; also fake 'courier' calls asking for an SMS code to confirm delivery and malware greeting cards - never give card data or codes"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "ru",
+   "t": "Moscow Oblast prosecutor's office (Russia, via TASS 30 December): fake New Year listings offer goods, services or apartments at steep discounts with time-limited promotions, push a quick prepayment or deposit, then cut contact - don't prepay unknown sellers; use secure marketplace payment"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "eg",
+   "t": "EG-CERT (Egypt, via Cairo Mubasher 30 December): messages impersonating Telegram's administration claim security risks on your account to get your login details or code and take over the account - Telegram never asks for your code; don't follow such messages"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "de",
+   "t": "Delmenhorst/Oldenburg police (Germany, via news.de 30 December): 'Ghost Pairing' - a message from a known contact about a poll, photo or prize draw links to a fake site asking for your phone number, a QR scan or the eight-digit WhatsApp linking code; criminals then read chats and send money requests to your contacts - never share linking codes; check Linked devices"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "de",
+   "t": "Aalen police (Waiblingen, Germany, 30 December): an SMS in the bank's name reports 'unrechtmaessige Abbuchungen' and asks you to call a number; the fake bank employee sends a link for your online-banking login and has you approve push-TANs to 'cancel' transfers, draining the accounts - never approve a pushTAN you didn't start; call the bank's own number"
   }
  ],
  "safePhrases": [
