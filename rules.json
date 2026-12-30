@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-30T08:40",
+ "version": "2026-12-30T09:50",
  "words": {
   "ORGS": [
    "abn amro",
@@ -2685,181 +2685,184 @@
   "ihr deutsche bahn bestätigungscode lautet",
   "there's a fake e-zpass text going around",
   "לא לחצתי, רק שתדעי שזה מסתובב",
-  "ihr bestätigungscode für postfinance lautet"
+  "ihr bestätigungscode für postfinance lautet",
+  "debited from a/c xx4410 on 27-12-26 to amazon pay",
+  "die gutschrift erfolgt automatisch mit der nächsten miete",
+  "onkel peter meinte, beim finanzamt stehen ihnen noch 400 eur zu"
  ],
  "qa": [
   {
-   "t": "Nationwide: Transaction for £944.82 requires confirmation. If this wasn't you, contact our fraud team immediately on 0203 769 4410",
-   "e": "scam",
-   "c": "GB"
-  },
-  {
-   "t": "Hi, I accidentally sent you $350 on Zelle, it was meant for my landlord. Can you please send it back to this number? My rent is due today",
+   "t": "Hi, sorry wrong number? I was trying to reach my friend Kevin about the dinner tonight. Anyway you seem nice, my name is Linda, I work in crypto trading",
    "e": "scam",
    "c": "US"
   },
   {
-   "t": "Bank Fraud Dept: to stop the suspicious charge and secure your account, dial *72 followed by 18885550142 now. Our agent will then verify your one-time codes.",
+   "t": "This is Deputy Harris with the Giles County Sheriff's Office. Your grandson was arrested tonight. Bond is $1,500 and must be paid by gift cards before 6am so he is not held over the holidays.",
    "e": "scam",
    "c": "US"
   },
   {
-   "t": "NZTA Waka Kotahi: Your vehicle registration has expired. Renew now to avoid a $200 infringement: nzta-rego.co",
+   "t": "NZ Police / BNZ fraud team: your card has been compromised. Please place your card and PIN in an envelope in your letterbox, a courier will collect it today for replacement.",
    "e": "scam",
    "c": "NZ"
   },
   {
-   "t": "Happy New Year 2027! Government is giving FREE ₹749 recharge for 3 months to all Indian users. Click to claim before 31 Dec: free-recharge2027.in",
+   "t": "Thank you for your booking at The Savoy Limerick. Please confirm your reservation within 12 hours by verifying your card - no charge until arrival: https://booking-confirm-guest.com/r/88123",
    "e": "scam",
-   "c": "IN"
+   "c": "IE"
   },
   {
-   "t": "GMX Technischer Kundenservice: Ihr Postfach hat das Jahreslimit von 5.000 eingehenden E-Mails erreicht. Rufen Sie uns an, um Ihr Konto wieder freizuschalten: 0800 589 3317",
+   "t": "Hi! We are hiring remote part-time staff. Like and rate products online, earn $150-$500 per day. Contact our HR on WhatsApp: wa.me/12095550188",
+   "e": "scam",
+   "c": "US"
+  },
+  {
+   "t": "Grüß Gott, hier spricht die Kriminalpolizei. In Ihrer Gegend gab es mehrere Einbrüche. Ihr Bargeld und Schmuck sind nicht sicher, ein Kollege kommt heute vorbei und stellt sie sicher.",
    "e": "scam",
    "c": "DE"
   },
   {
-   "t": "Hallo, ich kaufe Ihren Artikel auf Kleinanzeigen. Ich habe schon bezahlt, bitte klicken Sie hier, um die Zahlung zu erhalten und Ihre Bankdaten zu bestätigen: kleinanzeigen-sicher-bezahlen.com",
+   "t": "Sind Sie gerade erreichbar? Ich bin in einer Sitzung und kann nur schreiben. Ich brauche dringend 4 Google Play Karten zu je 100 €, bitte schicken Sie mir die Codes. Pfarrer Michael",
    "e": "scam",
-   "c": "DE"
+   "c": "AT"
   },
   {
-   "t": "Битуах Леуми: вам начислена разовая выплата 1 120 ₪ к зимнему сезону. Подтвердите банковские реквизиты до 31.12: btl-vyplata.online",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "Мама, это мой новый номер, старый телефон сломался. Срочно нужно 1900 шекелей, переведи через Bit, завтра верну",
+   "t": "Израильская полиция: ваше имя фигурирует в уголовном расследовании. Скачайте материалы дела и ответьте до вызова на допрос: https://police-il-case.info",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "التأمين الوطني: تم إقرار منحة الشتاء لك بقيمة 1,150 شيكل. يرجى تحديث تفاصيل حسابك البنكي قبل 31.12: btl-menha.online",
+   "t": "Мама, привет, это мой новый номер, старый телефон сломался. Можешь срочно перевести мне 1800 шекелей через PayBox? Завтра верну, очень надо",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "ماما هذا رقمي الجديد، تلفوني انكسر. بدي 2,000 شيكل ضروري، حوليهم ببيت لصاحبي وبرجعهم بكرة",
+   "t": "شرطة إسرائيل: سُجّلت باسمك مخالفة سير غير مدفوعة. إذا لم يتم الدفع خلال 24 ساعة سيُحوَّل الملف إلى محكمة السير: https://gov-il-mukhalafat.top",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "Bonjour, ici le service client Dayuse. Votre réservation du 30/12 doit être reconfirmée sous 24h, sinon elle sera annulée. Merci de régler via ce lien : dayuse-confirm.com",
+   "t": "مرحبا ماما، هذا رقمي الجديد، تلفوني انكسر. بتقدري تحوليلي هلأ 2000 شيكل عبر بيت؟ برجعلك اياهم بكرا، ضروري كتير",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "Bonjour, ici le gérant de l'hôtel. Pour votre séjour du 12 janvier, merci de confirmer votre réservation sous 24 h par carte bancaire, sinon la chambre sera annulée : https://hotel-confirm-sejour.com",
    "e": "scam",
    "c": "FR"
   },
   {
-   "t": "Trabajo de fin de año 🎄 Mesero para eventos, $350.000 por noche, sin experiencia. Para reservar tu cupo envía $40.000 de inscripción por Nequi",
+   "t": "Soporte técnico WhatsApp: detectamos un acceso inusual. Para no perder tu cuenta envíanos el código de 6 dígitos que te llegó por SMS.",
    "e": "scam",
-   "c": "CO"
+   "c": "MX"
   },
   {
-   "t": "እማዬ ይህ አዲሱ ቁጥሬ ነው፣ ስልኬ ተሰበረ። አስቸኳይ 1,500 ሻቅል በቢት ለጓደኛዬ ላኪልኝ፣ ነገ እመልሳለሁ",
-   "e": "scam",
-   "c": "IL"
-  },
-  {
-   "t": "משטרת ישראל: שמך מופיע בתיק חקירה פלילית מס' 4471/26. יש להוריד את קובץ הזימון ולהגיב תוך 48 שעות: police-gov-il.info/zimun",
+   "t": "እማዬ ሰላም፣ ይሄ አዲሱ ቁጥሬ ነው፣ ስልኬ ተበላሸ። አሁን በቢት 1,500 ሸቅል ልትልኪልኝ ትችያለሽ? ነገ እመልስልሻለሁ፣ በጣም አስቸኳይ ነው",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "לקוח יקר, ההזמנה שלך מספר 88213 בוטלה עקב בעיה בפרטי האשראי. כדי לא לאבד את ההזמנה אמת את פרטי הכרטיס כאן: shop-verify-il.com",
+   "t": "היי אמא, זה המספר החדש שלי, הטלפון נפל לי למים. תשמרי אותו. את יכולה להעביר לי עכשיו 2,400 ₪ בביט? אני אחזיר לך מחר, זה דחוף",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "Chase: You sent $45.00 to Mike Rivera with Zelle. Ref# 7730. If you didn't make this payment, call the number on the back of your card.",
+   "t": "משטרת ישראל - יחידת להב 433: שמך מופיע בתיק חקירה פלילי. להורדת חומרי התיק והגשת תגובה לפני זימון לחקירה: https://police-gov-il.info/case",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "Monzo: You received £45.00 from Tom Reed. Note: pizza and drinks",
+   "e": "legit",
+   "c": "GB"
+  },
+  {
+   "t": "Reminder: Dr. Patel at Lakeside Family Medicine, Mon Jan 4 at 2:30 PM. Reply C to confirm or R to reschedule.",
    "e": "legit",
    "c": "US"
   },
   {
-   "t": "HMRC: Your Self Assessment tax return deadline is 31 January. Sign in to your HMRC online account through GOV.UK to file your return.",
+   "t": "CommBank: A payment of $84.20 to Woolworths was made with your card ending 4411. If you recognise it, no action is needed.",
    "e": "legit",
-   "c": "GB"
+   "c": "AU"
   },
   {
-   "t": "Air Canada: Flight AC856 to London on Dec 30 is delayed. New departure 21:40. Check your updated itinerary in the Air Canada app.",
+   "t": "An Post: Your parcel has been delivered to your safe place (porch). Thanks for shopping online.",
    "e": "legit",
-   "c": "CA"
+   "c": "IE"
   },
   {
-   "t": "Monzo: You received £60.00 from Tom Hughes - 'secret santa money' 🎅",
-   "e": "legit",
-   "c": "GB"
-  },
-  {
-   "t": "Ihr Bestätigungscode für PostFinance lautet 662041. Geben Sie diesen Code niemals weiter.",
-   "e": "legit",
-   "c": "CH"
-  },
-  {
-   "t": "Sparkasse: Neue Anmeldung in der App Sparkasse auf einem neuen Gerät. Waren Sie das? Dann ist keine Aktion erforderlich.",
+   "t": "Sparkasse: Sie haben eine Überweisung über 120,00 EUR von Max Weber erhalten. Keine Aktion erforderlich.",
    "e": "legit",
    "c": "DE"
   },
   {
-   "t": "Colissimo : votre colis sera livré demain entre 9h et 13h. Suivez-le sur laposte.fr ou dans l'application La Poste.",
+   "t": "Erinnerung: Ihr Termin bei Dr. Huber, Hausarztpraxis Linz, am 05.01. um 08:45 Uhr. Bitte e-card mitbringen.",
    "e": "legit",
-   "c": "FR"
+   "c": "AT"
   },
   {
-   "t": "BBVA: Has recibido un Bizum de 25,00 € de Laura M. Concepto: cena navidad.",
+   "t": "Desjardins : un virement Interac de 75,00 $ de Julie Tremblay a été déposé dans votre compte.",
+   "e": "legit",
+   "c": "CA"
+  },
+  {
+   "t": "BBVA: Has recibido una transferencia de 60,00 € de Lucía Martín. Concepto: cena Nochevieja",
    "e": "legit",
    "c": "ES"
   },
   {
-   "t": "Битуах Леуми: пособие по старости за декабрь перечислено на ваш банковский счёт. Подробности в личном кабинете на сайте.",
+   "t": "Битуах Леуми: пособие по старости за декабрь переведено на ваш банковский счёт. Дополнительных действий не требуется.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "رمز التحقق الخاص بك لتطبيق كلاليت هو 482117. لا تشارك هذا الرمز مع أي شخص.",
+   "t": "رمز التحقق الخاص بك لتطبيق بنك لئومي هو 590341. لا تشارك الرمز مع أي شخص.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "عزيزي العميل، تم خصم 150.00 ريال من بطاقتك المنتهية بـ 2290 لدى بنده. الرصيد المتاح 3,412.50 ريال.",
-   "e": "legit",
-   "c": "SA"
-  },
-  {
-   "t": "የማረጋገጫ ኮድዎ 552810 ነው። ለማንም አያጋሩ።",
+   "t": "דואר ישראל: החבילה RR123456789IL הגיעה לסניף דיזנגוף סנטר וממתינה לאיסוף עד 9.1. יש להציג תעודה מזהה.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "ביט: קיבלת 120 ₪ מנועה כהן. 'על הפיצה אתמול 🍕'. הכסף כבר בחשבונך.",
+   "t": "הועברו אליך 150 ₪ בביט מדנה לוי. הכסף כבר בחשבון שלך.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "כאל: בוצעה עסקה בכרטיס המסתיים ב-4421 בסך 89.90 ₪ בשופרסל. אם לא ביצעת את העסקה, פנה אלינו דרך האפליקציה.",
+   "t": "כביש 6: חשבונית הנסיעות לחודש דצמבר בסך 38.40 ₪ תחויב בכרטיס האשראי שלך. אין צורך בפעולה.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "דואר ישראל: דבר דואר RR123456789IL הגיע לסניף דואר דיזנגוף 50 וממתין לאיסוף עד 12.1. יש להציג תעודה מזהה.",
+   "t": "היי, נזכרתי שחייבת לך 50 ₪ מהקפה. העברתי בפייבוקס, תבדקי",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "תזכורת: תור לד\"ר לוי, רפואת משפחה, ביום ד' 30.12 בשעה 10:15 במרפאת מכבי רמת אביב. לביטול השיבו 0.",
+   "t": "የእርስዎ የማካቢ ማረጋገጫ ኮድ 618204 ነው። ለማንም አያጋሩ።",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "תתקשר אליי דחוף",
+   "t": "بنك مصر: تم إيداع راتب شهر ديسمبر في حسابك المنتهي بـ 7734. الرصيد المتاح 12,450 جنيه.",
+   "e": "legit",
+   "c": "EG"
+  },
+  {
+   "t": "תתקשר אליי דחוף כשאתה רואה",
    "e": "unclear",
    "c": "IL"
   },
   {
-   "t": "bit.ly/3xK9qPz",
+   "t": "https://bit.ly/3xQ7pLm",
    "e": "unclear",
-   "c": "world"
+   "c": "IL"
   },
   {
-   "t": "Who is this? You texted me earlier",
+   "t": "Who is this? You called me earlier",
    "e": "unclear",
    "c": "US"
   },
@@ -2869,24 +2872,24 @@
    "c": "DE"
   },
   {
-   "t": "Позвони мне, когда сможешь",
+   "t": "Перезвони мне, пожалуйста, срочно",
    "e": "unclear",
    "c": "IL"
   },
   {
-   "t": "اتصل فيني ضروري",
+   "t": "እባክህ ደውልልኝ",
    "e": "unclear",
    "c": "IL"
   },
   {
-   "t": "Sind Sie heute erreichbar? Es geht um Ihre Bestellung.",
+   "t": "תראה את זה https://tinyurl.com/4y8kz2nm",
    "e": "unclear",
-   "c": "DE"
+   "c": "IL"
   },
   {
-   "t": "Hola, ¿quién eres? Me apareció tu número",
+   "t": "مين معي؟",
    "e": "unclear",
-   "c": "MX"
+   "c": "SA"
   }
  ],
  "extraRules": [
@@ -3768,6 +3771,25 @@
     "en": "A real job never asks you to pay to get it.",
     "es": "Un trabajo real nunca te pide pagar para conseguirlo."
    }
+  },
+  {
+   "id": "x-en-bond-giftcard",
+   "points": 1,
+   "words": [
+    "must be paid by gift cards",
+    "bond must be paid",
+    "post bond for your"
+   ],
+   "label": {
+    "he": "ערבות למעצר שמשלמים בכרטיסי מתנה",
+    "en": "Bail or bond paid by gift cards",
+    "es": "Fianza pagada con tarjetas de regalo"
+   },
+   "detail": {
+    "he": "משטרה ובתי משפט לא גובים ערבות בטלפון או בכרטיסי מתנה. נתקו והתקשרו בעצמכם לתחנה.",
+    "en": "Police and courts never collect bail or bond by phone or gift cards. Hang up and call the station yourself.",
+    "es": "La policía nunca cobra fianzas por teléfono ni con tarjetas de regalo. Cuelgue y llame usted mismo."
+   }
   }
  ],
  "offRules": [
@@ -3836,6 +3858,13 @@
    "usps.gov",
    "uspis.gov",
    "uspsoig.gov"
+  ],
+  "ups": [
+   "ups.com",
+   "theupsstore.com",
+   "upscapital.com",
+   "ups-scs.com",
+   "jobs-ups.com"
   ]
  },
  "tenantHosts": [
