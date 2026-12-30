@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-30T22:15",
+ "version": "2026-12-30T22:26",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1893,11 +1893,6 @@
  "recent": [
   {
    "d": "2026-12-28",
-   "c": "in",
-   "t": "Telangana cybercrime officials (India, via Telangana Today 28 December): New Year 2027 scams - fake party passes and celebrity/DJ event tickets sold for advance UPI payment, fake event-booking and cheap hotel/resort sites stealing card details and OTPs, fake 'booking confirmation' or refund QR codes that authorise payments, lucky-draw 'processing charges' and malicious greeting-card APK files - book only on verified platforms; report on 1930"
-  },
-  {
-   "d": "2026-12-28",
    "c": "ie",
    "t": "MyHome.ie (Ireland, via Irish Times / The Journal 27-28 December): after a breach of users' names and emails the property portal went offline, and phishing emails pretending to be from MyHome were sent to users - don't click links, open attachments or share personal or banking details"
   },
@@ -2640,6 +2635,11 @@
    "d": "2026-12-30",
    "c": "us",
    "t": "Dickinson County Sheriff's Office (Kansas, USA, via KCLY 30 December): callers claiming to be from the sheriff's office say you missed jury duty and ask for payment or personal details - the office never asks for payment by phone; hang up and verify with the District Court Clerk's Office"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "de",
+   "t": "Landau police (Billigheim-Ingenheim and Goecklingen, Germany, via MRN-News 30 December): wave of calls since about 6 pm from callers posing as police officers who claim there was a break-in in your neighbourhood and ask about cash and valuables at home - police never ask about valuables by phone; hang up and call 110"
   }
  ],
  "safePhrases": [
