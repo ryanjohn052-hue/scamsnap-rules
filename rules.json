@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-30T19:35",
+ "version": "2026-12-30T20:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1893,21 +1893,6 @@
  "recent": [
   {
    "d": "2026-12-28",
-   "c": "us",
-   "t": "Pecos County Sheriff's Office (Texas, USA, via KWES 28 December): a caller claiming to be an officer with 'Pecos County Pretrial Services' phones residents from 432-220-5289 seeking personal or financial information or money - hang up and call the agency directly"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "ae",
-   "t": "Dubai Consumer Protection, Dubai Police and Abu Dhabi Police (UAE, via Al Khaleej 28 December): New Year's Eve ticket scams - cloned sites with one letter changed, fake accounts of venues that move buyers to WhatsApp to sell tickets or VIP packages, one real ticket image sold to many buyers, and fake camp or bike rentals asking for deposits - buy only on official sites"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "at",
-   "t": "Mimikama Warnradar (Austria, 28 December): messages posing as Raiffeisen 'INFINITY' business banking demand a quick data confirmation for your business account via a link to a phishing page - log in only via the official Raiffeisen app or site"
-  },
-  {
-   "d": "2026-12-28",
    "c": "de",
    "t": "Sigmaringen police (Baden-Wuerttemberg, Germany, 28 December): a social-media contact posing as a Ukrainian soldier asks you to store 'gold he found' in Germany, then keeps demanding 'fees' sent to foreign accounts - a 60-year-old lost about 150,000 euros over three years; never pay fees to online contacts"
   },
@@ -2640,6 +2625,21 @@
    "d": "2026-12-30",
    "c": "de",
    "t": "Ostprignitz-Ruppin police (Neuruppin, Germany, via news.de 30 December): a letter that looks like it comes from your bank has a QR code to scan; then a caller posing as the bank's 'IT security team' asks you to approve ('freigeben') a transfer - never approve transfers for a caller; call your bank on its known number"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "tw",
+   "t": "Taiwan Criminal Investigation Bureau (via Taipei Times 30 December): iMessage alerts posing as online retailers, fashion brands, transport firms or payment providers report a 'suspicious transaction' and push you into a fake customer-service group to 'cancel' it, leading you to authorise transfers; most come from +84, +66 and +63 numbers - check in the official app; call 165"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "us",
+   "t": "Chambers County Sheriff's Office (Texas, USA, via Yahoo News 30 December): callers posing as officers say you missed court or have an active warrant and pressure you to pay over the phone - the sheriff never demands payment by phone to clear a warrant; hang up and call the office on its published number"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "us",
+   "t": "Lady Lake police (Florida, USA, via WFTV 30 December): a 2 a.m. caller claiming to be from 'EMU Group' used a real arrest record of a relative to demand bond, towing, ankle-monitor and diversion fees via a payment app - knowing arrest details doesn't make a caller legitimate; call the jail or court on a number you find yourself"
   }
  ],
  "safePhrases": [
