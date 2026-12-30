@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-30T04:35",
+ "version": "2026-12-30T05:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1889,16 +1889,6 @@
  "recent": [
   {
    "d": "2026-12-27",
-   "c": "fr",
-   "t": "French police (Montrabé near Toulouse, 27 December): in a shopping-centre car park a person with a 'communication aid' booklet and charity donation form asks for a 10-euro card donation, the victim types the PIN and 1,000 euros is debited - never enter your PIN for strangers outdoors; check the amount; block the card and file a complaint"
-  },
-  {
-   "d": "2026-12-27",
-   "c": "at",
-   "t": "Austria (weekend.at 27 December; Watchlist Internet 23 December): fake ticket shop 'Pistenlotse' (pistenlotse.eu) sells discounted ski passes for Gerlitzen, Kitzsteinhorn Kaprun, Schmittenhoehe, Werfenweng, Obertauern, Hochfuegen and Skicircus Saalbach - the ski areas say it has no connection to them; buy passes only from the ski area's own site or ticket office"
-  },
-  {
-   "d": "2026-12-27",
    "c": "ru",
    "t": "Russian Interior Ministry cybercrime unit UBK (via RIA Novosti 27 December): emails from a fake 'Social-Labor Service' about changes to how salaries, bonuses and allowances are paid ask you to open a password-protected archive; it shows a PDF while installing Winimbus malware that steals files and company access - don't open such archives; check with HR directly"
   },
@@ -2636,6 +2626,16 @@
    "d": "2026-12-29",
    "c": "at",
    "t": "Police Ried im Innkreis (Upper Austria, via topagrar/Kronen Zeitung 29 December): a buyer offers farmers good prices for scarce hay and straw, sends a freight company to collect it, then never pays with repeated excuses ('payment tomorrow') - insist on payment before loading; check the buyer first"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "us",
+   "t": "Gloucester County Sheriff's Office (New Jersey, USA, via Patch 29 December): callers posing as law enforcement say you have an arrest warrant or missed jury duty and will be taken into custody or face federal prosecution unless you pay a fine, sometimes in Bitcoin - no warrant is cleared by payment; hang up and call the sheriff yourself"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "it",
+   "t": "Bergamo authorities (Italy, via Bergamonews 29 December): callers say they found your documents and you must come to a municipal office, or that a relative had an accident and you must go to the hospital - a ploy to get you out of the house for burglary; verify first, call local police, warn elderly relatives"
   }
  ],
  "safePhrases": [
