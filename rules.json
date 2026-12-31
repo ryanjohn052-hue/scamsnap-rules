@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-31T13:35",
+ "version": "2026-12-31T14:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1344,7 +1344,10 @@
   "ранее оформленный заказ подорожал и для получения товара необходимо внести дополнительный платеж",
   "שמך מופיע בתיק חקירה",
   "ihre umsatzsteuerkonforme rechnung für die kürzlich erbrachten leistungen in deutschland wurde erstellt",
-  "dkb – bitte überprüfe deine kontodetails"
+  "dkb – bitte überprüfe deine kontodetails",
+  "jährliche datenüberprüfung 2026 – frist am 31. dezember",
+  "neuen eu-zahlungsdiensterichtlinie für 2027",
+  "neue eu-vorgaben: pflichtumstellung 2027"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1893,16 +1896,6 @@
   "14322205289"
  ],
  "recent": [
-  {
-   "d": "2026-12-28",
-   "c": "il",
-   "t": "Israel National Cyber Directorate (via NEWSru.co.il 28 December): emails posing as Israel Police say your name appears in a criminal investigation and urge you to download the 'case materials' - the file is malware giving remote control of your computer; don't open it, disconnect from the network if you did and call 119"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "cy",
-   "t": "Cyprus Police (Limassol CID, via Sigmalive 28 December): a caller says your son applied to insure your jewellery, asks you to show it on a video call and bag it, then a 'collector' comes to your door to take it - never show or hand valuables to strangers"
-  },
   {
    "d": "2026-12-28",
    "c": "de",
@@ -2642,6 +2635,16 @@
    "d": "2026-12-31",
    "c": "de",
    "t": "Volksbanken Raiffeisenbanken impersonation (Germany, via Particle 30 December): phishing emails demand you accept supposed changes to the bank's terms (AGB) by 28 February 2027 via a link, claiming 'TAN nicht erforderlich' - the fake page steals online-banking logins"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "co",
+   "t": "Colombian National Police / President (via El Tiempo 31 December): a ring created 50+ fake websites a day copying insurers and the Bogota Mobility Secretariat, pushed via paid search ads, selling fake SOAT insurance, 'Pico y Placa Solidario' permits, traffic-fine payments and travel tickets to steal personal and card data - only use gov.co sites"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "at",
+   "t": "Raiffeisen INFINITY impersonation (Austria, Raiffeisen security warnings 29 December): emails 'Jaehrliche Datenueberpruefung 2026 - Frist am 31. Dezember' threaten to lock your access unless you confirm master data for a 'new security architecture' or a 'new EU payment directive for 2027' via an 'INFINITY LOGIN' / 'Jetzt aktualisieren' button - phishing"
   }
  ],
  "safePhrases": [
