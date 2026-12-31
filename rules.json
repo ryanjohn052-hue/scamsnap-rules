@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-31T07:30",
+ "version": "2026-12-31T08:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1894,21 +1894,6 @@
  "recent": [
   {
    "d": "2026-12-28",
-   "c": "ke",
-   "t": "Kenya Judiciary (via Kenyans.co.ke 28 December): a fake traffic-fines portal with Judiciary branding and coat of arms targets motorists with instant-fine payment demands - instant fines are not paid via eCitizen or SMS links; genuine NTSA offence notices come from 22847_NTSA"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "us",
-   "t": "City of Greenville (South Carolina, USA, 28 December): phishing emails posing as an airline (Frontier Airlines confirmed a campaign against its customers) offer flight refunds and lead to fake sites that steal personal and payment data - check refunds only in your airline account or app"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "sg",
-   "t": "Maybank Singapore (via Malay Mail 28 December): after a cyber breach hit about 1,160 accounts and web banking (Maybank2u SG) was restricted, scammers may send messages offering to 'restore' your digital banking access - don't click such links; use only the official Maybank app or website"
-  },
-  {
-   "d": "2026-12-28",
    "c": "at",
    "t": "Cafe Promenade Graz (Austria, via Heute.at 28 December): its hacked reservation system sends fake reservation messages asking guests to pay - the cafe is closed after a fire and takes no bookings; make no payments, click no links, and call your bank if you paid"
   },
@@ -2641,6 +2626,21 @@
    "d": "2026-12-31",
    "c": "nz",
    "t": "New Zealand Police (via 1News 30 December): holiday wave of callers posing as bank staff (card 'compromised' - leave your card and PIN in the letterbox for collection, or move money to a 'safe' account), as police 'investigating banking activity' asking for details, or as telco staff saying your modem is faulty and asking for bank details or computer access - hang up; call 105 or your bank's official number"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "us",
+   "t": "Marietta Police Department (Georgia, USA, via WOL 31 December): callers posing as the Cobb County Sheriff's Office, on spoofed numbers, say you missed grand jury duty and owe a $15,000 fine, keep you on the line and send you to withdraw cash - there are no phone fines for missed jury duty; hang up and call the agency on a number you look up"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "us",
+   "t": "Brewster County Sheriff's Office (Texas, USA, via Yahoo News 31 December): callers claiming to be current or former deputies demand money for a fine, arrest warrant or missed jury duty, paid by gift card, wire transfer or cryptocurrency, and threaten arrest - the office never calls asking for payment"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "at",
+   "t": "Styria police (Liezen district, Austria, via Heute 28 December): callers posing as police say a criminal gang is active nearby or that your address is in burglars' notes, and tell you to leave your savings in a bag outside your door to be 'returned tomorrow' - police never demand cash or valuables by phone; hang up and call 133"
   }
  ],
  "safePhrases": [
