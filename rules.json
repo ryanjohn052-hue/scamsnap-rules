@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-31T19:45",
+ "version": "2026-12-31T20:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1899,21 +1899,6 @@
  "recent": [
   {
    "d": "2026-12-29",
-   "c": "in",
-   "t": "PIB Fact Check (Government of India, via Digit 29 December): WhatsApp messages say the PM approved a Rs 2,500 New Year cash benefit for every Indian and ask you to click a link to a fake website - no such scheme exists; never share OTPs or bank details"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "de",
-   "t": "Sparkasse customers (Germany, via Verbraucherschutzforum 29 December): phishing emails at year-end claim your pushTAN registration expires on 29 December and will be deactivated unless you 'complete verification' via a 'Jetzt abschliessen' button - Sparkasse never asks this by email; open the app yourself"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "de",
-   "t": "Soest district police (Warstein, Germany, 29 December): a hijacked WhatsApp account of a daughter asks the mother to urgently advance money for a sofa, promising repayment the next day, with transfers to Spanish or French accounts - call your child on the known number first"
-  },
-  {
-   "d": "2026-12-29",
    "c": "kz",
    "t": "Kazakhstan Interior Ministry (via Zakon.kz 29 December): before New Year, fake sellers and fake online shops copying well-known marketplaces offer gifts at unusually low prices, send counterfeit payment links and push for quick prepayment - never share card details, CVV, PINs or SMS codes"
   },
@@ -2646,6 +2631,21 @@
    "d": "2026-12-31",
    "c": "br",
    "t": "Fake New Year holiday rentals (Brazil, via g1 / Jornal Opcao 31 December): a 'landlord' in a Facebook short-term rental group sends photos and audio, offers a video call, and asks for about 30% of the rent plus a cleaning fee upfront by Pix, then deletes the ad - check the property and owner before paying; ask your bank about a Pix MED refund"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "gb",
+   "t": "Suffolk Police (UK, via Suffolk News 31 December): callers posing as police, often 'from the Metropolitan Police', spoof local or London numbers, set a 'password', tell you to withdraw cash or hand over jewellery, gold or gift vouchers for a courier, give a cover story for your bank and say to call 999/101 while staying on the line - hang up and call police from another phone"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "us",
+   "t": "Burleson County Sheriff's Office (Texas, USA, via KBTX 31 December): callers posing as deputies demand payment for warrants by cash, gift cards or bitcoin; earlier callers asked inmates' families for $400 for an immediate ankle-monitor release - the sheriff never calls to collect warrant payments; hang up"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "us",
+   "t": "Burke County Sheriff's Office (North Carolina, USA, via WSOC 31 December): a caller using the name of a real detective sergeant says you missed jury duty and have an arrest warrant, and demands payment by Bitcoin or gift cards - police never demand payment by phone to avoid arrest"
   }
  ],
  "safePhrases": [
