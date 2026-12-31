@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-31T11:40",
+ "version": "2026-12-31T12:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1894,16 +1894,6 @@
  "recent": [
   {
    "d": "2026-12-28",
-   "c": "ar",
-   "t": "IPS Buenos Aires pension institute (Argentina, 28 December): WhatsApp messages tell retirees they won a trip, tourist promotion or gift from the IPS to obtain personal data, bank details and security codes - the IPS does not call beneficiaries and gives no trips or gifts"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "ke",
-   "t": "DCI Kenya (via The Kenya Times 28 December): fake 'recruitment agents' sell forged National Police Service recruitment calling letters or 'shortcuts' into the police for KSh600,000 or more - police recruitment is free; report to DCI"
-  },
-  {
-   "d": "2026-12-28",
    "c": "ru",
    "t": "Omsk city administration (Russia, via Om1 28 December): callers posing as mayor's office staff offer elderly residents a 10,000-ruble New Year bonus, a pension recalculation or an invitation to an award ceremony, to get personal data and access to money - the mayor's office makes no such calls"
   },
@@ -2641,6 +2631,16 @@
    "d": "2026-12-31",
    "c": "il",
    "t": "Israel National Cyber Directorate (via Rega News 23 December): WhatsApp messages claim your phone has a virus and push a link to install an app posing as the Google Play store - don't click or install; if installed, disconnect from the internet and call 119"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "gr",
+   "t": "AADE tax authority (Greece, via Athens News 31 December): fake letters headed 'heating information' or 'citizen information department' say you get a heating benefit only after confirming your bank account via a link, then ask for financial data - AADE never sends links to confirm bank details"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "ru",
+   "t": "Association of Tourism Aggregators (Russia, via Lenta.ru 31 December): New Year fake booking sites copy real tour operators with a slightly different address and big discounts; scammers who hijack a hotel's booking account message guests with real name, dates and amount paid and ask them to 'confirm the card' via a phishing link"
   }
  ],
  "safePhrases": [
