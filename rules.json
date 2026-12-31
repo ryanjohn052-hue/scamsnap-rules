@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-31T19:25",
+ "version": "2026-12-31T19:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1347,7 +1347,8 @@
   "dkb – bitte überprüfe deine kontodetails",
   "jährliche datenüberprüfung 2026 – frist am 31. dezember",
   "neuen eu-zahlungsdiensterichtlinie für 2027",
-  "neue eu-vorgaben: pflichtumstellung 2027"
+  "neue eu-vorgaben: pflichtumstellung 2027",
+  "klimagutschrift 2026: jetzt anspruch prufen und auszahlunng sichern"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1896,26 +1897,6 @@
   "14322205289"
  ],
  "recent": [
-  {
-   "d": "2026-12-29",
-   "c": "us",
-   "t": "Sedgwick County District Attorney (Wichita, Kansas, USA, via KSNW 28 December): after a fake fraud-alert text, a caller posing as your bank's fraud department or a government agency tells you to dial a code like *72 or **21 plus a number - this forwards your calls so the criminal receives your one-time codes and verification calls; hang up and call your bank yourself"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "ru",
-   "t": "Russian Interior Ministry (Irina Volk, via Ridus 28 December): callers posing as school staff, security agencies or bank employees phone teenagers via messengers, claim a 'violation' or an 'urgent check', build pressure and ask them to share their screen, read out an SMS code or move money to a 'safe account' - hang up and tell parents"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "us",
-   "t": "Huntington Police Department (West Virginia, USA, via Herald-Dispatch 28 December): callers posing as Huntington police officers, sometimes showing a police number on caller ID, demand $1,000 for 'missing jury duty' and threaten arrest - police never ask for payment by gift card, wire, crypto or payment apps; hang up"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "ru",
-   "t": "Irkutsk regional police (Russia, via IrCity 29 December): a call about an unpaid flower delivery is followed by fake law-enforcement and Rosfinmonitoring officers who say the family's Gosuslugi account was hacked, pressure a teenager for days and get the family's savings handed to an 'incasso collector' courier after a code word - police never collect money"
-  },
   {
    "d": "2026-12-29",
    "c": "cy",
@@ -2645,6 +2626,26 @@
    "d": "2026-12-31",
    "c": "us",
    "t": "Nassau County Police (New York, USA, via LongIsland.com 31 December): a caller posing as a Chinese government official told an elderly man he must pay bail to avoid arrest if he returns to China and to 'secure $50,000' for a courier to collect - foreign governments never demand bail by phone; hang up and call police"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "us",
+   "t": "Cibolo Police (Texas, USA, via KSAT 31 December): callers posing as bank employees say your account has been compromised and ask for account details, logins, one-time codes or a money transfer to 'protect' your funds - caller ID can be spoofed; hang up and call the number on your card"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "us",
+   "t": "Adrian Police (Michigan, USA, via 13abc 31 December): texts posing as the police say you have unpaid parking tickets and give a link to pay directly, to steal card data - police never text about parking tickets; delete and report as spam"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "us",
+   "t": "Napoleon Township Police (Jackson County, Michigan, USA, via WILX 31 December): a caller posing as a Jackson County Sheriff's Office member says you have an active arrest warrant, demands $15,000 in cash to avoid arrest and tells you to stay on the line while getting the money - hang up and call the agency's listed number"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "at",
+   "t": "Austrian Finance Ministry (via Heute 27 December): SMS, WhatsApp and emails promise tax refunds, family allowance or a 'Klimagutschrift 2026' payout via a link, or warn of expiring FinanzOnline access, open invoices with seizure or crypto reporting duties; fake Finanzamt/Zoll callers too - real notices come only by post or in FinanzOnline"
   }
  ],
  "safePhrases": [
