@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-31T08:35",
+ "version": "2026-12-31T09:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1894,11 +1894,6 @@
  "recent": [
   {
    "d": "2026-12-28",
-   "c": "at",
-   "t": "Cafe Promenade Graz (Austria, via Heute.at 28 December): its hacked reservation system sends fake reservation messages asking guests to pay - the cafe is closed after a fire and takes no bookings; make no payments, click no links, and call your bank if you paid"
-  },
-  {
-   "d": "2026-12-28",
    "c": "gb",
    "t": "Norfolk Trading Standards (UK, via The Independent 28 December): texts posing as Nationwide say 'Transaction for £944.82 requires confirmation. If this wasn't you, contact customer service' with a fake phone number - call only the number on your card or in the Nationwide app"
   },
@@ -2641,6 +2636,11 @@
    "d": "2026-12-31",
    "c": "at",
    "t": "Styria police (Liezen district, Austria, via Heute 28 December): callers posing as police say a criminal gang is active nearby or that your address is in burglars' notes, and tell you to leave your savings in a bag outside your door to be 'returned tomorrow' - police never demand cash or valuables by phone; hang up and call 133"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "in",
+   "t": "Ludhiana Police (Punjab, India, via Rozana Spokesman 31 December): video warning that cyber criminals send messages and links disguised as New Year greetings - a single click can empty your bank account; don't open such links, report on 1930"
   }
  ],
  "safePhrases": [
