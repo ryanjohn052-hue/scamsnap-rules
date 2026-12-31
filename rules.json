@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-31T12:30",
+ "version": "2026-12-31T13:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1343,7 +1343,8 @@
   "due to potential quality and safety concerns, we are issuing a recall",
   "ранее оформленный заказ подорожал и для получения товара необходимо внести дополнительный платеж",
   "שמך מופיע בתיק חקירה",
-  "ihre umsatzsteuerkonforme rechnung für die kürzlich erbrachten leistungen in deutschland wurde erstellt"
+  "ihre umsatzsteuerkonforme rechnung für die kürzlich erbrachten leistungen in deutschland wurde erstellt",
+  "dkb – bitte überprüfe deine kontodetails"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1892,16 +1893,6 @@
   "14322205289"
  ],
  "recent": [
-  {
-   "d": "2026-12-28",
-   "c": "ru",
-   "t": "Omsk city administration (Russia, via Om1 28 December): callers posing as mayor's office staff offer elderly residents a 10,000-ruble New Year bonus, a pension recalculation or an invitation to an award ceremony, to get personal data and access to money - the mayor's office makes no such calls"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "jo",
-   "t": "Jordan Public Security Directorate (via Khaberni 28 December): fake SMS posing as official bodies tell you to pay traffic fines quickly via a link to avoid the fine being doubled or extra penalties - delete them; pay only on known official websites"
-  },
   {
    "d": "2026-12-28",
    "c": "il",
@@ -2641,6 +2632,16 @@
    "d": "2026-12-31",
    "c": "ru",
    "t": "Association of Tourism Aggregators (Russia, via Lenta.ru 31 December): New Year fake booking sites copy real tour operators with a slightly different address and big discounts; scammers who hijack a hotel's booking account message guests with real name, dates and amount paid and ask them to 'confirm the card' via a phishing link"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "de",
+   "t": "DKB impersonation (Germany, Verbraucherzentrale Phishing-Radar 30 December): email 'DKB - Bitte ueberpruefe deine Kontodetails' asks you to verify and confirm your account details via a 'Jetzt bestaetigen' button leading to a fake login page - DKB never asks this by email; open the app yourself"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "de",
+   "t": "Volksbanken Raiffeisenbanken impersonation (Germany, via Particle 30 December): phishing emails demand you accept supposed changes to the bank's terms (AGB) by 28 February 2027 via a link, claiming 'TAN nicht erforderlich' - the fake page steals online-banking logins"
   }
  ],
  "safePhrases": [
