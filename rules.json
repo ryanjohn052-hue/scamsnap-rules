@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-31T09:30",
+ "version": "2026-12-31T10:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1894,26 +1894,6 @@
  "recent": [
   {
    "d": "2026-12-28",
-   "c": "gb",
-   "t": "Norfolk Trading Standards (UK, via The Independent 28 December): texts posing as Nationwide say 'Transaction for £944.82 requires confirmation. If this wasn't you, contact customer service' with a fake phone number - call only the number on your card or in the Nationwide app"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "de",
-   "t": "Kaiserslautern police (Germany, 28 December): a caller from a supposed 'contract brokering company' says a monthly amount will be debited for a 'lottery contract' you never signed and asks for your bank details to 'cancel' it - never give bank details; hang up and check your account with your bank"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "de",
-   "t": "Kaiserslautern police (Germany, 28 December): on classifieds platforms a fake buyer sends sellers a link to a fake payment page that asks for online-banking details; the scammers then make debits and digital-payment transfers - never enter bank data via a buyer's link"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "de",
-   "t": "Coesfeld police (Havixbeck, Germany, 28 December): WhatsApp messages from someone posing as a daughter with a new number ask the parent for an urgent four-digit instant transfer - call your child on the known number before paying"
-  },
-  {
-   "d": "2026-12-28",
    "c": "co",
    "t": "Bogota Police and Gaula (Colombia, 28 December): 'falso servicio' - fake short-term, unusually well-paid year-end job or event-service offers on social networks lure workers to isolated meetings, where they are held while ransom is demanded from their families - verify any employer before meeting"
   },
@@ -2641,6 +2621,26 @@
    "d": "2026-12-31",
    "c": "in",
    "t": "Ludhiana Police (Punjab, India, via Rozana Spokesman 31 December): video warning that cyber criminals send messages and links disguised as New Year greetings - a single click can empty your bank account; don't open such links, report on 1930"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "ru",
+   "t": "MTS Defender experts (Russia, via RIA Novosti / PRIME 31 December): callers posing as your employer's HR or organizing committee say you won the company New Year lottery and ask for personal data and a delivery address for the 'prize', then the line goes dead - real corporate lotteries never ask for addresses by phone"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "ru",
+   "t": "Megafon experts (Russia, via RIA Novosti / VZ.ru 31 December): callers posing as clinic staff or couriers talk about a neighbour sick with measles to win trust and gather information; later a message says your Gosuslugi account was hacked and fake police or security officers call to make you transfer money or read out an SMS code - hang up"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "eg",
+   "t": "QNB Egypt (via Bankygate 30 December): messages posing as the bank or well-known stores offer a limited-time gift tied to sales, with a 'استلم هديتك' (receive your gift) link to a fake site that steals card data - don't open gift links"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "es",
+   "t": "Catalan Cybersecurity Agency (Generalitat de Catalunya, via Cronica Global 31 December): holiday fake shops imitating brands, Amazon and eBay in sponsored ads, fake company-dinner booking sites and Christmas-basket raffles that collect data, and WhatsApp messages from a 'relative' urgently asking for money - never share your WhatsApp verification code"
   }
  ],
  "safePhrases": [
