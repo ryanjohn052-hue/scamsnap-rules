@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-31T06:25",
+ "version": "2026-12-31T07:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1894,11 +1894,6 @@
  "recent": [
   {
    "d": "2026-12-28",
-   "c": "de",
-   "t": "GMX (Germany/Austria, COMPUTER BILD and Mimikama 28 December): emails from a fake 'GMX technical customer service' claim only 5,000 incoming emails a year are allowed and that you must switch to a paid tariff via a link; a copied GMX ProMail page offers a free trial for personal data and full card details incl. security code - GMX has no such limit"
-  },
-  {
-   "d": "2026-12-28",
    "c": "ke",
    "t": "Kenya Judiciary (via Kenyans.co.ke 28 December): a fake traffic-fines portal with Judiciary branding and coat of arms targets motorists with instant-fine payment demands - instant fines are not paid via eCitizen or SMS links; genuine NTSA offence notices come from 22847_NTSA"
   },
@@ -2641,6 +2636,11 @@
    "d": "2026-12-31",
    "c": "de",
    "t": "Coesfeld district police (Duelmen, Germany, via news.de 30 December): many calls from fake police officers who say burglars were arrested nearby and your name is on their list, so your valuables must be secured now; some ask for bail after a relative's 'serious accident' or send fake officers home to collect cash, jewellery or bank cards - police never demand bail or collect valuables; hang up and call 110"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "nz",
+   "t": "New Zealand Police (via 1News 30 December): holiday wave of callers posing as bank staff (card 'compromised' - leave your card and PIN in the letterbox for collection, or move money to a 'safe' account), as police 'investigating banking activity' asking for details, or as telco staff saying your modem is faulty and asking for bank details or computer access - hang up; call 105 or your bank's official number"
   }
  ],
  "safePhrases": [
