@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-31T10:40",
+ "version": "2026-12-31T11:05",
  "words": {
   "ORGS": [
    "abn amro",
@@ -2695,7 +2695,8 @@
   "onkel peter meinte, beim finanzamt stehen ihnen noch 400 eur zu",
   "douane : des documents sont requis pour libérer votre colis. merci de les déposer dans votre espace client sur le site officiel.",
   "secret santa rules this year: under £20, and no, presents must be paid by gift cards only if you can't get to the shops lol",
-  "store notice: purchases that must be paid by gift cards can be combined with a debit card at checkout."
+  "store notice: purchases that must be paid by gift cards can be combined with a debit card at checkout.",
+  "wurde ein neues gerät registriert. keine aktion erforderlich, wenn sie das selbst waren"
  ],
  "qa": [
   {
@@ -3983,6 +3984,28 @@
     "he": "נוכלים שולחים בשם בנקים בגרמניה (DKB ועוד) בקשה \"לאשר את פרטי החשבון\" בגלל \"כללים חדשים\". בנק אמיתי לא מבקש זאת בקישור – היכנסו רק דרך האפליקציה של הבנק.",
     "en": "Scammers send this in the name of German banks (DKB and others), citing \"new rules\". A real bank does not ask for this through a link – open the bank app yourself.",
     "de": "Betrüger verschicken diese Aufforderung im Namen von Banken (z. B. DKB) mit Verweis auf „neue Vorgaben“. Echte Banken fragen das nicht per Link ab – öffnen Sie selbst die Banking-App."
+   }
+  },
+  {
+   "id": "x-new-year-bonus",
+   "mode": "watch",
+   "points": 2,
+   "words": [
+    "new year cash benefit",
+    "claim your new year bonus",
+    "check your new year bonus",
+    "проверить новогодний бонус",
+    "новогодний бонус от государства"
+   ],
+   "label": {
+    "he": "\"מענק שנה חדשה\" מזויף",
+    "en": "Fake New Year bonus",
+    "ru": "Фальшивый новогодний бонус",
+    "ar": "مكافأة رأس السنة مزيفة"
+   },
+   "detail": {
+    "he": "ממשלות ובנקים לא מחלקים מענקי שנה חדשה דרך קישור בהודעה. הקישור מוביל לאתר מזויף שגונב סיסמאות ופרטי בנק.",
+    "en": "Governments and banks don't hand out New Year bonuses through a link in a message. The link leads to a fake site that steals passwords and bank details."
    }
   }
  ],
