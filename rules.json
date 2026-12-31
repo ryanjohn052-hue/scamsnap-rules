@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-31T04:25",
+ "version": "2026-12-31T05:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1895,11 +1895,6 @@
   {
    "d": "2026-12-28",
    "c": "de",
-   "t": "Oberpfalz police (Tirschenreuth/Kemnath, Germany, via news.de 28 December): 'quishing' - a genuine-looking letter from your 'Hausbank' with a QR code says a banking-app update is required or the account will be blocked; the code leads to a fake bank site for online-banking logins, then a fake bank employee calls about an 'imminent withdrawal' and asks you to confirm transactions in your TAN app - never approve TAN requests you did not start"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "de",
    "t": "Sparkassen-Finanzgruppe CERT (Germany, via chip.de / ad-hoc-news 27-28 December): fake letters, SMS and emails build trust, then callers posing as Sparkasse staff push you to install unknown 'Sparkasse' apps that hand over your banking - install banking apps only from the official store and hang up on such calls"
   },
   {
@@ -2641,6 +2636,11 @@
    "d": "2026-12-31",
    "c": "us",
    "t": "Leelanau County Sheriff's Office (Michigan, USA, via UpNorthLive 30 December): a caller calling himself 'Deputy Cortez', on a number that looks like county dispatch, says you have a warrant for missing jury duty - no such deputy exists; the office never calls about warrants or asks for money by phone"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "th",
+   "t": "Anti Online Scam Operation Centre (Thailand, via Bangkok Post / Wochenblitz 31 December): fake New Year SMS posing as department stores, well-known brands or government agencies promise free money, shopping vouchers or gifts via a link that leads to a fake site asking for passwords, one-time codes or bank details, or installs a malicious app - delete it; report on 1441"
   }
  ],
  "safePhrases": [
