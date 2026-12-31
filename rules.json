@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-31T02:30",
+ "version": "2026-12-31T03:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1894,36 +1894,6 @@
  "recent": [
   {
    "d": "2026-12-28",
-   "c": "ru",
-   "t": "F6 analysts (Russia, via Lenta.ru 28 December): in Telegram group chats a hijacked account posts, then a fake 'admin' bot says the chat is moving and offers a button to a Telegram mini-app that asks for your phone number, the login code and the cloud password to take over the account - never enter Telegram codes in mini-apps"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "ru",
-   "t": "Moshelovka / 'For Borrowers' Rights' (Russia, via TASS 28 December): fake pages of known restaurants sell New Year dinner delivery for 30-31 December with prepayment; then a fake restaurant employee calls about a 'technical failure' with the payment and sends a link to re-enter your bank card details for a 'refund' - check by the restaurant's official phone"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "tw",
-   "t": "Taiwan (National Police Agency warning, via China Times 28 December): a fake 'system update' screen loops 0-99% for days while a hidden app with accessibility/remote-control permissions empties online bank accounts - don't install unknown apps or grant accessibility access; if it happens remove the SIM, turn off Wi-Fi and call 165"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "hk",
-   "t": "Hong Kong Monetary Authority (via Marketech APAC 28 December): festive-season 'socially engineered' scams use leaked personal data - callers posing as bank staff quote your real name and membership records, then ask for a fund transfer or one-time password; hang up and verify via the bank's official channels ('Don't click, don't share, don't transfer')"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "th",
-   "t": "Thailand's BAAC agricultural bank (via Thai Enquirer 28 December): after online claims that BAAC customer data is for sale on the dark web, customers are urged not to share passwords, OTPs or personal details or click suspicious links - expect fake 'bank' messages or calls quoting your data"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "mx",
-   "t": "Mexico City SSC cyber police (via ABC Noticias 27-28 December): messages posing as 'soporte tecnico' or urgent requests ask for the 6-digit WhatsApp SMS verification code; scammers then take over the account and ask your contacts for urgent loans or spread malicious links - never share WhatsApp codes"
-  },
-  {
-   "d": "2026-12-28",
    "c": "us",
    "t": "Bath village police (New York, via FingerLakes1 28 December): TikTok videos advertise homes and apartments for rent (fake or copied listings); the 'landlord' says other renters are interested and asks for a nonrefundable application fee or holding deposit via Venmo, Cash App, Apple Cash, Zelle or gift cards before any tour - never pay before seeing the property"
   },
@@ -2388,6 +2358,11 @@
    "t": "Sedgwick County District Attorney's Office (Kansas, USA, via KWCH 29 December): callers posing as your bank report 'suspicious activity' and tell you to dial a code such as *72 or **21 plus a number - this forwards your calls, including verification codes and one-time passcodes, to the scammer; hang up and call the number on your card"
   },
   {
+   "d": "2026-12-29",
+   "c": "de",
+   "t": "Landkreis Zwickau (Saxony, Germany, via DieSachsen 29 December): fake buyers on Kleinanzeigen send sellers a link to a 'Direktkauf' page that is a convincing fake site; victims enter data and are asked to approve a payment of thousands of euros, which is then debited - never use links sent by buyers; use only the official app"
+  },
+  {
    "d": "2026-12-30",
    "c": "ru",
    "t": "Narodny Front 'Mosholovka' platform (Russia, via RIA Novosti 30 December): fake notices in the name of online stores, marketplaces or delivery services say your order became more expensive due to a new 'technological fee' and ask for an extra payment via a link or a transfer to a personal card - check the price only in the official app or site"
@@ -2583,11 +2558,6 @@
    "t": "Regina Police Service (Saskatchewan, Canada, 30 December): several gift-card scams in 48 hours (over $100,000 lost) - fake online partners, fake lottery wins with 'fees', grandparent emergencies (bail, legal or accident costs) and fake bosses asking staff to buy gift cards for 'business expenses', then share the numbers and PINs - any request to pay by gift card is fraud"
   },
   {
-   "d": "2026-12-29",
-   "c": "de",
-   "t": "Landkreis Zwickau (Saxony, Germany, via DieSachsen 29 December): fake buyers on Kleinanzeigen send sellers a link to a 'Direktkauf' page that is a convincing fake site; victims enter data and are asked to approve a payment of thousands of euros, which is then debited - never use links sent by buyers; use only the official app"
-  },
-  {
    "d": "2026-12-30",
    "c": "de",
    "t": "Hof police (Upper Franconia, Germany, via inFranken 30 December): a website offering a paid side job (product tests, app tasks) moves you to Telegram and asks you to upload a photo and ID data; the data is then used to open bank accounts in your name - never upload ID copies or selfies for online job offers"
@@ -2641,6 +2611,36 @@
    "d": "2026-12-30",
    "c": "de",
    "t": "Osthessen police (Bad Hersfeld, Germany, via news.de 30 December): buyers of a camper van offered online came to the seller's home, faked a 'Sofortueberweisung' of the 42,000 euro price and drove off with the vehicle - hand over cars, keys or papers only after the money shows in your own online banking; screenshots prove nothing"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "at",
+   "t": "DenizBank impersonation (Austria, Watchlist Internet via Verbraucherschutzforum 30 December): friendly, threat-free emails say a routine check found your contact details are outdated and ask you to 'verify' your data via a button - the fake page collects phone, address, online-banking and card data, and scammers may later call posing as bank staff"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "de",
+   "t": "Verbraucherzentrale (Bremen, Germany, via buten un binnen 30 December): forged letters by post in the name of banks and DHL ask you to scan a QR code and log in to 'extend' your customer account or avoid a block, or to pay a reminder - a letter is no proof; don't scan QR codes from such letters, open the official app yourself"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "us",
+   "t": "Orange Beach Police Department (Alabama, USA, via WKRG 30 December): callers posing as law enforcement, government officials or business owners demand money via gift cards - police never collect money or gift card numbers by phone; caller ID can be faked, hang up and call the agency on a number you look up"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "in",
+   "t": "Rajasthan Police cyber advisory (India, 30 December): callers or SMS posing as the PNG gas company claim an unpaid bill or pending 'Gas KYC Update' / 'Meter Update' and threaten immediate disconnection, sending a link or APK file; also fake New Year greeting, gift and party-booking links - don't install APKs; report on 1930"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "ru",
+   "t": "Izvestia / RIA Novosti (Russia, 31 December): fake food-delivery sites and ads for the New Year holidays offer cheap ready meals, holiday sets and delicacies with fast delivery and ask for prepayment and card details - check the shop before paying, use known services only"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "ca",
+   "t": "Surete du Quebec (Canada, via Renfrew Today 30 December): texts allegedly from the Government of Quebec say a serious speeding offence was detected by a speed camera and send you to a website to enter your licence plate number and pay - it is a scam; report to the Canadian Anti-Fraud Centre"
   }
  ],
  "safePhrases": [
