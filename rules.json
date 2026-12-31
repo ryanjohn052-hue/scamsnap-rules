@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-31T16:35",
+ "version": "2026-12-31T17:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1897,21 +1897,6 @@
  ],
  "recent": [
   {
-   "d": "2026-12-28",
-   "c": "world",
-   "t": "Princess Cruises guests (via Cruise Hive / TheStreet 27-28 December): emails quoting real booking number, ship, sailing date and stateroom say a payment failed and the reservation could be released within days unless payment details are updated via a link to a third-party site - pay only in the cruise line's official account"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "de",
-   "t": "Polizeipraesidium Nordhessen (Schwalm-Eder district, Germany, 29 December): callers posing as bank employees tell seniors their EC card must be 'urgently collected and checked' to prevent major financial damage, then a man picks up the card and PIN at the door and withdraws cash - banks never collect cards; hang up and call your bank yourself"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "de",
-   "t": "Polizeidirektion Itzehoe (Dithmarschen, Germany, 29 December): a blue screen on the computer tells you to call the phone number shown; the fake 'support' talks you through steps, gets remote access and has you log in to online banking, then makes instant transfers - never call numbers from pop-ups or allow remote access"
-  },
-  {
    "d": "2026-12-29",
    "c": "de",
    "t": "Recklinghausen police (Gladbeck, Germany, 29 December): a man at the door claims there was water damage for which compensation will be paid and asks for your bank card to put on a card reader, then steals the purse - never hand your bank card to doorstep callers"
@@ -2645,6 +2630,21 @@
    "d": "2026-12-31",
    "c": "us",
    "t": "Vinton County Sheriff's Office (Ohio, USA, via The Telegram News 30 December): callers posing as deputies say you have outstanding arrest warrants and demand payment - deputies never call about warrants or ask for payment by phone"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "us",
+   "t": "Laurel County Sheriff's Office (Kentucky, USA, via WDKY/Yahoo 31 December): church members get texts from someone posing as their pastor asking them to buy gift cards and send them - call your pastor on a known number; real clergy don't ask for gift cards by text"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "in",
+   "t": "Telangana Cyber Security Bureau (India, via The Hans India 31 December): lookalike booking portals and fake pages of pubs, hotels and event organisers sell discounted New Year VIP passes for advance payment; fake digital passes, party invites and gift messages on WhatsApp/SMS carry APK files, phishing links, fake QR codes and UPI requests - report on 1930"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "il",
+   "t": "Israel Police (via NEWSru.co.il 29 December): a woman posing as a bank or insurance company employee took money, jewellery and credit cards from victims in Haifa, Kiryat Shmona, Afula and the Krayot - banks and insurers never send staff to collect cards or valuables; call your bank yourself"
   }
  ],
  "safePhrases": [
