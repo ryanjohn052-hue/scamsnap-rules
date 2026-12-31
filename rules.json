@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-31T14:30",
+ "version": "2026-12-31T15:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1898,11 +1898,6 @@
  "recent": [
   {
    "d": "2026-12-28",
-   "c": "de",
-   "t": "Polizeipraesidium Suedhessen (Griesheim, Germany, 28 December): fake police officers call saying a burglary gang was arrested with a list or photos of target houses including your name and address, and ask you to hand over cash and valuables for 'safekeeping' - police never do this; hang up and call 110"
-  },
-  {
-   "d": "2026-12-28",
    "c": "in",
    "t": "PIB Fact Check (Government of India, via Digit 28 December): WhatsApp messages promise a 'free mobile recharge' and share suspicious links to steal OTPs, banking and personal details - don't click; verify offers only through official sources"
   },
@@ -2645,6 +2640,11 @@
    "d": "2026-12-31",
    "c": "at",
    "t": "Raiffeisen INFINITY impersonation (Austria, Raiffeisen security warnings 29 December): emails 'Jaehrliche Datenueberpruefung 2026 - Frist am 31. Dezember' threaten to lock your access unless you confirm master data for a 'new security architecture' or a 'new EU payment directive for 2027' via an 'INFINITY LOGIN' / 'Jetzt aktualisieren' button - phishing"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "in",
+   "t": "Delhi Police (India, via Amar Ujala 31 December): New Year greeting cards, videos, PDFs or links from unknown numbers carry APK files that, once installed and given permissions, read your messages, files, banking data and OTPs - don't install unknown files or share OTPs; report on 1930"
   }
  ],
  "safePhrases": [
