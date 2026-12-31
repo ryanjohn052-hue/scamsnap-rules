@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-31T15:25",
+ "version": "2026-12-31T16:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1898,16 +1898,6 @@
  "recent": [
   {
    "d": "2026-12-28",
-   "c": "in",
-   "t": "PIB Fact Check (Government of India, via Digit 28 December): WhatsApp messages promise a 'free mobile recharge' and share suspicious links to steal OTPs, banking and personal details - don't click; verify offers only through official sources"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "ie",
-   "t": "An Garda Siochana (Limerick, via Limerick Post 28 December): after booking a hotel online, an email that seems to come from the hotel asks you to click a link to 'confirm your reservation' saying no payment is taken until arrival; the link opens a fake banking-app step that asks you to confirm a transaction - contact the hotel only via its official site or booking confirmation"
-  },
-  {
-   "d": "2026-12-28",
    "c": "world",
    "t": "Princess Cruises guests (via Cruise Hive / TheStreet 27-28 December): emails quoting real booking number, ship, sailing date and stateroom say a payment failed and the reservation could be released within days unless payment details are updated via a link to a third-party site - pay only in the cruise line's official account"
   },
@@ -2645,6 +2635,16 @@
    "d": "2026-12-31",
    "c": "in",
    "t": "Delhi Police (India, via Amar Ujala 31 December): New Year greeting cards, videos, PDFs or links from unknown numbers carry APK files that, once installed and given permissions, read your messages, files, banking data and OTPs - don't install unknown files or share OTPs; report on 1930"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "ru",
+   "t": "Federation Council senator Airat Gibatdinov (Russia, via TASS 31 December): callers posing as social services or local administration tell elderly people about holiday financial aid and ask for passport data, card details or an SMS code; others pose as school or kindergarten heads, event organisers or charities - hang up and call 112"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "us",
+   "t": "Vinton County Sheriff's Office (Ohio, USA, via The Telegram News 30 December): callers posing as deputies say you have outstanding arrest warrants and demand payment - deputies never call about warrants or ask for payment by phone"
   }
  ],
  "safePhrases": [
