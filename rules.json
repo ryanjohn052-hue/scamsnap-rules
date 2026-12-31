@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-31T01:30",
+ "version": "2026-12-31T02:30",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1894,31 +1894,6 @@
  "recent": [
   {
    "d": "2026-12-28",
-   "c": "us",
-   "t": "Massachusetts Department of Fire Services and State Police (via WCVB 28 December): callers posing as fire officials threaten businesses over an 'upcoming fire inspection' or new safety equipment, ask for texted photos/tag numbers of extinguishers, bank details, and urgent payment in register cash, wire, gift cards, payment apps or crypto ATMs - call your local fire department to verify"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "my",
-   "t": "Malaysia NSRC and banks (via The Rakyat Post 28 December): fake bank officers or National Scam Response Centre staff offer ways around the new temporary transfer limits and ask you to move money to a 'safe account' or share OTPs - NSRC never calls unsolicited; hang up and dial 997 or your bank"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "pk",
-   "t": "Punjab Safe Cities Authority (Pakistan, via Lahore Times 28 December): fake e-challan texts from international numbers link to copies of the official page that steal card details - genuine challans come only from 9915; type echallan.psca.gop.pk yourself"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "mx",
-   "t": "Jalisco Cyber Police (Mexico, via El Informador 28 December): anonymous social-media profiles post fake job offers paying 20,000-50,000 pesos a month with no experience, no duties or location given, and offer paid travel and lodging - a lure for criminal recruitment; don't travel to such 'jobs'"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "th",
-   "t": "Sriracha police (Chonburi, Thailand, via Pattaya Mail 28 December): Koh Si Chang visitors were tricked into transferring deposits to people advertising accommodation that does not exist, and into renting unsafe motorcycles - verify the rental company and the accommodation before paying any deposit"
-  },
-  {
-   "d": "2026-12-28",
    "c": "ru",
    "t": "F6 analysts (Russia, via Lenta.ru 28 December): in Telegram group chats a hijacked account posts, then a fake 'admin' bot says the chat is moving and offers a button to a Telegram mini-app that asks for your phone number, the login code and the cloud password to take over the account - never enter Telegram codes in mini-apps"
   },
@@ -2641,6 +2616,31 @@
    "d": "2026-12-30",
    "c": "de",
    "t": "Spree Cloud Services (Germany, via Mimikama 30 December): fake invoice email from 'Kundenservice Rechnung' says a VAT-compliant invoice was created, with a 'Beigefuegte PDF-Rechnung ansehen' button that downloads a ZIP file (malware) - don't open attachments from unexpected invoices"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "ca",
+   "t": "South Okanagan Similkameen RCMP (British Columbia, Canada, via Castanet 30 December): more calls from people posing as police whose caller ID shows what looks like a real RCMP non-emergency number, trying to get personal information - caller ID is no proof; hang up and call the detachment yourself"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "py",
+   "t": "MITIC (Paraguay, via ABC Color 30 December): messages in the name of the Presidency of the Republic offer a G.500,000 'bono navideno' Christmas bonus ('regalo de navidad') via a link to claim it - it is fake; don't open the link or enter data"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "bo",
+   "t": "FELCC cybercrime police (Bolivia, via Red Uno 30 December): buyers show AI-made fake bank transfer receipts for QR payments so sellers hand over goods unpaid; also cheap social-media offers that demand deposits - check the money is in your account before delivering anything"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "es",
+   "t": "DGT impersonation (Spain, via Infobae 30 December): email titled 'Notificacion de denuncia' claims a traffic fine of 264.99 euros, cut to 132.49 euros if paid quickly, with an 'Acceder a la Sede Electronica' button to a fake site taking card data - the sender is not a DGT domain; don't pay via the link"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "de",
+   "t": "Osthessen police (Bad Hersfeld, Germany, via news.de 30 December): buyers of a camper van offered online came to the seller's home, faked a 'Sofortueberweisung' of the 42,000 euro price and drove off with the vehicle - hand over cars, keys or papers only after the money shows in your own online banking; screenshots prove nothing"
   }
  ],
  "safePhrases": [
