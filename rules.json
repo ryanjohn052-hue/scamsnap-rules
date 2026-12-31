@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-31T20:40",
+ "version": "2026-12-31T22:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1899,11 +1899,6 @@
  "recent": [
   {
    "d": "2026-12-29",
-   "c": "kz",
-   "t": "Kazakhstan Interior Ministry (via Zakon.kz 29 December): before New Year, fake sellers and fake online shops copying well-known marketplaces offer gifts at unusually low prices, send counterfeit payment links and push for quick prepayment - never share card details, CVV, PINs or SMS codes"
-  },
-  {
-   "d": "2026-12-29",
    "c": "ru",
    "t": "Gazprombank Mobile (Russia, via RIA Novosti 29 December): fake ads for Ded Moroz and Snegurochka New Year animators take a prepayment 'for a taxi or costume' and nobody shows up; also fake holiday rentals demanding quick prepayment and texts saying a gift is held over a wrong address or unpaid customs fee with a link to a form"
   },
@@ -2646,6 +2641,11 @@
    "d": "2026-12-31",
    "c": "us",
    "t": "Burke County Sheriff's Office (North Carolina, USA, via WSOC 31 December): a caller using the name of a real detective sergeant says you missed jury duty and have an arrest warrant, and demands payment by Bitcoin or gift cards - police never demand payment by phone to avoid arrest"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "us",
+   "t": "Los Alamos Police Department (New Mexico, USA, via Los Alamos Reporter 31 December): callers posing as a Lieutenant with the 'Los Alamos Sheriff's Department' say you have an outstanding warrant and ask for money to resolve or clear it - police never take payment by phone to clear a warrant; hang up"
   }
  ],
  "safePhrases": [
