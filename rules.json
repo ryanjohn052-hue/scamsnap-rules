@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-31T17:35",
+ "version": "2026-12-31T18:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1898,16 +1898,6 @@
  "recent": [
   {
    "d": "2026-12-29",
-   "c": "de",
-   "t": "Recklinghausen police (Gladbeck, Germany, 29 December): a man at the door claims there was water damage for which compensation will be paid and asks for your bank card to put on a card reader, then steals the purse - never hand your bank card to doorstep callers"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "us",
-   "t": "Yankton Police Department (South Dakota, USA, via KELO 29 December): scammers answer missing-pet posts claiming they found the animal, using fake phone numbers and AI-generated photos, and ask the owner to send money first - never pay; ask for a video or extra photos"
-  },
-  {
-   "d": "2026-12-29",
    "c": "sg",
    "t": "CTC Travel (Singapore, via Straits Times 29 December): spam WhatsApp messages titled 'Travel Agency Latest Deals' carry potentially malicious file attachments - don't reply or open the file; if opened, log out of WhatsApp Web and all linked devices and warn contacts"
   },
@@ -2645,6 +2635,16 @@
    "d": "2026-12-31",
    "c": "il",
    "t": "Israel Police (via NEWSru.co.il 29 December): a woman posing as a bank or insurance company employee took money, jewellery and credit cards from victims in Haifa, Kiryat Shmona, Afula and the Krayot - banks and insurers never send staff to collect cards or valuables; call your bank yourself"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "us",
+   "t": "Davidson County Sheriff's Office (North Carolina, USA, via ABC45 31 December): a caller posing as a deputy ('Sergeant Davis') says your relative is in custody and can be released into a program for a $2,500 ankle-bracelet deposit, pushes payment by Cash App, Venmo, Apple Cash or a QR code at a gas-station ATM, and uses the relative's real personal details - hang up and call the sheriff's office yourself"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "ru",
+   "t": "Bank of Russia (via Prufy 31 December): scammers copy real school and work group chats and announce a New Year fundraiser, asking you to send money to a card of a supposed organizer; the chat then disappears - confirm with the organizer in person or by phone first"
   }
  ],
  "safePhrases": [
