@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-31T05:35",
+ "version": "2026-12-31T06:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1895,11 +1895,6 @@
   {
    "d": "2026-12-28",
    "c": "de",
-   "t": "Sparkassen-Finanzgruppe CERT (Germany, via chip.de / ad-hoc-news 27-28 December): fake letters, SMS and emails build trust, then callers posing as Sparkasse staff push you to install unknown 'Sparkasse' apps that hand over your banking - install banking apps only from the official store and hang up on such calls"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "de",
    "t": "GMX (Germany/Austria, COMPUTER BILD and Mimikama 28 December): emails from a fake 'GMX technical customer service' claim only 5,000 incoming emails a year are allowed and that you must switch to a paid tariff via a link; a copied GMX ProMail page offers a free trial for personal data and full card details incl. security code - GMX has no such limit"
   },
   {
@@ -2641,6 +2636,11 @@
    "d": "2026-12-31",
    "c": "th",
    "t": "Anti Online Scam Operation Centre (Thailand, via Bangkok Post / Wochenblitz 31 December): fake New Year SMS posing as department stores, well-known brands or government agencies promise free money, shopping vouchers or gifts via a link that leads to a fake site asking for passwords, one-time codes or bank details, or installs a malicious app - delete it; report on 1441"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "de",
+   "t": "Coesfeld district police (Duelmen, Germany, via news.de 30 December): many calls from fake police officers who say burglars were arrested nearby and your name is on their list, so your valuables must be secured now; some ask for bail after a relative's 'serious accident' or send fake officers home to collect cash, jewellery or bank cards - police never demand bail or collect valuables; hang up and call 110"
   }
  ],
  "safePhrases": [
