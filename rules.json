@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-31T18:35",
+ "version": "2026-12-31T19:25",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1898,11 +1898,6 @@
  "recent": [
   {
    "d": "2026-12-29",
-   "c": "sg",
-   "t": "CTC Travel (Singapore, via Straits Times 29 December): spam WhatsApp messages titled 'Travel Agency Latest Deals' carry potentially malicious file attachments - don't reply or open the file; if opened, log out of WhatsApp Web and all linked devices and warn contacts"
-  },
-  {
-   "d": "2026-12-29",
    "c": "us",
    "t": "Sedgwick County District Attorney (Wichita, Kansas, USA, via KSNW 28 December): after a fake fraud-alert text, a caller posing as your bank's fraud department or a government agency tells you to dial a code like *72 or **21 plus a number - this forwards your calls so the criminal receives your one-time codes and verification calls; hang up and call your bank yourself"
   },
@@ -2645,6 +2640,11 @@
    "d": "2026-12-31",
    "c": "ru",
    "t": "Bank of Russia (via Prufy 31 December): scammers copy real school and work group chats and announce a New Year fundraiser, asking you to send money to a card of a supposed organizer; the chat then disappears - confirm with the organizer in person or by phone first"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "us",
+   "t": "Nassau County Police (New York, USA, via LongIsland.com 31 December): a caller posing as a Chinese government official told an elderly man he must pay bail to avoid arrest if he returns to China and to 'secure $50,000' for a courier to collect - foreign governments never demand bail by phone; hang up and call police"
   }
  ],
  "safePhrases": [
