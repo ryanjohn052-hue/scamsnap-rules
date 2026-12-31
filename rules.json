@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-31T22:40",
+ "version": "2026-12-31T23:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1899,16 +1899,6 @@
  "recent": [
   {
    "d": "2026-12-29",
-   "c": "ru",
-   "t": "Gazprombank Mobile (Russia, via RIA Novosti 29 December): fake ads for Ded Moroz and Snegurochka New Year animators take a prepayment 'for a taxi or costume' and nobody shows up; also fake holiday rentals demanding quick prepayment and texts saying a gift is held over a wrong address or unpaid customs fee with a link to a form"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "de",
-   "t": "Polizeidirektion Neustadt/Weinstrasse (Bad Duerkheim, Germany, 29 December): a fake buyer on a classifieds platform sends the seller a 'Kontoueberpruefung' link; entering bank details and pressing 'Konto freigeben' led to a Klarna debit and an instant transfer - never open payment links from buyers"
-  },
-  {
-   "d": "2026-12-29",
    "c": "in",
    "t": "Goa Police cybercrime unit (India, via Feedzop 29 December): Instagram ads and WhatsApp messages sell discounted New Year's Eve concert tickets and passes paid by UPI, then demand extra 'refundable' convenience or booking fees - tickets never arrive; buy only from official sellers, report on 1930"
   },
@@ -2646,6 +2636,16 @@
    "d": "2026-12-31",
    "c": "us",
    "t": "Los Alamos Police Department (New Mexico, USA, via Los Alamos Reporter 31 December): callers posing as a Lieutenant with the 'Los Alamos Sheriff's Department' say you have an outstanding warrant and ask for money to resolve or clear it - police never take payment by phone to clear a warrant; hang up"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "us",
+   "t": "Maui County (Hawaii, USA, via Maui Now 31 December): letters and emails posing as the Planning Department, Maui Planning Commission or the planning director tell permit applicants they owe an application approval fee (one asked $11,500) before 'approval documents' are issued - the county charges no such fee; call the county yourself"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "us",
+   "t": "Horry County Planning and Zoning (South Carolina, USA, via Hyperlocal Loop / MyrtleBeachNews 31 December): fake invoices emailed to rezoning and land-use applicants impersonate county planning staff, use real case numbers and property details from public records, and demand thousands by wire transfer for an 'approval fee' the county doesn't charge - don't reply; call the department"
   }
  ],
  "safePhrases": [
