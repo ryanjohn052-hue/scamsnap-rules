@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-31T11:05",
+ "version": "2026-12-31T11:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1894,16 +1894,6 @@
  "recent": [
   {
    "d": "2026-12-28",
-   "c": "co",
-   "t": "Bogota Police and Gaula (Colombia, 28 December): 'falso servicio' - fake short-term, unusually well-paid year-end job or event-service offers on social networks lure workers to isolated meetings, where they are held while ransom is demanded from their families - verify any employer before meeting"
-  },
-  {
-   "d": "2026-12-28",
-   "c": "pa",
-   "t": "Panama DIJ cybercrime unit (via Telemetro 28 December): social-media posts sell high-end cellphones, game consoles and used cars far below market price and take payment without delivery; messages and emails also ask you to 'update bank details' via a link - banks never ask for this by link"
-  },
-  {
-   "d": "2026-12-28",
    "c": "ar",
    "t": "IPS Buenos Aires pension institute (Argentina, 28 December): WhatsApp messages tell retirees they won a trip, tourist promotion or gift from the IPS to obtain personal data, bank details and security codes - the IPS does not call beneficiaries and gives no trips or gifts"
   },
@@ -2641,6 +2631,16 @@
    "d": "2026-12-31",
    "c": "es",
    "t": "Catalan Cybersecurity Agency (Generalitat de Catalunya, via Cronica Global 31 December): holiday fake shops imitating brands, Amazon and eBay in sponsored ads, fake company-dinner booking sites and Christmas-basket raffles that collect data, and WhatsApp messages from a 'relative' urgently asking for money - never share your WhatsApp verification code"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "au",
+   "t": "Commonwealth Bank (Australia, newsroom 31 December): five scams aimed at New Year goals - fake 'exclusive' investments with guaranteed returns, messages saying bank details changed before a property settlement, romance contacts who never video-call then ask for money, unsolicited jobs that ask you to pay or move money, and fake holiday deals paid by transfer, crypto or gift cards"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "il",
+   "t": "Israel National Cyber Directorate (via Rega News 23 December): WhatsApp messages claim your phone has a virus and push a link to install an app posing as the Google Play store - don't click or install; if installed, disconnect from the internet and call 119"
   }
  ],
  "safePhrases": [
