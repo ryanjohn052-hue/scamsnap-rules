@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-01T03:40",
+ "version": "2027-01-01T04:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1899,16 +1899,6 @@
  "recent": [
   {
    "d": "2026-12-29",
-   "c": "kr",
-   "t": "AhnLab (South Korea, via EDAILY 29 December): year-end texts posing as tax-settlement or tax-refund notices, parcel delivery alerts, New Year events, financial transaction alerts and mobile wedding invitations or obituaries lead to fake sites stealing accounts or install malicious apps - don't tap links in such texts"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "de",
-   "t": "Polizeipraesidium Offenburg (Baden-Baden, Germany, 29 December): a caller posing as a bank employee says a 'Abgleich' (matching check) of your bank data is needed, asks for personal data and a 'Freigabe' (approval) - followed by debits of several tens of thousands of euros; banks never ask this by phone, hang up"
-  },
-  {
-   "d": "2026-12-29",
    "c": "us",
    "t": "Amazon impersonation (via Online Threat Alerts / Settlement Insight 29 December): recorded calls or texts from the 'Amazon safety team' say an item you bought is recalled over safety concerns and send you to lookalike sites (e.g. amzrtm.com, amzkyp.com) to 'arrange a full refund' - Amazon doesn't text about recalls; check 'Your Recalls and Product Safety Alerts' in your account"
   },
@@ -2646,6 +2636,16 @@
    "d": "2027-01-01",
    "c": "ph",
    "t": "Philippine National Police Anti-Cybercrime Group (via Daily Tribune 31 December): deepfake videos, cloned voices and even faked video calls impersonate family members, celebrities, bank staff or officials with urgent requests for money or personal data - a familiar face or voice is not proof; verify before sending anything"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "de",
+   "t": "Polizeipräsidium Rostock (Germany, press release 30 December): callers posing as staff of your own bank ('Hausbank') claim account problems or a security gap in online banking, then send a man to your door to collect your EC/bank card - banks never collect cards at home; hang up and call your bank yourself"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "in",
+   "t": "PIB Fact Check (India, 28 December, via Digit): WhatsApp message claims the government gives every Indian a Rs 2,500 New Year cash gift and asks you to click a link to claim it instantly - fake; don't click, share OTPs or bank details"
   }
  ],
  "safePhrases": [
