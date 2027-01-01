@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-01T22:40",
+ "version": "2027-01-01T23:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1906,11 +1906,6 @@
  "recent": [
   {
    "d": "2026-12-29",
-   "c": "ca",
-   "t": "Halifax Regional Municipality (Nova Scotia, Canada, via CTV News 29 December): text messages claim you have an unpaid parking ticket and push you to pay through a link - a scam; the municipality does not ask for parking ticket payment by text, don't click or pay"
-  },
-  {
-   "d": "2026-12-29",
    "c": "uy",
    "t": "Antel (Uruguay state telecom, via Telenoche 29 December): WhatsApp accounts using the Antel logo and named 'Antel oficial' (one from an Argentine number) offer bill discounts or service updates or say your phone was hacked and loans are being taken in your name, then ask for codes, keys or to share your screen - Antel never asks for passwords, security codes or bank details; hang up and check with Antel directly"
   },
@@ -2653,6 +2648,11 @@
    "d": "2027-01-01",
    "c": "us",
    "t": "Carson City Sheriff's Office (Nevada, USA, 1 January): rising calls posing as your bank say there is fraudulent or suspicious activity on your account and ask for your banking details to 'secure' it, then use them for fraudulent transactions - hang up and call your bank on the number on your card"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "mx",
+   "t": "Consejo Ciudadano para la Seguridad y Justicia CDMX (Mexico, via Cadena Politica 1 January): 2,800 reports of 'ghost package' scams - calls, SMS or WhatsApp posing as DHL, Mercado Libre or Amazon couriers say a package is held over an address error or unpaid import taxes, send a link to pay a redelivery fee (steals card details) or ask for your 6-digit WhatsApp code to hijack the account and ask contacts for loans - never share the code"
   }
  ],
  "safePhrases": [
