@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-01T12:35",
+ "version": "2027-01-01T12:51",
  "words": {
   "ORGS": [
    "abn amro",
@@ -4216,5 +4216,435 @@
    "//www.gov.il",
    "//gov.il"
   ]
+ },
+ "officialBodies": [
+  {
+   "id": "il-clalit",
+   "c": "IL",
+   "names": [
+    "כללית",
+    "clalit",
+    "клалит",
+    "كلاليت"
+   ],
+   "domains": [
+    "clalit.co.il"
+   ]
+  },
+  {
+   "id": "il-maccabi",
+   "c": "IL",
+   "names": [
+    "מכבי שירותי בריאות",
+    "maccabi",
+    "маккаби",
+    "مكابي"
+   ],
+   "domains": [
+    "maccabi4u.co.il"
+   ]
+  },
+  {
+   "id": "il-meuhedet",
+   "c": "IL",
+   "names": [
+    "מאוחדת",
+    "meuhedet",
+    "меухедет",
+    "مئوحيدت"
+   ],
+   "domains": [
+    "meuhedet.co.il"
+   ]
+  },
+  {
+   "id": "il-leumit",
+   "c": "IL",
+   "names": [
+    "לאומית שירותי בריאות",
+    "leumit",
+    "леумит",
+    "لئوميت"
+   ],
+   "domains": [
+    "leumit.co.il"
+   ]
+  },
+  {
+   "id": "il-btl",
+   "c": "IL",
+   "names": [
+    "ביטוח לאומי",
+    "bituach leumi",
+    "битуах леуми",
+    "бітуах леумі",
+    "التأمين الوطني"
+   ],
+   "domains": [
+    "btl.gov.il"
+   ]
+  },
+  {
+   "id": "il-gov",
+   "c": "IL",
+   "names": [],
+   "domains": [
+    "gov.il"
+   ]
+  },
+  {
+   "id": "il-kvish6",
+   "c": "IL",
+   "names": [
+    "כביש 6",
+    "כביש6",
+    "highway 6",
+    "шоссе 6",
+    "شارع 6"
+   ],
+   "domains": [
+    "kvish6.co.il"
+   ]
+  },
+  {
+   "id": "il-iec",
+   "c": "IL",
+   "names": [
+    "חברת החשמל",
+    "חברת חשמל",
+    "israel electric"
+   ],
+   "domains": [
+    "iec.co.il"
+   ]
+  },
+  {
+   "id": "il-bezeq",
+   "c": "IL",
+   "names": [
+    "בזק",
+    "bezeq",
+    "безек"
+   ],
+   "domains": [
+    "bezeq.co.il"
+   ]
+  },
+  {
+   "id": "il-post",
+   "c": "IL",
+   "names": [
+    "דואר ישראל",
+    "israel post",
+    "почта израиля",
+    "بريد إسرائيل"
+   ],
+   "domains": [
+    "israelpost.co.il"
+   ]
+  },
+  {
+   "id": "il-hapoalim",
+   "c": "IL",
+   "names": [
+    "בנק הפועלים",
+    "bank hapoalim",
+    "банк апоалим"
+   ],
+   "domains": [
+    "bankhapoalim.co.il"
+   ]
+  },
+  {
+   "id": "il-leumi",
+   "c": "IL",
+   "names": [
+    "בנק לאומי",
+    "bank leumi",
+    "банк леуми"
+   ],
+   "domains": [
+    "leumi.co.il"
+   ]
+  },
+  {
+   "id": "il-discount",
+   "c": "IL",
+   "names": [
+    "בנק דיסקונט",
+    "discount bank"
+   ],
+   "domains": [
+    "discountbank.co.il"
+   ]
+  },
+  {
+   "id": "il-mizrahi",
+   "c": "IL",
+   "names": [
+    "מזרחי טפחות",
+    "mizrahi tefahot"
+   ],
+   "domains": [
+    "mizrahi-tefahot.co.il"
+   ]
+  },
+  {
+   "id": "il-max",
+   "c": "IL",
+   "names": [],
+   "domains": [
+    "max.co.il"
+   ]
+  },
+  {
+   "id": "il-isracard",
+   "c": "IL",
+   "names": [
+    "ישראכרט",
+    "isracard"
+   ],
+   "domains": [
+    "isracard.co.il"
+   ]
+  },
+  {
+   "id": "il-cal",
+   "c": "IL",
+   "names": [],
+   "domains": [
+    "cal-online.co.il"
+   ]
+  },
+  {
+   "id": "il-partner",
+   "c": "IL",
+   "names": [
+    "פרטנר",
+    "partner communications"
+   ],
+   "domains": [
+    "partner.co.il"
+   ]
+  },
+  {
+   "id": "il-cellcom",
+   "c": "IL",
+   "names": [
+    "סלקום",
+    "cellcom"
+   ],
+   "domains": [
+    "cellcom.co.il"
+   ]
+  },
+  {
+   "id": "il-haifa",
+   "c": "IL",
+   "names": [
+    "עיריית חיפה"
+   ],
+   "domains": [
+    "haifa.muni.il"
+   ]
+  },
+  {
+   "id": "gb-gov",
+   "c": "GB",
+   "names": [
+    "hmrc",
+    "dvla"
+   ],
+   "domains": [
+    "gov.uk"
+   ]
+  },
+  {
+   "id": "gb-royalmail",
+   "c": "GB",
+   "names": [
+    "royal mail"
+   ],
+   "domains": [
+    "royalmail.com"
+   ]
+  },
+  {
+   "id": "gb-evri",
+   "c": "GB",
+   "names": [
+    "evri"
+   ],
+   "domains": [
+    "evri.com"
+   ]
+  },
+  {
+   "id": "us-usps",
+   "c": "US",
+   "names": [
+    "usps"
+   ],
+   "domains": [
+    "usps.com"
+   ]
+  },
+  {
+   "id": "us-irs",
+   "c": "US",
+   "names": [
+    "internal revenue service"
+   ],
+   "domains": [
+    "irs.gov"
+   ]
+  },
+  {
+   "id": "ca-post",
+   "c": "CA",
+   "names": [
+    "canada post",
+    "postes canada"
+   ],
+   "domains": [
+    "canadapost-postescanada.ca",
+    "canadapost.ca"
+   ]
+  },
+  {
+   "id": "ca-gov",
+   "c": "CA",
+   "names": [
+    "canada revenue agency"
+   ],
+   "domains": [
+    "canada.ca"
+   ]
+  },
+  {
+   "id": "au-post",
+   "c": "AU",
+   "names": [
+    "australia post",
+    "auspost"
+   ],
+   "domains": [
+    "auspost.com.au"
+   ]
+  },
+  {
+   "id": "au-ato",
+   "c": "AU",
+   "names": [
+    "australian taxation office"
+   ],
+   "domains": [
+    "ato.gov.au"
+   ]
+  },
+  {
+   "id": "de-post",
+   "c": "DE",
+   "names": [
+    "deutsche post"
+   ],
+   "domains": [
+    "deutschepost.de"
+   ]
+  },
+  {
+   "id": "fr-laposte",
+   "c": "FR",
+   "names": [
+    "la poste"
+   ],
+   "domains": [
+    "laposte.fr"
+   ]
+  },
+  {
+   "id": "es-correos",
+   "c": "ES",
+   "names": [
+    "correos"
+   ],
+   "domains": [
+    "correos.es"
+   ]
+  },
+  {
+   "id": "it-poste",
+   "c": "IT",
+   "names": [
+    "poste italiane"
+   ],
+   "domains": [
+    "poste.it"
+   ]
+  },
+  {
+   "id": "nl-postnl",
+   "c": "NL",
+   "names": [
+    "postnl"
+   ],
+   "domains": [
+    "postnl.nl"
+   ]
+  },
+  {
+   "id": "ie-anpost",
+   "c": "IE",
+   "names": [
+    "an post"
+   ],
+   "domains": [
+    "anpost.com"
+   ]
+  },
+  {
+   "id": "nz-post",
+   "c": "NZ",
+   "names": [
+    "nz post"
+   ],
+   "domains": [
+    "nzpost.co.nz"
+   ]
+  },
+  {
+   "id": "world-dhl",
+   "c": "world",
+   "names": [
+    "dhl"
+   ],
+   "domains": [
+    "dhl.com",
+    "dhl.de"
+   ]
+  },
+  {
+   "id": "world-ups",
+   "c": "world",
+   "names": [
+    "ups"
+   ],
+   "domains": [
+    "ups.com"
+   ]
+  },
+  {
+   "id": "world-fedex",
+   "c": "world",
+   "names": [
+    "fedex"
+   ],
+   "domains": [
+    "fedex.com"
+   ]
+  }
+ ],
+ "features": {
+  "officialCalm": true
  }
 }
