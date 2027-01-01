@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-01T13:40",
+ "version": "2027-01-01T14:45",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1905,21 +1905,6 @@
  "recent": [
   {
    "d": "2026-12-29",
-   "c": "de",
-   "t": "Polizeidirektion Ratzeburg (Bad Oldesloe, Germany, 29 December): after a power cut, a senior found an 'emergency electrician' online; two fake technicians opened the fuse box, billed a four-digit sum and pushed her to withdraw cash at the bank - use only known local trades, never pay inflated bills in cash on the spot"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "de",
-   "t": "Polizeiinspektion Emsland/Grafschaft (Spelle, Germany, 29 December): callers posing as Kriminalpolizei Osnabrueck warn of rising break-ins nearby, then a fake officer comes to 'secure' your jewellery and takes it - police never ask for cash or jewellery by phone; hang up and dial 110 yourself"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "es",
-   "t": "Policia Municipal de Estella (Navarra, Spain, via OKDiario 29 December): people knock on doors claiming to be from the town's Servicio Social de Base (social services) without an appointment, and text messages posing as official bodies ask for transfers, payments or personal and bank details - real visits are by appointment only; don't pay or click, check via official channels"
-  },
-  {
-   "d": "2026-12-29",
    "c": "co",
    "t": "Policia Bolivar (Colombia, via Diario La Libertad 29 December): holiday-season fake vacation rentals on social media or posing as known booking platforms, with attractive photos and very low prices, demand an advance payment for lodgings that don't exist - verify in the Registro Nacional de Turismo, don't transfer to unknown accounts; report on 123"
   },
@@ -2652,6 +2637,21 @@
    "d": "2027-01-01",
    "c": "us",
    "t": "Amazon impersonation (USA, BBB Scam Tracker reports 28-29 December): voicemail from Amazon's 'safety team' says an item in your order was recalled and offers a refund, pointing to look-alike sites such as amzkyk.com - Amazon sends real recall notices by email and in Your Orders; don't call back"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "es",
+   "t": "Villena and Benitatxell councils (Spain, 31 December-1 January): after a nationwide breach at an IT provider to local police forces, expect calls, emails or SMS posing as the Policia Local or the town hall - even with your correct personal data - asking you to pay a fine via a link or give passwords, codes or bank details; don't, call the council yourself"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "de",
+   "t": "ELSTER impersonation (Germany, via Borns IT-Blog 1 January): email from 'Elster-Portal' (sent from a misused foreign university address) says your Steuerbescheid 2026 is ready and pushes a 'Dokument anzeigen' button to a non-ELSTER phishing site - ELSTER never sends such links; log in at elster.de yourself"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "world",
+   "t": "Azamara cruise line (guest notice via Cruise Addicts 1 January): WhatsApp messages impersonating Azamara ask travelers to 'verify' their cruise reservation via a link and give personal or payment details - don't click; contact the cruise line or your travel advisor through known contacts"
   }
  ],
  "safePhrases": [
