@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-01T18:40",
+ "version": "2027-01-01T19:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1900,24 +1900,10 @@
   "213779613105",
   "213659576139",
   "5491130612783",
-  "14322205289"
+  "14322205289",
+  "972559772087"
  ],
  "recent": [
-  {
-   "d": "2026-12-29",
-   "c": "at",
-   "t": "konfipay payment platform (cisbox GmbH; used by banks in Austria, Germany, Switzerland, Liechtenstein, via Heute 29 December): data including personal data was stolen in a breach from 17 December - expect follow-up fraud; check your transactions, change reused passwords and never give out passwords, TANs or keys"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "us",
-   "t": "Giles County Sheriff's Office (Tennessee, USA, via WKSR 29 December): a 3 a.m. caller posing as a deputy asks you to come and post bond for an inmate so they won't spend the holidays in jail - the sheriff never calls asking you to post bail or bond; hang up"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "us",
-   "t": "Army and Air Force Exchange Service (via Military Times 29 December): emails using the Exchange logo say you received a free $200 e-gift card with a 'View eGift Card' button, sent via a third-party marketing service - real Exchange e-gift cards come only when bought on ShopMyExchange.com; don't click, report to customerrelations@aafes.com"
-  },
   {
    "d": "2026-12-29",
    "c": "ch",
@@ -2652,6 +2638,21 @@
    "d": "2027-01-01",
    "c": "world",
    "t": "Accor hotels (guest notice via Compound.ie / HOL 1 January): after reservation data (names, stay dates, booking and loyalty numbers) was accessed on 28-29 December, fake emails and texts quote your real booking and say the stay must be 're-confirmed' or the room is released, linking to a look-alike booking page asking for your card number - don't click; contact the hotel via its official site"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "il",
+   "t": "Philippine Embassy in Tel Aviv (via Manila Standard 1 January): someone using the mobile number +972 55-977-2087 impersonates Ambassador Aileen Mendiola-Rau and contacts Filipinos in Israel - don't engage or share personal details; report via the embassy's official channels"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "mx",
+   "t": "Guanajuato Policia Cibernetica (Mexico, 1 January): ahead of Reyes Magos (6 January), fake online stores on social media with exaggerated discounts and links from unknown sources steal payment and bank details - buy from known stores; report on 089"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "us",
+   "t": "FTC (USA, alert 28 December via Daily Voice 1 January): impostors copy real charity fundraising pages or pose as real people on GoFundMe, Kickstarter or Indiegogo, push urgent donations and ask for cash, gift cards, wire transfers or crypto - give through the charity's own site"
   }
  ],
  "safePhrases": [
