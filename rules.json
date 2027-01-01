@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-01T20:40",
+ "version": "2027-01-01T21:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1906,11 +1906,6 @@
  "recent": [
   {
    "d": "2026-12-29",
-   "c": "at",
-   "t": "Tyrol police (Reutte, Austria, via Tiroler Tageszeitung 29 December): a letter by post from a supposed 'Rechtsanwalt aus den USA' offers you half of a multi-million-euro inheritance and asks you to contact him within 14 days - advance-fee fraud; don't reply, report to police"
-  },
-  {
-   "d": "2026-12-29",
    "c": "ar",
    "t": "Las Flores police (Buenos Aires province, Argentina, 29 December): callers pretend to be a relative in trouble and urgently ask for money or bank transfers - call the relative on their usual number first; never hand over money or transfer to the caller"
   },
@@ -2653,6 +2648,11 @@
    "d": "2027-01-01",
    "c": "es",
    "t": "Policia Nacional (Spain, via Democrata 1 January): SMS posing as the water supply company say you have a pending water bill, threaten legal action or cutting off supply, and ask for an immediate bank transfer or bank details via a link - even your real contract number doesn't make it genuine; check with your water company yourself and report to INCIBE 017"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "ru",
+   "t": "Runet analyst Vladimir Zykov (Russia, via RT/Zvezda 1 January): callers posing as couriers say your New Year gift was delayed by the 31 December rush and ask for an SMS code to 'confirm delivery', then fake bank staff and fake police follow up and push you to move savings to a 'safe account' - never share SMS codes; hang up"
   }
  ],
  "safePhrases": [
