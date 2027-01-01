@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-01T13:27",
+ "version": "2027-01-01T13:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1797,7 +1797,10 @@
   "tcwanujm.it.com",
   "jhofj.shop",
   "haushaltsfaser.shop",
-  "internetparaeducar.com"
+  "internetparaeducar.com",
+  "amzkyk.com",
+  "amzphr.com",
+  "amzqwp.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1900,21 +1903,6 @@
   "14322205289"
  ],
  "recent": [
-  {
-   "d": "2026-12-29",
-   "c": "bm",
-   "t": "Bermuda (Royal Gazette 29 December, police advice): a caller from a seemingly local number says unusual transactions were flagged and your bank card is being blocked, then offers a 'free app' to deliver a new card - hang up, click nothing, share no details and report it to your bank and police"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "es",
-   "t": "DGT traffic authority (Spain, 29 December): emails and SMS claim an unpaid traffic fine ('multa pendiente', 'ultimo aviso') with a surcharge if not paid within about 24 hours and link to a fake DGT site asking for card and personal details - DGT never asks for fine payments by email or SMS; check only on the DGT Sede Electronica or miDGT app"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "co",
-   "t": "Gaula police (Quindio, Colombia, 29 December): WhatsApp messages posing as shipping companies say a relative abroad sent you gifts but the package is held until you pay a fee right away - call the relative first; verify suspicious messages on the police WhatsApp line or CAI Virtual"
-  },
   {
    "d": "2026-12-29",
    "c": "de",
@@ -2649,6 +2637,21 @@
    "d": "2027-01-01",
    "c": "us",
    "t": "Commerce City Police (Colorado, USA, via NewsBreak 31 December): owners who post a lost pet on PawBoost get contacted by someone claiming to have found the animal who asks for money before returning it (one paid $800 and never got the dog) - don't pay until you see the pet in person"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "mt",
+   "t": "Malta Police (via TVM News 1 January): SMS messages posing as Bank of Valletta (BOV) urge you to activate a 'new security system' to keep your bank account active via a link - don't click, never share passwords or authentication codes; contact BOV yourself"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "cr",
+   "t": "OIJ fraud section (Costa Rica, via Diario Extra 31 December): callers with a foreign accent posing as a courier company or an urgent family matter phone a landline, keep it busy while moving the victim to a cell phone, and pressure them to hand cash, jewellery or safes to a 'messenger' - now targeting homes and domestic workers; hang up"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "us",
+   "t": "Amazon impersonation (USA, BBB Scam Tracker reports 28-29 December): voicemail from Amazon's 'safety team' says an item in your order was recalled and offers a refund, pointing to look-alike sites such as amzkyk.com - Amazon sends real recall notices by email and in Your Orders; don't call back"
   }
  ],
  "safePhrases": [
