@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-01T08:40",
+ "version": "2027-01-01T09:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1349,7 +1349,8 @@
   "neuen eu-zahlungsdiensterichtlinie für 2027",
   "neue eu-vorgaben: pflichtumstellung 2027",
   "klimagutschrift 2026: jetzt anspruch prufen und auszahlunng sichern",
-  "happynewyear.apk"
+  "happynewyear.apk",
+  "sollten sie ihre daten nicht innerhalb der nächsten 24 stunden bestätigen"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1795,7 +1796,8 @@
   "amzrkt.com",
   "tcwanujm.it.com",
   "jhofj.shop",
-  "haushaltsfaser.shop"
+  "haushaltsfaser.shop",
+  "internetparaeducar.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1898,31 +1900,6 @@
   "14322205289"
  ],
  "recent": [
-  {
-   "d": "2026-12-29",
-   "c": "de",
-   "t": "Dortmund police (Germany, 29 December): callers posing as police and then a fake bank employee say burglaries nearby make your valuables unsafe and tell you to empty your bank safe-deposit box and hand the cash or valuables to a 'Mitarbeiter' near a police station; calls come from Austrian (0043) numbers - police never collect valuables; hang up and call 110"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "kg",
-   "t": "Kyrgyzstan Interior Ministry (via Open.kg 29 December): before New Year, messages with links disguised as prize draws, gifts and special offers aim to steal personal data and money - don't click, don't trust easy winnings, never share SMS codes or passwords"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "ru",
-   "t": "Roskachestvo Center for Digital Expertise (Russia, via Lenta.ru/Gazeta 29 December): ads in big Telegram channels for fake New Year lotteries lead to bots copying a known service that ask for your phone number and then the Telegram login code 'to check the result' - this hands over your account; never share Telegram codes"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "de",
-   "t": "Polizeipraesidium Schwaben (Augsburg, Germany, 29 December): callers posing as police officers ('angebliche Polizeibeamte') get a 90-year-old to gather cash and valuables and leave them outside on her property, where a man collects them - real police never ask you to hand over or deposit money or valuables; hang up and call 110"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "de",
-   "t": "Langenfeld police (Mettmann district, Germany, 29 December): love scam - a woman met via a classifieds portal (Kleinanzeigen) fakes a relationship with an older man and over several weeks asks for money transfers to several accounts so they can 'finally meet' - never send money to online acquaintances you have not met"
-  },
   {
    "d": "2026-12-29",
    "c": "us",
@@ -2647,6 +2624,31 @@
    "d": "2027-01-01",
    "c": "us",
    "t": "Surry County Sheriff's Office (North Carolina, USA, via WXII 31 December): a caller posing as a sheriff's lieutenant, with spoofed caller ID, says you missed jury duty and must pay a fine or face arrest, demands a bitcoin transfer (one resident lost nearly $12,000) and later calls again about 'additional late fees' - hang up and call the sheriff's office yourself"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "de",
+   "t": "Polizeiinspektion Emsland/Grafschaft (Laehden, Germany, 1 January): a caller posing as a police officer said burglars were nearby and the victim's savings were at risk, then a woman posing as a police officer came to the house and took cash, coins and jewellery - police never ask for money or valuables; hang up and dial 110"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "at",
+   "t": "A1 impersonation (Austria, via Mimikama 30 December): email says your A1 Business Mail Manager account was restricted for security reasons and threatens to block your domain and webmail unless you confirm within 24 hours via a 'Jetzt Informationen bestaetigen' button to a fake login - log in only at businessmailmanager.a1.net"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "us",
+   "t": "Plant City Police (Florida, USA, via NewsBreak 29 December): callers posing as FBI agents send someone to your home to collect cash or credit cards (one resident lost $9,339) - law enforcement never asks you to withdraw money or sends someone to pick up cash or cards; call 911"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "us",
+   "t": "Linn County Sheriff's Office (Oregon, USA, 30 December): fake rental listings on TikTok, Facebook and Instagram use videos of real local homes at rents far below market (e.g. a 3-bedroom for $800 a month) to collect fees - see the home and verify the owner before paying anything"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "in",
+   "t": "Madhya Pradesh Police (India, via Patrika 30 December): New Year 2027 alert - fake gift links, offers and greeting messages steal bank details; never share OTPs or UPI PINs and report fraud on 1930"
   }
  ],
  "safePhrases": [
