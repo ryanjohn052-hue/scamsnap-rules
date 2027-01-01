@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-01T21:40",
+ "version": "2027-01-01T22:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1906,11 +1906,6 @@
  "recent": [
   {
    "d": "2026-12-29",
-   "c": "ar",
-   "t": "Las Flores police (Buenos Aires province, Argentina, 29 December): callers pretend to be a relative in trouble and urgently ask for money or bank transfers - call the relative on their usual number first; never hand over money or transfer to the caller"
-  },
-  {
-   "d": "2026-12-29",
    "c": "ca",
    "t": "Halifax Regional Municipality (Nova Scotia, Canada, via CTV News 29 December): text messages claim you have an unpaid parking ticket and push you to pay through a link - a scam; the municipality does not ask for parking ticket payment by text, don't click or pay"
   },
@@ -2653,6 +2648,11 @@
    "d": "2027-01-01",
    "c": "ru",
    "t": "Runet analyst Vladimir Zykov (Russia, via RT/Zvezda 1 January): callers posing as couriers say your New Year gift was delayed by the 31 December rush and ask for an SMS code to 'confirm delivery', then fake bank staff and fake police follow up and push you to move savings to a 'safe account' - never share SMS codes; hang up"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "us",
+   "t": "Carson City Sheriff's Office (Nevada, USA, 1 January): rising calls posing as your bank say there is fraudulent or suspicious activity on your account and ask for your banking details to 'secure' it, then use them for fraudulent transactions - hang up and call your bank on the number on your card"
   }
  ],
  "safePhrases": [
