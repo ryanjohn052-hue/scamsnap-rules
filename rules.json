@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-01T19:40",
+ "version": "2027-01-01T20:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1906,11 +1906,6 @@
  "recent": [
   {
    "d": "2026-12-29",
-   "c": "ch",
-   "t": "BACS Swiss cybersecurity office (via providerliste.ch 29 December): emails in the name of various companies ask you to download an invoice via a link that installs password-stealing malware or opens a fake Microsoft 365 login; also fake 'executives' on Microsoft Teams asking finance staff to release payments - don't open invoice links you didn't expect"
-  },
-  {
-   "d": "2026-12-29",
    "c": "at",
    "t": "Tyrol police (Reutte, Austria, via Tiroler Tageszeitung 29 December): a letter by post from a supposed 'Rechtsanwalt aus den USA' offers you half of a multi-million-euro inheritance and asks you to contact him within 14 days - advance-fee fraud; don't reply, report to police"
   },
@@ -2653,6 +2648,11 @@
    "d": "2027-01-01",
    "c": "us",
    "t": "FTC (USA, alert 28 December via Daily Voice 1 January): impostors copy real charity fundraising pages or pose as real people on GoFundMe, Kickstarter or Indiegogo, push urgent donations and ask for cash, gift cards, wire transfers or crypto - give through the charity's own site"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "es",
+   "t": "Policia Nacional (Spain, via Democrata 1 January): SMS posing as the water supply company say you have a pending water bill, threaten legal action or cutting off supply, and ask for an immediate bank transfer or bank details via a link - even your real contract number doesn't make it genuine; check with your water company yourself and report to INCIBE 017"
   }
  ],
  "safePhrases": [
