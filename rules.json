@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-01T12:18",
+ "version": "2027-01-01T12:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1902,11 +1902,6 @@
  "recent": [
   {
    "d": "2026-12-29",
-   "c": "us",
-   "t": "FBI Atlanta (via InvestigateTV/WFSB 29 December): a 'wrong number' text starts a chat; the sender builds friendship or romance, using bots and AI scripts and voices, then pushes a cryptocurrency 'investment' that is not real - don't reply to wrong-number texts or invest on a stranger's advice; report to ic3.gov"
-  },
-  {
-   "d": "2026-12-29",
    "c": "ca",
    "t": "Quinte West OPP (Ontario, Canada, via Quinte News 29 December): a Bitcoin 'investment' scheme cost a victim about $27,000, with payments through Bitcoin ATMs and urgent pressure - legitimate businesses and government agencies never demand payment through crypto ATMs; report to the Canadian Anti-Fraud Centre"
   },
@@ -2649,6 +2644,11 @@
    "d": "2027-01-01",
    "c": "in",
    "t": "Madhya Pradesh Police (India, via Patrika 30 December): New Year 2027 alert - fake gift links, offers and greeting messages steal bank details; never share OTPs or UPI PINs and report fraud on 1930"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "us",
+   "t": "City of High Point (North Carolina, USA, via ABC45/NewsBreak 1 January): callers posing as city representatives threaten to disconnect your utility service unless you make an immediate payment - hang up and call the city's utility number on your bill"
   }
  ],
  "safePhrases": [
