@@ -4139,7 +4139,21 @@
    "contester au tribunal",
    "notice sent by post",
    "sent to you by post",
-   "r.clalit.co.il/ggtxmrm/tkn/"
+   "r.clalit.co.il/ggtxmrm/tkn/",
+   "//www.clalit.co.il",
+   "//clalit.co.il",
+   "//www.maccabi4u.co.il",
+   "//maccabi4u.co.il",
+   "//www.leumit.co.il",
+   "//leumit.co.il",
+   "//www.meuhedet.co.il",
+   "//meuhedet.co.il",
+   "//www.btl.gov.il",
+   "//btl.gov.il",
+   "//www.kvish6.co.il",
+   "//kvish6.co.il",
+   "//www.gov.il",
+   "//gov.il"
   ],
   "x-fr-fake-refund-fine": [
    "va contester",
@@ -4170,7 +4184,37 @@
   "impersonation": [
    "wurde ein neues gerät registriert. keine aktion erforderlich, wenn sie das selbst waren",
    "votre code de confirmation la poste est",
-   "r.clalit.co.il/ggtxmrm/tkn/"
+   "r.clalit.co.il/ggtxmrm/tkn/",
+   "//www.clalit.co.il",
+   "//clalit.co.il",
+   "//www.maccabi4u.co.il",
+   "//maccabi4u.co.il",
+   "//www.leumit.co.il",
+   "//leumit.co.il",
+   "//www.meuhedet.co.il",
+   "//meuhedet.co.il",
+   "//www.btl.gov.il",
+   "//btl.gov.il",
+   "//www.kvish6.co.il",
+   "//kvish6.co.il",
+   "//www.gov.il",
+   "//gov.il"
+  ],
+  "fake-official": [
+   "//www.clalit.co.il",
+   "//clalit.co.il",
+   "//www.maccabi4u.co.il",
+   "//maccabi4u.co.il",
+   "//www.leumit.co.il",
+   "//leumit.co.il",
+   "//www.meuhedet.co.il",
+   "//meuhedet.co.il",
+   "//www.btl.gov.il",
+   "//btl.gov.il",
+   "//www.kvish6.co.il",
+   "//kvish6.co.il",
+   "//www.gov.il",
+   "//gov.il"
   ]
  }
 }
