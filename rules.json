@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2026-12-31T23:40",
+ "version": "2027-01-01T02:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1899,21 +1899,6 @@
  "recent": [
   {
    "d": "2026-12-29",
-   "c": "in",
-   "t": "Goa Police cybercrime unit (India, via Feedzop 29 December): Instagram ads and WhatsApp messages sell discounted New Year's Eve concert tickets and passes paid by UPI, then demand extra 'refundable' convenience or booking fees - tickets never arrive; buy only from official sellers, report on 1930"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "de",
-   "t": "Polizeipraesidium Pforzheim (Keltern, Germany, 29 December): a caller posing as the bank's 'Sicherheitsbeauftragter' (security officer) reports unusual debits on your account, gets you to give him access to online banking and then makes several transfers - banks never ask for access by phone; hang up and call your bank yourself"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "ru",
-   "t": "Financial University expert (Russia, via NEWS.ru 29 December): scammers create fake parent chats copying a real class chat's name and members, pose as the class teacher and launch 'urgent, by end of day' collections for New Year gifts or decorations - confirm with the teacher directly and check the payment details before paying"
-  },
-  {
-   "d": "2026-12-29",
    "c": "ph",
    "t": "PhilHealth (Philippines, 29 December): text messages offer a '2026 Medical Assistance Program' with a link asking for personal data and OTPs - no such program exists; don't click, report to the PhilHealth Corporate Action Center"
   },
@@ -2646,6 +2631,21 @@
    "d": "2026-12-31",
    "c": "us",
    "t": "Horry County Planning and Zoning (South Carolina, USA, via Hyperlocal Loop / MyrtleBeachNews 31 December): fake invoices emailed to rezoning and land-use applicants impersonate county planning staff, use real case numbers and property details from public records, and demand thousands by wire transfer for an 'approval fee' the county doesn't charge - don't reply; call the department"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "us",
+   "t": "Saline County Sheriff's Office (Kansas, USA, via KSAL 31 December): callers posing as the sheriff's office say you missed a court date or jury duty and have an arrest warrant, or must pay for ankle-monitoring services, and demand a money transfer, prepaid card or gift card to avoid arrest - the agency never calls demanding payment; hang up"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "il",
+   "t": "Bank Leumi (Israel, via NEWSru.co.il 31 December): fake Facebook/Instagram ads from anonymous accounts impersonate Leumi and lure customers with gifts, lotteries and coupons to steal their details - Leumi has gone to the Supreme Court against Meta; don't click bank 'giveaway' ads"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "sg",
+   "t": "IRAS (Singapore tax authority, advisory 22 December): emails with the IRAS logo and spoofed sender say your Year of Assessment 2026 tax bill was revised, push a 'View your notice' link and threaten a 5% penalty if not paid by 14 January 2027 - real notices are only in myTax Portal via Singpass"
   }
  ],
  "safePhrases": [
