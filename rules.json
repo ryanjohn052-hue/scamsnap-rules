@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-01T17:40",
+ "version": "2027-01-01T18:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1905,11 +1905,6 @@
  "recent": [
   {
    "d": "2026-12-29",
-   "c": "sa",
-   "t": "Saudi Consulate General in Houston (USA, via Al Yaum/25h 29 December): callers spoof the consulate's official phone number on caller ID to defraud Saudi citizens - don't respond or transfer any money; verify only through the consulate's official channels"
-  },
-  {
-   "d": "2026-12-29",
    "c": "at",
    "t": "konfipay payment platform (cisbox GmbH; used by banks in Austria, Germany, Switzerland, Liechtenstein, via Heute 29 December): data including personal data was stolen in a breach from 17 December - expect follow-up fraud; check your transactions, change reused passwords and never give out passwords, TANs or keys"
   },
@@ -2652,6 +2647,11 @@
    "d": "2027-01-01",
    "c": "es",
    "t": "Agencia Tributaria (Spain, via Infobae 1 January): after a second breach of the AEAT e-office leaked names, tax addresses and birth dates, expect convincing letters or messages with your real data demanding a nonexistent tax debt, asking bank details for a 'refund' or personal data to 'check if you were affected' - don't pay; use the official sede electronica yourself"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "world",
+   "t": "Accor hotels (guest notice via Compound.ie / HOL 1 January): after reservation data (names, stay dates, booking and loyalty numbers) was accessed on 28-29 December, fake emails and texts quote your real booking and say the stay must be 're-confirmed' or the room is released, linking to a look-alike booking page asking for your card number - don't click; contact the hotel via its official site"
   }
  ],
  "safePhrases": [
