@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-01T07:24",
+ "version": "2027-01-01T08:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1348,7 +1348,8 @@
   "jährliche datenüberprüfung 2026 – frist am 31. dezember",
   "neuen eu-zahlungsdiensterichtlinie für 2027",
   "neue eu-vorgaben: pflichtumstellung 2027",
-  "klimagutschrift 2026: jetzt anspruch prufen und auszahlunng sichern"
+  "klimagutschrift 2026: jetzt anspruch prufen und auszahlunng sichern",
+  "happynewyear.apk"
  ],
  "badHosts": [
   "platformbyfb.com",
@@ -1897,16 +1898,6 @@
   "14322205289"
  ],
  "recent": [
-  {
-   "d": "2026-12-29",
-   "c": "de",
-   "t": "Polizeipraesidium Westpfalz (Kaiserslautern district, Germany, 29 December): a fake customer-service phone number for an electronics retailer found online; the 'staff' ask for remote access to your computer and then make purchases with your payment service - get support numbers only from the retailer's official site, never allow remote access"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "at",
-   "t": "Arbeiterkammer Wien (Austria, 29 December): criminals use customer data stolen in company hacks to place fake orders in your name, then invoices, reminders and debt-collection letters follow; also convincing phishing emails, SMS and WhatsApp messages seeming to come from accommodation you booked, linking to fake sites - check with the company directly and don't pay unknown invoices"
-  },
   {
    "d": "2026-12-29",
    "c": "de",
@@ -2646,6 +2637,16 @@
    "d": "2027-01-01",
    "c": "us",
    "t": "St. Louis County Sheriff's Office (Minnesota, USA, via Northern News Now 31 December): weekly reports of scammers posing as banks, businesses or law enforcement, plus fake Facebook ads for machinery that take payment and never deliver - officers never call demanding payment; verify with the organization before paying"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "in",
+   "t": "Jalandhar Police (Punjab, India, via The Tribune 1 January): WhatsApp and social-media messages promise New Year gifts or a Rs 2,500 government cash reward, use photos of public figures and ask you to click a link or install a file such as 'HappyNewYear.apk' that steals banking credentials - don't install APKs; report on 1930"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "us",
+   "t": "Surry County Sheriff's Office (North Carolina, USA, via WXII 31 December): a caller posing as a sheriff's lieutenant, with spoofed caller ID, says you missed jury duty and must pay a fine or face arrest, demands a bitcoin transfer (one resident lost nearly $12,000) and later calls again about 'additional late fees' - hang up and call the sheriff's office yourself"
   }
  ],
  "safePhrases": [
