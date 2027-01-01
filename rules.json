@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-01T09:40",
+ "version": "2027-01-01T12:18",
  "words": {
   "ORGS": [
    "abn amro",
@@ -2705,7 +2705,8 @@
   "secret santa rules this year: under £20, and no, presents must be paid by gift cards only if you can't get to the shops lol",
   "store notice: purchases that must be paid by gift cards can be combined with a debit card at checkout.",
   "wurde ein neues gerät registriert. keine aktion erforderlich, wenn sie das selbst waren",
-  "bitte überprüfe deine kontodetails in der mitgliederliste, die ich dir gestern gezeigt habe"
+  "bitte überprüfe deine kontodetails in der mitgliederliste, die ich dir gestern gezeigt habe",
+  "r.clalit.co.il/ggtxmrm/tkn/"
  ],
  "qa": [
   {
@@ -4137,7 +4138,8 @@
    "vais contester",
    "contester au tribunal",
    "notice sent by post",
-   "sent to you by post"
+   "sent to you by post",
+   "r.clalit.co.il/ggtxmrm/tkn/"
   ],
   "x-fr-fake-refund-fine": [
    "va contester",
@@ -4167,7 +4169,8 @@
   ],
   "impersonation": [
    "wurde ein neues gerät registriert. keine aktion erforderlich, wenn sie das selbst waren",
-   "votre code de confirmation la poste est"
+   "votre code de confirmation la poste est",
+   "r.clalit.co.il/ggtxmrm/tkn/"
   ]
  }
 }
