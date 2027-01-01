@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-01T05:40",
+ "version": "2027-01-01T06:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1900,11 +1900,6 @@
   {
    "d": "2026-12-29",
    "c": "de",
-   "t": "Polizeipraesidium Rheinpfalz (Speyer, Frankenthal, Neustadt, Germany, 29 December): a wave of calls from fake police officers (nine reports in one day), sometimes showing 110 on caller ID - police never call from 110 and never ask about money or valuables; hang up and dial 110 yourself"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "de",
    "t": "Polizeipraesidium Westpfalz (Kaiserslautern district, Germany, 29 December): a fake customer-service phone number for an electronics retailer found online; the 'staff' ask for remote access to your computer and then make purchases with your payment service - get support numbers only from the retailer's official site, never allow remote access"
   },
   {
@@ -2646,6 +2641,11 @@
    "d": "2027-01-01",
    "c": "in",
    "t": "Kerala Police (India, via UNI 1 January): fake ads and pages promise to boost your social-media followers, likes and views for a fee, then move you to WhatsApp to collect payment - paid follower-boost offers are a scam; report to 1930"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "us",
+   "t": "St. Louis County Sheriff's Office (Minnesota, USA, via Northern News Now 31 December): weekly reports of scammers posing as banks, businesses or law enforcement, plus fake Facebook ads for machinery that take payment and never deliver - officers never call demanding payment; verify with the organization before paying"
   }
  ],
  "safePhrases": [
