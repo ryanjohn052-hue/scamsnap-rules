@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-01T12:51",
+ "version": "2027-01-01T13:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1902,16 +1902,6 @@
  "recent": [
   {
    "d": "2026-12-29",
-   "c": "ca",
-   "t": "Quinte West OPP (Ontario, Canada, via Quinte News 29 December): a Bitcoin 'investment' scheme cost a victim about $27,000, with payments through Bitcoin ATMs and urgent pressure - legitimate businesses and government agencies never demand payment through crypto ATMs; report to the Canadian Anti-Fraud Centre"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "ru",
-   "t": "Kirov region prosecutor's office (Russia, via TASS 29 December): at year-end recalculation time, fake utility (ZhKU) bills with a QR code are dropped into mailboxes, from another organisation or with changed bank details - scanning the QR code sends the payment to scammers; check the payee details with your utility before paying"
-  },
-  {
-   "d": "2026-12-29",
    "c": "bm",
    "t": "Bermuda (Royal Gazette 29 December, police advice): a caller from a seemingly local number says unusual transactions were flagged and your bank card is being blocked, then offers a 'free app' to deliver a new card - hang up, click nothing, share no details and report it to your bank and police"
   },
@@ -2649,6 +2639,16 @@
    "d": "2027-01-01",
    "c": "us",
    "t": "City of High Point (North Carolina, USA, via ABC45/NewsBreak 1 January): callers posing as city representatives threaten to disconnect your utility service unless you make an immediate payment - hang up and call the city's utility number on your bill"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "de",
+   "t": "Polizei Dortmund (Germany, press release 29 December): callers posing as police and then a 'bank employee' (often from Austrian +43 numbers) say burglars are active nearby and your valuables are no longer safe, and now tell you to empty your bank safe-deposit box and hand the cash or jewellery to a 'Mitarbeiter' near a police station - police never collect valuables; hang up and dial 110"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "us",
+   "t": "Commerce City Police (Colorado, USA, via NewsBreak 31 December): owners who post a lost pet on PawBoost get contacted by someone claiming to have found the animal who asks for money before returning it (one paid $800 and never got the dog) - don't pay until you see the pet in person"
   }
  ],
  "safePhrases": [
