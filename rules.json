@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-01T04:40",
+ "version": "2027-01-01T05:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1899,11 +1899,6 @@
  "recent": [
   {
    "d": "2026-12-29",
-   "c": "us",
-   "t": "Amazon impersonation (via Online Threat Alerts / Settlement Insight 29 December): recorded calls or texts from the 'Amazon safety team' say an item you bought is recalled over safety concerns and send you to lookalike sites (e.g. amzrtm.com, amzkyp.com) to 'arrange a full refund' - Amazon doesn't text about recalls; check 'Your Recalls and Product Safety Alerts' in your account"
-  },
-  {
-   "d": "2026-12-29",
    "c": "de",
    "t": "Polizeipraesidium Rheinpfalz (Speyer, Frankenthal, Neustadt, Germany, 29 December): a wave of calls from fake police officers (nine reports in one day), sometimes showing 110 on caller ID - police never call from 110 and never ask about money or valuables; hang up and dial 110 yourself"
   },
@@ -2646,6 +2641,11 @@
    "d": "2027-01-01",
    "c": "in",
    "t": "PIB Fact Check (India, 28 December, via Digit): WhatsApp message claims the government gives every Indian a Rs 2,500 New Year cash gift and asks you to click a link to claim it instantly - fake; don't click, share OTPs or bank details"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "in",
+   "t": "Kerala Police (India, via UNI 1 January): fake ads and pages promise to boost your social-media followers, likes and views for a fee, then move you to WhatsApp to collect payment - paid follower-boost offers are a scam; report to 1930"
   }
  ],
  "safePhrases": [
