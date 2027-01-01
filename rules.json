@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-01T02:40",
+ "version": "2027-01-01T03:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1899,21 +1899,6 @@
  "recent": [
   {
    "d": "2026-12-29",
-   "c": "ph",
-   "t": "PhilHealth (Philippines, 29 December): text messages offer a '2026 Medical Assistance Program' with a link asking for personal data and OTPs - no such program exists; don't click, report to the PhilHealth Corporate Action Center"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "es",
-   "t": "Policia Nacional (Navarra, Spain, via OKDiario 29 December): callers posing as bank staff warn of 'fraudulent transfers' on holidays when branches are closed to get passwords, security codes or card details; also door-to-door fake salespeople and online goods at excessively low prices with advance payment - hang up and call the bank's official number"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "nz",
-   "t": "NZ Police (Tauranga, via 1XX 29 December): festive-season callers or visitors pose as bank staff saying your card is compromised or expiring and ask you to leave the card and PIN in your letterbox for collection; others pose as police, bank fraud teams or telecom/internet providers ('faulty modem') to get PINs, passwords, card details, transfers or computer access - banks and police never ask this; check on 105"
-  },
-  {
-   "d": "2026-12-29",
    "c": "kr",
    "t": "AhnLab (South Korea, via EDAILY 29 December): year-end texts posing as tax-settlement or tax-refund notices, parcel delivery alerts, New Year events, financial transaction alerts and mobile wedding invitations or obituaries lead to fake sites stealing accounts or install malicious apps - don't tap links in such texts"
   },
@@ -2646,6 +2631,21 @@
    "d": "2027-01-01",
    "c": "sg",
    "t": "IRAS (Singapore tax authority, advisory 22 December): emails with the IRAS logo and spoofed sender say your Year of Assessment 2026 tax bill was revised, push a 'View your notice' link and threaten a 5% penalty if not paid by 14 January 2027 - real notices are only in myTax Portal via Singpass"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "de",
+   "t": "Sparkasse impersonation (Germany, via Mimikama / Verbraucherzentrale 29 December): email in the Sparkasse's name claims your pushTAN registration expires on 29 December 2026 and has you start a 'verification' via a 'Jetzt abschliessen' button leading to a fake banking login - Sparkasse never asks this by email; open the app yourself"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "at",
+   "t": "Stadt Bregenz (Austria, via 5min.at 31 December): after a security incident at the city's newsletter provider, fake emails in the city's name ask you to click a link and enter a password or payment details - the city never asks for personal data by email; don't click"
+  },
+  {
+   "d": "2027-01-01",
+   "c": "ph",
+   "t": "Philippine National Police Anti-Cybercrime Group (via Daily Tribune 31 December): deepfake videos, cloned voices and even faked video calls impersonate family members, celebrities, bank staff or officials with urgent requests for money or personal data - a familiar face or voice is not proof; verify before sending anything"
   }
  ],
  "safePhrases": [
