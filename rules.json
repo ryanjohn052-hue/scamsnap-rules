@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-02T09:45",
+ "version": "2027-01-02T10:35",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1909,11 +1909,6 @@
  "recent": [
   {
    "d": "2026-12-30",
-   "c": "tw",
-   "t": "Taiwan Criminal Investigation Bureau (via Taipei Times 30 December): iMessage texts, mostly from +84/+66/+63 numbers, pose as customer service of online shops, fashion brands, transport firms or payment apps (or a 'financial risk management specialist') and claim a suspicious purchase or international charge, then push you to 'cancel' it by authorizing transfers, join a fake support group or mail your bank cards - hang up; call 165"
-  },
-  {
-   "d": "2026-12-30",
    "c": "ru",
    "t": "Russian Interior Ministry cyber unit (via TASS/Mail.ru 30 December): messages with a link to 'check your New Year bonus' lead to a fake online-banking login page; the entered login and password are used to empty the real account - never log in to your bank through a link in a message"
   },
@@ -2656,6 +2651,11 @@
    "d": "2027-01-02",
    "c": "hk",
    "t": "Hong Kong Police (via SCMP 2 January): a fake website mimicking the force's Anti-Deception Coordination Centre (ADCC), with a chatbot, tries to get residents to give personal and bank account information - don't click related links or enter data; use only adcc.gov.hk and call the 18222 anti-scam hotline if you already did"
+  },
+  {
+   "d": "2027-01-02",
+   "c": "mt",
+   "t": "Bank of Valletta impersonation (Malta Police, via TVM 1 January): SMS posing as BOV urge you to activate a 'new security system' to keep your bank account active, via a link asking for banking details, passwords and authentication codes - don't click; delete it and contact BOV yourself"
   }
  ],
  "safePhrases": [
