@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-02T02:50",
+ "version": "2027-01-02T03:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1906,11 +1906,6 @@
  "recent": [
   {
    "d": "2026-12-29",
-   "c": "us",
-   "t": "Gloucester County Sheriff's Office (New Jersey, USA, via Patch 29 December): callers posing as law enforcement say you have an arrest warrant or missed jury duty and will be taken into custody or face federal prosecution unless you pay a fine, sometimes in Bitcoin - no warrant is cleared by payment; hang up and call the sheriff yourself"
-  },
-  {
-   "d": "2026-12-29",
    "c": "it",
    "t": "Bergamo authorities (Italy, via Bergamonews 29 December): callers say they found your documents and you must come to a municipal office, or that a relative had an accident and you must go to the hospital - a ploy to get you out of the house for burglary; verify first, call local police, warn elderly relatives"
   },
@@ -2653,6 +2648,11 @@
    "d": "2027-01-02",
    "c": "sg",
    "t": "Maybank Singapore (via ScamWatch HQ 29 December): after unauthorised transfers on Maybank2u SG web banking (suspended since 25 December), callers or messages posing as Maybank offer to 'restore access', 'claim your refund' or 'enrol in new security steps' and ask for your login, OTP or card details, and fake police/MAS calls ask you to move money - use only the Maybank app or the number on your card; ScamShield 1799"
+  },
+  {
+   "d": "2027-01-02",
+   "c": "ph",
+   "t": "Department of Migrant Workers (Philippines, via GMA 2 January): fake overseas job offers keep spreading on Facebook and TikTok (73,000+ scam posts removed in 2026), luring job seekers via recruiter profiles, links or documents to pay fees or hand over personal details - verify the agency's license and job order with the DMW before applying or paying"
   }
  ],
  "safePhrases": [
