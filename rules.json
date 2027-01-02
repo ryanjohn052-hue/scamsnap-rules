@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-02T04:40",
+ "version": "2027-01-02T06:45",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1800,7 +1800,8 @@
   "internetparaeducar.com",
   "amzkyk.com",
   "amzphr.com",
-  "amzqwp.com"
+  "amzqwp.com",
+  "safetyundwork.com"
  ],
  "shorteners": [],
  "badPhones": [
@@ -1904,21 +1905,6 @@
   "972559772087"
  ],
  "recent": [
-  {
-   "d": "2026-12-29",
-   "c": "de",
-   "t": "Landkreis Zwickau (Saxony, Germany, via DieSachsen 29 December): fake buyers on Kleinanzeigen send sellers a link to a 'Direktkauf' page that is a convincing fake site; victims enter data and are asked to approve a payment of thousands of euros, which is then debited - never use links sent by buyers; use only the official app"
-  },
-  {
-   "d": "2026-12-30",
-   "c": "ru",
-   "t": "Narodny Front 'Mosholovka' platform (Russia, via RIA Novosti 30 December): fake notices in the name of online stores, marketplaces or delivery services say your order became more expensive due to a new 'technological fee' and ask for an extra payment via a link or a transfer to a personal card - check the price only in the official app or site"
-  },
-  {
-   "d": "2026-12-30",
-   "c": "in",
-   "t": "Cyberabad/Telangana police (India, via ANI 30 December): a fake 'HR representative of IndiGo Airlines' offers cabin crew and air hostess jobs to young people and collects UPI payments for 'registration, admission, gate pass, dress code, hostel accommodation' fees - airlines never charge for jobs; report on 1930 or cybercrime.gov.in"
-  },
   {
    "d": "2026-12-30",
    "c": "de",
@@ -2653,6 +2639,21 @@
    "d": "2027-01-02",
    "c": "in",
    "t": "Jammu and Kashmir Police (India, via Kashmir Reader 1 January): students and local youth are offered 'easy commissions' to rent out or lend their bank accounts and credentials to cyber-fraud networks (1,000+ such mule accounts traced) - never share bank logins or let others use your account; report on 1930"
+  },
+  {
+   "d": "2027-01-02",
+   "c": "co",
+   "t": "Prosperidad Social (Colombia, via Cronica del Quindio 2 January): callers posing as the welfare agency's officials offer a subsidy or economic support and ask you to start a video call to 'verify identity', then take data to access bank accounts and digital wallets - the agency never makes video calls or asks for passwords or account numbers"
+  },
+  {
+   "d": "2027-01-02",
+   "c": "de",
+   "t": "Polizeipraesidium Westpfalz (Germany, 29 December): fake store customer-service numbers found via web search - the 'employee' asks for remote access to your computer and then buys with your payment account; also fake flat ads asking for deposit and first rent to a 'broker' before any viewing - just hang up, never give bank data on the phone"
+  },
+  {
+   "d": "2027-01-02",
+   "c": "de",
+   "t": "Fake-shop warning (Germany, via Verbraucherschutzforum 31 December): safetyundwork.com was added to a warning list of suspected fraudulent online shops - don't order there or enter payment details"
   }
  ],
  "safePhrases": [
