@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-02T06:45",
+ "version": "2027-01-02T09:23",
  "words": {
   "ORGS": [
    "abn amro",
@@ -583,7 +583,9 @@
    "በ24 ሰዓት",
    "በ48 ሰዓት",
    "አሁኑኑ",
-   "ዛሬ ይክፈሉ"
+   "ዛሬ ይክፈሉ",
+   "votre compte sera désactivé le",
+   "הגרסה הישנה תפסיק לעבוד"
   ],
   "PACKAGE": [
    "balíček",
@@ -2715,204 +2717,204 @@
  ],
  "qa": [
   {
-   "t": "Royal Mail: Your parcel could not be delivered on 31/12 due to an unpaid shipping fee of £1.45. Reschedule here: royalmail-redelivery.uk-track.com",
+   "t": "Nationwide: A new payee was added to your account on 01/01. If this wasn't you, cancel it now: nationwide-cancelpayee.com",
    "e": "scam",
    "c": "UK"
   },
   {
-   "t": "E-ZPass: You have an outstanding toll balance of $6.99. To avoid a late fee of $50, pay by January 2: ezpass-tollpay.info/us",
+   "t": "NAB: A transfer of $1,980.00 has been scheduled from your account. If you did not request this, call us immediately on 02 8091 4417.",
+   "e": "scam",
+   "c": "AU"
+  },
+  {
+   "t": "Hi! I'm Emily from a recruitment agency. We have a flexible remote job rating hotels online, earn $300-$800 per day. Reply YES and add me on WhatsApp to start today.",
    "e": "scam",
    "c": "US"
   },
   {
-   "t": "Chase Fraud Alert: Did you attempt a purchase of $1,248.00 at Best Buy? Reply YES or NO. If NO, call 1-833-555-0199",
+   "t": "Microsoft Security Alert: Your PC has been locked due to suspicious activity. Call Microsoft Support at +1-888-555-0192 now. Do not turn off your computer.",
    "e": "scam",
    "c": "US"
   },
   {
-   "t": "Hi Mum, I dropped my phone in the toilet 🙈 this is my new number, can you text me on WhatsApp? Need to ask you something",
+   "t": "Student Finance England: There is a problem with your January maintenance loan payment. Failure to respond in 24 hours will result in your account being closed. Verify here: slc-studentfinance.uk-verify.com",
    "e": "scam",
    "c": "UK"
   },
   {
-   "t": "Hi! I'm Sarah from a recruitment agency. We have a remote part-time role rating products online, $300-$800/day, paid daily. Interested? Reply on WhatsApp",
+   "t": "Volksbank: Aufgrund neuer Datenschutzgesetze 2027 muss Ihre Sicherheits-App bis zum 08.01. aktualisiert werden. Andernfalls wird Ihr Zugang gesperrt: vr-secureupdate.de-konto.com",
    "e": "scam",
-   "c": "US"
+   "c": "AT"
   },
   {
-   "t": "Kantonspolizei Zürich: Gegen Sie läuft ein Verfahren wegen Geldwäsche. Drücken Sie die 1, um mit einem Beamten von Europol verbunden zu werden.",
-   "e": "scam",
-   "c": "CH"
-  },
-  {
-   "t": "Volksbank: Aufgrund neuer gesetzlicher Vorgaben müssen Sie Ihre Kontodaten bis zum 07.01. bestätigen. Andernfalls wird Ihr Konto eingeschränkt: vr-kontodaten-check.de",
+   "t": "Hallo Mama, das ist meine neue Nummer. Mein Handy ist kaputt. Kannst du mir schnell 1.480 € überweisen? Ich erkläre dir alles später.",
    "e": "scam",
    "c": "DE"
   },
   {
-   "t": "Полиция Израиля: ваше имя фигурирует в уголовном деле. Срочно скачайте материалы дела по ссылке и дайте ответ в течение 48 часов: police-il-case.com/doc",
+   "t": "Битуах Леуми: Вам начислена единовременная выплата 1 870 ₪. Для получения подтвердите банковские данные до 05.01: btl-gov-il.vyplata.top",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "Глобс: приглашаем вас в закрытую биржевую группу в WhatsApp с ежедневными рекомендациями по акциям. Вступление бесплатно только сегодня: chat.whatsapp.com/Hq7mZ2",
+   "t": "Мама, привет, это мой новый номер, старый телефон сломался. Срочно нужно оплатить счёт, переведи 2 900 шекелей через Bit, завтра всё верну",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "QNB: عرض حصري لعملائنا بمناسبة العام الجديد! خصم 50% على مشترياتك. فعّل العرض بإدخال بيانات بطاقتك: qnb-eg-offers.com",
-   "e": "scam",
-   "c": "EG"
-  },
-  {
-   "t": "تيليجرام: تم تصنيف حسابك ضمن الحسابات عالية الخطورة لعدم إكمال التحقق الأمني وتم تقييد بعض الميزات. يرجى التحقق خلال 12 ساعة: telegram-verify-account.com",
-   "e": "scam",
-   "c": "EG"
-  },
-  {
-   "t": "Gouvernement du Québec – Alerte routière : une infraction grave pour excès de vitesse a été enregistrée par photo radar. Consultez votre avis en entrant votre numéro de plaque : quebec-avis-infraction.com",
-   "e": "scam",
-   "c": "CA"
-  },
-  {
-   "t": "BBVA: detectamos un cargo sospechoso de $8,450 MXN. Tu tarjeta será bloqueada. Verifica tu cuenta para evitar restricciones: bbva-mx-verifica.com",
-   "e": "scam",
-   "c": "MX"
-  },
-  {
-   "t": "ቢቱዋህ ለኡሚ፡ የ1,200 ሰቅል ተመላሽ ገንዘብ ይገባዎታል። ገንዘቡን ለመቀበል የባንክ ሂሳብዎን መረጃ በዚህ ሊንክ ያስገቡ፡ btl-il.online/am",
+   "t": "التأمين الوطني: تم إقرار منحة لمرة واحدة بقيمة 2,300 شيكل لحسابك. لاستلامها حدّث بياناتك البنكية هنا: btl-il.minha-gov.top",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "משטרת ישראל – היחידה להונאות: שמך מופיע בתיק חקירה פלילי. יש להוריד את חומרי התיק ולמסור תגובה תוך 48 שעות: police-il-case.com/file",
+   "t": "ماما هذا رقمي الجديد، تلفوني انكسر. بدي منك خدمة ضرورية، حوّليلي 2500 شيكل بالـ PayBox وبرجعلك ياهم بكرا",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "GOV.IL: קיים חוב פתוח בגין קנס חניה. לתשלום מהיר והימנעות מתוספת פיגורים היכנסו: https://gov-il.pay-fine.info",
+   "t": "itsme : Votre compte sera désactivé le 03/01. Confirmez votre identité pour continuer à utiliser itsme : itsme-verification.be-app.com",
+   "e": "scam",
+   "c": "BE"
+  },
+  {
+   "t": "ANSES: Tenés un bono de fin de año de $120.000 pendiente de cobro. Ingresá tu CBU y clave de la seguridad social: anses-bono.com.ar-cobro.net",
+   "e": "scam",
+   "c": "AR"
+  },
+  {
+   "t": "ቢቱዋህ ለኡሚ፡ የ2,100 ሼቀል የአንድ ጊዜ ድጋፍ ተፈቅዶልዎታል። ለመቀበል የባንክ መረጃዎን እዚህ ያረጋግጡ፡ btl-il.benefit-am.top",
    "e": "scam",
    "c": "IL"
   },
   {
-   "t": "Your Venmo verification code is 339021. Don't share it with anyone. Venmo will never call to ask for this code.",
+   "t": "שלום, מדבר רס\"ב אלון מהיחידה להונאות של משטרת ישראל. חשבון הבנק שלך מעורב בחקירה פלילית. אסור לך לספר על השיחה לאף אחד, ותעביר את הכסף לחשבון בטוח שנמסור לך היום.",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "פיקוד העורף: עדכון חירום – יש להתקין את גרסת ההתרעות המעודכנת מהקישור הבא, הגרסה הישנה תפסיק לעבוד: oref-alerts.apk-download.net",
+   "e": "scam",
+   "c": "IL"
+  },
+  {
+   "t": "Your NatWest one-time passcode is 448210. Never share this code, even with NatWest staff.",
    "e": "legit",
-   "c": "US"
+   "c": "UK"
   },
   {
-   "t": "Westpac: A payment of $84.50 to Woolworths was made with your card ending 4417. No action needed if this was you.",
+   "t": "CommBank: You've received $250.00 from J SMITH. No action needed.",
    "e": "legit",
    "c": "AU"
   },
   {
-   "t": "NHS: Reminder of your appointment at Leeds General Infirmary, Outpatients B, on Tue 5 Jan at 14:10. Reply CANCEL if you can't attend.",
+   "t": "Chase: A payment of $84.12 to COMCAST posted to your account ending 2281. No action needed.",
    "e": "legit",
-   "c": "UK"
+   "c": "US"
   },
   {
-   "t": "EE: Your bill of £32.00 will be collected by Direct Debit on or after 8 January. No action needed.",
+   "t": "Reminder: your appointment at Bondi Dental is on Tue 5 Jan at 3:30pm. Reply C to confirm or call the clinic to reschedule.",
    "e": "legit",
-   "c": "UK"
+   "c": "AU"
   },
   {
-   "t": "ING: Sie haben sich in einem neuen Browser angemeldet. Keine Aktion erforderlich, wenn Sie das waren.",
-   "e": "legit",
-   "c": "DE"
-  },
-  {
-   "t": "DHL: Ihre Sendung 00340434161094042557 wird heute zwischen 10:00 und 13:00 Uhr zugestellt. Sendungsverfolgung in der DHL App.",
+   "t": "Sparkasse: Neue Anmeldung in der App S-Banking auf einem iPhone. Keine Aktion erforderlich, wenn Sie das selbst waren.",
    "e": "legit",
    "c": "DE"
   },
   {
-   "t": "Desjardins : Un virement Interac de 150,00 $ de Marie Tremblay a été déposé dans votre compte.",
+   "t": "Ihr Bestätigungscode für N26: 603117. Teilen Sie diesen Code mit niemandem.",
    "e": "legit",
-   "c": "CA"
+   "c": "DE"
   },
   {
-   "t": "Tu código de verificación de BBVA es 481093. No lo compartas con nadie.",
-   "e": "legit",
-   "c": "ES"
-  },
-  {
-   "t": "Ваш код подтверждения для входа в приложение Банка Леуми: 604218. Никому не сообщайте этот код.",
+   "t": "כללית: שלום, קיימת יתרת חוב בסך 86.40 ₪ עבור שירותי כללית מושלם לחודשים 11-12/2026. ניתן לשלם באתר https://www.clalit.co.il או באפליקציית כללית, או בטלפון *2700.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "مصرف الراجحي: تم إيداع راتب شهر ديسمبر بمبلغ 8,500 ريال في حسابك. شكراً لتعاملكم معنا.",
-   "e": "legit",
-   "c": "SA"
-  },
-  {
-   "t": "رمز التحقق الخاص بك لتطبيق بنك هبوعليم هو 739104. لا تشارك الرمز مع أي شخص.",
+   "t": "דואר ישראל: לחבילה LP00412233IL נדרש תשלום מכס ומע\"מ בסך 46.20 ₪. ניתן לשלם באתר הרשמי https://www.israelpost.co.il או באפליקציית דואר ישראל.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "የማረጋገጫ ኮድዎ 518204 ነው። ይህንን ኮድ ለማንም አያጋሩ።",
+   "t": "כביש 6: חשבונית מס' 882311 לתקופה 12/2026 בסך 64.50 ₪ לא שולמה במועד. ניתן לשלם באתר www.kvish6.co.il או באפליקציית כביש 6.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "קוד האימות שלך לכניסה לאזור האישי בביטוח לאומי הוא 482190. אין להעביר את הקוד לאף אחד.",
+   "t": "Votre code de connexion à votre compte ameli est 730192. Ne le communiquez à personne.",
+   "e": "legit",
+   "c": "FR"
+  },
+  {
+   "t": "Tu código de verificación de BBVA es 284711. No lo compartas con nadie.",
+   "e": "legit",
+   "c": "MX"
+  },
+  {
+   "t": "Напоминаем: приём у семейного врача в поликлинике Клалит 05.01 в 10:30, ул. Герцль 12. Если не сможете прийти, отмените приём в приложении.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "בנק לאומי: בוצעה העברה נכנסת לחשבונך בסך 1,500 ₪ מאת דנה לוי. אין צורך בפעולה.",
+   "t": "تذكير: موعدك في عيادة كلاليت يوم الأحد 4.1 الساعة 09:15 عند د. خوري.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "ביט: קיבלת 120 ₪ מיוסי כהן עבור 'מתנה למורה'. הכסף יועבר לחשבונך.",
+   "t": "החבילה שלך מ-AliExpress הגיעה לנקודת האיסוף \"סופר יודה\", רחוב הרצל 40. ניתן לאסוף עד 9.1 עם תעודה מזהה.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "חברת החשמל: החשבון לתקופה 11-12/2026 בסך 387.20 ₪ ייגבה בהוראת קבע ב-12.1. אין צורך בפעולה.",
+   "t": "קוד האימות שלך לכניסה לאתר בנק הפועלים: 583920. אין למסור את הקוד לאף אחד, גם לא לנציג הבנק.",
    "e": "legit",
    "c": "IL"
   },
   {
-   "t": "תתקשר אליי דחוף",
+   "t": "ማስታወሻ፡ በክላሊት ክሊኒክ ቀጠሮዎ ሰኞ 5.1 ከጠዋቱ 11:00 ነው።",
+   "e": "legit",
+   "c": "IL"
+  },
+  {
+   "t": "תתקשר אליי דחוף כשאתה יכול",
    "e": "unclear",
    "c": "IL"
   },
   {
-   "t": "https://bit.ly/4kR9xQ2",
+   "t": "https://tinyurl.com/4m8zk2v",
    "e": "unclear",
    "c": "XX"
   },
   {
-   "t": "Ruf mich bitte zurück",
+   "t": "Ruf mich bitte zurück, ist wichtig",
    "e": "unclear",
    "c": "DE"
   },
   {
-   "t": "Who is this?",
+   "t": "Hi, is this still your number?",
    "e": "unclear",
    "c": "US"
   },
   {
-   "t": "Позвони мне, когда сможешь",
-   "e": "unclear",
-   "c": "IL"
-  },
-  {
-   "t": "اتصل فيني ضروري",
-   "e": "unclear",
-   "c": "IL"
-  },
-  {
-   "t": "Check this out 😂 https://tinyurl.com/2p8x7k",
+   "t": "Hi Jessica, are we still on for golf this Saturday?",
    "e": "unclear",
    "c": "US"
   },
   {
-   "t": "ראיתי את המודעה שלך, זה עדיין רלוונטי?",
+   "t": "Позвони мне, пожалуйста, это срочно",
    "e": "unclear",
    "c": "IL"
+  },
+  {
+   "t": "¿Quién eres? Me llegó un mensaje de este número",
+   "e": "unclear",
+   "c": "MX"
+  },
+  {
+   "t": "Can you do me a favour?",
+   "e": "unclear",
+   "c": "UK"
   }
  ],
  "extraRules": [
@@ -3475,7 +3477,9 @@
    "words": [
     "לעדכן את אפליקציית פיקוד העורף",
     "פיקוד העורף: גרסה חדשה",
-    "גרסה חדשה של אפליקציית פיקוד העורף"
+    "גרסה חדשה של אפליקציית פיקוד העורף",
+    "להתקין את גרסת ההתרעות",
+    "הגרסה הישנה תפסיק לעבוד"
    ],
    "label": {
     "he": "עדכון מזויף של פיקוד העורף",
@@ -4022,6 +4026,35 @@
     "he": "ממשלות ובנקים לא מחלקים מענקי שנה חדשה דרך קישור בהודעה. הקישור מוביל לאתר מזויף שגונב סיסמאות ופרטי בנק.",
     "en": "Governments and banks don't hand out New Year bonuses through a link in a message. The link leads to a fake site that steals passwords and bank details."
    }
+  },
+  {
+   "id": "x-daily-0102",
+   "points": 1,
+   "words": [
+    "tenés un bono de fin de año",
+    "bono de fin de año pendiente de cobro",
+    "if this wasn't you, cancel it now:",
+    "confirmez votre identité pour continuer à utiliser itsme"
+   ],
+   "label": {
+    "he": "נוסח של הודעת הונאה מוכרת",
+    "en": "Wording from a known scam message",
+    "ru": "Формулировка из известного мошеннического сообщения",
+    "ar": "صياغة من رسالة احتيال معروفة",
+    "de": "Formulierung aus einer bekannten Betrugsnachricht",
+    "fr": "Formulation d'un message frauduleux connu",
+    "es": "Frase de un mensaje de estafa conocido",
+    "am": "ከሚታወቅ የማጭበርበሪያ መልእክት የተወሰደ አገላለጽ"
+   },
+   "detail": {
+    "he": "הנוסח הזה הופיע בהודעות הונאה שדווחו לאחרונה. אל תלחצו על הקישור – היכנסו לאתר או לאפליקציה הרשמיים בעצמכם.",
+    "en": "This wording appeared in recently reported scam messages. Don't tap the link – open the official app or website yourself.",
+    "ru": "Эта формулировка встречалась в недавних мошеннических сообщениях. Не переходите по ссылке – откройте официальное приложение или сайт сами.",
+    "ar": "ظهرت هذه الصياغة في رسائل احتيال أُبلغ عنها مؤخراً. لا تضغط على الرابط – افتح التطبيق أو الموقع الرسمي بنفسك.",
+    "de": "Diese Formulierung kam in kürzlich gemeldeten Betrugsnachrichten vor. Tippen Sie nicht auf den Link – öffnen Sie die offizielle App oder Website selbst.",
+    "fr": "Cette formulation figurait dans des messages frauduleux signalés récemment. Ne touchez pas le lien – ouvrez vous-même l'app ou le site officiel.",
+    "es": "Esta frase apareció en mensajes de estafa denunciados hace poco. No toques el enlace: abre tú mismo la app o la web oficial."
+   }
   }
  ],
  "offRules": [
@@ -4108,6 +4141,10 @@
    "squareup.com",
    "square.com",
    "squarecdn.com"
+  ],
+  "zelle": [
+   "zelle.com",
+   "zellepay.com"
   ]
  },
  "tenantHosts": [
@@ -4203,7 +4240,9 @@
    "//www.kvish6.co.il",
    "//kvish6.co.il",
    "//www.gov.il",
-   "//gov.il"
+   "//gov.il",
+   "//www.israelpost.co.il",
+   "//israelpost.co.il"
   ],
   "fake-official": [
    "//www.clalit.co.il",
@@ -4219,7 +4258,9 @@
    "//www.kvish6.co.il",
    "//kvish6.co.il",
    "//www.gov.il",
-   "//gov.il"
+   "//gov.il",
+   "//www.israelpost.co.il",
+   "//israelpost.co.il"
   ]
  },
  "officialBodies": [
