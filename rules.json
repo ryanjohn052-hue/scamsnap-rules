@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-02T09:23",
+ "version": "2027-01-02T09:45",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1909,11 +1909,6 @@
  "recent": [
   {
    "d": "2026-12-30",
-   "c": "de",
-   "t": "ELSTER / Online-Finanzamt (Germany, via Netz Trends 29 December): phishing emails citing the Bundesfinanzministerium promise a tax refund of 3.215,20 Euro and ask you to confirm your bank details via a 'Zur Bestätigung' button, saying it takes 'nur einen Moment' - the tax office never asks for bank details by email link; log in to ELSTER yourself"
-  },
-  {
-   "d": "2026-12-30",
    "c": "tw",
    "t": "Taiwan Criminal Investigation Bureau (via Taipei Times 30 December): iMessage texts, mostly from +84/+66/+63 numbers, pose as customer service of online shops, fashion brands, transport firms or payment apps (or a 'financial risk management specialist') and claim a suspicious purchase or international charge, then push you to 'cancel' it by authorizing transfers, join a fake support group or mail your bank cards - hang up; call 165"
   },
@@ -2656,6 +2651,11 @@
    "d": "2027-01-02",
    "c": "de",
    "t": "Fake-shop warning (Germany, via Verbraucherschutzforum 31 December): safetyundwork.com was added to a warning list of suspected fraudulent online shops - don't order there or enter payment details"
+  },
+  {
+   "d": "2027-01-02",
+   "c": "hk",
+   "t": "Hong Kong Police (via SCMP 2 January): a fake website mimicking the force's Anti-Deception Coordination Centre (ADCC), with a chatbot, tries to get residents to give personal and bank account information - don't click related links or enter data; use only adcc.gov.hk and call the 18222 anti-scam hotline if you already did"
   }
  ],
  "safePhrases": [
