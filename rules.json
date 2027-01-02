@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-02T10:35",
+ "version": "2027-01-02T11:27",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1910,11 +1910,6 @@
   {
    "d": "2026-12-30",
    "c": "ru",
-   "t": "Russian Interior Ministry cyber unit (via TASS/Mail.ru 30 December): messages with a link to 'check your New Year bonus' lead to a fake online-banking login page; the entered login and password are used to empty the real account - never log in to your bank through a link in a message"
-  },
-  {
-   "d": "2026-12-30",
-   "c": "ru",
    "t": "Russia (Plekhanov University tourism expert via RIA Novosti/Vzglyad 30 December): messenger chat-bots pose as tour operators or tour-selection services, ask your budget, send a 'personal offer' and a payment link to a fake site - the money is taken and no tour exists; book only via known operators' official sites"
   },
   {
@@ -2656,6 +2651,11 @@
    "d": "2027-01-02",
    "c": "mt",
    "t": "Bank of Valletta impersonation (Malta Police, via TVM 1 January): SMS posing as BOV urge you to activate a 'new security system' to keep your bank account active, via a link asking for banking details, passwords and authentication codes - don't click; delete it and contact BOV yourself"
+  },
+  {
+   "d": "2027-01-02",
+   "c": "mx",
+   "t": "Nayarit fraud warning (Mexico, via Meridiano 2 January): messages say 420,000 pesos were credited to your profile with your phone number and an 'exclusive code' ('retira y diviertete'), then ask you to pay 50 pesos to 'activate' the account and withdraw it all - it's a fake prize; don't pay or click, don't share bank data"
   }
  ],
  "safePhrases": [
