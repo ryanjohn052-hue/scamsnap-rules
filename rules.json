@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-02T03:40",
+ "version": "2027-01-02T04:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1906,16 +1906,6 @@
  "recent": [
   {
    "d": "2026-12-29",
-   "c": "it",
-   "t": "Bergamo authorities (Italy, via Bergamonews 29 December): callers say they found your documents and you must come to a municipal office, or that a relative had an accident and you must go to the hospital - a ploy to get you out of the house for burglary; verify first, call local police, warn elderly relatives"
-  },
-  {
-   "d": "2026-12-29",
-   "c": "us",
-   "t": "Sedgwick County District Attorney's Office (Kansas, USA, via KWCH 29 December): callers posing as your bank report 'suspicious activity' and tell you to dial a code such as *72 or **21 plus a number - this forwards your calls, including verification codes and one-time passcodes, to the scammer; hang up and call the number on your card"
-  },
-  {
-   "d": "2026-12-29",
    "c": "de",
    "t": "Landkreis Zwickau (Saxony, Germany, via DieSachsen 29 December): fake buyers on Kleinanzeigen send sellers a link to a 'Direktkauf' page that is a convincing fake site; victims enter data and are asked to approve a payment of thousands of euros, which is then debited - never use links sent by buyers; use only the official app"
   },
@@ -2653,6 +2643,16 @@
    "d": "2027-01-02",
    "c": "ph",
    "t": "Department of Migrant Workers (Philippines, via GMA 2 January): fake overseas job offers keep spreading on Facebook and TikTok (73,000+ scam posts removed in 2026), luring job seekers via recruiter profiles, links or documents to pay fees or hand over personal details - verify the agency's license and job order with the DMW before applying or paying"
+  },
+  {
+   "d": "2027-01-02",
+   "c": "us",
+   "t": "Madera County Sheriff's Office (California, USA, via KMPH 1 January): callers posing as a sheriff's sergeant, sometimes knowing your name and home address, say you missed a court appearance and then ask you to take a 'survey' - such calls escalate to payment demands to avoid arrest; the office never asks for payment by phone; hang up and call the office yourself"
+  },
+  {
+   "d": "2027-01-02",
+   "c": "in",
+   "t": "Jammu and Kashmir Police (India, via Kashmir Reader 1 January): students and local youth are offered 'easy commissions' to rent out or lend their bank accounts and credentials to cyber-fraud networks (1,000+ such mule accounts traced) - never share bank logins or let others use your account; report on 1930"
   }
  ],
  "safePhrases": [
