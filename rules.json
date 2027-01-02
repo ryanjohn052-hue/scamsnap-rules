@@ -1,6 +1,6 @@
 {
  "v": 1,
- "version": "2027-01-02T00:40",
+ "version": "2027-01-02T01:40",
  "words": {
   "ORGS": [
    "abn amro",
@@ -1906,11 +1906,6 @@
  "recent": [
   {
    "d": "2026-12-29",
-   "c": "world",
-   "t": "GoPlus Security (via TheStreet 29 December): fake recruiters, journalists or investors on X and Telegram share a real Google Docs link plus an 'access key'; entering it shows a fake error telling you to install an update or run a command, which installs malware stealing crypto wallets and passwords or giving remote access - never run commands or installs a document asks for"
-  },
-  {
-   "d": "2026-12-29",
    "c": "us",
    "t": "Virgin Voyages / Princess Cruises (via Cruise Hive 29 December): emails with real logos and booking details claim 'payment failed' or 'balance due', a changed booking needing more payment, or a refund needing card or bank details, and threaten cancellation within the hour - check only in your official cruise account or by calling the line yourself"
   },
@@ -2653,6 +2648,11 @@
    "d": "2027-01-02",
    "c": "us",
    "t": "Aiken County Sheriff's Office (South Carolina, USA, via WRDW 1 January): callers say you have an outstanding warrant or missed jury duty and send an AI-made fake warrant image, or pose as the U.S. Treasury or a jailed relative needing bond, then push payment via Bitcoin ATMs or cash handoffs - hang up and call the sheriff's office on a number you look up yourself"
+  },
+  {
+   "d": "2027-01-02",
+   "c": "ph",
+   "t": "PhilHealth Regional Office 6 (Western Visayas, Philippines, via Panay News 2 January): text messages say you have unclaimed benefits under a '2026 Medical Assistance Program' (which does not exist) and push a link to claim them, harvesting personal and payment details - don't click; check only philhealth.gov.ph"
   }
  ],
  "safePhrases": [
